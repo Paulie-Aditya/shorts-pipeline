@@ -40,6 +40,9 @@ class Blocky(Style):
     def make_vignette(self):
         return super().make_vignette(0.3)
 
+    def make_grain(self):
+        return None  # clean cartoon look; grain also bloats file size
+
     # ------------------------------------------------------------ scenes
     def draw_scene(self, cv, name, label):
         fn = getattr(self, f"scene_{name}", None) if name != "sfx" else None

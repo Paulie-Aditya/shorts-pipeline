@@ -43,7 +43,7 @@ class Style:
     scene_sfx = "whoosh"
     default_music = "quirky"
     music_db, sfx_db = -24, -10
-    crf = 18
+    crf = 20
     char_h = 560
     head_frac = {"medium": 0.36, "close": 0.40, "extreme": 0.42}  # where the head sits on screen
     head_at = 0.82  # head centre as a fraction of character height
@@ -125,7 +125,7 @@ class Style:
         if r.vignette is not None:
             cv.drawImage(r.vignette, 0, 0)
         if r.grain:
-            g = r.grain[int(t * self.fps) % len(r.grain)]
+            g = r.grain[int(t * self.fps / 3) % len(r.grain)]  # change every 3 frames: cheaper to encode
             cv.drawImageRect(g, skia.Rect.MakeWH(self.W, self.H))
 
     def draw_caption(self, cv, words, age):

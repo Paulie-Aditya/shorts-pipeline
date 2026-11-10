@@ -27,7 +27,7 @@ def _text_block(cv, pen, text, cx, cy, max_w, max_h, color, weight="Black", min_
     total = len(lines) * size * 1.08
     y = cy - total / 2 + size * 0.82
     for l in lines:
-        cv.drawString(l, cx - f.measureText(l) / 2, y, f, paint(pen.col(color) if pen.mode == "color" else color))
+        cv.drawString(l, cx - f.measureText(l) / 2, y, f, paint(pen.col(color) if pen.mode == "color" else (hexc(color) if isinstance(color, str) else color)))
         y += size * 1.08
 
 

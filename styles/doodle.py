@@ -61,7 +61,7 @@ class Doodle(Style):
         return super().make_vignette(0.75)
 
     def make_grain(self):
-        return super().make_grain(6, 22)
+        return None  # grain looks muddy after YouTube compression and bloats files
 
     # ------------------------------------------------------------ scenes
     def draw_scene(self, cv, name, label):

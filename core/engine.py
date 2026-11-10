@@ -732,7 +732,7 @@ def render_story(path, style, out_dir=None, preview=False, stills=False, log=pri
            "-r", str(st.fps), "-i", "-"]
     if preview:
         cmd += ["-vf", f"scale={W}:{H}"]
-    cmd += ["-c:v", "libx264", "-preset", "veryfast", "-crf", str(st.crf), "-pix_fmt", "yuv420p", str(vid_tmp)]
+    cmd += ["-c:v", "libx264", "-preset", "veryfast", "-tune", "animation", "-crf", str(st.crf), "-pix_fmt", "yuv420p", str(vid_tmp)]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     nf = int(dur * st.fps)
     t0 = time.time()
