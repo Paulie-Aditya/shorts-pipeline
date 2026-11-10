@@ -333,8 +333,9 @@ class Doodle(Style):
         f = font("Black", 132)
         text, red = spec.get("text", ""), spec.get("red", "")
         cv.save()
-        cv.drawRect(skia.Rect.MakeXYWH(0, 0, 1280, 260), paint(0x99000000))
-        self._two_tone(cv, text, red, 640 if spec.get("align") != "left" else 330, 120, f, 1.0, 1200)
+        y = 600 if spec.get("pos") == "bottom" else 120
+        cv.drawRect(skia.Rect.MakeXYWH(0, y - 120, 1280, 260), paint(0x99000000))
+        self._two_tone(cv, text, red, 640 if spec.get("align") != "left" else 330, y, f, 1.0, 1200)
         cv.restore()
 
     def music(self, duration, mood, seed=1):

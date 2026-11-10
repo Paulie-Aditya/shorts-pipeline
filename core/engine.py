@@ -678,18 +678,16 @@ def make_thumbnail(story, r, out_dir, log=print):
     if not spec or not hasattr(st, "thumbnail"):
         return None
     ls = story.lines[min(spec.get("line", 0), len(story.lines) - 1)]
-    saved = ls.raw.get("card")
-    ls.raw.pop("card", None)
+    saved = {k: ls.raw.pop(k) for k in ("card", "stat", "lower", "dark", "flicker", "glitch") if k in ls.raw}
     r.frame(ls.start + min(1.2, ls.dur * 0.6))
-    if saved:
-        ls.raw["card"] = saved
+    ls.raw.update(saved)
     img = r.surface.makeImageSnapshot()
     surf = skia.Surface(1280, 720)
     cv = surf.getCanvas()
     z = spec.get("zoom", 1.0)
     w, h = st.W / z, st.H / z
     cx, cy = st.W * spec.get("cx", 0.5), st.H * spec.get("cy", 0.55)
-    src = skia.Rect.MakeXYWH(max(0, cx - w / 2), max(0, cy - h / 2), w, h)
+    src = skia.Rect.MakeXYWH(clamp(cx - w / 2, 0, st.W - w), clamp(cy - h / 2, 0, st.H - h), w, h)
     cv.drawImageRect(img, src, skia.Rect.MakeWH(1280, 720), skia.SamplingOptions(skia.FilterMode.kLinear))
     st.thumbnail(cv, spec)
     path = out_dir / f"{story.id}_thumb.png"

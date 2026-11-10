@@ -11,9 +11,13 @@
   "creepypasta"
  ],
  "thumbnail": {
-  "line": 71,
+  "line": 76,
   "text": "DON'T ANSWER",
-  "red": "ANSWER"
+  "red": "ANSWER",
+  "zoom": 1.5,
+  "cx": 0.6,
+  "cy": 0.45,
+  "pos": "bottom"
  },
  "cast": {
   "you": {
