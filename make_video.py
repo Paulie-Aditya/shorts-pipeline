@@ -63,11 +63,17 @@ def main():
     if a.jobs > 1 and len(files) > 1:
         with ProcessPoolExecutor(a.jobs) as ex:
             futs = [ex.submit(render_one, str(f), a.preview, a.stills, a.seconds, a.out) for f in files]
-            for f in futs:
-                print(f.result())
+            for path, f in zip(files, futs):
+                try:
+                    print(f.result())
+                except Exception as e:  # keep going; report at the end
+                    print(f"FAILED {path}: {e!r}")
     else:
         for f in files:
-            print(render_one(str(f), a.preview, a.stills, a.seconds, a.out))
+            try:
+                print(render_one(str(f), a.preview, a.stills, a.seconds, a.out))
+            except Exception as e:
+                print(f"FAILED {f}: {e!r}")
 
 
 if __name__ == "__main__":

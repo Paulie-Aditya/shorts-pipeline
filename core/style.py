@@ -122,6 +122,9 @@ class Style:
         return imgs
 
     def post(self, cv, ls, t, r):
+        dark = ls.raw.get("dark", 0) if self.name != "horror" else 0
+        if dark:
+            cv.drawRect(skia.Rect.MakeWH(self.W, self.H), paint(with_alpha(0xFF0A0A1E, int(220 * dark))))
         if r.vignette is not None:
             cv.drawImage(r.vignette, 0, 0)
         if r.grain:

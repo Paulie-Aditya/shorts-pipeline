@@ -1,0 +1,23 @@
+{"id": "28_parent_report_card", "style": "shorts", "music": "quirky",
+ "title": "In this town, kids give PARENTS report cards 📝 #shorts",
+ "description": "In Blockton, it's report card day, for Mom. Leo grades her. Then someone grades Leo.",
+ "tags": ["animation", "story", "inthistown", "cartoon", "family", "shorts"],
+ "lines": [
+  {"text": "In this town, once a year, kids give their *parents* a report card.", "scene": "kitchen", "shot": "wide",
+   "actors": [{"id": "mom", "x": 0.65, "expr": "nervous"}, {"id": "leo", "x": 0.3, "expr": "smug", "acc": ["glasses"], "act": "hold", "hold": {"type": "letter", "text": "MOM'S REPORT CARD", "scale": 0.45}}]},
+  {"text": "Leo had been waiting all year for this.", "shot": "close", "focus": "leo", "actors": [{"id": "leo", "expr": "evil"}]},
+  {"who": "leo", "text": "Knocking before entering my room. F.", "shot": "medium", "focus": "leo", "sfx": ["buzzer"],
+   "props": [{"id": "r", "type": "screen", "x": 0.82, "y": -560, "text": "KNOCKING: F", "screen": "#E8344E", "scale": 0.7}]},
+  {"who": "leo", "text": "Letting me stay up late. D minus.", "shot": "medium", "focus": "leo", "props": [{"id": "r", "text": "BEDTIME: D-"}]},
+  {"who": "mom", "text": "Leo, it's a school night.", "shot": "close", "focus": "mom", "actors": [{"id": "mom", "expr": "bored"}]},
+  {"who": "leo", "text": "Making lunches. A plus. Remembering I hate tomatoes. A plus plus.", "shot": "medium", "focus": "leo", "sfx": ["ding"],
+   "actors": [{"id": "leo", "expr": "happy"}], "props": [{"id": "r", "text": "LUNCHES: A++", "screen": "#1F9D55"}]},
+  {"text": "Mom's overall grade was a B. She was secretly very proud.", "shot": "close", "focus": "mom", "actors": [{"id": "mom", "expr": "happy"}]},
+  {"text": "Then there was a scratch at the door.", "shot": "wide", "sfx": ["scratch"], "actors": [{"id": "biscuit", "x": 0.88, "act": "sit", "enter": "right"}]},
+  {"text": "You see, in Blockton, anyone who takes care of someone gets a report card. Even Leo.", "scene": "dream", "label": "you see,", "shot": "wide",
+   "actors": [{"id": "biscuit", "x": 0.5, "act": "wag"}], "props": [{"id": "sc", "type": "screen", "x": 0.5, "y": -760, "text": "PETS GRADE OWNERS TOO", "scale": 0.8}]},
+  {"who": "biscuit", "text": "Walks. D. Belly rubs. C. Sharing bacon. F.", "scene": "kitchen", "shot": "close", "focus": "biscuit", "actors": [{"id": "biscuit", "x": 0.6, "act": "bark"}, {"id": "leo", "x": 0.3, "expr": "shocked", "acc": []}], "sfx": ["buzzer"]},
+  {"who": "leo", "text": "A D in walks? I walk you every day!", "shot": "medium", "focus": "leo", "actors": [{"id": "leo", "expr": "angry", "act": "point"}]},
+  {"who": "biscuit", "text": "You walk to the fridge. I follow. That's different.", "shot": "close", "focus": "biscuit"},
+  {"text": "Mom laughed so hard her grade went up to an A.", "shot": "wide", "sfx": ["sparkle"], "actors": [{"id": "mom", "x": 0.75, "expr": "laughing", "enter": "right"}], "pause": 0.4}
+ ]}
