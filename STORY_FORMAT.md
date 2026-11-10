@@ -1,0 +1,133 @@
+# Story format
+
+A story is one JSON file. Each entry in `lines` is **one spoken sentence** (narrator or a
+character) plus what the camera shows while it's spoken. State carries over from line to
+line, so a line only needs to say what *changes*.
+
+```json
+{
+  "id": "11_my_story",
+  "style": "shorts",                       // shorts | horror | history
+  "title": "In this town, ... #shorts",    // YouTube title (written to out/<style>/<id>.txt)
+  "description": "...",
+  "tags": ["animation", "story"],
+  "music": "quirky",                       // shorts: quirky | mystery | upbeat. horror: drone. history: mystery
+  "narrator": {"voice": "am_michael", "speed": 1.12},   // optional override
+  "thumbnail": {"line": 12, "text": "DON'T LOOK UP", "red": "LOOK UP"},  // horror/history only
+  "cast": { "bea": {"voice": "af_sky", "skin": "#F6D7BF", "size": 0.5} }, // extra characters
+  "lines": [ ... ]
+}
+```
+
+The shorts channel's recurring cast lives in `stories/shorts/_cast.json` (Leo, Mia, Mom,
+Mayor Grubb, Big Tony, Granny Pearl) and is loaded automatically. Any folder can have its own
+`_cast.json`. Files starting with `_` or `00_` are skipped when you render a whole folder.
+
+## A line
+
+```json
+{
+  "who": "narrator",                 // or a cast id; that character's mouth moves
+  "text": "In this town, every lie makes your head *bigger*.",   // *word* = yellow caption
+  "scene": "street",                 // changing scene clears actors/props (unless "keep": true)
+  "label": "BLOCKTON",               // text painted into the scene (shop sign, chalkboard, banner...)
+  "shot": "wide",                    // wide | medium | close | extreme
+  "focus": "leo",                    // actor id, ["leo","mia"], or a number 0..1 (x position)
+  "move": "push",                    // push | pull | punch | pan_left | pan_right | rise | drift | shake
+  "actors": [ {actor}, ... ],
+  "props":  [ {prop}, ... ],
+  "crowd": {"n": 6, "expr": "happy", "act": "cheer"},   // background extras; null to remove
+  "rain": {"type": "pizza", "n": 30},                   // things falling from the sky; null to stop
+  "sfx": ["pop", {"name": "thud", "at": 0.5}],          // at = fraction of the line (or seconds if > 1.5)
+  "flash": true, "shake": true,
+  "pause": 0.4,                      // extra silence after this line
+  "hold": 1.5,                       // for a line with empty text: seconds to hold the picture
+  "trans": "dissolve",               // cut | dissolve | fade (default: dissolve on scene change)
+  "clear": true                      // remove all actors/props without changing scene
+}
+```
+
+### Actor fields
+`id` (cast id), `x` (0 = left edge, 1 = right edge of the frame), `y` (pixels, negative = up,
+use it for floating or for the ceiling), `expr`, `act`, `enter`/`exit` (`"left"`/`"right"`, they
+walk in/out), `head` (head size, 1 = normal, animates with a boing), `size` (whole body),
+`look` (`left`/`right`/`camera`/actor id), `facing` (`left`/`right`), `hold` (a prop dict held in
+both hands), `delay` (seconds), and any look field (`shirt`, `hair`, `acc`, `beard`...) to change
+how they look from that line on. Moving `x` makes them walk there automatically.
+
+**Expressions**: neutral, happy, laughing, smug, shocked, scared, sad, crying, angry, confused,
+bored, starstruck, determined, sleepy, dazed, nervous, love, evil, blank, grin, terrified, suspicious
+
+**Acts**: idle, talk, walk, run, sneak, wave, point, jump, cheer, tremble, cry, shrug, think,
+facepalm, hold, show, fall, faint, lie, sleep, sit, cower, reach, dance, attack, bow, lurk, still,
+crawl, kneel, pray, float, eat. Dogs: idle, walk, run, bark, sit, stare, wag. Birds: idle, walk, run.
+
+### Character look (cast entries)
+`type` (person | creature | dog | bird), `voice`, `skin`, `hair` (short, spiky, bob, long, bun,
+ponytail, curly, mohawk, cap, beanie, balding, bald, null), `hair_color`, `shirt`, `pants`,
+`shoes`, `outfit` (stripe, tie, suit, collar, apron, hoodie, uniform, police, armor, labcoat,
+vest, robe, toga, dress, tunic, coat), `trim` (outfit accent colour), `beard` (mustache, beard,
+long_beard), `acc` list (glasses, sunglasses, crown, tophat, party, chef, helmet_roman,
+helmet_viking, helmet, military_cap, wizard, laurel, hood, turban, bandana, headphones), `cape`,
+`number` (printed on the shirt). Creature extras: `eyes` (glow colour), `grin`, `ceiling`.
+
+### Props
+`type`, `id` (so later lines can update/remove it), `x`, `y`, `scale`, `text`, plus per-type
+options. Numbers belong on objects: any text prop accepts `{n}` with `count_from`/`count_to`
+and rolls the number up while the line is spoken.
+
+apple, ball, banner, bed, billboard, book, box, burger, button, cake (`candles`), cannon/gun
+(`firing`), car (`moving`, `color`), cash (`stacks`), chair, chest (`glow`), clock (`time`,
+`spin`), coin, counter (`pole`), door (`open` 0..1), flag, gift, hammer, house, lamp, laptop,
+letter, mirror, moneybag, phone, pin (map pin), pizza, plant, potion, ring, screen, scroll,
+shield, ship, sign, skull, spear, sword, table, torch, trash, tree, trophy, tv.
+`"remove": true` takes a prop away; `"silent": true` places it without the pop.
+
+### Sound effects
+applause, bass_drop, bell, boing, buzzer, cash, clock, creak, ding, doorbell, drumroll, fall,
+footsteps, gasp, heartbeat, honk, jam, knock, phone_buzz, pop, rattle, rise, riser, scratch,
+slam, sparkle, splat, static, step, stinger, swoosh_down, thud, tick, whisper, whoosh, zap.
+Many are added automatically (pops, boings, whooshes on scene changes, thuds on falls).
+
+## Scenes per style
+
+| style | scenes |
+|---|---|
+| shorts (1080x1920, 30fps) | street, street_night, park, bedroom, kitchen, classroom, shop, office, town_hall, dream, downtown, hospital, void |
+| horror (1920x1080, 24fps) | bedroom, hallway, living_room, kitchen, bathroom, front_door, outside, staircase, basement, closet, car, void |
+| history (1920x1080, 24fps) | title, map, wheat_field, outback, office_old, newspaper, army_camp, palace, treasury, garden, river, mountain, dig_site, temple, sea, village, battlefield, olympus, throne_room, museum, desert |
+
+`map` labels can start with a shape: `"@australia:Western Australia"`, `@anatolia:`, `@greece:`, `@generic:`.
+
+### Style-only line extras
+- **horror**: `"card": {"top": "RULE #1", "text": "DON'T ANSWER", "red": "ANSWER"}` (full-screen rule card),
+  `"dark": 0..1` (lights off), `"flicker": true`, `"red": 0..1` (red tint), `"glitch": true`.
+- **history**: `"card": {"top": "Chapter 2", "text": "Declaring War"}`, `"lower": "Sir George Pearce, Minister of Defence"`,
+  `"stat": {"text": "{n}", "count_from": 0, "count_to": 20000, "sub": "emus"}`.
+
+## Voices (Kokoro, free and local)
+Best quality: af_heart, af_bella, af_nicole, am_michael, am_fenrir, am_puck, bm_george, bf_emma.
+Others: af_alloy, af_aoede, af_jessica, af_kore, af_nova, af_river, af_sarah, af_sky, am_adam,
+am_echo, am_eric, am_liam, am_onyx, bf_alice, bf_isabella, bf_lily, bm_daniel, bm_fable, bm_lewis.
+Blend two with `"am_michael+am_onyx"`.
+
+## Writing rules that make the videos work
+
+**Shorts ("In this town")**, 45-60 s, 14-18 lines, about 150 words:
+1. Line 1 is the strange rule, already happening on screen ("In this town, ...").
+2. Set up the main character's problem in 2-3 lines, with the stakes on an object (counter, sign, screen).
+3. Escalate. Each beat is bigger than the last, and characters act out their own dialogue.
+4. "You see, ..." explains the rule's hidden logic in the `dream` scene.
+5. A twist that is **shown**, not told, and lands on the last line with `"pause": 0.4`.
+Every story must be original. Keep it wholesome, and avoid real brands, real people and Roblox names or logos.
+
+**Horror (rules horror)**, 8-12 min, 1,300-1,800 words:
+- Second person or first person, calm, specific. Title: "If Your X Ever Does Y... DON'T Z".
+- Open on the rule card, then a cold open, then the rules appear one by one as cards.
+- Test each rule in a separate night or scene. Escalate with `dark`, `flicker`, `red` and sound.
+- Reveal the twist late (the rules weren't what they seemed). End on the title rule card.
+
+**History / mythology**, 8-12 min, 1,300-1,800 words:
+- True stories only. Verify every number, name and date before writing, and say so when sources disagree.
+- Hook (the craziest true fact), then a title card, then 4-6 chapters (`card`), then a payoff line.
+- Put numbers on screen with `stat`, names with `lower`, places with `map` + `pin`.

@@ -38,7 +38,7 @@ class Doodle(Style):
     shadow = 0xFF000000
     flash_color = 0xFFFFFFFF
     voice, speed = "am_fenrir", 0.98
-    gap = 0.32
+    gap = 0.5
     lead_in = 0.6
     tail = 3.0
     fade_out = 2.0
@@ -66,7 +66,7 @@ class Doodle(Style):
     # ------------------------------------------------------------ scenes
     def draw_scene(self, cv, name, label):
         cv.clear(BG)
-        fn = getattr(self, f"scene_{name}", None)
+        fn = getattr(self, f"scene_{name}", None) if name != "sfx" else None
         if fn is None:
             raise KeyError(f"unknown scene '{name}' for horror style")
         fn(cv, label)

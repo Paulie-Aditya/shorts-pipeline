@@ -1,0 +1,39 @@
+# Toon Factory: notes for Claude Code
+
+This repo turns story JSON files into finished animated videos for three YouTube channels.
+Read `STORY_FORMAT.md` before writing or editing any story; it lists every scene, prop,
+expression, act and sound effect the engine supports. Don't invent names that aren't listed.
+
+## Commands
+- Setup (once per machine): `pip install -r requirements.txt && python setup.py` (needs ffmpeg)
+- Check a story quickly: `python make_video.py stories/<style>/<file>.json --stills`, then look at
+  `out/<style>/<id>_stills/*.png` (one frame per line, plus the thumbnail for long-form)
+- Render: `python make_video.py stories/<style>/<file>.json` (or a folder, with `--jobs N --skip-existing`)
+- Shorts compilation: `python compile.py out/shorts/*.mp4 -o out/compilation_NN.mp4`
+
+## Making a new episode (the usual request)
+1. Look at the existing files in `stories/<style>/` and don't repeat a premise.
+2. Write `stories/<style>/NN_slug.json` (next number). Shorts reuse `stories/shorts/_cast.json`.
+3. Run `--stills` and look at every PNG: faces above the caption band, nothing cropped,
+   props readable, no overlapping text. Fix and re-check before the full render.
+4. Render, then report the mp4 path and the `.txt` (title, description, tags).
+
+## Channel rules
+- **shorts / Blockton Stories**: "In this town, ..." premise in line 1, escalation, a "You see," explanation
+  in the `dream` scene, then a twist that is shown on screen. 14-18 lines, 35-55 s. Wholesome and original.
+  Never use Roblox's name, logo or avatars; the cast is our own.
+- **horror / Rules After Dark**: "If your X ever does Y... DON'T Z". Rule cards, nights that test each rule,
+  a late twist, ending on the title card. Aim for 1,300-1,800 words (8+ min) for mid-roll ads. No gore.
+- **history / Wait, That Happened?**: true stories and myths only. Web-search and verify every name, date
+  and number; when sources disagree, say so in the script. 1,300-1,800 words, chapters via `card`.
+- Vary every episode (premise, scenes, structure) because YouTube demonetises near-identical
+  template videos. The user occasionally sends their own story ideas; use them.
+
+## Code map
+- `core/engine.py`: Story (timeline, state carried line to line, camera) and Renderer (frames, transitions, captions)
+- `core/rig.py`: character skeleton, poses (`pose_for`), expressions (`EXPR`), person/creature/dog/bird drawing
+- `core/props.py`: props (`prop_<name>` functions, registered automatically)
+- `core/audio.py`: procedural SFX (`SFX` dict), music beds, mixing; `core/tts.py`: Kokoro TTS with cache
+- `styles/*.py`: one class per channel, with format (size, fps, zoom), `scene_<name>` methods and overlays
+To add a scene, add a `scene_<name>(self, cv, label)` method to the style. To add a prop, add
+`prop_<name>(cv, pen, p, t, k)` in props.py. Then document it in STORY_FORMAT.md.

@@ -1,97 +1,1144 @@
 {
-  "id": "01_basement_voice",
-  "style": "horror",
-  "title": "If You Ever Hear Your Name From the Basement... DON'T ANSWER",
-  "description": "Grandma left four rules taped to the fridge. Mom thought they were a joke. They weren't.",
-  "tags": ["horror", "scary stories", "rules horror", "animated horror", "creepypasta"],
-  "thumbnail": {"line": 38, "text": "DON'T ANSWER", "red": "ANSWER"},
-  "cast": {
-    "you": {"skin": "#FFFFFF", "hair": null, "shirt": "#FFFFFF", "pants": "#E0E0E0", "shoes": "#CCCCCC"},
-    "mom": {"skin": "#FFFFFF", "hair": "bob", "hair_color": "#BDBDBD", "shirt": "#EEEEEE", "outfit": "dress", "pants": "#E0E0E0"},
-    "it":  {"type": "creature", "skin": "#B8B8B8", "size": 0.95}
+ "id": "01_basement_voice",
+ "style": "horror",
+ "title": "If You Ever Hear Your Name From the Basement... DON'T ANSWER",
+ "description": "Grandma left four rules taped to the fridge. Mom thought they were a joke. They weren't.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "creepypasta"
+ ],
+ "thumbnail": {
+  "line": 71,
+  "text": "DON'T ANSWER",
+  "red": "ANSWER"
+ },
+ "cast": {
+  "you": {
+   "skin": "#FFFFFF",
+   "hair": null,
+   "shirt": "#FFFFFF",
+   "pants": "#E0E0E0",
+   "shoes": "#CCCCCC"
   },
-  "lines": [
-    {"text": "If you ever hear your name coming from the basement, don't answer.", "scene": "void", "card": {"top": "RULE #1", "text": "DON'T ANSWER", "red": "ANSWER"}, "sfx": ["bass_drop"]},
-    {"text": "Not even if it sounds like your mom.", "scene": "hallway", "shot": "wide", "move": "push", "dark": 0.3,
-     "actors": [{"id": "you", "x": 0.5, "expr": "scared"}], "sfx": ["whisper"]},
-    {"text": "Especially if it sounds like your mom.", "shot": "close", "focus": "you", "actors": [{"id": "you", "expr": "terrified"}], "sfx": ["heartbeat"]},
-    {"text": "We moved into Grandma's house in October, three weeks after the funeral.", "scene": "outside", "shot": "wide", "move": "push", "sfx": ["creak"],
-     "actors": [{"id": "mom", "x": 0.38, "expr": "sad"}, {"id": "you", "x": 0.6, "expr": "nervous"}]},
-    {"text": "Mom said it was temporary. Just until she found a job in the city.", "shot": "medium", "focus": "mom", "actors": [{"id": "mom", "expr": "neutral", "act": "talk"}]},
-    {"text": "Grandma had lived there alone for forty years. The house smelled like dust and old radiators.", "scene": "living_room", "shot": "wide", "move": "pan_right",
-     "actors": [{"id": "you", "x": 0.3, "expr": "neutral", "act": "walk", "enter": "left"}]},
-    {"text": "And on the fridge, held up by a magnet shaped like a lemon, there was a list.", "scene": "kitchen", "shot": "wide", "move": "push",
-     "actors": [{"id": "you", "x": 0.25, "expr": "confused"}],
-     "props": [{"id": "list", "type": "letter", "x": 0.86, "y": -330, "text": "HOUSE RULES", "scale": 0.7, "silent": true}]},
-    {"text": "Four rules. In Grandma's shaky handwriting.", "shot": "close", "focus": "you", "sfx": ["static"]},
-    {"text": "Rule one. If you hear your name from the basement, do not answer.", "card": {"top": "RULE #1", "text": "IF YOU HEAR YOUR NAME FROM THE BASEMENT, DON'T ANSWER", "red": "DON'T ANSWER"}},
-    {"text": "Rule two. If the basement light turns on by itself, turn on every other light in the house.", "card": {"top": "RULE #2", "text": "IF THE BASEMENT LIGHT TURNS ON, TURN ON EVERY LIGHT", "red": "EVERY LIGHT"}},
-    {"text": "Rule three. Never open the basement door after three a.m.", "card": {"top": "RULE #3", "text": "NEVER OPEN THE BASEMENT DOOR AFTER 3 A.M.", "red": "3 A.M."}},
-    {"text": "Rule four. If someone upstairs asks whether you heard something, say no.", "card": {"top": "RULE #4", "text": "IF SOMEONE ASKS IF YOU HEARD SOMETHING, SAY NO", "red": "SAY NO"}},
-    {"text": "Mom laughed when I showed her.", "scene": "kitchen", "shot": "wide",
-     "actors": [{"id": "you", "x": 0.3, "expr": "nervous"}, {"id": "mom", "x": 0.62, "expr": "laughing"}],
-     "props": [{"id": "list", "type": "letter", "x": 0.86, "y": -330, "text": "HOUSE RULES", "scale": 0.7, "silent": true}]},
-    {"who": "mom", "text": "Grandma was a little confused at the end, sweetheart. She wrote notes about everything.", "shot": "medium", "focus": "mom", "actors": [{"id": "mom", "expr": "sad", "act": "talk"}]},
-    {"text": "She left the list on the fridge anyway. I noticed she didn't take it down.", "shot": "medium", "focus": "you", "actors": [{"id": "you", "expr": "suspicious"}]},
-    {"text": "The first night, I woke up at three oh seven.", "scene": "bedroom", "shot": "wide", "move": "push", "dark": 0.35, "sfx": ["clock"],
-     "actors": [{"id": "you", "x": 0.72, "y": -150, "act": "lie", "expr": "sleepy"}]},
-    {"text": "The house was completely silent. No radiators. No wind.", "shot": "medium", "focus": "you", "actors": [{"id": "you", "expr": "nervous"}]},
-    {"text": "Then, from somewhere below the floor, I heard my name.", "shot": "close", "focus": "you", "actors": [{"id": "you", "expr": "terrified"}], "sfx": ["whisper", {"name": "heartbeat", "at": 0.6}]},
-    {"text": "It was Mom's voice. Soft. Like she was trying not to wake anyone.", "scene": "hallway", "shot": "wide", "move": "push", "dark": 0.45,
-     "actors": [{"id": "you", "x": 0.5, "expr": "scared", "act": "sneak"}]},
-    {"text": "I almost answered. The word was already in my mouth.", "shot": "close", "focus": "you", "sfx": ["heartbeat"]},
-    {"text": "Then I looked down the hall. Mom's door was open. And I could hear her snoring.", "shot": "wide", "move": "pan_left", "dark": 0.5, "sfx": ["static"]},
-    {"text": "I didn't answer.", "scene": "void", "label": "I didn't answer.", "trans": "cut", "sfx": ["bass_drop"]},
-    {"text": "The voice said my name three more times. Each time a little louder. A little closer to the stairs.", "scene": "staircase", "shot": "wide", "move": "push", "dark": 0.4,
-     "actors": [{"id": "you", "x": 0.2, "expr": "terrified", "act": "cower"}], "sfx": ["footsteps"]},
-    {"text": "Then it stopped. And I lay awake until the sun came up.", "scene": "bedroom", "shot": "wide", "dark": 0.2,
-     "actors": [{"id": "you", "x": 0.72, "y": -150, "act": "lie", "expr": "scared"}]},
-    {"text": "In the morning, I didn't tell Mom. I told myself it was a dream.", "scene": "kitchen", "shot": "wide",
-     "actors": [{"id": "you", "x": 0.3, "expr": "sad"}, {"id": "mom", "x": 0.65, "expr": "neutral"}],
-     "props": [{"id": "list", "type": "letter", "x": 0.86, "y": -330, "text": "HOUSE RULES", "scale": 0.7, "silent": true}]},
-    {"text": "But I moved the lemon magnet so the list sat a little higher. Where I could see it from the table.", "shot": "medium", "focus": "you"},
-    {"text": "The second night, the basement light turned on.", "scene": "basement", "shot": "wide", "move": "push", "sfx": ["zap"], "flicker": true},
-    {"text": "I saw it from the top of the stairs. A thin yellow line under the basement door.", "scene": "front_door", "shot": "wide", "dark": 0.55,
-     "actors": [{"id": "you", "x": 0.25, "expr": "scared"}]},
-    {"text": "Rule two. Turn on every other light in the house.", "card": {"top": "RULE #2", "text": "TURN ON EVERY LIGHT", "red": "EVERY LIGHT"}},
-    {"text": "So I ran. Kitchen. Hallway. Bathroom. The lamp in the living room with the broken shade.", "scene": "living_room", "shot": "wide", "move": "pan_right",
-     "actors": [{"id": "you", "x": 0.85, "expr": "terrified", "act": "run", "enter": "left"}], "sfx": ["footsteps"]},
-    {"text": "When the last light came on, the basement light went out.", "shot": "wide", "sfx": ["zap", {"name": "static", "at": 0.5}]},
-    {"text": "And from below the floor, something sighed. Like it was disappointed.", "shot": "close", "focus": "you", "actors": [{"id": "you", "x": 0.85, "expr": "terrified"}], "sfx": ["whisper"]},
-    {"text": "Mom found every light in the house on the next morning. She was annoyed about the electric bill.", "scene": "kitchen", "shot": "wide",
-     "actors": [{"id": "you", "x": 0.3, "expr": "sleepy"}, {"id": "mom", "x": 0.65, "expr": "angry", "act": "talk"}]},
-    {"text": "I didn't say anything. But that afternoon, I went looking for Grandma's things.", "scene": "staircase", "shot": "wide", "move": "push",
-     "actors": [{"id": "you", "x": 0.4, "expr": "determined", "act": "walk"}]},
-    {"text": "In a shoebox at the back of her closet, I found more lists. Dozens of them. Going back years.", "scene": "closet", "shot": "wide", "move": "push",
-     "actors": [{"id": "you", "x": 0.5, "expr": "shocked", "act": "hold", "hold": {"type": "box", "text": "", "scale": 0.45}}]},
-    {"text": "They were all the same four rules. Except the oldest one. It only had one line.", "shot": "close", "focus": "you",
-     "props": [{"id": "old", "type": "letter", "x": 0.75, "y": -300, "text": "IT LEARNS VOICES.", "scale": 0.7}], "sfx": ["stinger"]},
-    {"text": "It learns voices.", "scene": "void", "label": "It learns voices.", "trans": "cut", "sfx": ["bass_drop"]},
-    {"text": "The third night, I didn't sleep. I sat on my bed with the door open and every light I owned switched on.", "scene": "bedroom", "shot": "wide",
-     "actors": [{"id": "you", "x": 0.35, "expr": "nervous", "act": "cower"}]},
-    {"text": "At three oh seven, I heard my name again.", "shot": "close", "focus": "you", "dark": 0.2, "actors": [{"id": "you", "expr": "terrified"}], "sfx": ["whisper", "clock"]},
-    {"text": "But this time, it wasn't Mom's voice.", "shot": "close", "focus": "you", "sfx": ["heartbeat"]},
-    {"text": "It was Grandma's.", "scene": "void", "label": "It was Grandma's.", "trans": "cut", "sfx": ["stinger"]},
-    {"text": "And she wasn't calling me down. She was whispering. Fast. Like she didn't have much time.", "scene": "basement", "shot": "wide", "move": "push", "dark": 0.5, "sfx": ["whisper"]},
-    {"text": "She said, it isn't down here with me anymore, sweetheart. It came up the stairs on the first night.", "shot": "wide", "move": "push", "dark": 0.55, "red": 0.3},
-    {"text": "It's been upstairs with you for three days.", "shot": "wide", "dark": 0.6, "red": 0.5, "sfx": ["riser"]},
-    {"text": "Then I heard a door open down the hall.", "scene": "hallway", "shot": "wide", "dark": 0.45, "sfx": ["creak"],
-     "actors": [{"id": "mom", "x": 0.5, "expr": "blank", "act": "still"}]},
-    {"text": "Mom walked into my room. Her slippers were covered in wet black dirt. The kind you only find in a basement.", "scene": "bedroom", "shot": "wide", "dark": 0.3,
-     "actors": [{"id": "you", "x": 0.3, "expr": "terrified", "act": "cower"}, {"id": "mom", "x": 0.65, "expr": "blank", "act": "still", "enter": "right"}], "sfx": ["footsteps"]},
-    {"who": "mom", "text": "Honey. Did you hear something?", "shot": "close", "focus": "mom", "actors": [{"id": "mom", "expr": "grin"}], "sfx": ["heartbeat"]},
-    {"text": "Rule four.", "card": {"top": "RULE #4", "text": "SAY NO", "red": "NO"}},
-    {"who": "you", "text": "No. I didn't hear anything.", "scene": "bedroom", "shot": "close", "focus": "you", "dark": 0.3,
-     "actors": [{"id": "you", "x": 0.3, "expr": "terrified", "act": "cower"}, {"id": "mom", "x": 0.65, "expr": "grin", "act": "still"}]},
-    {"text": "She smiled. Wider than Mom has ever smiled. Wider than a mouth should go.", "shot": "close", "focus": "mom", "actors": [{"id": "mom", "expr": "grin", "head": 1.15}], "red": 0.4, "sfx": ["stinger"]},
-    {"who": "mom", "text": "Good. Go back to sleep.", "shot": "medium", "focus": "mom"},
-    {"text": "And then she walked back down the hall. Toward the basement door.", "scene": "hallway", "shot": "wide", "dark": 0.5,
-     "actors": [{"id": "mom", "x": 0.5, "expr": "grin", "act": "walk", "exit": "right"}], "sfx": ["footsteps"]},
-    {"text": "I still don't know where my real mom is.", "scene": "void", "label": "Where is my real mom?", "trans": "fade"},
-    {"text": "But every night, at three oh seven, something whispers my name from below the floor.", "scene": "basement", "shot": "wide", "move": "push", "dark": 0.45, "sfx": ["whisper"]},
-    {"text": "And it sounds exactly like her.", "scene": "basement", "shot": "wide", "dark": 0.5, "red": 0.3,
-     "actors": [{"id": "it", "x": 0.6, "expr": "grin", "act": "lurk", "silent_enter": true}], "sfx": ["stinger"], "glitch": true},
-    {"text": "So if you ever hear your name coming from the basement...", "shot": "close", "focus": "it", "dark": 0.3, "sfx": ["heartbeat"]},
-    {"text": "Don't answer.", "scene": "void", "card": {"top": "", "text": "DON'T ANSWER", "red": "ANSWER"}, "sfx": ["bass_drop"], "hold": 2.0}
-  ]
+  "mom": {
+   "skin": "#FFFFFF",
+   "hair": "bob",
+   "hair_color": "#BDBDBD",
+   "shirt": "#EEEEEE",
+   "outfit": "dress",
+   "pants": "#E0E0E0"
+  },
+  "it": {
+   "type": "creature",
+   "skin": "#B8B8B8",
+   "size": 0.95
+  }
+ },
+ "lines": [
+  {
+   "text": "If you ever hear your name coming from the basement, don't answer.",
+   "scene": "void",
+   "card": {
+    "top": "RULE #1",
+    "text": "DON'T ANSWER",
+    "red": "ANSWER"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Not even if it sounds like your mom.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Especially if it sounds like your mom.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "We moved into Grandma's house in October, three weeks after the funeral.",
+   "scene": "outside",
+   "shot": "wide",
+   "move": "push",
+   "sfx": [
+    "creak"
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.38,
+     "expr": "sad"
+    },
+    {
+     "id": "you",
+     "x": 0.6,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Mom said it was temporary. Just until she found a job in the city.",
+   "shot": "medium",
+   "focus": "mom",
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "neutral",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Grandma had lived there alone for forty years. The house smelled like dust and old radiators.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "pan_right",
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "neutral",
+     "act": "walk",
+     "enter": "left"
+    }
+   ]
+  },
+  {
+   "text": "And on the fridge, held up by a magnet shaped like a lemon, there was a list.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "confused"
+    }
+   ],
+   "props": [
+    {
+     "id": "list",
+     "type": "letter",
+     "x": 0.86,
+     "y": -330,
+     "text": "HOUSE RULES",
+     "scale": 0.7,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "Four rules. In Grandma's shaky handwriting.",
+   "shot": "close",
+   "focus": "you",
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "Rule one. If you hear your name from the basement, do not answer.",
+   "card": {
+    "top": "RULE #1",
+    "text": "IF YOU HEAR YOUR NAME FROM THE BASEMENT, DON'T ANSWER",
+    "red": "DON'T ANSWER"
+   }
+  },
+  {
+   "text": "Rule two. If the basement light turns on by itself, turn on every other light in the house.",
+   "card": {
+    "top": "RULE #2",
+    "text": "IF THE BASEMENT LIGHT TURNS ON, TURN ON EVERY LIGHT",
+    "red": "EVERY LIGHT"
+   }
+  },
+  {
+   "text": "Rule three. Never open the basement door after three a.m.",
+   "card": {
+    "top": "RULE #3",
+    "text": "NEVER OPEN THE BASEMENT DOOR AFTER 3 A.M.",
+    "red": "3 A.M."
+   }
+  },
+  {
+   "text": "Rule four. If someone upstairs asks whether you heard something, say no.",
+   "card": {
+    "top": "RULE #4",
+    "text": "IF SOMEONE ASKS IF YOU HEARD SOMETHING, SAY NO",
+    "red": "SAY NO"
+   }
+  },
+  {
+   "text": "Mom laughed when I showed her.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "nervous"
+    },
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "laughing"
+    }
+   ],
+   "props": [
+    {
+     "id": "list",
+     "type": "letter",
+     "x": 0.86,
+     "y": -330,
+     "text": "HOUSE RULES",
+     "scale": 0.7,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "Grandma was a little confused at the end, sweetheart. She wrote notes about everything.",
+   "shot": "medium",
+   "focus": "mom",
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "sad",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "She left the list on the fridge anyway. I noticed she didn't take it down.",
+   "shot": "medium",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "The first night, I woke up at three oh seven.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.35,
+   "sfx": [
+    "clock"
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.72,
+     "y": -150,
+     "act": "lie",
+     "expr": "sleepy"
+    }
+   ]
+  },
+  {
+   "text": "The house was completely silent. No radiators. No wind.",
+   "shot": "medium",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Then, from somewhere below the floor, I heard my name.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "whisper",
+    {
+     "name": "heartbeat",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "text": "It was Mom's voice. Soft. Like she was trying not to wake anyone.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "expr": "scared",
+     "act": "sneak"
+    }
+   ]
+  },
+  {
+   "text": "I almost answered. The word was already in my mouth.",
+   "shot": "close",
+   "focus": "you",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Then I looked down the hall. Mom's door was open. And I could hear her snoring.",
+   "shot": "wide",
+   "move": "pan_left",
+   "dark": 0.5,
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "I didn't answer.",
+   "scene": "void",
+   "label": "I didn't answer.",
+   "trans": "cut",
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "The voice said my name three more times. Each time a little louder. A little closer to the stairs.",
+   "scene": "staircase",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "terrified",
+     "act": "cower"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Then it stopped. And I lay awake until the sun came up.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.2,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.72,
+     "y": -150,
+     "act": "lie",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "I got up and checked the basement door. It was locked. From this side.",
+   "scene": "front_door",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "suspicious",
+     "act": "reach"
+    }
+   ],
+   "props": [
+    {
+     "id": "bd",
+     "type": "door",
+     "x": 0.72,
+     "scale": 1.2,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "But someone had pushed one of the kitchen chairs against it. And Mom swore it wasn't her.",
+   "shot": "medium",
+   "focus": "you",
+   "props": [
+    {
+     "id": "ch",
+     "type": "chair",
+     "x": 0.55,
+     "scale": 0.9,
+     "color": "#DDDDDD",
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "In the morning, I didn't tell Mom. I told myself it was a dream.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sad"
+    },
+    {
+     "id": "mom",
+     "x": 0.65,
+     "expr": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "id": "list",
+     "type": "letter",
+     "x": 0.86,
+     "y": -330,
+     "text": "HOUSE RULES",
+     "scale": 0.7,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "But I moved the lemon magnet so the list sat a little higher. Where I could see it from the table.",
+   "shot": "medium",
+   "focus": "you"
+  },
+  {
+   "text": "Then Mom sat down across from me with her coffee. She didn't drink it. She just held it.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "blank",
+     "act": "hold",
+     "hold": {
+      "type": "box",
+      "text": "",
+      "scale": 0.25
+     }
+    }
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "Did you hear something last night?",
+   "shot": "close",
+   "focus": "mom",
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "blank"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "I looked at the list. Rule four. If someone upstairs asks whether you heard something, say no.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "who": "you",
+   "text": "No. Slept like a rock.",
+   "shot": "medium",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "Mom nodded slowly. Then she went back to her room and didn't come out until dinner.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "neutral",
+     "act": "walk",
+     "exit": "right"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "I remember thinking that was strange. Mom never sleeps during the day.",
+   "shot": "medium",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "The second night, the basement light turned on.",
+   "scene": "basement",
+   "shot": "wide",
+   "move": "push",
+   "sfx": [
+    "zap"
+   ],
+   "flicker": true
+  },
+  {
+   "text": "I saw it from the top of the stairs. A thin yellow line under the basement door.",
+   "scene": "front_door",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule two. Turn on every other light in the house.",
+   "card": {
+    "top": "RULE #2",
+    "text": "TURN ON EVERY LIGHT",
+    "red": "EVERY LIGHT"
+   }
+  },
+  {
+   "text": "So I ran. Kitchen. Hallway. Bathroom. The lamp in the living room with the broken shade.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "pan_right",
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.85,
+     "expr": "terrified",
+     "act": "run",
+     "enter": "left"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "When the last light came on, the basement light went out.",
+   "shot": "wide",
+   "sfx": [
+    "zap",
+    {
+     "name": "static",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "text": "And from below the floor, something sighed. Like it was disappointed.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.85,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Mom found every light in the house on the next morning. She was annoyed about the electric bill.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy"
+    },
+    {
+     "id": "mom",
+     "x": 0.65,
+     "expr": "angry",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "I didn't say anything. But that afternoon, I went looking for Grandma's things.",
+   "scene": "staircase",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "determined",
+     "act": "walk"
+    }
+   ]
+  },
+  {
+   "text": "In a shoebox at the back of her closet, I found more lists. Dozens of them. Going back years.",
+   "scene": "closet",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "expr": "shocked",
+     "act": "hold",
+     "hold": {
+      "type": "box",
+      "text": "",
+      "scale": 0.45
+     }
+    }
+   ]
+  },
+  {
+   "text": "They were all the same four rules. Except the oldest one. It only had one line.",
+   "shot": "close",
+   "focus": "you",
+   "props": [
+    {
+     "id": "old",
+     "type": "letter",
+     "x": 0.75,
+     "y": -300,
+     "text": "IT LEARNS VOICES.",
+     "scale": 0.7
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "It learns voices.",
+   "scene": "void",
+   "label": "It learns voices.",
+   "trans": "cut",
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Under the lists, there was a newspaper clipping from nineteen eighty-three.",
+   "scene": "closet",
+   "shot": "close",
+   "focus": 0.5,
+   "move": "push",
+   "props": [
+    {
+     "id": "np",
+     "type": "letter",
+     "x": 0.5,
+     "y": -320,
+     "text": "LOCAL MAN MISSING. LAST SEEN AT HOME.",
+     "scale": 0.9
+    }
+   ],
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "Grandpa. He went missing when Mom was six. The police searched the whole house. Even the basement.",
+   "shot": "close",
+   "focus": 0.5
+  },
+  {
+   "text": "They never found him. But Grandma told the neighbors something strange.",
+   "scene": "outside",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.3
+  },
+  {
+   "text": "She said that for a week after he disappeared, she kept hearing him calling her name. From downstairs.",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "She never went down to answer him.",
+   "scene": "void",
+   "label": "She never answered.",
+   "trans": "cut",
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "And she lived alone in that house for forty more years. Writing the same four rules. Over and over.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.2,
+   "props": [
+    {
+     "id": "list",
+     "type": "letter",
+     "x": 0.5,
+     "y": -330,
+     "text": "HOUSE RULES",
+     "scale": 0.9,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "I put the lists back in the shoebox. My hands were shaking so badly I dropped the lid twice.",
+   "scene": "closet",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "At three oh one, I needed water. I told myself the kitchen was fine. The kitchen was upstairs.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "sneak"
+    }
+   ],
+   "sfx": [
+    "clock"
+   ]
+  },
+  {
+   "text": "But on the way back, I saw it. The basement door was open. Just a crack.",
+   "scene": "front_door",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "terrified"
+    }
+   ],
+   "props": [
+    {
+     "id": "bd",
+     "type": "door",
+     "x": 0.75,
+     "open": 0.15,
+     "scale": 1.2,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "Rule three. Never open the basement door after three a.m.",
+   "card": {
+    "top": "RULE #3",
+    "text": "NEVER OPEN THE BASEMENT DOOR",
+    "red": "NEVER OPEN"
+   }
+  },
+  {
+   "text": "It didn't say anything about closing it.",
+   "scene": "front_door",
+   "shot": "medium",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.55,
+     "expr": "determined",
+     "act": "reach"
+    }
+   ],
+   "props": [
+    {
+     "id": "bd",
+     "type": "door",
+     "x": 0.75,
+     "open": 0.15,
+     "scale": 1.2,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "I reached for the handle. And something on the other side pushed back.",
+   "shot": "close",
+   "focus": "you",
+   "shake": true,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ],
+   "sfx": [
+    "slam",
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Not hard. Just enough to let me know it was there. Enough to let me know it was strong.",
+   "shot": "wide",
+   "dark": 0.55,
+   "red": 0.3,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "I threw my whole body against the door until it clicked shut. Then I ran back to my room and didn't move until morning.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "terrified",
+     "act": "cower"
+    }
+   ],
+   "sfx": [
+    "slam",
+    "footsteps"
+   ]
+  },
+  {
+   "text": "The third night, I didn't sleep. I sat on my bed with the door open and every light I owned switched on.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "nervous",
+     "act": "cower"
+    }
+   ]
+  },
+  {
+   "text": "At three oh seven, I heard my name again.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.2,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "whisper",
+    "clock"
+   ]
+  },
+  {
+   "text": "But this time, it wasn't Mom's voice.",
+   "shot": "close",
+   "focus": "you",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "It was Grandma's.",
+   "scene": "void",
+   "label": "It was Grandma's.",
+   "trans": "cut",
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "And she wasn't calling me down. She was whispering. Fast. Like she didn't have much time.",
+   "scene": "basement",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "She said, it isn't down here with me anymore, sweetheart. It came up the stairs on the first night.",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "red": 0.3
+  },
+  {
+   "text": "It's been upstairs with you for three days.",
+   "shot": "wide",
+   "dark": 0.6,
+   "red": 0.5,
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Then I heard a door open down the hall.",
+   "scene": "hallway",
+   "shot": "wide",
+   "dark": 0.45,
+   "sfx": [
+    "creak"
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.5,
+     "expr": "blank",
+     "act": "still"
+    }
+   ]
+  },
+  {
+   "text": "Mom walked into my room. Her slippers were covered in wet black dirt. The kind you only find in a basement.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "cower"
+    },
+    {
+     "id": "mom",
+     "x": 0.65,
+     "expr": "blank",
+     "act": "still",
+     "enter": "right"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "Honey. Did you hear something?",
+   "shot": "close",
+   "focus": "mom",
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "grin"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule four.",
+   "card": {
+    "top": "RULE #4",
+    "text": "SAY NO",
+    "red": "NO"
+   }
+  },
+  {
+   "who": "you",
+   "text": "No. I didn't hear anything.",
+   "scene": "bedroom",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "cower"
+    },
+    {
+     "id": "mom",
+     "x": 0.65,
+     "expr": "grin",
+     "act": "still"
+    }
+   ]
+  },
+  {
+   "text": "She smiled. Wider than Mom has ever smiled. Wider than a mouth should go.",
+   "shot": "close",
+   "focus": "mom",
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "grin",
+     "head": 1.15
+    }
+   ],
+   "red": 0.4,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "Good. Go back to sleep.",
+   "shot": "medium",
+   "focus": "mom"
+  },
+  {
+   "text": "And then she walked back down the hall. Toward the basement door.",
+   "scene": "hallway",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.5,
+     "expr": "grin",
+     "act": "walk",
+     "exit": "right"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "I still don't know where my real mom is.",
+   "scene": "void",
+   "label": "Where is my real mom?",
+   "trans": "fade"
+  },
+  {
+   "text": "But every night, at three oh seven, something whispers my name from below the floor.",
+   "scene": "basement",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "And it sounds exactly like her.",
+   "scene": "basement",
+   "shot": "wide",
+   "dark": 0.5,
+   "red": 0.3,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.6,
+     "expr": "grin",
+     "act": "lurk",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "glitch": true
+  },
+  {
+   "text": "So if you ever hear your name coming from the basement...",
+   "shot": "close",
+   "focus": "it",
+   "dark": 0.3,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Don't answer.",
+   "scene": "void",
+   "card": {
+    "top": "",
+    "text": "DON'T ANSWER",
+    "red": "ANSWER"
+   },
+   "sfx": [
+    "bass_drop"
+   ],
+   "hold": 2.0
+  }
+ ],
+ "narrator": {
+  "voice": "am_fenrir",
+  "speed": 0.92
+ }
 }

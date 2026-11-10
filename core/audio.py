@@ -331,7 +331,29 @@ def sfx_clock(d=2.0):
     return out
 
 
+def sfx_rattle(d=1.2, rate=9):
+    """Machine-gun style burst (muffled, not realistic)."""
+    out = np.zeros(int(d * SR))
+    shot = lp(noise(0.08, 21), 2500) * decay(int(.08 * SR), .015) + tone(lambda t: 90 - 40 * t, .08) * decay(int(.08 * SR), .02)
+    t = 0.0
+    while t < d - 0.08:
+        i = int(t * SR)
+        out[i:i + len(shot)] += shot
+        t += 1 / rate
+    return norm(out, 0.7)
+
+
+def sfx_jam():
+    d = 0.4
+    clk = hp(noise(0.03, 3), 2000) * decay(int(.03 * SR), .005)
+    out = np.zeros(int(d * SR))
+    for o in (0.0, 0.12):
+        out[int(o * SR):int(o * SR) + len(clk)] += clk
+    return norm(out, 0.5)
+
+
 SFX = {
+    "rattle": sfx_rattle, "jam": sfx_jam,
     "whoosh": sfx_whoosh, "swoosh_down": sfx_swoosh_down, "pop": sfx_pop, "boing": sfx_boing,
     "ding": sfx_ding, "bell": sfx_bell, "cash": sfx_cash, "thud": sfx_thud, "slam": sfx_slam,
     "sparkle": sfx_sparkle, "buzzer": sfx_buzzer, "rise": sfx_rise, "fall": sfx_fall,

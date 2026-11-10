@@ -1,0 +1,1036 @@
+{
+ "id": "01_emu_war",
+ "style": "history",
+ "title": "The Time Australia Declared War on Birds (And Lost)",
+ "description": "In 1932, the Australian Army sent machine guns to fight 20,000 emus. This is the true story of the Great Emu War.",
+ "tags": [
+  "history",
+  "emu war",
+  "australia",
+  "true story",
+  "animated history",
+  "weird history"
+ ],
+ "thumbnail": {
+  "line": 22,
+  "text": "ARMY VS EMUS",
+  "x": 430
+ },
+ "music": "mystery",
+ "cast": {
+  "meredith": {
+   "skin": "#F2C79B",
+   "hair": "short",
+   "hair_color": "#4A3526",
+   "beard": "mustache",
+   "beard_color": "#4A3526",
+   "shirt": "#6B7A4A",
+   "outfit": "uniform",
+   "pants": "#5C6A3E",
+   "acc": [
+    "military_cap"
+   ],
+   "hat_color": "#5C6A3E"
+  },
+  "mcmurray": {
+   "skin": "#E0A878",
+   "hair": "short",
+   "hair_color": "#2A1D17",
+   "shirt": "#6B7A4A",
+   "outfit": "uniform",
+   "pants": "#5C6A3E",
+   "acc": [
+    "helmet"
+   ],
+   "hat_color": "#5D6B3A"
+  },
+  "ohalloran": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#C98B3A",
+   "shirt": "#6B7A4A",
+   "outfit": "uniform",
+   "pants": "#5C6A3E",
+   "acc": [
+    "helmet"
+   ],
+   "hat_color": "#5D6B3A"
+  },
+  "pearce": {
+   "skin": "#F6D7BF",
+   "hair": "balding",
+   "hair_color": "#BDBDBD",
+   "beard": "mustache",
+   "beard_color": "#BDBDBD",
+   "shirt": "#2B2B3A",
+   "outfit": "suit",
+   "trim": "#1F3B8A",
+   "pants": "#2B2B3A",
+   "acc": [
+    "glasses"
+   ]
+  },
+  "farmer": {
+   "skin": "#E0A878",
+   "hair": "balding",
+   "hair_color": "#8B5E3C",
+   "beard": "beard",
+   "shirt": "#5A7FB0",
+   "outfit": "vest",
+   "trim": "#7A5A3C",
+   "pants": "#4A3A2E"
+  },
+  "farmer2": {
+   "skin": "#C68B59",
+   "hair": "cap",
+   "hair_color": "#B5473A",
+   "shirt": "#D9C27A",
+   "outfit": "collar",
+   "pants": "#3D3D46"
+  },
+  "emu": {
+   "type": "bird"
+  },
+  "emu2": {
+   "type": "bird",
+   "size": 0.9
+  },
+  "emu3": {
+   "type": "bird",
+   "size": 1.05,
+   "angry": true
+  }
+ },
+ "lines": [
+  {
+   "text": "In nineteen thirty-two, the Australian Army went to war.",
+   "scene": "map",
+   "label": "@australia:Australia",
+   "lower": "Western Australia, 1932"
+  },
+  {
+   "text": "The enemy was about twenty thousand birds. And the birds won.",
+   "scene": "outback",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "emu",
+     "x": 0.45,
+     "act": "run",
+     "enter": "right"
+    },
+    {
+     "id": "emu2",
+     "x": 0.7,
+     "act": "run",
+     "enter": "right"
+    },
+    {
+     "id": "emu3",
+     "x": 0.25,
+     "act": "idle"
+    }
+   ],
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 20000,
+    "sub": "emus"
+   }
+  },
+  {
+   "text": "This is the true story of the Great Emu War. And yes, that's really what people called it.",
+   "scene": "title",
+   "label": "The Great Emu War",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Chapter one.",
+   "card": {
+    "top": "Chapter 1",
+    "text": "The Soldiers Who Became Farmers"
+   }
+  },
+  {
+   "text": "To understand how this happened, we need to go back to the end of the First World War.",
+   "scene": "army_camp",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.4,
+     "outfit": "uniform",
+     "shirt": "#6B7A4A",
+     "acc": [
+      "helmet"
+     ],
+     "expr": "neutral"
+    },
+    {
+     "id": "farmer2",
+     "x": 0.6,
+     "outfit": "uniform",
+     "shirt": "#6B7A4A",
+     "acc": [
+      "helmet"
+     ],
+     "expr": "neutral"
+    }
+   ]
+  },
+  {
+   "text": "Thousands of veterans came home to Australia. And many of them were given land in Western Australia to start new lives as farmers.",
+   "scene": "wheat_field",
+   "label": "CAMPION DISTRICT",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.4,
+     "expr": "happy"
+    },
+    {
+     "id": "farmer2",
+     "x": 0.62,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "The land was in the Campion district, about a hundred and seventy miles east of Perth.",
+   "scene": "map",
+   "label": "@australia:Western Australia",
+   "props": [
+    {
+     "id": "pin",
+     "type": "pin",
+     "x": 0.3,
+     "y": -370,
+     "text": "Campion"
+    },
+    {
+     "id": "pin2",
+     "type": "pin",
+     "x": 0.2,
+     "y": -300,
+     "text": "Perth",
+     "color": "#3B82F6"
+    }
+   ]
+  },
+  {
+   "text": "They grew wheat. It was hard work, on dry, marginal land. But it was a living.",
+   "scene": "wheat_field",
+   "label": "CAMPION DISTRICT",
+   "shot": "medium",
+   "focus": "farmer",
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.42,
+     "expr": "determined",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Then the Great Depression hit. Wheat prices collapsed, and the subsidies the government had promised never really arrived.",
+   "scene": "newspaper",
+   "label": "WHEAT PRICES CRASH",
+   "sfx": [
+    "swoosh_down"
+   ]
+  },
+  {
+   "text": "The farmers were barely hanging on.",
+   "scene": "wheat_field",
+   "label": "CAMPION DISTRICT",
+   "shot": "close",
+   "focus": "farmer",
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.42,
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "And then, in late nineteen thirty-two, the emus arrived.",
+   "shot": "wide",
+   "move": "pull",
+   "sfx": [
+    "drumroll"
+   ],
+   "actors": [
+    {
+     "id": "farmer",
+     "expr": "shocked"
+    },
+    {
+     "id": "emu",
+     "x": 0.75,
+     "act": "walk",
+     "enter": "right"
+    },
+    {
+     "id": "emu2",
+     "x": 0.9,
+     "act": "walk",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "text": "Emus migrate after their breeding season, heading toward the coast. And the newly cleared farmland, with its water and its crops, was the perfect stop.",
+   "scene": "outback",
+   "shot": "wide",
+   "move": "pan_right",
+   "actors": [
+    {
+     "id": "emu",
+     "x": 0.3,
+     "act": "walk"
+    },
+    {
+     "id": "emu2",
+     "x": 0.55,
+     "act": "walk"
+    },
+    {
+     "id": "emu3",
+     "x": 0.8,
+     "act": "walk"
+    }
+   ]
+  },
+  {
+   "text": "An adult emu can stand nearly two metres tall and run at about fifty kilometres an hour.",
+   "shot": "medium",
+   "focus": "emu3",
+   "actors": [
+    {
+     "id": "emu3",
+     "act": "run"
+    }
+   ],
+   "stat": {
+    "text": "50 km/h",
+    "sub": "top speed"
+   }
+  },
+  {
+   "text": "They ate the wheat. They trampled what they didn't eat. And they knocked holes in the fences, which let rabbits in to finish the job.",
+   "scene": "wheat_field",
+   "label": "CAMPION DISTRICT",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "emu",
+     "x": 0.3,
+     "act": "idle"
+    },
+    {
+     "id": "emu2",
+     "x": 0.55,
+     "act": "walk"
+    },
+    {
+     "id": "farmer",
+     "x": 0.85,
+     "expr": "angry",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "So the farmers did what veterans would do. They asked the army for machine guns.",
+   "shot": "medium",
+   "focus": "farmer",
+   "actors": [
+    {
+     "id": "farmer",
+     "expr": "determined",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Chapter two.",
+   "card": {
+    "top": "Chapter 2",
+    "text": "Declaring War"
+   }
+  },
+  {
+   "text": "The request landed on the desk of the Minister of Defence, Sir George Pearce.",
+   "scene": "office_old",
+   "label": "MINISTER OF DEFENCE",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "pearce",
+     "x": 0.3,
+     "expr": "neutral"
+    }
+   ],
+   "lower": "Sir George Pearce, Minister of Defence"
+  },
+  {
+   "text": "And surprisingly, he said yes.",
+   "shot": "close",
+   "focus": "pearce",
+   "actors": [
+    {
+     "id": "pearce",
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Some historians think he saw a chance for good publicity. Soldiers helping struggling farmers. He even sent a cinematographer to film it.",
+   "shot": "medium",
+   "focus": "pearce",
+   "actors": [
+    {
+     "id": "pearce",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "That cinematographer's footage still exists. It's one of the reasons the story became so famous.",
+   "shot": "wide",
+   "move": "push"
+  },
+  {
+   "text": "The man put in charge was Major Meredith of the Seventh Heavy Battery, Royal Australian Artillery.",
+   "scene": "army_camp",
+   "label": "CAMPION, WA",
+   "shot": "medium",
+   "actors": [
+    {
+     "id": "meredith",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "idle"
+    }
+   ],
+   "lower": "Major G.P.W. Meredith"
+  },
+  {
+   "text": "His army? Two soldiers. Sergeant McMurray and Gunner O'Halloran.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "mcmurray",
+     "x": 0.3,
+     "expr": "neutral"
+    },
+    {
+     "id": "ohalloran",
+     "x": 0.7,
+     "expr": "neutral"
+    }
+   ]
+  },
+  {
+   "text": "Their weapons: two Lewis guns, and ten thousand rounds of ammunition.",
+   "shot": "wide",
+   "move": "push",
+   "props": [
+    {
+     "id": "g1",
+     "type": "gun",
+     "x": 0.15,
+     "scale": 0.8
+    },
+    {
+     "id": "g2",
+     "type": "gun",
+     "x": 0.85,
+     "scale": 0.8,
+     "flip": true
+    }
+   ],
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 10000,
+    "sub": "rounds"
+   }
+  },
+  {
+   "text": "The operation was delayed by rain, which scattered the emus over a wider area. But on the second of November, the war finally began.",
+   "scene": "title",
+   "label": "2 November 1932",
+   "sfx": [
+    "drumroll"
+   ]
+  },
+  {
+   "text": "Chapter three.",
+   "card": {
+    "top": "Chapter 3",
+    "text": "The First Battle"
+   }
+  },
+  {
+   "text": "The first target was a group of about fifty emus. The soldiers opened fire.",
+   "scene": "outback",
+   "shot": "wide",
+   "sfx": [
+    "rattle"
+   ],
+   "actors": [
+    {
+     "id": "mcmurray",
+     "x": 0.2,
+     "expr": "determined",
+     "act": "idle"
+    },
+    {
+     "id": "emu",
+     "x": 0.7,
+     "act": "idle"
+    },
+    {
+     "id": "emu2",
+     "x": 0.85,
+     "act": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "g",
+     "type": "gun",
+     "x": 0.32,
+     "scale": 0.7,
+     "firing": true
+    }
+   ]
+  },
+  {
+   "text": "Local farmers even tried to help, herding the birds toward the guns like cattle.",
+   "shot": "wide",
+   "move": "pan_left",
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.9,
+     "expr": "determined",
+     "act": "run",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "text": "But the birds were out of range. And the moment the shooting started, they split into small groups and ran in every direction.",
+   "shot": "wide",
+   "move": "pan_right",
+   "actors": [
+    {
+     "id": "emu",
+     "act": "run",
+     "exit": "right"
+    },
+    {
+     "id": "emu2",
+     "act": "run",
+     "exit": "right"
+    }
+   ],
+   "props": [
+    {
+     "id": "g",
+     "firing": false
+    }
+   ]
+  },
+  {
+   "text": "Two days later, Meredith tried a smarter plan. An ambush at a dam, where about a thousand emus came to drink.",
+   "scene": "river",
+   "label": "THE DAM",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "meredith",
+     "x": 0.15,
+     "expr": "smug",
+     "act": "sneak"
+    },
+    {
+     "id": "emu",
+     "x": 0.55,
+     "act": "idle"
+    },
+    {
+     "id": "emu2",
+     "x": 0.72,
+     "act": "idle"
+    },
+    {
+     "id": "emu3",
+     "x": 0.88,
+     "act": "idle"
+    }
+   ],
+   "stat": {
+    "text": "~1,000",
+    "sub": "emus at the dam"
+   }
+  },
+  {
+   "text": "They waited until the birds were close. Then they opened fire.",
+   "shot": "medium",
+   "focus": "meredith",
+   "sfx": [
+    "rattle"
+   ],
+   "props": [
+    {
+     "id": "g",
+     "type": "gun",
+     "x": 0.28,
+     "scale": 0.7,
+     "firing": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "meredith",
+     "expr": "determined",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "After about twelve birds, the gun jammed.",
+   "shot": "close",
+   "focus": "meredith",
+   "sfx": [
+    "jam"
+   ],
+   "props": [
+    {
+     "id": "g",
+     "firing": false
+    }
+   ],
+   "actors": [
+    {
+     "id": "meredith",
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "And by the time it was fixed, the rest were gone.",
+   "shot": "wide",
+   "move": "pull",
+   "actors": [
+    {
+     "id": "emu",
+     "act": "run",
+     "exit": "right"
+    },
+    {
+     "id": "emu2",
+     "act": "run",
+     "exit": "right"
+    },
+    {
+     "id": "emu3",
+     "act": "run",
+     "exit": "right"
+    },
+    {
+     "id": "meredith",
+     "expr": "dazed"
+    }
+   ]
+  },
+  {
+   "text": "Next, they mounted a gun on the back of a truck, to chase the birds down.",
+   "scene": "army_camp",
+   "label": "CAMPION, WA",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "ohalloran",
+     "x": 0.55,
+     "expr": "determined"
+    }
+   ]
+  },
+  {
+   "text": "But the truck was too slow to catch them. And the ride over the rough ground was so bumpy that the gunner couldn't aim anyway.",
+   "shot": "medium",
+   "focus": "ohalloran",
+   "shake": true,
+   "actors": [
+    {
+     "id": "ohalloran",
+     "expr": "dazed",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "Meanwhile, the emus seemed to be adapting. Observers noticed that each group had a lookout. One tall bird that watched while the others ate.",
+   "scene": "wheat_field",
+   "label": "CAMPION DISTRICT",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "emu3",
+     "x": 0.5,
+     "act": "idle",
+     "size": 1.2
+    },
+    {
+     "id": "emu",
+     "x": 0.25,
+     "act": "idle"
+    },
+    {
+     "id": "emu2",
+     "x": 0.75,
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "And here's the thing nobody in the army seemed to have planned for. Emus are incredibly hard to stop.",
+   "shot": "close",
+   "focus": "emu3"
+  },
+  {
+   "text": "They're covered in thick, shaggy feathers. Their legs are pure muscle. And Meredith himself noted how well they kept moving, even when badly wounded.",
+   "shot": "medium",
+   "focus": "emu3",
+   "actors": [
+    {
+     "id": "emu3",
+     "act": "run"
+    }
+   ]
+  },
+  {
+   "text": "To an emu, a Lewis gun wasn't a weapon. It was just a very loud reason to run somewhere else.",
+   "shot": "wide",
+   "move": "pull",
+   "actors": [
+    {
+     "id": "emu",
+     "act": "run",
+     "exit": "right"
+    },
+    {
+     "id": "emu2",
+     "act": "run",
+     "exit": "right"
+    }
+   ],
+   "sfx": [
+    "rattle"
+   ]
+  },
+  {
+   "text": "By the eighth of November, six days in, the soldiers had fired about two thousand five hundred rounds.",
+   "scene": "army_camp",
+   "label": "CAMPION, WA",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "meredith",
+     "x": 0.5,
+     "expr": "sad"
+    }
+   ],
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 2500,
+    "sub": "rounds fired"
+   }
+  },
+  {
+   "text": "How many emus had they killed? Estimates range from around fifty to a few hundred. Nobody really knows.",
+   "shot": "close",
+   "focus": "meredith",
+   "actors": [
+    {
+     "id": "meredith",
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ],
+   "stat": {
+    "text": "50 - 500?",
+    "sub": "emus"
+   }
+  },
+  {
+   "text": "The story had become an embarrassment in the newspapers. And on the same day, the troops were recalled.",
+   "scene": "newspaper",
+   "label": "ARMY RETREATS FROM EMUS",
+   "sfx": [
+    "swoosh_down"
+   ]
+  },
+  {
+   "text": "The operation was even discussed in the Australian House of Representatives. Not because it was a victory.",
+   "scene": "office_old",
+   "label": "PARLIAMENT",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "pearce",
+     "x": 0.3,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Meredith later said that if he had a division with the bullet-carrying capacity of these birds, it would face any army in the world.",
+   "scene": "office_old",
+   "label": "MAJOR MEREDITH",
+   "shot": "medium",
+   "actors": [
+    {
+     "id": "meredith",
+     "x": 0.45,
+     "expr": "starstruck",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "He said they could face machine guns with the invulnerability of tanks.",
+   "shot": "close",
+   "focus": "meredith"
+  },
+  {
+   "text": "Chapter four.",
+   "card": {
+    "top": "Chapter 4",
+    "text": "The Emus Strike Back"
+   }
+  },
+  {
+   "text": "With the soldiers gone, the emus went right back to the wheat. And the farmers asked for help again.",
+   "scene": "wheat_field",
+   "label": "CAMPION DISTRICT",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.2,
+     "expr": "angry",
+     "act": "point"
+    },
+    {
+     "id": "emu",
+     "x": 0.55,
+     "act": "idle"
+    },
+    {
+     "id": "emu2",
+     "x": 0.72,
+     "act": "idle"
+    },
+    {
+     "id": "emu3",
+     "x": 0.88,
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "So in mid-November, Meredith was sent back for round two.",
+   "scene": "army_camp",
+   "label": "CAMPION, WA",
+   "shot": "medium",
+   "actors": [
+    {
+     "id": "meredith",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "cheer"
+    }
+   ],
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "text": "This time, it went a little better. By the tenth of December, he reported nine hundred and eighty-six confirmed kills.",
+   "scene": "outback",
+   "shot": "wide",
+   "sfx": [
+    "rattle"
+   ],
+   "actors": [
+    {
+     "id": "mcmurray",
+     "x": 0.2,
+     "expr": "determined"
+    }
+   ],
+   "props": [
+    {
+     "id": "g",
+     "type": "gun",
+     "x": 0.33,
+     "scale": 0.7,
+     "firing": true
+    }
+   ],
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 986,
+    "sub": "confirmed kills"
+   }
+  },
+  {
+   "text": "Using nine thousand eight hundred and sixty rounds. Almost exactly ten bullets per emu.",
+   "shot": "medium",
+   "focus": "mcmurray",
+   "props": [
+    {
+     "id": "g",
+     "firing": false
+    }
+   ],
+   "actors": [
+    {
+     "id": "mcmurray",
+     "expr": "dazed"
+    }
+   ],
+   "stat": {
+    "text": "10",
+    "sub": "bullets per emu"
+   }
+  },
+  {
+   "text": "In Parliament, one senator started calling Pearce the Minister of the Emu War.",
+   "scene": "office_old",
+   "label": "PARLIAMENT",
+   "shot": "close",
+   "actors": [
+    {
+     "id": "pearce",
+     "x": 0.5,
+     "expr": "nervous"
+    }
+   ],
+   "lower": "\"Minister of the Emu War\""
+  },
+  {
+   "text": "And some ornithologists condemned the whole thing as an attempt at the mass destruction of the birds.",
+   "shot": "wide"
+  },
+  {
+   "text": "Chapter five.",
+   "card": {
+    "top": "Chapter 5",
+    "text": "Who Won?"
+   }
+  },
+  {
+   "text": "The farmers asked for military help again in nineteen thirty-four, nineteen forty-three, and nineteen forty-eight. Every time, the answer was no.",
+   "scene": "newspaper",
+   "label": "REQUEST DENIED"
+  },
+  {
+   "text": "Instead, the government went back to an older idea. A bounty system, where farmers were paid for each emu.",
+   "scene": "wheat_field",
+   "label": "CAMPION DISTRICT",
+   "shot": "medium",
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.45,
+     "expr": "happy",
+     "act": "hold",
+     "hold": {
+      "type": "moneybag",
+      "scale": 0.45
+     }
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "It worked far better than machine guns. In just six months of nineteen thirty-four, fifty-seven thousand and thirty-four bounties were claimed.",
+   "shot": "wide",
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 57034,
+    "sub": "bounties in 6 months"
+   }
+  },
+  {
+   "text": "Better fencing helped too. Eventually, barrier fences were built to keep the birds away from the farmland.",
+   "shot": "wide",
+   "move": "pan_right"
+  },
+  {
+   "text": "Today, emus are still everywhere in Australia. They're even on the national coat of arms. And they are doing just fine.",
+   "scene": "outback",
+   "shot": "wide",
+   "move": "pull",
+   "actors": [
+    {
+     "id": "emu",
+     "x": 0.3,
+     "act": "idle"
+    },
+    {
+     "id": "emu2",
+     "x": 0.5,
+     "act": "walk"
+    },
+    {
+     "id": "emu3",
+     "x": 0.72,
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "So who won the Great Emu War?",
+   "shot": "close",
+   "focus": "emu3",
+   "sfx": [
+    "drumroll"
+   ]
+  },
+  {
+   "text": "Officially, nobody declared a winner. But the army left. And the emus stayed.",
+   "scene": "title",
+   "label": "Emus 1, Army 0",
+   "sfx": [
+    "sparkle"
+   ],
+   "hold": 1.0
+  }
+ ],
+ "narrator": {
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+}

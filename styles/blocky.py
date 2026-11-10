@@ -42,7 +42,7 @@ class Blocky(Style):
 
     # ------------------------------------------------------------ scenes
     def draw_scene(self, cv, name, label):
-        fn = getattr(self, f"scene_{name}", None)
+        fn = getattr(self, f"scene_{name}", None) if name != "sfx" else None
         if fn is None:
             raise KeyError(f"unknown scene '{name}' for shorts style")
         fn(cv, label)
