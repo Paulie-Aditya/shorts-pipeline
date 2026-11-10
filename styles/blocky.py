@@ -196,7 +196,7 @@ class Blocky(Style):
         shape(cv, self.pen, rrect_path(1150, 380, 260, 340, 8), "#FFD21F")
         _text_block(cv, self.pen, label or "DREAM BIG", 1280, 550, 220, 280, "#2A1D17")
         # bed
-        cv.save(); cv.translate(270, 1430); cv.scale(1.15, 1.15)
+        cv.save(); cv.translate(600, 1420); cv.scale(1.0, 1.0)
         from core.props import prop_bed
         prop_bed(cv, self.pen, {"color": "#6C8CD5"}, 0, 1)
         cv.restore()

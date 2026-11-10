@@ -16,7 +16,7 @@
   {"text": "She beat every high score. Then she beat Big Tony at arm wrestling.", "shot": "medium", "focus": "pearl", "sfx": ["applause"],
    "actors": [{"id": "pearl", "act": "cheer", "hold": {"type": "trophy", "scale": 0.4}}, {"id": "tony", "x": 0.3, "expr": "crying", "act": "cry"}]},
   {"text": "Old Leo fell asleep at four p.m. During a movie. In the first five minutes.", "scene": "bedroom", "label": "MOVIE NIGHT", "shot": "wide",
-   "actors": [{"id": "leo", "x": 0.72, "y": -185, "act": "lie", "expr": "sleepy", "hair_color": "#E5E5E5", "beard": "long_beard", "beard_color": "#E5E5E5", "acc": ["glasses"]}]},
+   "actors": [{"id": "leo", "x": 0.53, "y": -165, "act": "lie", "expr": "sleepy", "hair_color": "#E5E5E5", "beard": "long_beard", "beard_color": "#E5E5E5", "acc": ["glasses"]}]},
   {"text": "Midnight came. Time to swap back.", "scene": "town_hall", "label": "SWAP DAY", "shot": "wide", "sfx": ["clock"],
    "actors": [{"id": "leo", "x": 0.35, "hair_color": "#E5E5E5", "beard": "long_beard", "beard_color": "#E5E5E5", "acc": ["glasses"], "expr": "happy"}, {"id": "pearl", "x": 0.65, "hair": "ponytail", "hair_color": "#8B5E3C", "acc": ["sunglasses"], "expr": "nervous"}]},
   {"who": "pearl", "text": "What if we didn't?", "shot": "close", "focus": "pearl", "sfx": ["gasp"]},

@@ -281,7 +281,7 @@ class Story:
         a = ls.actors.get(focus)
         if a is None:
             return st.wx(0.5), st.H / 2
-        x = st.wx(a.x1)
+        x = st.wx(a.x1) + st.head_dx(a)
         head_y, _ = st.head_box(a)
         return x, head_y + (0.5 - frac) * st.H / z
 

@@ -14,7 +14,7 @@
    "actors": [{"id": "leo", "x": 0.5, "expr": "starstruck", "act": "show", "hold": {"type": "book", "text": "DRAGONS", "scale": 0.4}}],
    "props": [{"id": "f", "type": "screen", "x": 0.82, "y": -560, "text": "OWES: ${n}", "count_from": 9400, "count_to": 4100, "scale": 0.7}]},
   {"text": "He read at breakfast. In the bath. Under the covers with a flashlight.", "shot": "medium", "focus": "leo", "dark": 0.3,
-   "actors": [{"id": "leo", "x": 0.72, "y": -185, "act": "lie", "expr": "starstruck", "hold": null}]},
+   "actors": [{"id": "leo", "x": 0.53, "y": -165, "act": "lie", "expr": "starstruck", "hold": null}]},
   {"text": "By week three, he owed zero.", "scene": "shop", "label": "BLOCKTON LIBRARY", "shot": "wide", "sfx": ["sparkle"],
    "actors": [{"id": "leo", "x": 0.35, "expr": "happy", "act": "cheer"}, {"id": "park", "x": 0.68, "expr": "shocked"}],
    "props": [{"id": "f", "type": "screen", "x": 0.5, "y": -760, "text": "LEO OWES: $0", "screen": "#1F9D55", "scale": 0.7}]},

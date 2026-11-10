@@ -7,7 +7,7 @@
    "actors": [{"id": "leo", "x": 0.35, "skin": "#BDBDBD", "shirt": "#8C8C8C", "pants": "#6B6B6B", "hair_color": "#5A5A5A", "expr": "bored"}, {"id": "mia", "x": 0.68, "expr": "happy", "act": "wave"}]},
   {"text": "A little bored? A little grey. Really bored? You look like an old photo.", "shot": "medium", "focus": "leo"},
   {"text": "Leo spent all summer scrolling his phone. He was the greyest kid in Blockton.", "scene": "bedroom", "label": "SUMMER", "shot": "wide",
-   "actors": [{"id": "leo", "x": 0.72, "y": -185, "act": "lie", "skin": "#BDBDBD", "shirt": "#8C8C8C", "pants": "#6B6B6B", "hair_color": "#5A5A5A", "expr": "bored"}],
+   "actors": [{"id": "leo", "x": 0.53, "y": -165, "act": "lie", "skin": "#BDBDBD", "shirt": "#8C8C8C", "pants": "#6B6B6B", "hair_color": "#5A5A5A", "expr": "bored"}],
    "props": [{"id": "ph", "type": "phone", "x": 0.35, "y": -400, "text": "SCREEN TIME: 14H", "scale": 0.9}]},
   {"who": "mom", "text": "Leo, you're starting to blend in with the wall.", "shot": "medium", "focus": "mom", "actors": [{"id": "mom", "x": 0.3, "expr": "nervous", "enter": "left"}]},
   {"text": "Mia showed up with a box of stuff. Paint. A kite. A very old board game.", "scene": "street", "label": "BLOCKTON", "shot": "wide",

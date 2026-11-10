@@ -64,6 +64,14 @@ class Style:
             return 590 * a.spec.get("size", 1.0) * s
         return (g.leg_len + g.torso_h + g.head_h * a.h1) * s
 
+    def head_dx(self, a):
+        """Horizontal offset of the head from the feet (non-zero when lying down)."""
+        if a.act not in ("lie", "sleep", "fall", "faint") or a.spec.get("type", "person") != "person":
+            return 0.0
+        g = self.geom
+        sc = self.char_scale * a.s1 * a.depth
+        return -(g.leg_len * 0.55 + g.torso_h + g.neck + g.head_h * a.h1 / 2) * sc
+
     def head_box(self, a):
         """(head centre y in world, head height) for framing."""
         g = self.geom

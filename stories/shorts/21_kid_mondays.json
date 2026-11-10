@@ -20,7 +20,7 @@
   {"text": "You see, kid Mondays aren't really for kids. They're so kids find out what grown-ups do every day.", "scene": "dream", "label": "you see,", "shot": "wide",
    "actors": [{"id": "mom", "x": 0.5, "expr": "sleepy", "act": "hold", "hold": {"type": "box", "text": "EVERYTHING", "scale": 0.5}}]},
   {"text": "Tuesday morning, Mom woke up to breakfast in bed.", "scene": "bedroom", "label": "WORLD'S BEST MOM", "shot": "wide", "sfx": ["sparkle"],
-   "actors": [{"id": "mom", "x": 0.72, "y": -185, "act": "lie", "expr": "shocked"}, {"id": "leo", "x": 0.4, "expr": "happy", "act": "show", "hold": {"type": "cake", "candles": 1, "scale": 0.35}}]},
+   "actors": [{"id": "mom", "x": 0.53, "y": -165, "act": "lie", "expr": "shocked"}, {"id": "leo", "x": 0.4, "expr": "happy", "act": "show", "hold": {"type": "cake", "candles": 1, "scale": 0.35}}]},
   {"who": "mom", "text": "Who are you, and what did you do with my son?", "shot": "close", "focus": "mom", "actors": [{"id": "mom", "act": "sit", "expr": "suspicious"}]},
   {"who": "leo", "text": "Also, I graded your homework. A plus.", "shot": "medium", "focus": "leo", "actors": [{"id": "leo", "expr": "laughing"}], "pause": 0.4}
  ]}

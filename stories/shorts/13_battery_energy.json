@@ -8,7 +8,7 @@
    "props": [{"id": "b", "type": "counter", "x": 0.83, "text": "LEO: {n}%", "count_from": 40, "count_to": 12, "pole": 140, "scale": 0.65}]},
   {"text": "Full charge? You can run a marathon. One percent? You can barely blink.", "shot": "medium", "focus": "leo", "actors": [{"id": "leo", "expr": "sleepy", "act": "tremble"}]},
   {"text": "Leo spent all night watching videos. Now he's at one percent.", "scene": "bedroom", "label": "ONE MORE VIDEO", "shot": "wide",
-   "actors": [{"id": "leo", "x": 0.72, "y": -185, "act": "lie", "expr": "dazed"}],
+   "actors": [{"id": "leo", "x": 0.53, "y": -165, "act": "lie", "expr": "dazed"}],
    "props": [{"id": "ph", "type": "phone", "x": 0.35, "y": -400, "text": "1%", "screen": "#E8344E", "scale": 0.9}]},
   {"who": "leo", "text": "Charger. Need. Charger.", "shot": "close", "focus": "leo"},
   {"text": "But the only charger in the house was in the kitchen. Twelve whole steps away.", "scene": "kitchen", "shot": "wide", "move": "pan_right",

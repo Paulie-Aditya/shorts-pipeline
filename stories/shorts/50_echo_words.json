@@ -4,7 +4,7 @@
  "tags": ["animation", "story", "inthistown", "cartoon", "wholesome", "shorts"],
  "lines": [
   {"text": "In this town, every night at bedtime, you hear *everything* you said that day.", "scene": "bedroom", "label": "GOODNIGHT", "shot": "wide", "dark": 0.3, "sfx": ["whisper"],
-   "actors": [{"id": "leo", "x": 0.72, "y": -185, "act": "lie", "expr": "nervous"}]},
+   "actors": [{"id": "leo", "x": 0.53, "y": -165, "act": "lie", "expr": "nervous"}]},
   {"text": "Every word. Played back. Like an echo.", "shot": "medium", "focus": "leo", "dark": 0.3},
   {"text": "Usually it's fine. Jokes. Questions. Something about cereal.", "shot": "close", "focus": "leo", "dark": 0.3, "actors": [{"id": "leo", "expr": "smug"}]},
   {"text": "But today, Leo was in a bad mood. And Mom asked him to clean his room.", "scene": "kitchen", "shot": "wide",
@@ -12,7 +12,7 @@
   {"who": "leo", "text": "You never let me do anything! You're the worst!", "shot": "close", "focus": "leo", "actors": [{"id": "leo", "act": "point", "expr": "angry"}], "sfx": ["slam"]},
   {"text": "He didn't mean it. He forgot about it in five minutes.", "shot": "medium", "focus": "mom", "actors": [{"id": "mom", "expr": "sad"}]},
   {"text": "That night, the echo started. Cereal. Jokes. Questions. And then.", "scene": "bedroom", "label": "GOODNIGHT", "shot": "wide", "dark": 0.4, "sfx": ["whisper"],
-   "actors": [{"id": "leo", "x": 0.72, "y": -185, "act": "lie", "expr": "sleepy"}]},
+   "actors": [{"id": "leo", "x": 0.53, "y": -165, "act": "lie", "expr": "sleepy"}]},
   {"text": "You're the worst.", "shot": "close", "focus": "leo", "dark": 0.4, "sfx": ["heartbeat"], "actors": [{"id": "leo", "expr": "shocked"}]},
   {"text": "It sounded so much worse in the dark.", "shot": "extreme", "focus": "leo", "dark": 0.45, "actors": [{"id": "leo", "expr": "crying"}]},
   {"text": "You see, in Blockton, the echo isn't a punishment. It's a chance to fix things before you fall asleep.", "scene": "dream", "label": "you see,", "shot": "wide",
@@ -21,5 +21,5 @@
    "actors": [{"id": "mom", "x": 0.68, "expr": "sad"}, {"id": "leo", "x": 0.3, "expr": "sad", "act": "walk", "enter": "left"}]},
   {"who": "leo", "text": "Mom. I'm sorry. You're not the worst. You're the opposite.", "shot": "medium", "focus": "leo", "dark": 0.2},
   {"text": "That night, the echo played one more time. But it was Mom's voice. I love you too.", "scene": "bedroom", "label": "GOODNIGHT", "shot": "wide", "dark": 0.35, "sfx": ["sparkle"],
-   "actors": [{"id": "leo", "x": 0.72, "y": -185, "act": "lie", "expr": "happy"}], "pause": 0.4}
+   "actors": [{"id": "leo", "x": 0.53, "y": -165, "act": "lie", "expr": "happy"}], "pause": 0.4}
  ]}

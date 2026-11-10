@@ -8,7 +8,7 @@
   {"text": "The Snack Police patrol every street. With flashlights. And very good noses.", "shot": "medium", "focus": "tony",
    "actors": [{"id": "tony", "x": 0.4, "expr": "suspicious", "outfit": "police", "shirt": "#1F3B8A", "acc": ["military_cap"], "hat_color": "#1F3B8A", "act": "sneak"}]},
   {"text": "Leo had one cookie hidden in the kitchen. And it was calling to him.", "scene": "bedroom", "label": "11:58 PM", "shot": "wide", "dark": 0.35,
-   "actors": [{"id": "leo", "x": 0.72, "y": -185, "act": "lie", "expr": "evil"}]},
+   "actors": [{"id": "leo", "x": 0.53, "y": -165, "act": "lie", "expr": "evil"}]},
   {"text": "Midnight. Operation Cookie begins.", "shot": "close", "focus": "leo", "dark": 0.35, "sfx": ["drumroll"], "actors": [{"id": "leo", "expr": "determined"}]},
   {"text": "He tiptoed past Biscuit. Past the squeaky stair. Into the kitchen.", "scene": "kitchen", "shot": "wide", "dark": 0.45, "move": "pan_right",
    "actors": [{"id": "leo", "x": 0.6, "expr": "nervous", "act": "sneak", "enter": "left"}, {"id": "biscuit", "x": 0.15, "act": "sit"}]},
