@@ -1,0 +1,19 @@
+{
+  "id": "00_test",
+  "style": "shorts",
+  "title": "test",
+  "cast": {
+    "leo": {"voice": "am_puck", "skin": "#F2C79B", "hair": "spiky", "hair_color": "#3A2416", "shirt": "#3B82F6", "outfit": "hoodie", "pants": "#1E293B"},
+    "mia": {"voice": "af_bella", "skin": "#C68B59", "hair": "bun", "hair_color": "#1C1C1C", "shirt": "#E8344E", "outfit": "collar", "pants": "#24324A", "acc": ["glasses"]}
+  },
+  "lines": [
+    {"text": "In this town, every lie you tell makes your head *bigger*.", "scene": "street", "label": "MAPLEBURG",
+     "actors": [{"id": "leo", "x": 0.35, "expr": "smug"}, {"id": "mia", "x": 0.7, "expr": "suspicious"}],
+     "props": [{"id": "c", "type": "counter", "x": 0.88, "text": "LIES: {n}", "count_from": 0, "pole": 120, "scale": 0.7}]},
+    {"who": "mia", "text": "Did you eat my sandwich?", "shot": "medium", "actors": [{"id": "mia", "expr": "angry", "act": "point"}]},
+    {"who": "leo", "text": "No way. I would never.", "shot": "close", "actors": [{"id": "leo", "expr": "nervous", "head": 1.6}], "props": [{"id": "c", "count_to": 1}]},
+    {"text": "And that's when things got weird.", "scene": "dream", "label": "you see,", "actors": [{"id": "leo", "x": 0.5, "expr": "shocked", "act": "jump"}], "shot": "wide", "flash": true},
+    {"text": "The crowd went wild.", "scene": "town_hall", "label": "BIG HEAD CONTEST", "crowd": {"n": 5, "expr": "happy", "act": "cheer"},
+     "actors": [{"id": "leo", "x": 0.5, "expr": "starstruck", "act": "cheer", "head": 2.0, "hold": {"type": "trophy", "scale": 0.5}}]}
+  ]
+}

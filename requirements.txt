@@ -1,0 +1,6 @@
+skia-python>=87.6
+numpy>=1.26
+scipy>=1.11
+soundfile>=0.12
+kokoro-onnx>=0.4
+anthropic>=0.40   # optional: only for new_story.py

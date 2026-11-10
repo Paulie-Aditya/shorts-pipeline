@@ -1,0 +1,8 @@
+assets/models/
+cache/
+out/
+__pycache__/
+*.pyc
+.DS_Store
+*.part
+.env

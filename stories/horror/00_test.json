@@ -1,0 +1,20 @@
+{
+  "id": "00_test",
+  "style": "horror",
+  "title": "test",
+  "thumbnail": {"line": 2, "text": "DON'T LOOK UP", "red": "LOOK UP"},
+  "cast": {
+    "you": {"skin": "#FFFFFF", "hair": null, "shirt": "#FFFFFF", "pants": "#DDDDDD"},
+    "it": {"type": "creature", "skin": "#B5B5B5", "size": 0.95},
+    "dog": {"type": "dog", "skin": "#DDDDDD"}
+  },
+  "lines": [
+    {"text": "If your dog ever stares at the ceiling and won't stop, do not look up.", "card": {"top": "RULE #1", "text": "DON'T LOOK UP", "red": "LOOK UP"}, "scene": "living_room",
+     "actors": [{"id": "you", "x": 0.4, "expr": "nervous"}, {"id": "dog", "x": 0.62, "act": "stare"}]},
+    {"text": "It's three in the morning. The house is quiet. Too quiet.", "shot": "medium", "focus": "you", "actors": [{"id": "you", "expr": "scared", "act": "tremble"}], "flicker": true, "sfx": ["clock"]},
+    {"text": "Because the thing on the ceiling is smiling at you.", "scene": "bedroom", "shot": "wide",
+     "actors": [{"id": "you", "x": 0.3, "expr": "terrified", "act": "cower"}, {"id": "it", "x": 0.72, "y": -930, "ceiling": true, "act": "crawl", "look": "you"}],
+     "sfx": ["stinger"], "red": 0.6, "shake": true},
+    {"text": "Lock your door.", "scene": "front_door", "actors": [{"id": "you", "x": 0.35, "expr": "scared", "act": "reach"}, {"id": "it", "x": 0.8, "act": "lurk"}], "dark": 0.3}
+  ]
+}

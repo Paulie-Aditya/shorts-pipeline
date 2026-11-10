@@ -1,0 +1,17 @@
+{
+  "id": "00_test",
+  "style": "history",
+  "thumbnail": {"line": 2, "text": "ARMY VS BIRDS", "x": 420},
+  "cast": {
+    "meredith": {"skin": "#F2C79B", "hair": "short", "hair_color": "#4A3526", "shirt": "#6B7A4A", "outfit": "uniform", "pants": "#5C6A3E", "acc": ["military_cap"], "beard": "mustache"},
+    "farmer": {"skin": "#E0A878", "hair": "balding", "hair_color": "#8B5E3C", "shirt": "#5A7FB0", "outfit": "vest", "trim": "#7A5A3C", "pants": "#4A3A2E", "beard": "beard"},
+    "emu": {"type": "bird"},
+    "midas": {"skin": "#E0A878", "hair": "curly", "hair_color": "#2A1D17", "beard": "long_beard", "shirt": "#7A2E8E", "outfit": "robe", "trim": "#FFC928", "acc": ["crown"], "cape": "#B3263A"}
+  },
+  "lines": [
+    {"text": "In 1932, Australia went to war. Against birds.", "scene": "map", "label": "@australia:Western Australia", "props": [{"id": "p", "type": "pin", "x": 0.33, "y": -380, "text": "Campion"}], "lower": "Western Australia, 1932"},
+    {"text": "About twenty thousand emus had moved onto the wheat farms.", "scene": "wheat_field", "actors": [{"id": "farmer", "x": 0.3, "expr": "angry", "act": "point"}, {"id": "emu", "x": 0.7, "act": "walk"}], "stat": {"text": "{n}", "count_from": 0, "count_to": 20000, "sub": "emus"}},
+    {"text": "So the army sent Major Meredith, two soldiers, and two machine guns.", "scene": "army_camp", "actors": [{"id": "meredith", "x": 0.45, "expr": "determined", "act": "cheer"}], "props": [{"id": "g", "type": "gun", "x": 0.68}], "card": null},
+    {"text": "Chapter two.", "card": {"top": "Chapter 2", "text": "The Golden Touch"}, "scene": "palace", "label": "PHRYGIA", "actors": [{"id": "midas", "x": 0.5, "expr": "starstruck", "act": "show", "hold": {"type": "coin", "scale": 0.6}}]}
+  ]
+}

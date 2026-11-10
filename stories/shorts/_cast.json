@@ -1,0 +1,8 @@
+{
+  "leo":   {"name": "Leo", "voice": "am_puck", "skin": "#F2C79B", "hair": "spiky", "hair_color": "#3A2416", "shirt": "#3B82F6", "outfit": "hoodie", "pants": "#1E293B"},
+  "mia":   {"name": "Mia", "voice": "af_bella", "skin": "#C68B59", "hair": "bun", "hair_color": "#1C1C1C", "shirt": "#E8344E", "outfit": "collar", "pants": "#24324A", "acc": ["glasses"]},
+  "mom":   {"name": "Mom", "voice": "af_nicole", "skin": "#F2C79B", "hair": "bob", "hair_color": "#8B5E3C", "shirt": "#22C55E", "outfit": "apron", "pants": "#3D3D46"},
+  "mayor": {"name": "Mayor Grubb", "voice": "bm_george", "skin": "#F6D7BF", "hair": "balding", "hair_color": "#9A9A9A", "beard": "mustache", "beard_color": "#9A9A9A", "shirt": "#2B2B3A", "outfit": "suit", "trim": "#E8344E", "pants": "#2B2B3A", "acc": ["tophat"]},
+  "tony":  {"name": "Big Tony", "voice": "am_fenrir", "skin": "#8D5A3B", "hair": "cap", "hair_color": "#F97316", "shirt": "#F97316", "outfit": "stripe", "trim": "#FFFFFF", "pants": "#3D3D46"},
+  "pearl": {"name": "Granny Pearl", "voice": "bf_emma", "skin": "#F6D7BF", "hair": "bun", "hair_color": "#E5E5E5", "shirt": "#A855F7", "outfit": "dress", "pants": "#6B4E8A", "acc": ["glasses"]}
+}
