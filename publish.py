@@ -1,0 +1,438 @@
+#!/usr/bin/env python3
+"""Post rendered shorts to YouTube and Instagram, in episode order, N per run.
+
+  python publish.py --status                       # what's posted, what's next, what's missing
+  python publish.py --dry-run                      # show what the next run would post
+  python publish.py --count 3                      # post the next 3 to both platforms
+  python publish.py --count 3 --platform youtube   # one platform only
+  python publish.py --videos ~/Downloads           # also look for mp4s here (repeatable)
+  python publish.py --mark 01-10                   # record episodes already posted by hand
+  python publish.py --login youtube                # one-time browser sign-in (saves a refresh token)
+  python publish.py --report                       # YouTube views by posting time (which slot works best)
+
+Titles, descriptions and tags come from stories/shorts/<id>.json, so they always match the
+episode. Each successful post is written to published.json straight away, so a crash or a
+rerun never posts the same episode twice. If an episode fails or its video is missing, that
+platform stops there (so episodes stay in order) and the other platform carries on.
+
+Credentials live in secrets/ (git-ignored), never in this file:
+  secrets/youtube_client_secret.json  OAuth client (Desktop app) from Google Cloud
+  secrets/youtube_token.json          written by --login youtube
+  secrets/instagram.json              {"user_id": "...", "access_token": "..."}
+                                      optional: "api_version", "caption_footer"
+"""
+import argparse
+import json
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+STORIES = ROOT / "stories" / "shorts"
+SECRETS = ROOT / "secrets"
+STATE = ROOT / "published.json"
+PLATFORMS = ("youtube", "instagram")
+
+YT_SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
+YT_READ = "https://www.googleapis.com/auth/youtube.readonly"  # for --report only
+YT_CATEGORY = "1"  # Film & Animation
+IG_DEFAULT_VERSION = "v23.0"
+IG_REFRESH_AFTER_DAYS = 30  # long-lived tokens last 60 days; refresh well before that
+
+
+# ---------------------------------------------------------------- episodes and state
+
+def now():
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+def episodes():
+    """Story dicts in episode order (file name order: 01_, 02_, ...)."""
+    out = []
+    for f in sorted(STORIES.glob("[0-9]*.json")):
+        d = json.loads(f.read_text())
+        d.setdefault("id", f.stem)
+        out.append(d)
+    return out
+
+
+def load_state():
+    if STATE.exists():
+        s = json.loads(STATE.read_text())
+    else:
+        s = {}
+    for p in PLATFORMS:
+        s.setdefault(p, {})
+    return s
+
+
+def save_state(s):
+    tmp = STATE.with_suffix(".json.part")
+    tmp.write_text(json.dumps(s, indent=2, ensure_ascii=False) + "\n")
+    tmp.replace(STATE)
+
+
+def find_video(ep_id, dirs):
+    for d in dirs:
+        p = d / f"{ep_id}.mp4"
+        if p.exists():
+            return p
+    return None
+
+
+def hashtags(tags, drop=()):
+    return " ".join("#" + t.replace(" ", "") for t in tags if t not in drop)
+
+
+def youtube_meta(ep):
+    title = ep.get("title", ep["id"])
+    if len(title) > 100:  # YouTube's hard limit
+        title = title[:99].rstrip() + "…"
+    desc = f"{ep.get('description', '')}\n\n{hashtags(ep.get('tags', []))}".strip()
+    return title, desc, ep.get("tags", [])
+
+
+def instagram_caption(ep, footer=""):
+    title = ep.get("title", ep["id"]).replace("#shorts", "").strip()
+    tags = hashtags(ep.get("tags", []), drop=("shorts",))
+    parts = [title, ep.get("description", ""), footer, tags + " #reels"]
+    return "\n\n".join(p.strip() for p in parts if p and p.strip())[:2200]
+
+
+# ---------------------------------------------------------------- YouTube
+
+def youtube_client(interactive=False, scopes=None):
+    try:
+        from google.auth.transport.requests import Request
+        from google.oauth2.credentials import Credentials
+        from google_auth_oauthlib.flow import InstalledAppFlow
+        from googleapiclient.discovery import build
+    except ImportError:
+        sys.exit("YouTube needs: pip install google-api-python-client google-auth-oauthlib")
+    secret = SECRETS / "youtube_client_secret.json"
+    token = SECRETS / "youtube_token.json"
+    scopes = scopes or YT_SCOPES
+    creds = Credentials.from_authorized_user_file(str(token)) if token.exists() else None
+    if creds and not set(scopes) <= set(creds.scopes or []):
+        if not interactive:
+            raise RuntimeError("YouTube sign-in lacks a needed permission; run: python publish.py --login youtube")
+        creds = None
+    if creds and creds.expired and creds.refresh_token:
+        try:
+            creds.refresh(Request())
+        except Exception as e:
+            if not interactive:
+                raise RuntimeError(f"YouTube token refresh failed ({e}); run: python publish.py --login youtube")
+            creds = None
+    if not creds or not creds.valid:
+        if not interactive:
+            raise RuntimeError("no YouTube sign-in yet; run: python publish.py --login youtube")
+        if not secret.exists():
+            sys.exit(f"missing {secret.relative_to(ROOT)} (OAuth client, type Desktop app, from Google Cloud)")
+        flow = InstalledAppFlow.from_client_secrets_file(str(secret), scopes)
+        creds = flow.run_local_server(port=0, prompt="consent", access_type="offline")
+    SECRETS.mkdir(exist_ok=True)
+    token.write_text(creds.to_json())
+    token.chmod(0o600)
+    return build("youtube", "v3", credentials=creds, cache_discovery=False)
+
+
+def youtube_upload(yt, ep, video, privacy):
+    """Upload and publish immediately. Never uses YouTube's scheduled publishing."""
+    from googleapiclient.http import MediaFileUpload
+    title, desc, tags = youtube_meta(ep)
+    status = {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}
+    body = {
+        "snippet": {"title": title, "description": desc, "tags": tags, "categoryId": YT_CATEGORY},
+        "status": status,
+    }
+    media = MediaFileUpload(str(video), mimetype="video/mp4", chunksize=8 * 1024 * 1024, resumable=True)
+    req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
+    resp = None
+    while resp is None:
+        _, resp = req.next_chunk(num_retries=5)
+    st = resp.get("status", {})
+    out = {"id": resp["id"], "url": f"https://youtube.com/shorts/{resp['id']}",
+           "privacy": st.get("privacyStatus", privacy)}
+    return out
+
+
+# ---------------------------------------------------------------- Instagram
+
+def _requests():
+    try:
+        import requests
+        return requests
+    except ImportError:
+        sys.exit("Instagram needs: pip install requests")
+
+
+class Instagram:
+    def __init__(self):
+        self.path = SECRETS / "instagram.json"
+        if not self.path.exists():
+            raise RuntimeError(f"missing {self.path.relative_to(ROOT)}: "
+                               '{"user_id": "...", "access_token": "..."}')
+        self.cfg = json.loads(self.path.read_text())
+        for k in ("user_id", "access_token"):
+            if not self.cfg.get(k):
+                raise RuntimeError(f"secrets/instagram.json has no {k}")
+        self.rq = _requests()
+        self.ver = self.cfg.get("api_version", IG_DEFAULT_VERSION)
+        self.base = f"https://graph.instagram.com/{self.ver}"
+        self.maybe_refresh_token()
+
+    @property
+    def token(self):
+        return self.cfg["access_token"]
+
+    def _check(self, r):
+        try:
+            data = r.json()
+        except ValueError:
+            data = {"raw": r.text[:300]}
+        if r.status_code >= 400 or "error" in data:
+            err = data.get("error", data)
+            raise RuntimeError(f"Instagram API {r.status_code}: {err}")
+        return data
+
+    def maybe_refresh_token(self):
+        """Long-lived tokens last 60 days. Swap for a fresh one every ~30 days."""
+        last = self.cfg.get("token_refreshed_at")
+        if last:
+            age = datetime.now(timezone.utc) - datetime.fromisoformat(last)
+            if age.days < IG_REFRESH_AFTER_DAYS:
+                return
+        r = self.rq.get("https://graph.instagram.com/refresh_access_token",
+                        params={"grant_type": "ig_refresh_token", "access_token": self.token}, timeout=30)
+        try:
+            data = self._check(r)
+        except RuntimeError as e:
+            if not last:  # a brand-new token (under 24h old) can't be refreshed yet; that's fine
+                print(f"  instagram: token not refreshed yet ({e}); will retry next run")
+                return
+            raise
+        self.cfg["access_token"] = data["access_token"]
+        self.cfg["token_refreshed_at"] = now()
+        self.path.write_text(json.dumps(self.cfg, indent=2) + "\n")
+        self.path.chmod(0o600)
+        print(f"  instagram: token refreshed, valid ~{data.get('expires_in', 0) // 86400} more days")
+
+    def upload_reel(self, ep, video):
+        cap = instagram_caption(ep, self.cfg.get("caption_footer", ""))
+        uid = self.cfg["user_id"]
+        # 1. container for a resumable upload
+        r = self.rq.post(f"{self.base}/{uid}/media", timeout=60, data={
+            "media_type": "REELS", "upload_type": "resumable", "caption": cap,
+            "share_to_feed": "true", "access_token": self.token})
+        cid = self._check(r)["id"]
+        # 2. send the bytes
+        size = video.stat().st_size
+        with open(video, "rb") as fh:
+            r = self.rq.post(f"https://rupload.facebook.com/ig-api-upload/{self.ver}/{cid}", data=fh,
+                             timeout=600, headers={"Authorization": f"OAuth {self.token}",
+                                                   "offset": "0", "file_size": str(size)})
+        self._check(r)
+        # 3. wait for Instagram to process it
+        deadline = time.time() + 15 * 60
+        while True:
+            r = self.rq.get(f"{self.base}/{cid}", timeout=30,
+                            params={"fields": "status_code,status", "access_token": self.token})
+            st = self._check(r)
+            code = st.get("status_code")
+            if code == "FINISHED":
+                break
+            if code in ("ERROR", "EXPIRED"):
+                raise RuntimeError(f"Instagram processing {code}: {st.get('status')}")
+            if time.time() > deadline:
+                raise RuntimeError(f"Instagram still processing after 15 min (container {cid})")
+            time.sleep(10)
+        # 4. publish
+        r = self.rq.post(f"{self.base}/{uid}/media_publish", timeout=60,
+                         data={"creation_id": cid, "access_token": self.token})
+        mid = self._check(r)["id"]
+        link = None
+        try:
+            r = self.rq.get(f"{self.base}/{mid}", timeout=30,
+                            params={"fields": "permalink", "access_token": self.token})
+            link = self._check(r).get("permalink")
+        except Exception:
+            pass
+        return {"id": mid, "url": link}
+
+
+# ---------------------------------------------------------------- commands
+
+def queue(platform, eps, state, dirs, count):
+    """The next `count` unposted episodes for a platform, stopping at the first missing video."""
+    todo, missing = [], None
+    for ep in eps:
+        if ep["id"] in state[platform]:
+            continue
+        v = find_video(ep["id"], dirs)
+        if v is None:
+            missing = ep["id"]
+            break
+        todo.append((ep, v))
+        if len(todo) >= count:
+            break
+    return todo, missing
+
+
+def parse_range(spec, eps):
+    ids = [e["id"] for e in eps]
+    picked = set()
+    for part in spec.split(","):
+        part = part.strip()
+        if "-" in part and part.replace("-", "").isdigit():
+            lo, hi = (int(x) for x in part.split("-"))
+            picked |= {i for i in ids if lo <= int(i.split("_")[0]) <= hi}
+        elif part.isdigit():
+            picked |= {i for i in ids if int(i.split("_")[0]) == int(part)}
+        elif part in ids:
+            picked.add(part)
+        else:
+            sys.exit(f"--mark: don't recognise '{part}'")
+    return [i for i in ids if i in picked]
+
+
+def cmd_status(eps, state, dirs):
+    have = sum(1 for e in eps if find_video(e["id"], dirs))
+    print(f"{len(eps)} episodes, {have} with a rendered video in: " + ", ".join(str(d) for d in dirs))
+    for p in PLATFORMS:
+        done = [e["id"] for e in eps if e["id"] in state[p]]
+        nxt = next((e["id"] for e in eps if e["id"] not in state[p]), None)
+        print(f"  {p:9s} posted {len(done):3d}/{len(eps)}   next: {nxt or '-'}"
+              + ("" if not nxt or find_video(nxt, dirs) else "  (video missing)"))
+
+
+def cmd_report(state, min_age_h=48):
+    """Average YouTube views per posting hour (local time), for videos old enough to compare."""
+    yt = youtube_client(scopes=YT_SCOPES + [YT_READ])
+    posted = {k: v for k, v in state["youtube"].items() if v.get("id")}
+    if not posted:
+        print("nothing posted through publish.py yet")
+        return
+    ids = [v["id"] for v in posted.values()]
+    stats = {}
+    for i in range(0, len(ids), 50):
+        r = yt.videos().list(part="statistics,status", id=",".join(ids[i:i + 50])).execute()
+        for it in r.get("items", []):
+            stats[it["id"]] = (int(it["statistics"].get("viewCount", 0)), it["status"]["privacyStatus"])
+    nowdt = datetime.now(timezone.utc)
+    slots = {}
+    print(f"{'episode':24s} {'posted (local)':16s} {'age':>6s} {'views':>7s}")
+    for ep_id, v in sorted(posted.items(), key=lambda kv: kv[1].get("publish_at", kv[1]["at"])):
+        at = datetime.fromisoformat(v.get("publish_at", v["at"]))
+        age_h = (nowdt - at).total_seconds() / 3600
+        if age_h < 0:
+            continue  # scheduled, not out yet
+        views, privacy = stats.get(v["id"], (0, "missing"))
+        local = at.astimezone()
+        flag = "" if privacy == "public" else f"  [{privacy}]"
+        print(f"{ep_id:24s} {local:%a %d %b %H:%M}  {age_h:5.0f}h {views:7d}{flag}")
+        if age_h >= min_age_h and privacy == "public":
+            slots.setdefault(local.hour, []).append(views)
+    if not slots:
+        print(f"\nno public videos older than {min_age_h}h yet; check back later")
+        return
+    print(f"\naverage views by posting hour (public videos at least {min_age_h}h old):")
+    for h, vs in sorted(slots.items(), key=lambda kv: -sum(kv[1]) / len(kv[1])):
+        print(f"  {h:02d}:00  {sum(vs) / len(vs):8.0f}  ({len(vs)} videos)")
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--count", type=int, default=3, help="episodes to post per platform this run (default 3)")
+    ap.add_argument("--platform", choices=PLATFORMS + ("both",), default="both")
+    ap.add_argument("--videos", action="append", default=[], help="extra folder to look for <id>.mp4 in")
+    ap.add_argument("--privacy", choices=("public", "unlisted", "private"), default="public",
+                    help="YouTube privacy (unaudited API projects are forced to private anyway)")
+    ap.add_argument("--dry-run", action="store_true", help="print what would be posted, post nothing")
+    ap.add_argument("--status", action="store_true")
+    ap.add_argument("--mark", metavar="EPISODES", help="record as already posted, e.g. 01-10 or 3,5,07_steps_age")
+    ap.add_argument("--login", choices=("youtube",), help="one-time sign-in")
+    ap.add_argument("--report", action="store_true", help="YouTube views grouped by posting hour")
+    ap.add_argument("--needed", action="store_true",
+                    help="print the episode ids the next run would post (used by CI to fetch videos)")
+    a = ap.parse_args()
+
+    eps = episodes()
+    state = load_state()
+    dirs = [ROOT / "out" / "shorts"] + [Path(v).expanduser().resolve() for v in a.videos]
+    platforms = PLATFORMS if a.platform == "both" else (a.platform,)
+
+    if a.login:
+        youtube_client(interactive=True, scopes=YT_SCOPES + [YT_READ])
+        print("YouTube sign-in saved to secrets/youtube_token.json")
+        return
+    if a.needed:
+        need = []
+        for p in platforms:
+            if p == "instagram" and not (SECRETS / "instagram.json").exists():
+                continue
+            need += [e["id"] for e in eps if e["id"] not in state[p]][:a.count]
+        print("\n".join(dict.fromkeys(need)))
+        return
+    if a.report:
+        try:
+            cmd_report(state)
+        except RuntimeError as e:
+            sys.exit(str(e))
+        return
+    if a.status:
+        cmd_status(eps, state, dirs)
+        return
+    if a.mark:
+        for ep_id in parse_range(a.mark, eps):
+            for p in platforms:
+                state[p].setdefault(ep_id, {"at": now(), "manual": True})
+            print(f"marked {ep_id} as posted on {', '.join(platforms)}")
+        save_state(state)
+        return
+
+    failed = False
+    for p in platforms:
+        todo, missing = queue(p, eps, state, dirs, a.count)
+        print(f"{p}: {len(todo)} to post" + (f"; stops before {missing} (no {missing}.mp4 found)"
+                                               if missing and len(todo) < a.count else ""))
+        if a.dry_run:
+            for ep, v in todo:
+                title = youtube_meta(ep)[0] if p == "youtube" else instagram_caption(ep).split("\n")[0]
+                print(f"  {ep['id']}  {title}\n    {v}")
+            continue
+        if not todo:
+            continue
+        if p == "instagram" and not (SECRETS / "instagram.json").exists():
+            print("  instagram: not set up yet (no secrets/instagram.json); skipping")
+            continue
+        try:
+            client = youtube_client() if p == "youtube" else Instagram()
+        except Exception as e:
+            print(f"  {p}: can't connect: {e}")
+            failed = True
+            continue
+        for ep, v in todo:
+            print(f"  {ep['id']} ...", end=" ", flush=True)
+            try:
+                if p == "youtube":
+                    res = youtube_upload(client, ep, v, a.privacy)
+                else:
+                    res = client.upload_reel(ep, v)
+            except Exception as e:
+                if "quotaExceeded" in str(e) or "uploadLimitExceeded" in str(e):
+                    print("YouTube's daily upload limit reached; the rest go up on the next run")
+                    break
+                print(f"FAILED: {e}")
+                failed = True
+                break  # keep episode order: don't post later ones past a failure
+            state[p][ep["id"]] = {"at": now(), **res}
+            save_state(state)
+            note = f" ({res['privacy']})" if res.get("privacy") not in (None, a.privacy) else ""
+            print(f"ok {res.get('url') or res['id']}{note}")
+    sys.exit(1 if failed else 0)
+
+
+if __name__ == "__main__":
+    main()

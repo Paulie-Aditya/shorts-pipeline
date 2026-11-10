@@ -6,3 +6,5 @@ __pycache__/
 .DS_Store
 *.part
 .env
+secrets/
+published.json.part

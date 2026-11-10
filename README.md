@@ -32,6 +32,27 @@ python compile.py out/shorts/*.mp4 -o out/compilation_01.mp4    # 16:9 long-form
 Each render writes `<id>.mp4`, `<id>.txt` (title, description and hashtags to paste into
 YouTube), and for long-form a `<id>_thumb.png` thumbnail.
 
+## Post to YouTube and Instagram
+
+```bash
+pip install google-api-python-client google-auth-oauthlib requests
+python publish.py --login youtube          # once: browser sign-in, saves a refresh token
+python publish.py --mark 01-10             # once: record episodes you already posted by hand
+python publish.py --status                 # posted / next / missing videos
+python publish.py --count 3 --dry-run      # preview the next run
+python publish.py --count 3                # post the next 3 episodes to both platforms
+```
+
+Credentials go in `secrets/` (git-ignored): `youtube_client_secret.json` (Google Cloud OAuth
+client, Desktop app) and `instagram.json` (`{"user_id": "...", "access_token": "..."}`, optional
+`"caption_footer"`). What's been posted is recorded in `published.json`, so nothing goes up twice.
+
+**Posting runs on GitHub Actions** (`.github/workflows/publish.yml`), so the Mac can be off: one episode
+at 09:00, 14:00 and 19:00 IST, always published live (never YouTube-scheduled). Videos live on the
+private `videos` release; credentials are the repo secrets `YOUTUBE_TOKEN` (contents of
+`secrets/youtube_token.json`) and `INSTAGRAM_JSON` (contents of `secrets/instagram.json`).
+New videos: `gh release upload videos out/shorts/NN_*.mp4`. Run it by hand: Actions → publish → Run workflow.
+
 ## New stories
 
 - **In Claude Code**: "write shorts episode 11 about a town where ..." (CLAUDE.md tells it how).

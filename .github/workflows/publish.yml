@@ -1,0 +1,67 @@
+name: publish
+# Posts the next episode live (never YouTube-scheduled) at 09:00, 14:00 and 19:00 IST.
+# GitHub can start scheduled runs a few minutes late when it's busy.
+on:
+  schedule:
+    - cron: "30 3 * * *"   # 09:00 IST
+    - cron: "30 8 * * *"   # 14:00 IST
+    - cron: "30 13 * * *"  # 19:00 IST
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "episodes per platform"
+        default: "1"
+      platform:
+        description: "youtube, instagram or both"
+        default: "both"
+
+permissions:
+  contents: write   # to commit published.json
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      COUNT: ${{ inputs.count || '1' }}
+      PLATFORM: ${{ inputs.platform || 'both' }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q google-api-python-client google-auth-oauthlib requests
+
+      - name: Write credentials
+        env:
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+          INSTAGRAM_JSON: ${{ secrets.INSTAGRAM_JSON }}
+        run: |
+          mkdir -p secrets
+          printf '%s' "$YOUTUBE_TOKEN" > secrets/youtube_token.json
+          if [ -n "$INSTAGRAM_JSON" ]; then printf '%s' "$INSTAGRAM_JSON" > secrets/instagram.json; fi
+
+      - name: Download the videos this run needs
+        run: |
+          mkdir -p out/shorts
+          for id in $(python publish.py --needed --count "$COUNT" --platform "$PLATFORM"); do
+            gh release download videos --pattern "$id.mp4" --dir out/shorts --clobber
+          done
+
+      - name: Post
+        run: python publish.py --count "$COUNT" --platform "$PLATFORM"
+
+      - name: Save what was posted
+        if: always()
+        run: |
+          git config user.name "publish-bot"
+          git config user.email "publish-bot@users.noreply.github.com"
+          git add published.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Posted: $(date -u +%F' '%H:%M) UTC"
+          git pull --rebase && git push

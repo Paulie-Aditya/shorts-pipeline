@@ -4,3 +4,7 @@ scipy>=1.11
 soundfile>=0.12
 kokoro-onnx>=0.4
 anthropic>=0.40   # optional: only for new_story.py
+# optional: only for publish.py
+google-api-python-client>=2.100
+google-auth-oauthlib>=1.2
+requests>=2.31
