@@ -21,6 +21,10 @@ on:
         type: choice
         options: [youtube, instagram, both]
         default: "youtube"
+      scheduled:
+        description: "act like a scheduled run (keeps the daily limits; for an outside timer)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write   # to commit published.json
@@ -36,15 +40,15 @@ jobs:
     env:
       COUNT: ${{ inputs.count || '1' }}
       PLATFORM: ${{ inputs.platform || 'youtube' }}
-      MIN_GAP: ${{ github.event_name == 'schedule' && '3' || '0' }}
-      MAX_PER_DAY: ${{ github.event_name == 'schedule' && '3' || '0' }}   # also keeps both channels inside the shared API quota
+      MIN_GAP: ${{ (github.event_name == 'schedule' || inputs.scheduled) && '3' || '0' }}
+      MAX_PER_DAY: ${{ (github.event_name == 'schedule' || inputs.scheduled) && '3' || '0' }}   # also keeps both channels inside the shared API quota
       GH_TOKEN: ${{ github.token }}
       PAUSE_UNTIL: "2026-11-12T03:00:00Z"   # scheduled runs do nothing before this (UTC); manual runs ignore it
     steps:
       - uses: actions/checkout@v4
 
       - name: Check for a pause
-        if: github.event_name == 'schedule'
+        if: (github.event_name == 'schedule' || inputs.scheduled)
         run: |
           if [ -n "$PAUSE_UNTIL" ] && [ "$(date -u +%s)" -lt "$(date -u -d "$PAUSE_UNTIL" +%s)" ]; then
             echo "::notice::Posting paused until $PAUSE_UNTIL"; echo "SKIP=1" >> "$GITHUB_ENV"

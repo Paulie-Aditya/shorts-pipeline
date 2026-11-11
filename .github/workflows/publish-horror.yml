@@ -11,6 +11,10 @@ on:
       count:
         description: "episodes to post"
         default: "1"
+      scheduled:
+        description: "act like a scheduled run (keeps the daily limits; for an outside timer)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write   # to commit published_horror.json
@@ -28,7 +32,7 @@ jobs:
       # one quota day, so the shared API quota holds more than the 6 first assumed; if a run does hit it,
       # it stops, shows as failed, and the rest go up the next day.
       COUNT: ${{ inputs.count || '5' }}
-      MIN_GAP: ${{ github.event_name == 'schedule' && '20' || '0' }}
+      MIN_GAP: ${{ (github.event_name == 'schedule' || inputs.scheduled) && '20' || '0' }}
       MAX_PER_DAY: "0"
       GH_TOKEN: ${{ github.token }}
     steps:
