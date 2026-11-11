@@ -1,0 +1,176 @@
+{
+ "id": "03_radio_street",
+ "style": "horror_shorts",
+ "title": "If the Car Radio Says Your Street Name... DON'T TURN HOME #shorts",
+ "description": "The radio had been static for an hour. Then it gave us directions home. We were forty minutes away.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If the car radio ever tells you to turn onto your street... don't.",
+   "scene": "void",
+   "card": {
+    "top": "IF THE RADIO SAYS YOUR STREET",
+    "text": "DON'T TURN HOME",
+    "red": "TURN HOME"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Mom was driving us home from Grandpa's. Long past midnight.",
+   "scene": "car",
+   "shot": "wide",
+   "move": "push"
+  },
+  {
+   "text": "The radio had been static for an hour. Then a calm voice cut through.",
+   "shot": "medium",
+   "move": "drift",
+   "sfx": [
+    "static"
+   ],
+   "glitch": true
+  },
+  {
+   "text": "Turn left. On Maple Lane.",
+   "voice": "bm_george",
+   "speed": 0.82,
+   "shot": "close",
+   "red": 0.25,
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "We live on Maple Lane. But we were still forty minutes away.",
+   "shot": "medium",
+   "red": 0
+  },
+  {
+   "text": "Your mother is tired. Turn left. On Maple Lane.",
+   "voice": "bm_george",
+   "speed": 0.8,
+   "shot": "close",
+   "flicker": true,
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "Mom didn't say a word. She just... turned left.",
+   "shot": "wide",
+   "move": "pan_left",
+   "shake": true,
+   "flicker": false
+  },
+  {
+   "text": "And there it was. Our house. Every light off.",
+   "scene": "outside",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.12,
+     "expr": "blank"
+    },
+    {
+     "id": "you",
+     "x": 0.34,
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "who": "you",
+   "voice": "am_puck",
+   "speed": 0.95,
+   "text": "Mom... we left the porch light on.",
+   "shot": "medium",
+   "focus": "you",
+   "dark": 0.5
+  },
+  {
+   "text": "Then the front door opened.",
+   "shot": "wide",
+   "dark": 0.5,
+   "sfx": [
+    "creak"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "And I stepped out. Me. Waving us inside.",
+   "shot": "medium",
+   "focus": "you2",
+   "move": "punch",
+   "red": 0.4,
+   "shake": true,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you2",
+     "x": 0.68,
+     "act": "wave",
+     "expr": "grin",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "who": "you2",
+   "voice": "am_puck",
+   "speed": 0.8,
+   "text": "Come on in, Mom. I'm already home.",
+   "shot": "close",
+   "focus": "you2",
+   "red": 0.5,
+   "dark": 0.4,
+   "glitch": true,
+   "actors": [
+    {
+     "id": "you2",
+     "act": "talk"
+    }
+   ],
+   "sfx": [
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if the radio says your street...",
+   "scene": "void",
+   "card": {
+    "top": "IF THE RADIO SAYS YOUR STREET",
+    "text": "DON'T TURN HOME",
+    "red": "TURN HOME"
+   },
+   "clear": true
+  }
+ ],
+ "cast": {
+  "you2": {
+   "skin": "#FFFFFF",
+   "hair": null,
+   "shirt": "#FFFFFF",
+   "pants": "#E0E0E0",
+   "shoes": "#CCCCCC"
+  }
+ }
+}

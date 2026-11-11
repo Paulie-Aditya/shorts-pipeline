@@ -9,6 +9,7 @@ and Skia for the animation. Nothing is downloaded per video and nothing is licen
 |---|---|---|---|
 | **Blockton Stories**: "In this town..." comedy shorts | `shorts` (blocky toon town) | 1080x1920 Shorts, 35-55 s | `stories/shorts/01_lie_head.json` |
 | **Rules After Dark**: rules horror | `horror` (white doodles on black) | 1920x1080, 8-12 min | `stories/horror/01_basement_voice.json` |
+| **Rules After Dark**: horror shorts | `horror_shorts` (same look, vertical, captions) | 1080x1920 Shorts, 33-45 s | `stories/horror_shorts/01_fourteen_stairs.json` |
 | **Wait, That Happened?**: true history & myths | `history` (flat explainer) | 1920x1080, 8-12 min | `stories/history/01_emu_war.json` |
 
 ## Setup (once)

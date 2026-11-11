@@ -1,0 +1,8 @@
+{
+  "you": {"skin": "#FFFFFF", "hair": null, "shirt": "#FFFFFF", "pants": "#E0E0E0", "shoes": "#CCCCCC"},
+  "mom": {"skin": "#FFFFFF", "hair": "bob", "hair_color": "#BDBDBD", "shirt": "#EEEEEE", "outfit": "dress", "pants": "#E0E0E0", "voice": "af_nicole"},
+  "dad": {"skin": "#FFFFFF", "hair": "short", "hair_color": "#9E9E9E", "shirt": "#E6E6E6", "pants": "#D0D0D0", "voice": "am_michael"},
+  "sis": {"skin": "#FFFFFF", "hair": "ponytail", "hair_color": "#C8C8C8", "shirt": "#F0F0F0", "pants": "#DADADA", "size": 0.8, "voice": "af_sky"},
+  "dog": {"type": "dog", "skin": "#DDDDDD"},
+  "it": {"type": "creature", "skin": "#B8B8B8", "size": 0.95}
+}

@@ -1,0 +1,228 @@
+{
+ "id": "02_dog_closet",
+ "style": "horror_shorts",
+ "title": "If Your Dog Growls at the Closet Every Night... DON'T OPEN IT #shorts",
+ "description": "Pepper growled at my closet every night for a week. Last night, she stopped.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If your dog growls at your closet every night... don't open it.",
+   "scene": "void",
+   "card": {
+    "top": "IF YOUR DOG GROWLS AT THE CLOSET",
+    "text": "DON'T OPEN IT",
+    "red": "OPEN IT"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Pepper has growled at my closet every single night for a week.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.2,
+     "act": "sit",
+     "expr": "nervous"
+    },
+    {
+     "id": "dog",
+     "x": 0.48,
+     "act": "stare",
+     "facing": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "closet",
+     "x": 0.82,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "No barking. Just a low growl, eyes locked on the door.",
+   "shot": "close",
+   "focus": "dog",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Mom says it's a mouse. I pushed a chair against the door anyway.",
+   "shot": "wide",
+   "move": "drift",
+   "props": [
+    {
+     "type": "chair",
+     "id": "chair",
+     "x": 0.68,
+     "color": "#CCCCCC"
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Last night, at three thirteen, the growling *stopped*.",
+   "shot": "medium",
+   "focus": 0.5,
+   "move": "push",
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "clock",
+     "id": "clk",
+     "x": 0.5,
+     "y": -560,
+     "time": "3:13",
+     "scale": 0.55,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "clock"
+   ]
+  },
+  {
+   "text": "Pepper was still staring at the closet. But now her tail was wagging.",
+   "shot": "close",
+   "focus": "dog",
+   "actors": [
+    {
+     "id": "dog",
+     "act": "wag"
+    }
+   ]
+  },
+  {
+   "text": "Then someone knocked. From the inside.",
+   "shot": "wide",
+   "flicker": true,
+   "sfx": [
+    "knock",
+    {
+     "name": "knock",
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Hey, kiddo. It's just Dad. Can you move the chair?",
+   "voice": "am_michael",
+   "speed": 0.88,
+   "shot": "medium",
+   "focus": 0.8,
+   "move": "push",
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Dad's been on night shifts all month. He wasn't *home*.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "Pepper trotted over and nudged the chair aside with her nose.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "dog",
+     "x": 0.6,
+     "act": "walk"
+    }
+   ],
+   "props": [
+    {
+     "id": "chair",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "She'd been growling to keep it in. Until it learned to sound like Dad.",
+   "shot": "medium",
+   "focus": 0.8,
+   "move": "punch",
+   "shake": true,
+   "red": 0.6,
+   "glitch": true,
+   "props": [
+    {
+     "id": "closet",
+     "open": 1
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.83,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true,
+     "size": 0.85
+    }
+   ],
+   "sfx": [
+    "creak",
+    "stinger"
+   ]
+  },
+  {
+   "text": "And Pepper *loves* Dad.",
+   "shot": "close",
+   "focus": "dog",
+   "red": 0.4,
+   "actors": [
+    {
+     "id": "dog",
+     "act": "wag"
+    }
+   ],
+   "sfx": [
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if your dog stops growling...",
+   "scene": "void",
+   "card": {
+    "top": "IF YOUR DOG GROWLS AT THE CLOSET",
+    "text": "DON'T OPEN IT",
+    "red": "OPEN IT"
+   },
+   "clear": true
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "id": "04_fifth_door",
+ "style": "horror_shorts",
+ "title": "If a New Door Appears in Your Hallway... DON'T KNOCK #shorts",
+ "description": "Four doors upstairs. Mine, my sister's, the bathroom, the closet. This morning there were five.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If a new door ever shows up in your hallway... don't knock on it.",
+   "scene": "void",
+   "card": {
+    "top": "IF A NEW DOOR SHOWS UP",
+    "text": "DON'T KNOCK",
+    "red": "KNOCK"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Our upstairs hallway has four doors. Mine, my sister's, the bathroom, and the closet.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy"
+    }
+   ]
+  },
+  {
+   "text": "This morning, there were *five*.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "The new one was squeezed between my room and the bathroom. Same paint. Same scratches.",
+   "shot": "wide",
+   "focus": 0.6,
+   "move": "push",
+   "props": [
+    {
+     "type": "door",
+     "id": "new",
+     "x": 0.74,
+     "color": "#CFCFCF",
+     "frame": "#AAAAAA"
+    }
+   ]
+  },
+  {
+   "who": "sis",
+   "text": "What door?",
+   "shot": "medium",
+   "focus": "sis",
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.5,
+     "enter": "left",
+     "act": "walk",
+     "expr": "bored"
+    }
+   ]
+  },
+  {
+   "text": "That night, someone knocked on it. From the inside. Gently.",
+   "shot": "medium",
+   "focus": 0.74,
+   "dark": 0.6,
+   "flicker": true,
+   "clear": true,
+   "props": [
+    {
+     "type": "door",
+     "id": "new",
+     "x": 0.74,
+     "color": "#CFCFCF",
+     "frame": "#AAAAAA",
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "scared",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "knock",
+    {
+     "name": "knock",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Hey. It's me. Let me out.",
+   "voice": "am_puck",
+   "speed": 0.8,
+   "shot": "close",
+   "focus": 0.74,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "It was *my* voice.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "So I knocked back. Once. Just to make it stop.",
+   "shot": "medium",
+   "focus": "you",
+   "move": "punch",
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.62,
+     "act": "reach",
+     "expr": "determined"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "knock",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "text": "The next morning, the hallway had four doors again.",
+   "scene": "hallway",
+   "trans": "fade",
+   "shot": "wide",
+   "clear": true,
+   "dark": 0.15,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.68,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "Morning, sweetie. Sleep okay?",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "you2",
+     "x": 0.32,
+     "enter": "left",
+     "act": "walk",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "who": "you2",
+   "voice": "am_puck",
+   "speed": 0.85,
+   "text": "Best sleep of my life.",
+   "shot": "close",
+   "focus": "you2",
+   "red": 0.3,
+   "actors": [
+    {
+     "id": "you2",
+     "expr": "grin"
+    }
+   ]
+  },
+  {
+   "text": "Because I'm the one behind the fifth door now.",
+   "scene": "void",
+   "dark": 0.2,
+   "red": 0.5,
+   "shot": "medium",
+   "focus": "you",
+   "props": [
+    {
+     "type": "door",
+     "id": "in",
+     "x": 0.5,
+     "color": "#CFCFCF",
+     "frame": "#AAAAAA",
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "act": "reach",
+     "expr": "crying",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "knock",
+    {
+     "name": "knock",
+     "at": 0.5
+    },
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if a new door shows up...",
+   "scene": "void",
+   "card": {
+    "top": "IF A NEW DOOR SHOWS UP",
+    "text": "DON'T KNOCK",
+    "red": "KNOCK"
+   },
+   "clear": true
+  }
+ ],
+ "cast": {
+  "you2": {
+   "skin": "#FFFFFF",
+   "hair": null,
+   "shirt": "#FFFFFF",
+   "pants": "#E0E0E0",
+   "shoes": "#CCCCCC"
+  }
+ }
+}

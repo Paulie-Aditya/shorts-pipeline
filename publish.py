@@ -9,6 +9,13 @@
   python publish.py --mark 01-10                   # record episodes already posted by hand
   python publish.py --login youtube                # one-time browser sign-in (saves a refresh token)
   python publish.py --report                       # YouTube views by posting time (which slot works best)
+  python publish.py --channel horror ...           # any of the above for the Rules After Dark shorts
+
+Channels (--channel, default blockton):
+  blockton  stories/shorts         out/shorts         youtube_token.json         published.json  (YouTube + Instagram)
+  horror    stories/horror_shorts  out/horror_shorts  youtube_token_horror.json  published_horror.json  (YouTube only)
+Each channel has its own YouTube sign-in: run --login youtube with --channel and pick that channel in Google's
+account chooser.
 
 Titles, descriptions and tags come from stories/shorts/<id>.json, so they always match the
 episode. Each successful post is written to published.json straight away, so a crash or a
@@ -17,7 +24,7 @@ platform stops there (so episodes stay in order) and the other platform carries 
 
 Credentials live in secrets/ (git-ignored), never in this file:
   secrets/youtube_client_secret.json  OAuth client (Desktop app) from Google Cloud
-  secrets/youtube_token.json          written by --login youtube
+  secrets/youtube_token.json          written by --login youtube (youtube_token_horror.json for --channel horror)
   secrets/instagram.json              {"user_id": "...", "access_token": "..."}
                                       optional: "api_version", "caption_footer"
 """
@@ -33,6 +40,26 @@ STORIES = ROOT / "stories" / "shorts"
 SECRETS = ROOT / "secrets"
 STATE = ROOT / "published.json"
 PLATFORMS = ("youtube", "instagram")
+VIDEOS = ROOT / "out" / "shorts"
+YT_TOKEN = "youtube_token.json"
+CH_FLAG = ""  # " --channel horror" in hints when not the default channel
+
+CHANNELS = {
+    "blockton": {"stories": "stories/shorts", "videos": "out/shorts", "token": "youtube_token.json",
+                 "state": "published.json", "platforms": PLATFORMS},
+    "horror": {"stories": "stories/horror_shorts", "videos": "out/horror_shorts", "token": "youtube_token_horror.json",
+               "state": "published_horror.json", "platforms": ("youtube",)},
+}
+
+
+def use_channel(name):
+    """Point the module at one channel's stories, videos, sign-in and posting record."""
+    global STORIES, VIDEOS, YT_TOKEN, STATE, CH_FLAG
+    c = CHANNELS[name]
+    CH_FLAG = "" if name == "blockton" else f" --channel {name}"
+    STORIES, VIDEOS, STATE = ROOT / c["stories"], ROOT / c["videos"], ROOT / c["state"]
+    YT_TOKEN = c["token"]
+    return c["platforms"]
 
 YT_SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
 YT_READ = "https://www.googleapis.com/auth/youtube.readonly"  # for --report only
@@ -111,23 +138,23 @@ def youtube_client(interactive=False, scopes=None):
     except ImportError:
         sys.exit("YouTube needs: pip install google-api-python-client google-auth-oauthlib")
     secret = SECRETS / "youtube_client_secret.json"
-    token = SECRETS / "youtube_token.json"
+    token = SECRETS / YT_TOKEN
     scopes = scopes or YT_SCOPES
     creds = Credentials.from_authorized_user_file(str(token)) if token.exists() else None
     if creds and not set(scopes) <= set(creds.scopes or []):
         if not interactive:
-            raise RuntimeError("YouTube sign-in lacks a needed permission; run: python publish.py --login youtube")
+            raise RuntimeError(f"YouTube sign-in lacks a needed permission; run: python publish.py --login youtube{CH_FLAG}")
         creds = None
     if creds and creds.expired and creds.refresh_token:
         try:
             creds.refresh(Request())
         except Exception as e:
             if not interactive:
-                raise RuntimeError(f"YouTube token refresh failed ({e}); run: python publish.py --login youtube")
+                raise RuntimeError(f"YouTube token refresh failed ({e}); run: python publish.py --login youtube{CH_FLAG}")
             creds = None
     if not creds or not creds.valid:
         if not interactive:
-            raise RuntimeError("no YouTube sign-in yet; run: python publish.py --login youtube")
+            raise RuntimeError(f"no YouTube sign-in yet; run: python publish.py --login youtube{CH_FLAG}")
         if not secret.exists():
             sys.exit(f"missing {secret.relative_to(ROOT)} (OAuth client, type Desktop app, from Google Cloud)")
         flow = InstalledAppFlow.from_client_secrets_file(str(secret), scopes)
@@ -314,10 +341,10 @@ def parse_range(spec, eps):
     return [i for i in ids if i in picked]
 
 
-def cmd_status(eps, state, dirs):
+def cmd_status(eps, state, dirs, platforms=PLATFORMS):
     have = sum(1 for e in eps if find_video(e["id"], dirs))
     print(f"{len(eps)} episodes, {have} with a rendered video in: " + ", ".join(str(d) for d in dirs))
-    for p in PLATFORMS:
+    for p in platforms:
         done = [e["id"] for e in eps if e["id"] in state[p]]
         nxt = next((e["id"] for e in eps if e["id"] not in state[p]), None)
         print(f"  {p:9s} posted {len(done):3d}/{len(eps)}   next: {nxt or '-'}"
@@ -362,6 +389,7 @@ def cmd_report(state, min_age_h=48):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--count", type=int, default=3, help="episodes to post per platform this run (default 3)")
+    ap.add_argument("--channel", choices=tuple(CHANNELS), default="blockton")
     ap.add_argument("--platform", choices=PLATFORMS + ("both",), default="both")
     ap.add_argument("--videos", action="append", default=[], help="extra folder to look for <id>.mp4 in")
     ap.add_argument("--privacy", choices=("public", "unlisted", "private"), default="public",
@@ -377,14 +405,19 @@ def main():
                     help="print the episode ids the next run would post (used by CI to fetch videos)")
     a = ap.parse_args()
 
+    allowed = use_channel(a.channel)
     eps = episodes()
     state = load_state()
-    dirs = [ROOT / "out" / "shorts"] + [Path(v).expanduser().resolve() for v in a.videos]
-    platforms = PLATFORMS if a.platform == "both" else (a.platform,)
+    dirs = [VIDEOS] + [Path(v).expanduser().resolve() for v in a.videos]
+    platforms = allowed if a.platform == "both" else (a.platform,)
+    if not set(platforms) <= set(allowed):
+        sys.exit(f"--channel {a.channel} posts to {', '.join(allowed)} only")
 
     if a.login:
-        youtube_client(interactive=True, scopes=YT_SCOPES + [YT_READ])
-        print("YouTube sign-in saved to secrets/youtube_token.json")
+        yt = youtube_client(interactive=True, scopes=YT_SCOPES + [YT_READ])
+        ch = yt.channels().list(part="snippet", mine=True).execute().get("items", [])
+        print(f"YouTube sign-in saved to secrets/{YT_TOKEN}"
+              + (f" for the channel \"{ch[0]['snippet']['title']}\"" if ch else ""))
         return
     if a.needed:
         need = []
@@ -403,7 +436,7 @@ def main():
             sys.exit(str(e))
         return
     if a.status:
-        cmd_status(eps, state, dirs)
+        cmd_status(eps, state, dirs, allowed)
         return
     if a.mark:
         for ep_id in parse_range(a.mark, eps):

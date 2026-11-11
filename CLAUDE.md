@@ -24,6 +24,9 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   Never use Roblox's name, logo or avatars; the cast is our own.
 - **horror / Rules After Dark**: "If your X ever does Y... DON'T Z". Rule cards, nights that test each rule,
   a late twist, ending on the title card. Aim for 1,300-1,800 words (8+ min) for mid-roll ads. No gore.
+- **horror_shorts / Rules After Dark Shorts**: one rule, one test, a twist shown on screen, ending on the rule card again
+  so it loops. 12-14 lines, 33-45 s. See the horror shorts rules in STORY_FORMAT.md. Posted by
+  `.github/workflows/publish-horror.yml` (`python publish.py --channel horror`, videos on the `horror-videos` release).
 - **history / Wait, That Happened?**: true stories and myths only. Web-search and verify every name, date
   and number; when sources disagree, say so in the script. 1,300-1,800 words, chapters via `card`.
 - Vary every episode (premise, scenes, structure) because YouTube demonetises near-identical

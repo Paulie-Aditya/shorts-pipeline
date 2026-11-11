@@ -1,0 +1,213 @@
+{
+ "id": "07_grandpa_clock",
+ "style": "horror_shorts",
+ "title": "If Grandpa's Old Clock Stops by Itself... DON'T WIND IT #shorts",
+ "description": "Grandpa made us promise: never wind the clock. Let it stop, and leave it. Mom thought it was a joke.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If Grandpa's old clock ever stops by itself... don't wind it.",
+   "scene": "void",
+   "card": {
+    "top": "IF GRANDPA'S CLOCK STOPS",
+    "text": "DON'T WIND IT",
+    "red": "WIND IT"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Grandpa made us promise. Never wind the clock. If it stops, leave it.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.25,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.12,
+     "expr": "neutral"
+    },
+    {
+     "id": "mom",
+     "x": 0.75,
+     "expr": "happy"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "Last night, at nine forty-one, it stopped.",
+   "shot": "medium",
+   "focus": 0.5,
+   "move": "rise",
+   "props": [
+    {
+     "type": "clock",
+     "id": "clk",
+     "x": 0.5,
+     "y": -490,
+     "time": "9:41",
+     "scale": 0.62,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "clock"
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "Oh, that old thing. I'll just give it a turn.",
+   "shot": "medium",
+   "focus": "mom",
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.62,
+     "act": "reach",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "who": "you",
+   "voice": "am_puck",
+   "speed": 0.95,
+   "text": "Mom, don't!",
+   "shot": "close",
+   "focus": "you",
+   "move": "punch",
+   "actors": [
+    {
+     "id": "you",
+     "act": "reach",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "She turned the key. Once.",
+   "shot": "medium",
+   "focus": 0.53,
+   "flash": true,
+   "sfx": [
+    "tick",
+    "knock"
+   ]
+  },
+  {
+   "text": "And everything *stopped*.",
+   "shot": "wide",
+   "shake": true,
+   "glitch": true,
+   "actors": [
+    {
+     "id": "mom",
+     "act": "still",
+     "expr": "blank"
+    }
+   ],
+   "sfx": [
+    "bass_drop"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Mom froze mid-reach. The dust in the air froze. Even the ticking hung there, half-finished.",
+   "shot": "close",
+   "focus": "mom",
+   "move": "drift"
+  },
+  {
+   "text": "I could still move. I thought I was the only one.",
+   "shot": "medium",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "act": "walk",
+     "look": "mom",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Then, from the hallway, footsteps.",
+   "shot": "wide",
+   "dark": 0.5,
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Something tall walked in. Looked at frozen Mom. Then looked at *me*.",
+   "shot": "wide",
+   "red": 0.5,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.84,
+     "enter": "right",
+     "act": "walk",
+     "look": "you"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Grandpa never told us why the clock stops by itself.",
+   "shot": "close",
+   "focus": "it",
+   "red": 0.6,
+   "move": "push",
+   "actors": [
+    {
+     "id": "it",
+     "act": "lurk"
+    }
+   ]
+  },
+  {
+   "text": "It stops when something wants to walk around.",
+   "shot": "close",
+   "focus": "you",
+   "red": 0.6,
+   "glitch": true,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ],
+   "sfx": [
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if Grandpa's clock stops...",
+   "scene": "void",
+   "card": {
+    "top": "IF GRANDPA'S CLOCK STOPS",
+    "text": "DON'T WIND IT",
+    "red": "WIND IT"
+   },
+   "clear": true
+  }
+ ]
+}

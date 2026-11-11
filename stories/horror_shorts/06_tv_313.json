@@ -1,0 +1,206 @@
+{
+ "id": "06_tv_313",
+ "style": "horror_shorts",
+ "title": "If the TV Turns On by Itself at 3:13 AM... DON'T TURN AROUND #shorts",
+ "description": "No channel. No sound. Just a live picture of our living room, filmed from behind the couch.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If the TV turns itself on at three thirteen... don't turn around.",
+   "scene": "void",
+   "card": {
+    "top": "IF THE TV TURNS ON AT 3:13",
+    "text": "DON'T TURN AROUND",
+    "red": "TURN AROUND"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "I fell asleep on the couch. At three thirteen, the TV turned on by itself.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "table",
+     "id": "stand",
+     "x": 0.3,
+     "scale": 0.75,
+     "color": "#BBBBBB",
+     "silent": true
+    },
+    {
+     "type": "tv",
+     "id": "tv",
+     "x": 0.3,
+     "y": -190,
+     "scale": 1.0,
+     "screen": "#101010",
+     "text": "",
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.78,
+     "act": "sit",
+     "expr": "sleepy",
+     "look": "left"
+    }
+   ],
+   "sfx": [
+    "static"
+   ],
+   "flicker": true
+  },
+  {
+   "text": "No channel. No sound. Just a picture of a living room.",
+   "shot": "medium",
+   "focus": 0.3,
+   "flicker": false,
+   "props": [
+    {
+     "id": "tv",
+     "screen": "#2A2A2A",
+     "text": "LIVE"
+    }
+   ]
+  },
+  {
+   "text": "*Our* living room. Filmed from behind the couch.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "On the screen, I could see the back of my own head.",
+   "shot": "medium",
+   "focus": 0.3,
+   "move": "push"
+  },
+  {
+   "text": "And a hand. Slowly reaching over the couch.",
+   "shot": "close",
+   "focus": 0.3,
+   "red": 0.3,
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "Every part of me wanted to turn around.",
+   "shot": "close",
+   "focus": "you",
+   "red": 0,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "On the screen, the hand settled on my shoulder. But I felt nothing.",
+   "shot": "medium",
+   "focus": 0.3,
+   "dark": 0.6
+  },
+  {
+   "text": "So I turned around. Just for a second.",
+   "shot": "medium",
+   "focus": "you",
+   "move": "pan_right",
+   "actors": [
+    {
+     "id": "you",
+     "look": "right",
+     "facing": "right"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Nothing there.",
+   "shot": "close",
+   "focus": "you",
+   "pause": 0.5
+  },
+  {
+   "text": "When I turned back, the TV was off. And something was standing in front of it.",
+   "shot": "wide",
+   "move": "punch",
+   "red": 0.6,
+   "shake": true,
+   "props": [
+    {
+     "id": "tv",
+     "screen": "#101010",
+     "text": ""
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "look": "left",
+     "facing": "left",
+     "expr": "terrified"
+    },
+    {
+     "id": "it",
+     "x": 0.4,
+     "act": "lurk",
+     "look": "you",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Thanks for turning around.",
+   "voice": "am_onyx",
+   "speed": 0.7,
+   "shot": "close",
+   "focus": "it",
+   "red": 0.7,
+   "glitch": true,
+   "sfx": [
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if the TV turns on at three thirteen...",
+   "scene": "void",
+   "card": {
+    "top": "IF THE TV TURNS ON AT 3:13",
+    "text": "DON'T TURN AROUND",
+    "red": "TURN AROUND"
+   },
+   "clear": true
+  }
+ ]
+}

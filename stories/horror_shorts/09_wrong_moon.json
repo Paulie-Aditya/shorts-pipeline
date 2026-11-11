@@ -1,0 +1,153 @@
+{
+ "id": "09_wrong_moon",
+ "style": "horror_shorts",
+ "title": "If the Moon Is in the Wrong Place... DON'T LOOK AT IT #shorts",
+ "description": "Every night the moon crosses my window left to right. Tonight it sat in the corner and didn't move for an hour.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If the moon is ever in the wrong place... don't look at it.",
+   "scene": "void",
+   "card": {
+    "top": "IF THE MOON IS IN THE WRONG PLACE",
+    "text": "DON'T LOOK AT IT",
+    "red": "LOOK"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every night, the moon crosses my bedroom window. Left to right. Slowly.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "sleepy",
+     "look": "right"
+    }
+   ]
+  },
+  {
+   "text": "Tonight, it was in the top corner. And it hadn't moved in an hour.",
+   "shot": "medium",
+   "focus": 0.6,
+   "move": "rise"
+  },
+  {
+   "text": "The moon doesn't sit still like that.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "But I couldn't stop staring. It was so bright. So round.",
+   "shot": "close",
+   "focus": "you",
+   "move": "push",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "blank",
+     "act": "still"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Then it got closer.",
+   "shot": "medium",
+   "focus": 0.62,
+   "move": "push",
+   "dark": 0.45,
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Not bigger. *Closer*. Drifting down toward the glass.",
+   "shot": "close",
+   "focus": 0.62,
+   "move": "push"
+  },
+  {
+   "text": "And right before it touched the window...",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.6,
+   "pause": 0.3
+  },
+  {
+   "text": "the moon *blinked*.",
+   "shot": "close",
+   "focus": "it",
+   "move": "punch",
+   "red": 0.6,
+   "shake": true,
+   "glitch": true,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.6,
+     "y": -420,
+     "act": "still",
+     "look": "camera",
+     "silent_enter": true,
+     "size": 0.55
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "It was never the moon. It was an eye. Waiting for someone to look back.",
+   "shot": "medium",
+   "focus": "it",
+   "red": 0.5
+  },
+  {
+   "text": "And I'd been looking at it for an hour.",
+   "shot": "close",
+   "focus": "you",
+   "red": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if the moon is in the wrong place...",
+   "scene": "void",
+   "card": {
+    "top": "IF THE MOON IS IN THE WRONG PLACE",
+    "text": "DON'T LOOK AT IT",
+    "red": "LOOK"
+   },
+   "clear": true
+  }
+ ]
+}

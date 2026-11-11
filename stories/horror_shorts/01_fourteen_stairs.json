@@ -1,0 +1,225 @@
+{
+ "id": "01_fourteen_stairs",
+ "style": "horror_shorts",
+ "title": "If You Count 14 Stairs Instead of 13... DON'T GO UP #shorts",
+ "description": "Thirteen steps, every night, since I was six. Last night there were fourteen.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If you ever count fourteen stairs instead of thirteen... don't go up.",
+   "scene": "void",
+   "card": {
+    "top": "IF YOU COUNT 14 STAIRS",
+    "text": "DON'T GO UP",
+    "red": "GO UP"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Our staircase has thirteen steps. I've counted them every night since I was six.",
+   "scene": "staircase",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.15,
+     "expr": "neutral"
+    }
+   ],
+   "sfx": [
+    "step"
+   ]
+  },
+  {
+   "text": "Last night, I counted *fourteen*.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "I counted again. Fourteen. And one of them was *softer* than the others.",
+   "shot": "wide",
+   "focus": 0.5,
+   "move": "rise",
+   "flicker": true,
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "Sweetie? Come up to bed.",
+   "voice": "af_nicole",
+   "speed": 0.9,
+   "shot": "medium",
+   "focus": "mom",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.95,
+     "y": -560,
+     "expr": "blank",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "It was Mom's voice. Coming from the dark at the top of the stairs.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "who": "you",
+   "text": "I think I'll sleep on the couch tonight.",
+   "voice": "am_puck",
+   "speed": 0.95,
+   "shot": "medium",
+   "focus": "you"
+  },
+  {
+   "who": "mom",
+   "text": "Come up. Step on *every* stair.",
+   "voice": "af_nicole",
+   "speed": 0.82,
+   "shot": "medium",
+   "focus": "mom",
+   "move": "punch",
+   "red": 0.5,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "grin"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "dark": 0.6
+  },
+  {
+   "text": "Then someone spoke from the couch behind me.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared",
+     "look": "right"
+    },
+    {
+     "id": "mom2",
+     "x": 0.68,
+     "act": "sit",
+     "expr": "sleepy"
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "who": "mom2",
+   "text": "Honey? Who are you talking to?",
+   "voice": "af_nicole",
+   "speed": 1.0,
+   "shot": "medium",
+   "focus": "mom2",
+   "actors": [
+    {
+     "id": "mom2",
+     "expr": "confused",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "I looked back at the stairs. The top was empty.",
+   "scene": "staircase",
+   "shot": "wide",
+   "move": "drift",
+   "dark": 0.55,
+   "sfx": [
+    "static"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "And the fourteenth step... *stood up*.",
+   "shot": "wide",
+   "focus": 0.3,
+   "move": "punch",
+   "shake": true,
+   "red": 0.6,
+   "glitch": true,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.25,
+     "y": -300,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true,
+     "size": 0.6
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "So if you ever count fourteen...",
+   "scene": "void",
+   "pause": 0.2,
+   "card": {
+    "top": "IF YOU COUNT 14 STAIRS",
+    "text": "DON'T GO UP",
+    "red": "GO UP"
+   },
+   "clear": true
+  }
+ ],
+ "cast": {
+  "mom2": {
+   "skin": "#FFFFFF",
+   "hair": "bob",
+   "hair_color": "#BDBDBD",
+   "shirt": "#EEEEEE",
+   "outfit": "dress",
+   "pants": "#E0E0E0"
+  }
+ }
+}

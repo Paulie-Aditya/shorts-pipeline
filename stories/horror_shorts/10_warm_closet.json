@@ -1,0 +1,233 @@
+{
+ "id": "10_warm_closet",
+ "style": "horror_shorts",
+ "title": "If Your Closet Feels Warm Inside... DON'T HIDE IN IT #shorts",
+ "description": "Hide and seek. Lily was counting to fifty. I squeezed in behind the winter coats. It was warm in there.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If your closet ever feels warm inside... don't hide in it.",
+   "scene": "void",
+   "card": {
+    "top": "IF YOUR CLOSET FEELS WARM",
+    "text": "DON'T HIDE IN IT",
+    "red": "HIDE"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Hide and seek. My little sister was counting to fifty.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.2,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "happy"
+    },
+    {
+     "id": "sis",
+     "x": 0.65,
+     "act": "think",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "who": "sis",
+   "voice": "af_sky",
+   "text": "One. Two. Three. Four.",
+   "shot": "medium",
+   "focus": "sis"
+  },
+  {
+   "text": "I squeezed into the closet, behind the winter coats.",
+   "scene": "closet",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "act": "cower",
+     "expr": "happy"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "It was warm in there. Like a car left in the sun.",
+   "shot": "medium",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "And the coats were moving. In. And out. Slowly.",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "sfx": [
+    "whisper",
+    {
+     "name": "whisper",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "text": "I held my breath. The breathing didn't stop.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared",
+     "act": "tremble"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "who": "sis",
+   "voice": "af_sky",
+   "text": "Forty-nine. Fifty! Ready or not!",
+   "shot": "close",
+   "focus": "you"
+  },
+  {
+   "text": "I pushed on the door. It wouldn't move. It felt soft.",
+   "shot": "medium",
+   "focus": "you",
+   "shake": true,
+   "actors": [
+    {
+     "id": "you",
+     "act": "reach",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "Then the warmth closed around me. And everything went dark.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.95,
+   "red": 0.4,
+   "glitch": true,
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "who": "sis",
+   "voice": "af_sky",
+   "text": "Found you! ...Hey. Where'd you go?",
+   "scene": "bedroom",
+   "trans": "fade",
+   "shot": "wide",
+   "dark": 0.2,
+   "red": 0,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.55,
+     "expr": "confused"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "closet",
+     "x": 0.82,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "open": 1,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "That was three days ago. Lily still leaves snacks by the closet door.",
+   "shot": "medium",
+   "focus": 0.7,
+   "move": "push",
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.62,
+     "act": "sit",
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "apple",
+     "id": "snack",
+     "x": 0.74,
+     "scale": 0.6
+    }
+   ]
+  },
+  {
+   "text": "And every morning, they're gone.",
+   "shot": "close",
+   "focus": 0.78,
+   "red": 0.5,
+   "dark": 0.35,
+   "props": [
+    {
+     "id": "snack",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.84,
+     "act": "lurk",
+     "look": "sis",
+     "silent_enter": true,
+     "size": 0.5
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if your closet feels warm...",
+   "scene": "void",
+   "card": {
+    "top": "IF YOUR CLOSET FEELS WARM",
+    "text": "DON'T HIDE IN IT",
+    "red": "HIDE"
+   },
+   "clear": true
+  }
+ ]
+}

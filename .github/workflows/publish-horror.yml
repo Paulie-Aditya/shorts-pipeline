@@ -1,0 +1,70 @@
+name: publish-horror
+# Rules After Dark: posts the next horror short live (never YouTube-scheduled) at 12:00 and 22:30 IST.
+# Each slot has a backup run an hour later in case GitHub starts the first one late or skips it;
+# --min-gap makes whichever runs second do nothing.
+on:
+  schedule:
+    - cron: "30 6 * * *"   # 12:00 IST
+    - cron: "30 7 * * *"   #   backup
+    - cron: "0 17 * * *"   # 22:30 IST
+    - cron: "0 18 * * *"   #   backup
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "episodes to post"
+        default: "1"
+
+permissions:
+  contents: write   # to commit published_horror.json
+
+concurrency:
+  group: publish    # shared with the Blockton workflow so their commits never race
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      COUNT: ${{ inputs.count || '1' }}
+      MIN_GAP: ${{ github.event_name == 'schedule' && '3' || '0' }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q google-api-python-client google-auth-oauthlib requests
+
+      - name: Write credentials
+        env:
+          YOUTUBE_TOKEN_HORROR: ${{ secrets.YOUTUBE_TOKEN_HORROR }}
+        run: |
+          if [ -z "$YOUTUBE_TOKEN_HORROR" ]; then
+            echo "::notice::Rules After Dark isn't connected yet (no YOUTUBE_TOKEN_HORROR secret); nothing to do."
+            echo "SKIP=1" >> "$GITHUB_ENV"; exit 0
+          fi
+          mkdir -p secrets
+          printf '%s' "$YOUTUBE_TOKEN_HORROR" > secrets/youtube_token_horror.json
+
+      - name: Download the videos this run needs
+        if: env.SKIP != '1'
+        run: |
+          mkdir -p out/horror_shorts
+          for id in $(python publish.py --channel horror --needed --count "$COUNT" --min-gap "$MIN_GAP"); do
+            gh release download horror-videos --pattern "$id.mp4" --dir out/horror_shorts --clobber
+          done
+
+      - name: Post
+        if: env.SKIP != '1'
+        run: python publish.py --channel horror --count "$COUNT" --min-gap "$MIN_GAP"
+
+      - name: Save what was posted
+        if: always() && env.SKIP != '1'
+        run: |
+          git config user.name "publish-bot"
+          git config user.email "publish-bot@users.noreply.github.com"
+          git add published_horror.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Posted (horror): $(date -u +%F' '%H:%M) UTC"
+          git pull --rebase && git push

@@ -1,0 +1,224 @@
+{
+ "id": "08_sleepwalk_door",
+ "style": "horror_shorts",
+ "title": "If Your Sister Sleepwalks to the Front Door... DON'T WAKE HER #shorts",
+ "description": "Every night at two, Lily walks downstairs and stands at the front door with her eyes closed. Mom's rule: don't wake her.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If your little sister sleepwalks to the front door... don't wake her up.",
+   "scene": "void",
+   "card": {
+    "top": "IF YOUR SISTER SLEEPWALKS TO THE DOOR",
+    "text": "DON'T WAKE HER",
+    "red": "WAKE HER"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every night at two, Lily walks downstairs and stands at the front door. Eyes closed.",
+   "scene": "front_door",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.6,
+     "act": "still",
+     "expr": "sleepy"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "dark": 0.5,
+   "text": "Mom's rule. Don't wake her. Just walk her back to bed.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.2,
+     "enter": "left",
+     "act": "sneak",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "dark": 0.45,
+   "who": "sis",
+   "voice": "af_sky",
+   "speed": 0.82,
+   "text": "Not tonight. They're on the porch.",
+   "shot": "close",
+   "focus": "sis",
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "blank"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "dark": 0.45,
+   "text": "Then someone knocked. And the handle started to turn.",
+   "shot": "medium",
+   "focus": 0.5,
+   "flicker": true,
+   "sfx": [
+    "knock",
+    {
+     "name": "rattle",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dark": 0.45,
+   "text": "Lily's hand was on the handle. Holding it.",
+   "shot": "close",
+   "focus": 0.55,
+   "flicker": false,
+   "actors": [
+    {
+     "id": "sis",
+     "act": "reach"
+    }
+   ]
+  },
+  {
+   "dark": 0.45,
+   "who": "you",
+   "voice": "am_puck",
+   "speed": 0.95,
+   "text": "Lily! Wake up! Get away from the door!",
+   "shot": "medium",
+   "focus": "you",
+   "move": "punch",
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.36,
+     "act": "reach",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "dark": 0.45,
+   "text": "I shook her awake.",
+   "shot": "medium",
+   "focus": "sis",
+   "shake": true,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "shocked",
+     "act": "idle"
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "dark": 0.45,
+   "who": "sis",
+   "voice": "af_sky",
+   "speed": 1.05,
+   "text": "Why did you *wake* me? I was holding it shut!",
+   "shot": "close",
+   "focus": "sis",
+   "red": 0.3,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "terrified",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "dark": 0.45,
+   "text": "Every night. In her sleep. She'd been holding it shut.",
+   "shot": "medium",
+   "focus": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "dark": 0.45,
+   "text": "And now nobody was.",
+   "shot": "wide",
+   "move": "punch",
+   "red": 0.6,
+   "shake": true,
+   "glitch": true,
+   "props": [
+    {
+     "type": "door",
+     "id": "d",
+     "x": 0.5,
+     "y": -40,
+     "scale": 1.65,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "open": 0.75,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.3,
+     "act": "cower",
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.08,
+     "expr": "terrified"
+    },
+    {
+     "id": "it",
+     "x": 0.66,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true,
+     "size": 0.9
+    }
+   ],
+   "sfx": [
+    "slam",
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if your sister sleepwalks to the door...",
+   "scene": "void",
+   "card": {
+    "top": "IF YOUR SISTER SLEEPWALKS TO THE DOOR",
+    "text": "DON'T WAKE HER",
+    "red": "WAKE HER"
+   },
+   "clear": true
+  }
+ ]
+}

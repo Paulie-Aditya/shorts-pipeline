@@ -147,6 +147,9 @@ class Story:
                 del actors[aid]
             for spec in L.get("actors", []):
                 aid = spec["id"]
+                if spec.get("remove"):
+                    actors.pop(aid, None)
+                    continue
                 base = dict(self.cast.get(aid, {}))
                 if aid not in actors:
                     full = dict(base)
@@ -608,8 +611,8 @@ class Renderer:
     # ------------------------------------------------------------ overlays
     def draw_captions(self, cv, ls, t):
         st = self.st
-        if not st.captions or not ls.words:
-            return
+        if not st.captions or not ls.words or ls.raw.get("card"):
+            return  # a rule card already shows the words
         lt = t - ls.start
         chunks, cur = [], []
         for w, (s, e) in ls.words:
