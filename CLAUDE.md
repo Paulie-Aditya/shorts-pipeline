@@ -20,10 +20,16 @@ expression, act and sound effect the engine supports. Don't invent names that ar
 
 ## Channel rules
 - **shorts / Blockton Stories**: "In this town, ..." premise in line 1, escalation, a "You see," explanation
-  in the `dream` scene, then a twist that is shown on screen. 14-18 lines, 35-55 s. Wholesome and original.
+  in the `dream` scene, then a twist that is shown on screen. 13-18 lines, 35-55 s. Original.
   Never use Roblox's name, logo or avatars; the cast is our own.
   Posted live to YouTube at 09:00/14:00/19:00 IST (`publish.yml`) and as Instagram reels at
   09:00/10:00/12:00/16:00/18:00/21:00 IST (`publish-instagram.yml`, `--slots`), both from the `videos` release.
+  **From episode 61 on** (01-60 stay as they are): written for teens and adults, not kids. Drier humor, sharper or
+  bittersweet twists (still no gore). Every episode has a `comment_prompt` and a `format` tag, and the formats are
+  an ongoing test, compared with `python publish.py --ig-report`:
+  `series` (3 parts with part numbers and a cliffhanger, "PART N NEXT" banner), `question` (ends by asking the
+  viewer to pick a side), `edge` (standalone, adult/relatable humor). Make more of whichever format wins on follows
+  and comments, not just views. 61-72 were the first test batch (2026-11-11).
 - **horror / Rules After Dark**: "If your X ever does Y... DON'T Z". Rule cards, nights that test each rule,
   a late twist, ending on the title card. Aim for 1,300-1,800 words (8+ min) for mid-roll ads. No gore.
 - **horror_shorts / Rules After Dark Shorts**: one rule, one test, a twist shown on screen, ending on the rule card again

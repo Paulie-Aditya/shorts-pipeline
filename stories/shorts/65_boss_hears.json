@@ -1,0 +1,315 @@
+{
+ "id": "65_boss_hears",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "edge",
+ "title": "In this town, your boss can hear your thoughts at work 🧠 #shorts",
+ "description": "Twelve years of thinking only safe words. Then the new intern starts. And then it's 5 PM.",
+ "comment_prompt": "What's the one thought you'd NEVER want your boss to hear? 🤐",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "work",
+  "office",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "text": "In this town, your boss can hear everything you *think*. Nine to five.",
+   "scene": "office",
+   "label": "BLOCKTON INC.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "ck",
+     "type": "clock",
+     "x": 0.5,
+     "y": -620,
+     "time": "9:00"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.3,
+     "expr": "nervous",
+     "act": "sit"
+    },
+    {
+     "id": "mayor",
+     "x": 0.72,
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Mom thought about lunch once. Mayor Grubb heard *lunch*. She got a warning.",
+   "shot": "medium",
+   "props": [
+    {
+     "id": "th",
+     "type": "sign",
+     "x": 0.3,
+     "y": -260,
+     "text": "...lunch?"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "expr": "angry",
+     "act": "point"
+    },
+    {
+     "id": "mom",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "So everyone learned to think only safe words.",
+   "shot": "wide",
+   "crowd": {
+    "n": 5,
+    "expr": "blank",
+    "act": "sit"
+   },
+   "props": [
+    {
+     "id": "th",
+     "text": "SYNERGY"
+    }
+   ]
+  },
+  {
+   "text": "Synergy. Spreadsheet. Circle back. Twelve years. Not one honest thought.",
+   "shot": "medium",
+   "focus": "mom",
+   "props": [
+    {
+     "id": "th",
+     "text": "CIRCLE BACK"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "blank"
+    }
+   ]
+  },
+  {
+   "text": "Then the new intern started. Big Tony.",
+   "shot": "wide",
+   "sfx": [
+    "doorbell"
+   ],
+   "props": [
+    {
+     "id": "th",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "x": 0.5,
+     "expr": "happy",
+     "enter": "left"
+    }
+   ]
+  },
+  {
+   "text": "Tony looked at the boss and thought one thing.",
+   "shot": "medium",
+   "focus": "tony",
+   "props": [
+    {
+     "id": "tt",
+     "type": "sign",
+     "x": 0.5,
+     "y": -280,
+     "text": "NICE HAT. IS IT A CHIMNEY?"
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "expr": "grin"
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Tony. My office. Now.",
+   "shot": "close",
+   "focus": "mayor",
+   "move": "punch",
+   "actors": [
+    {
+     "id": "mayor",
+     "expr": "angry"
+    }
+   ]
+  },
+  {
+   "text": "Everyone waited to watch Tony get fired.",
+   "shot": "wide",
+   "crowd": {
+    "n": 5,
+    "expr": "shocked",
+    "act": "sit"
+   },
+   "props": [
+    {
+     "id": "tt",
+     "remove": true
+    },
+    {
+     "id": "ck",
+     "time": "4:59"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "You see, in Blockton, the rule works both ways. After five o'clock, everyone hears the *boss*.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "5:00 PM: SWITCH",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "x": 0.5,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Five o'clock. Mayor Grubb's thoughts filled the whole office.",
+   "scene": "office",
+   "label": "BLOCKTON INC.",
+   "shot": "wide",
+   "sfx": [
+    "bell"
+   ],
+   "flash": true,
+   "crowd": {
+    "n": 5,
+    "expr": "shocked",
+    "act": "sit"
+   },
+   "props": [
+    {
+     "id": "ck",
+     "type": "clock",
+     "x": 0.5,
+     "y": -620,
+     "time": "5:00"
+    },
+    {
+     "id": "mt",
+     "type": "billboard",
+     "x": 0.5,
+     "y": 120,
+     "text": "I DON'T KNOW WHAT SYNERGY MEANS",
+     "scale": 0.75
+    }
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "x": 0.72,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "And then...",
+   "shot": "medium",
+   "focus": "mayor",
+   "props": [
+    {
+     "id": "mt",
+     "text": "PLEASE DON'T QUIT. I CAN'T DO SPREADSHEETS"
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "Nobody quit. Everyone got a raise.",
+   "shot": "wide",
+   "sfx": [
+    "cash"
+   ],
+   "crowd": {
+    "n": 5,
+    "expr": "laughing",
+    "act": "cheer"
+   },
+   "props": [
+    {
+     "id": "mt",
+     "text": "EVERYONE: +$1 RAISE"
+    }
+   ]
+  },
+  {
+   "text": "And Big Tony got promoted to boss. He's never been more scared.",
+   "shot": "medium",
+   "focus": "tony",
+   "pause": 0.4,
+   "props": [
+    {
+     "id": "mt",
+     "remove": true
+    },
+    {
+     "id": "tt",
+     "type": "sign",
+     "x": 0.4,
+     "y": -470,
+     "text": "SYNERGY SYNERGY SYNERGY"
+    }
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "x": 0.4,
+     "expr": "terrified",
+     "acc": [
+      "tophat"
+     ]
+    },
+    {
+     "id": "mayor",
+     "x": 0.75,
+     "expr": "smug"
+    }
+   ]
+  }
+ ]
+}

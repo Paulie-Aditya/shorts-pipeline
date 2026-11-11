@@ -1,0 +1,330 @@
+{
+ "id": "62_mirror_leo_2",
+ "style": "shorts",
+ "music": "mystery",
+ "format": "series",
+ "title": "In this town, if your reflection steals your life, YOU become the reflection 🪞 (Part 2) #shorts",
+ "description": "Leo is stuck in the mirror and has to copy every move his fake self makes. Except one thing.",
+ "comment_prompt": "What's the first thing you'd do if you were stuck in a mirror? 🪞 Part 3 is up next.",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "series",
+  "mirror",
+  "shorts"
+ ],
+ "series": "Mirror Leo",
+ "cast": {
+  "mleo": {
+   "name": "Mirror Leo",
+   "voice": "am_puck",
+   "skin": "#F2C79B",
+   "hair": "spiky",
+   "hair_color": "#3A2416",
+   "shirt": "#3B82F6",
+   "outfit": "hoodie",
+   "pants": "#1E293B"
+  }
+ },
+ "lines": [
+  {
+   "text": "In this town, if your reflection steals your life, *you* become the reflection.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "mir",
+     "type": "mirror",
+     "x": 0.68
+    }
+   ],
+   "actors": [
+    {
+     "id": "mleo",
+     "x": 0.3,
+     "expr": "smug",
+     "act": "wave"
+    },
+    {
+     "id": "leo",
+     "x": 0.68,
+     "expr": "scared",
+     "act": "wave"
+    }
+   ]
+  },
+  {
+   "text": "Leo had to copy every move the fake Leo made. Every wave. Every step.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "mleo",
+     "act": "dance",
+     "expr": "laughing"
+    },
+    {
+     "id": "leo",
+     "act": "dance",
+     "expr": "angry"
+    }
+   ]
+  },
+  {
+   "text": "From the glass, he watched it ace his tests. Win his races.",
+   "scene": "classroom",
+   "label": "MATH TEST",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "mir",
+     "type": "mirror",
+     "x": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "mleo",
+     "x": 0.35,
+     "expr": "smug",
+     "act": "show"
+    },
+    {
+     "id": "leo",
+     "x": 0.8,
+     "expr": "sad",
+     "act": "show"
+    }
+   ]
+  },
+  {
+   "text": "And ask Mia to the movies.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "medium",
+   "props": [
+    {
+     "id": "mir",
+     "type": "mirror",
+     "x": 0.82
+    }
+   ],
+   "actors": [
+    {
+     "id": "mleo",
+     "x": 0.35,
+     "expr": "grin"
+    },
+    {
+     "id": "mia",
+     "x": 0.6,
+     "expr": "happy"
+    },
+    {
+     "id": "leo",
+     "x": 0.82,
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Yes! Finally!",
+   "shot": "close",
+   "focus": "mia",
+   "actors": [
+    {
+     "id": "mia",
+     "act": "jump",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Leo screamed. But reflections don't make a sound.",
+   "shot": "close",
+   "focus": "leo",
+   "move": "punch",
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "angry",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "Then he noticed. He had to copy every move. But not his *face*.",
+   "shot": "close",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, a reflection can copy everything you do. Never what you feel.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "FEELINGS: NOT FOUND",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "determined"
+    }
+   ]
+  },
+  {
+   "text": "So the next time the fake Leo checked his hair in the barbershop mirror...",
+   "scene": "shop",
+   "label": "BARBER",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "mir",
+     "type": "mirror",
+     "x": 0.68
+    }
+   ],
+   "crowd": {
+    "n": 4,
+    "expr": "neutral"
+   },
+   "actors": [
+    {
+     "id": "mleo",
+     "x": 0.35,
+     "expr": "smug"
+    },
+    {
+     "id": "leo",
+     "x": 0.68,
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Leo made the most terrifying face of his life.",
+   "shot": "close",
+   "focus": "leo",
+   "move": "punch",
+   "flash": true,
+   "sfx": [
+    "stinger"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "evil"
+    }
+   ]
+  },
+  {
+   "text": "The fake Leo screamed. And the whole barbershop saw it.",
+   "shot": "wide",
+   "shake": true,
+   "sfx": [
+    "gasp"
+   ],
+   "crowd": {
+    "n": 4,
+    "expr": "shocked"
+   },
+   "actors": [
+    {
+     "id": "mleo",
+     "expr": "terrified",
+     "act": "cower"
+    }
+   ]
+  },
+  {
+   "text": "That night, the fake Leo covered every mirror in the house.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "sheet",
+     "type": "sign",
+     "x": 0.68,
+     "text": "NO MIRRORS"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mleo",
+     "x": 0.35,
+     "expr": "nervous",
+     "act": "sneak"
+    }
+   ]
+  },
+  {
+   "text": "Every mirror. Except one.",
+   "shot": "medium",
+   "focus": "mleo",
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "Mia's phone lit up. And the face on the black screen wasn't hers.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "ph",
+     "type": "phone",
+     "x": 0.6,
+     "y": -420,
+     "text": "LEO",
+     "screen": "#111111",
+     "ink": "#FFFFFF",
+     "scale": 1.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "x": 0.3,
+     "expr": "shocked"
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "",
+   "hold": 1.0,
+   "shot": "wide",
+   "props": [
+    {
+     "type": "banner",
+     "id": "nxt",
+     "x": 0.5,
+     "y": -640,
+     "text": "PART 3 NEXT",
+     "scale": 0.75
+    }
+   ]
+  }
+ ]
+}

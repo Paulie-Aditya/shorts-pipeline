@@ -1,0 +1,284 @@
+{
+ "id": "71_crush_counter",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "question",
+ "title": "In this town, your phone shows how many people have a crush on you 📱 #shorts",
+ "description": "Mia has four. Big Tony has eleven. Leo has had zero for three years. Then his phone buzzes.",
+ "comment_prompt": "Would you want to see your number? YES or NO 👇",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "wouldyourather",
+  "crush",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "text": "In this town, your phone shows how many people have a *crush* on you.",
+   "scene": "classroom",
+   "label": "HOMEROOM",
+   "shot": "wide",
+   "crowd": {
+    "n": 5,
+    "expr": "nervous",
+    "act": "sit"
+   },
+   "props": [
+    {
+     "id": "p",
+     "type": "screen",
+     "x": 0.5,
+     "y": -640,
+     "text": "CRUSHES: ?",
+     "scale": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Mia had four. Big Tony had eleven. Even Mayor Grubb had two.",
+   "shot": "medium",
+   "sfx": [
+    "ding",
+    {
+     "name": "ding",
+     "at": 0.4
+    },
+    {
+     "name": "ding",
+     "at": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "x": 0.3,
+     "expr": "smug"
+    },
+    {
+     "id": "tony",
+     "x": 0.7,
+     "expr": "grin"
+    }
+   ]
+  },
+  {
+   "text": "Leo had zero. For three straight years.",
+   "shot": "close",
+   "focus": "leo",
+   "move": "push",
+   "props": [
+    {
+     "id": "p",
+     "text": "LEO: 0"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "exit": "left"
+    },
+    {
+     "id": "tony",
+     "exit": "right"
+    },
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "He tried everything. New hair. Sunglasses. Being mysterious.",
+   "shot": "medium",
+   "sfx": [
+    "boing"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "hair": "curly",
+     "acc": [
+      "sunglasses"
+     ],
+     "expr": "smug",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "Still zero.",
+   "shot": "close",
+   "focus": "leo",
+   "sfx": [
+    "buzzer"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "crying"
+    }
+   ]
+  },
+  {
+   "text": "So he gave up. Went back to his old hair. Started actually being himself.",
+   "shot": "medium",
+   "actors": [
+    {
+     "id": "leo",
+     "hair": "spiky",
+     "acc": [],
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Then one day in class, his phone buzzed.",
+   "shot": "wide",
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "One.",
+   "shot": "close",
+   "move": "punch",
+   "flash": true,
+   "props": [
+    {
+     "id": "p",
+     "text": "LEO: 1"
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "starstruck"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Leo looked at Mia. She looked away. He looked at Big Tony. Tony *also* looked away.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "mia",
+     "x": 0.2,
+     "expr": "nervous",
+     "look": "left"
+    },
+    {
+     "id": "tony",
+     "x": 0.82,
+     "expr": "nervous",
+     "look": "right"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, the counter counts every crush. Including the ones you have on yourself.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "FROM: LEO",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "love"
+    }
+   ]
+  },
+  {
+   "text": "For the first time in three years, Leo actually liked himself.",
+   "scene": "classroom",
+   "label": "HOMEROOM",
+   "shot": "medium",
+   "sfx": [
+    "sparkle"
+   ],
+   "props": [
+    {
+     "id": "p",
+     "type": "screen",
+     "x": 0.5,
+     "y": -640,
+     "text": "LEO: 1",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "And then it buzzed again.",
+   "shot": "close",
+   "move": "punch",
+   "sfx": [
+    "phone_buzz",
+    {
+     "name": "ding",
+     "at": 0.6
+    }
+   ],
+   "props": [
+    {
+     "id": "p",
+     "text": "LEO: 2"
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "So... would *you* want to see your number?",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.4,
+   "props": [
+    {
+     "id": "q",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YES  or  NO?",
+     "scale": 0.9
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "id": "66_trade_year",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "question",
+ "title": "In this town, you can trade ONE year of your life for any talent ⏳ #shorts",
+ "description": "Mia trades a year for piano. Tony trades two for math. Leo asks a question nobody has ever asked.",
+ "comment_prompt": "What talent would you trade a year of your life for? ⏳👇",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "wouldyourather",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "text": "In this town, you can trade *one year* of your life for any talent you want.",
+   "scene": "shop",
+   "label": "TALENT EXCHANGE",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "p",
+     "type": "screen",
+     "x": 0.5,
+     "y": -620,
+     "text": "1 YEAR = 1 TALENT",
+     "scale": 0.85
+    }
+   ],
+   "actors": [
+    {
+     "id": "pearl",
+     "x": 0.7,
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Mia traded one year for perfect piano.",
+   "shot": "medium",
+   "sfx": [
+    "sparkle"
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "x": 0.35,
+     "expr": "starstruck",
+     "enter": "left"
+    }
+   ]
+  },
+  {
+   "text": "Big Tony traded two years to be good at math. He hates math. He still regrets it.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "mia",
+     "exit": "left"
+    },
+    {
+     "id": "tony",
+     "x": 0.35,
+     "expr": "sad",
+     "enter": "left"
+    }
+   ]
+  },
+  {
+   "text": "Mayor Grubb traded *nine* years to be likeable. It didn't work.",
+   "shot": "medium",
+   "sfx": [
+    "buzzer"
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "exit": "left"
+    },
+    {
+     "id": "mayor",
+     "x": 0.35,
+     "expr": "smug",
+     "enter": "left"
+    }
+   ],
+   "crowd": {
+    "n": 4,
+    "expr": "bored"
+   }
+  },
+  {
+   "text": "Then it was Leo's turn. He stood at the counter for an hour.",
+   "shot": "wide",
+   "crowd": {
+    "n": 5,
+    "expr": "bored"
+   },
+   "actors": [
+    {
+     "id": "mayor",
+     "exit": "left"
+    },
+    {
+     "id": "leo",
+     "x": 0.35,
+     "expr": "nervous",
+     "enter": "left"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Can I trade the other way? A talent... for a year?",
+   "shot": "close",
+   "focus": "leo"
+  },
+  {
+   "text": "Granny Pearl had been running this shop for sixty years. Nobody had ever asked that.",
+   "shot": "close",
+   "focus": "pearl",
+   "move": "punch",
+   "actors": [
+    {
+     "id": "pearl",
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "You see, in Blockton, years are for sale too. People just never think to buy them.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "1 TALENT = 1 YEAR",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "determined"
+    }
+   ]
+  },
+  {
+   "text": "Leo gave up the only thing he was good at. Video games.",
+   "scene": "shop",
+   "label": "TALENT EXCHANGE",
+   "shot": "medium",
+   "sfx": [
+    "zap"
+   ],
+   "flash": true,
+   "props": [
+    {
+     "id": "p",
+     "type": "screen",
+     "x": 0.5,
+     "y": -620,
+     "text": "+1 YEAR",
+     "scale": 0.85
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.35,
+     "expr": "sad"
+    },
+    {
+     "id": "pearl",
+     "x": 0.7,
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "Everyone laughed. One whole year? For himself? Boring.",
+   "shot": "wide",
+   "crowd": {
+    "n": 5,
+    "expr": "laughing"
+   }
+  },
+  {
+   "text": "But the year wasn't for Leo.",
+   "shot": "close",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "His dog Biscuit turned fourteen yesterday. Now Biscuit gets one more year with Leo.",
+   "scene": "park",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "sparkle"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.4,
+     "expr": "laughing",
+     "act": "kneel"
+    },
+    {
+     "id": "biscuit",
+     "x": 0.62,
+     "act": "wag"
+    }
+   ]
+  },
+  {
+   "text": "So... what would *you* trade a year for?",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.4,
+   "props": [
+    {
+     "id": "q",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "1 YEAR FOR ____?",
+     "scale": 0.9
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

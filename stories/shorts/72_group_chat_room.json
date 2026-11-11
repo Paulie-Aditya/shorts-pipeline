@@ -1,0 +1,290 @@
+{
+ "id": "72_group_chat_room",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "edge",
+ "title": "In this town, the family group chat is a REAL room 💬 #shorts",
+ "description": "Fourteen relatives. One uncle who says good morning every five minutes. Leo does the unthinkable.",
+ "comment_prompt": "Who's the 'good morning' person in YOUR family group chat? 😂 Tag them.",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "family",
+  "relatable",
+  "shorts"
+ ],
+ "cast": {
+  "uncle": {
+   "name": "Uncle Ray",
+   "voice": "am_onyx",
+   "skin": "#E8B98F",
+   "hair": "balding",
+   "hair_color": "#4A3626",
+   "beard": "mustache",
+   "beard_color": "#4A3626",
+   "shirt": "#F59E0B",
+   "outfit": "vest",
+   "pants": "#3F3F46"
+  }
+ },
+ "lines": [
+  {
+   "text": "In this town, every group chat is a real room. And you have to sit in it.",
+   "scene": "office",
+   "label": "FAMILY GROUP CHAT",
+   "shot": "wide",
+   "crowd": {
+    "n": 5,
+    "expr": "bored",
+    "act": "sit"
+   },
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "bored",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "Leo's family chat had fourteen people. And Uncle Ray.",
+   "shot": "medium",
+   "actors": [
+    {
+     "id": "uncle",
+     "x": 0.25,
+     "expr": "grin",
+     "enter": "left"
+    }
+   ]
+  },
+  {
+   "who": "uncle",
+   "text": "Good morning! Good morning, everyone! Good morning!",
+   "shot": "close",
+   "focus": "uncle",
+   "move": "punch",
+   "sfx": [
+    "bell"
+   ],
+   "actors": [
+    {
+     "id": "uncle",
+     "act": "wave",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Every five minutes. Since two thousand nineteen.",
+   "shot": "medium",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "dazed"
+    }
+   ]
+  },
+  {
+   "text": "Mom forwarded things. In person. She walked in and read them out loud.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "uncle",
+     "exit": "left"
+    },
+    {
+     "id": "mom",
+     "x": 0.75,
+     "expr": "shocked",
+     "enter": "right",
+     "hold": {
+      "type": "phone",
+      "text": "FWD"
+     }
+    }
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "Leo! Did you know onions are bad for dogs? Share this with everyone you love!",
+   "shot": "close",
+   "focus": "mom"
+  },
+  {
+   "text": "Granny Pearl sent a blurry photo of her thumb. Then explained it for ten minutes.",
+   "shot": "medium",
+   "actors": [
+    {
+     "id": "mom",
+     "exit": "right"
+    },
+    {
+     "id": "pearl",
+     "x": 0.75,
+     "expr": "happy",
+     "act": "show",
+     "hold": {
+      "type": "screen",
+      "text": "MY THUMB",
+      "scale": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "text": "Leo couldn't take it anymore. So he did the unthinkable.",
+   "shot": "close",
+   "focus": "leo",
+   "move": "push",
+   "sfx": [
+    "drumroll"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "determined"
+    }
+   ]
+  },
+  {
+   "text": "He stood up. Walked to the door. And *left the group*.",
+   "shot": "wide",
+   "focus": 0.5,
+   "sfx": [
+    "slam"
+   ],
+   "shake": true,
+   "crowd": {
+    "n": 5,
+    "expr": "shocked"
+   },
+   "props": [
+    {
+     "id": "lft",
+     "type": "billboard",
+     "x": 0.5,
+     "y": 160,
+     "text": "LEO LEFT THE GROUP",
+     "scale": 0.62
+    }
+   ],
+   "actors": [
+    {
+     "id": "pearl",
+     "remove": true
+    },
+    {
+     "id": "leo",
+     "x": 1.2,
+     "act": "walk",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, leaving the family chat is the most dramatic thing a person can do.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "14 PEOPLE ARE TYPING...",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Outside, it was quiet. Fresh air. Freedom.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "wide",
+   "sfx": [
+    "sparkle"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.4,
+     "expr": "laughing",
+     "act": "cheer"
+    }
+   ]
+  },
+  {
+   "text": "Then he heard footsteps.",
+   "shot": "medium",
+   "sfx": [
+    "footsteps"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "It was Mom. Carrying the door. With fourteen relatives behind it.",
+   "shot": "wide",
+   "move": "punch",
+   "sfx": [
+    "stinger"
+   ],
+   "crowd": {
+    "n": 5,
+    "expr": "evil"
+   },
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3
+    },
+    {
+     "id": "mom",
+     "x": 0.68,
+     "expr": "evil",
+     "enter": "right",
+     "hold": {
+      "type": "door",
+      "scale": 0.55
+     }
+    }
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "Mom added you back to the group.",
+   "shot": "wide",
+   "pause": 0.4,
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "terrified"
+    },
+    {
+     "id": "uncle",
+     "x": 0.92,
+     "expr": "grin",
+     "act": "wave"
+    }
+   ]
+  }
+ ]
+}

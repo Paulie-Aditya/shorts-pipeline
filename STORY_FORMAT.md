@@ -15,6 +15,9 @@ line, so a line only needs to say what *changes*.
   "narrator": {"voice": "am_michael", "speed": 1.12},   // optional override
   "thumbnail": {"line": 12, "text": "DON'T LOOK UP", "red": "LOOK UP"},  // horror/history only
   "cast": { "bea": {"voice": "af_sky", "skin": "#F6D7BF", "size": 0.5} }, // extra characters
+  "format": "series",                      // shorts 61+: series | question | edge (compared by publish.py --ig-report)
+  "series": "Mirror Leo",                  // shorts series name, when format is series
+  "comment_prompt": "Would you ...? 👇",   // goes right under the title in the Instagram caption and YouTube description
   "lines": [ ... ]
 }
 ```
@@ -121,6 +124,18 @@ Blend two with `"am_michael+am_onyx"`.
 4. "You see, ..." explains the rule's hidden logic in the `dream` scene.
 5. A twist that is **shown**, not told, and lands on the last line with `"pause": 0.4`.
 Every story must be original. Keep it wholesome, and avoid real brands, real people and Roblox names or logos.
+
+From episode 61 on, shorts are written for teens and adults (01-60 were wholesome, aimed younger):
+- Drier humor and relatable adult situations (work, money, family group chats, crushes); twists can be bittersweet
+  or ironic. Still no gore, swearing or anything mean-spirited.
+- `series`: three parts, titled "(Part 1)" etc. Line 1 restates the rule so each part works alone; parts 1-2 end
+  on a cliffhanger with a `banner` prop "PART N NEXT" (x 0.5, y -640, scale 0.75) on a wide shot.
+- `question`: the last line moves to the `void` scene and asks the viewer to pick a side, with the two options
+  on a `screen` prop ("KEEP or THROW?"). The `comment_prompt` asks the same thing.
+- `edge`: standalone, the classic structure, but the humor is aimed at adults.
+- Every episode gets a `comment_prompt` that invites a specific answer (a choice, a confession, a tag).
+- A prop meant to float over a head goes at y -740 or higher; text props in close shots need a `focus`
+  that keeps them in frame.
 
 **Horror (rules horror)**, 8-12 min, 1,300-1,800 words:
 - Second person or first person, calm, specific. Title: "If Your X Ever Does Y... DON'T Z".

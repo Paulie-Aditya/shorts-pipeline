@@ -1,0 +1,226 @@
+{
+ "id": "69_lost_hour_3",
+ "style": "shorts",
+ "music": "mystery",
+ "format": "series",
+ "title": "In this town, someone has to let 3 AM end 🕒 (Part 3) #shorts",
+ "description": "Granny Pearl held the lost hour once, in 1962. She tells Leo what it cost her.",
+ "comment_prompt": "Would you freeze your best night forever if nobody else remembered it? 🕒",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "series",
+  "3am",
+  "shorts"
+ ],
+ "series": "The Lost Hour",
+ "lines": [
+  {
+   "text": "In this town, someone has to let three AM end. And Granny Pearl knows exactly how hard that is.",
+   "scene": "town_hall",
+   "label": "CLOCK TOWER",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "ck",
+     "type": "clock",
+     "x": 0.55,
+     "y": -620,
+     "time": "3:59",
+     "scale": 1.4
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.6,
+     "expr": "scared",
+     "act": "reach"
+    },
+    {
+     "id": "pearl",
+     "x": 0.25,
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "who": "pearl",
+   "text": "I held the hour once. Nineteen sixty-two. For a whole month.",
+   "shot": "medium",
+   "focus": "pearl"
+  },
+  {
+   "who": "leo",
+   "text": "What happened?",
+   "shot": "close",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "who": "pearl",
+   "text": "I kept the best night of my life. But nobody else ever remembered it.",
+   "shot": "close",
+   "focus": "pearl",
+   "move": "push"
+  },
+  {
+   "who": "pearl",
+   "text": "Including the boy I danced with.",
+   "shot": "close",
+   "focus": "pearl",
+   "pause": 0.4,
+   "actors": [
+    {
+     "id": "pearl",
+     "expr": "crying"
+    }
+   ]
+  },
+  {
+   "text": "Leo looked down. Mia was still waiting under the streetlight.",
+   "scene": "street_night",
+   "label": "BLOCKTON",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "mia",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "wave"
+    }
+   ]
+  },
+  {
+   "text": "If he let go, Mia would forget. If he held on, nobody would ever get a tomorrow.",
+   "shot": "medium",
+   "focus": "mia",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "You see, in Blockton, the best moments only count if you let them *end*.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "LET GO?",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "So Leo let go.",
+   "scene": "town_hall",
+   "label": "CLOCK TOWER",
+   "shot": "medium",
+   "flash": true,
+   "sfx": [
+    "bell"
+   ],
+   "props": [
+    {
+     "id": "ck",
+     "type": "clock",
+     "x": 0.55,
+     "y": -620,
+     "time": "4:00",
+     "scale": 1.4
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.4,
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "Four AM. The sun came up. Nobody remembered a thing.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "wide",
+   "crowd": {
+    "n": 6,
+    "expr": "sleepy"
+   },
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "Mia walked right past him.",
+   "shot": "medium",
+   "sfx": [
+    "footsteps"
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "x": 0.7,
+     "expr": "neutral",
+     "act": "walk",
+     "enter": "left"
+    }
+   ]
+  },
+  {
+   "text": "Then she stopped. Turned around. And held up a notebook.",
+   "shot": "medium",
+   "focus": "mia",
+   "move": "push",
+   "actors": [
+    {
+     "id": "mia",
+     "expr": "smug",
+     "facing": "left",
+     "hold": {
+      "type": "book"
+     }
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "My three AM thing? I write *everything* down. So. Say it again in daylight.",
+   "shot": "close",
+   "focus": "mia",
+   "pause": 0.4,
+   "sfx": [
+    "sparkle"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "starstruck"
+    }
+   ]
+  }
+ ]
+}

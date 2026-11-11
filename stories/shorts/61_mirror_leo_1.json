@@ -1,0 +1,311 @@
+{
+ "id": "61_mirror_leo_1",
+ "style": "shorts",
+ "music": "mystery",
+ "format": "series",
+ "title": "In this town, your reflection can live your life for you 🪞 (Part 1) #shorts",
+ "description": "Leo lets his reflection do everything. Homework, chores, Grandma's calls. Then it stops asking.",
+ "comment_prompt": "Would you let your reflection run your life for a week? 👀 Part 2 is up next.",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "series",
+  "mirror",
+  "shorts"
+ ],
+ "series": "Mirror Leo",
+ "cast": {
+  "mleo": {
+   "name": "Mirror Leo",
+   "voice": "am_puck",
+   "skin": "#F2C79B",
+   "hair": "spiky",
+   "hair_color": "#3A2416",
+   "shirt": "#3B82F6",
+   "outfit": "hoodie",
+   "pants": "#1E293B"
+  }
+ },
+ "lines": [
+  {
+   "text": "In this town, knock twice on a mirror and your *reflection* steps out to help.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "wide",
+   "sfx": [
+    "knock",
+    {
+     "name": "knock",
+     "at": 0.3
+    }
+   ],
+   "props": [
+    {
+     "id": "mir",
+     "type": "mirror",
+     "x": 0.68
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "starstruck"
+    },
+    {
+     "id": "mleo",
+     "x": 0.68,
+     "expr": "happy",
+     "act": "wave"
+    }
+   ]
+  },
+  {
+   "text": "Leo's reflection did his homework. Perfectly.",
+   "scene": "classroom",
+   "label": "MATH TEST",
+   "shot": "medium",
+   "props": [
+    {
+     "id": "g",
+     "type": "screen",
+     "x": 0.72,
+     "y": -520,
+     "text": "A+",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "mleo",
+     "x": 0.4,
+     "expr": "smug",
+     "act": "show"
+    }
+   ]
+  },
+  {
+   "text": "It cleaned his room. It called Grandma back. It ate its vegetables.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "mleo",
+     "x": 0.35,
+     "expr": "happy",
+     "act": "eat"
+    },
+    {
+     "id": "mom",
+     "x": 0.7,
+     "expr": "starstruck"
+    }
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "Leo, you've changed. I've never been so proud of you.",
+   "shot": "medium",
+   "focus": "mom",
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "love"
+    }
+   ]
+  },
+  {
+   "text": "The real Leo hadn't left his bed in three weeks.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "bed",
+     "type": "bed",
+     "x": 0.4
+    },
+    {
+     "id": "mir",
+     "type": "mirror",
+     "x": 0.78,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.4,
+     "act": "lie",
+     "expr": "bored"
+    }
+   ]
+  },
+  {
+   "text": "Then the reflection started doing things Leo never asked for.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "wide",
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "wave"
+   },
+   "actors": [
+    {
+     "id": "mleo",
+     "x": 0.5,
+     "expr": "grin",
+     "act": "walk",
+     "enter": "left"
+    }
+   ]
+  },
+  {
+   "text": "It joined the soccer team. It learned piano. It was *nice* to Big Tony.",
+   "shot": "medium",
+   "actors": [
+    {
+     "id": "tony",
+     "x": 0.75,
+     "expr": "confused",
+     "enter": "right"
+    },
+    {
+     "id": "mleo",
+     "x": 0.45,
+     "act": "wave"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, a reflection learns from you. And Leo had only taught it one thing: he didn't want his life.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "LEO: 0 DAYS LIVED",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "mleo",
+     "x": 0.5,
+     "expr": "evil"
+    }
+   ]
+  },
+  {
+   "text": "So the next morning, Leo knocked twice to take his life back.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "medium",
+   "sfx": [
+    "knock",
+    {
+     "name": "knock",
+     "at": 0.25
+    }
+   ],
+   "props": [
+    {
+     "id": "mir",
+     "type": "mirror",
+     "x": 0.68
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.4,
+     "expr": "determined",
+     "act": "reach"
+    }
+   ]
+  },
+  {
+   "text": "Nothing stepped out.",
+   "shot": "close",
+   "focus": "leo",
+   "pause": 0.3,
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "The reflection was already standing in his doorway. Wearing his hoodie.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "mleo",
+     "x": 0.18,
+     "expr": "grin",
+     "enter": "left"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "who": "mleo",
+   "text": "Thanks, Leo. I'll take it from here.",
+   "shot": "close",
+   "focus": "mleo",
+   "move": "push"
+  },
+  {
+   "text": "Leo reached for the door. His hand hit glass.",
+   "shot": "medium",
+   "focus": 0.68,
+   "sfx": [
+    "thud"
+   ],
+   "shake": true,
+   "actors": [
+    {
+     "id": "mleo",
+     "remove": true
+    },
+    {
+     "id": "leo",
+     "x": 0.68,
+     "expr": "terrified",
+     "act": "reach"
+    }
+   ]
+  },
+  {
+   "text": "Leo was on the wrong side of the mirror.",
+   "shot": "wide",
+   "move": "pull",
+   "pause": 0.4,
+   "sfx": [
+    "stinger"
+   ],
+   "props": [
+    {
+     "type": "banner",
+     "id": "nxt",
+     "x": 0.5,
+     "y": -640,
+     "text": "PART 2 NEXT",
+     "scale": 0.75
+    }
+   ]
+  }
+ ]
+}

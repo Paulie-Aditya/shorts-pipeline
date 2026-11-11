@@ -1,0 +1,309 @@
+{
+ "id": "70_balance_heads",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "edge",
+ "title": "In this town, your bank balance floats above your head 💸 #shorts",
+ "description": "Everyone can see what everyone has. Then the richest number in Blockton shows up over the least likely head.",
+ "comment_prompt": "Would you want YOUR bank balance floating over your head? 😅",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "money",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "text": "In this town, your bank balance floats above your *head*.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "wide",
+   "crowd": {
+    "n": 4,
+    "expr": "neutral",
+    "act": "walk"
+   },
+   "props": [
+    {
+     "id": "lb",
+     "type": "screen",
+     "x": 0.4,
+     "y": -740,
+     "text": "$12",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.4,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Leo had twelve dollars. Everyone could see it. Including his date.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "mia",
+     "x": 0.7,
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "Mayor Grubb had forty thousand. He walked very slowly. So people could read it.",
+   "shot": "wide",
+   "focus": "mayor",
+   "props": [
+    {
+     "id": "lb",
+     "remove": true
+    },
+    {
+     "id": "mb",
+     "type": "screen",
+     "x": 0.5,
+     "y": -780,
+     "text": "$40,000",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "exit": "left"
+    },
+    {
+     "id": "mia",
+     "exit": "right"
+    },
+    {
+     "id": "mayor",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "walk",
+     "enter": "left"
+    }
+   ]
+  },
+  {
+   "text": "Big Tony's number dropped every time he bought a snack. So, constantly.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "mb",
+     "remove": true
+    },
+    {
+     "id": "tb",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "${n}",
+     "count_from": 500,
+     "count_to": 3,
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "exit": "right"
+    },
+    {
+     "id": "tony",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "eat",
+     "hold": {
+      "type": "burger"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Then one morning, the biggest number Blockton had ever seen appeared.",
+   "shot": "wide",
+   "sfx": [
+    "gasp"
+   ],
+   "flash": true,
+   "crowd": {
+    "n": 6,
+    "expr": "shocked"
+   },
+   "props": [
+    {
+     "id": "tb",
+     "remove": true
+    },
+    {
+     "id": "big",
+     "type": "billboard",
+     "x": 0.5,
+     "y": 220,
+     "text": "$9,000,000",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "exit": "left"
+    }
+   ]
+  },
+  {
+   "text": "Everybody turned to see who it was.",
+   "shot": "wide",
+   "move": "pan_right",
+   "crowd": {
+    "n": 6,
+    "expr": "starstruck"
+   }
+  },
+  {
+   "text": "It was floating over Biscuit. The dog.",
+   "shot": "medium",
+   "move": "punch",
+   "sfx": [
+    "stinger"
+   ],
+   "actors": [
+    {
+     "id": "biscuit",
+     "x": 0.5,
+     "act": "wag"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, dogs never spend a dime. Treats are free if you're a good boy.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "BISCUIT SPENT: $0 SINCE BIRTH",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "biscuit",
+     "x": 0.5,
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "Mayor Grubb immediately asked Biscuit to be his business partner.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "big",
+     "type": "billboard",
+     "x": 0.5,
+     "y": 220,
+     "text": "$9,000,000",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "x": 0.3,
+     "expr": "love",
+     "act": "kneel"
+    },
+    {
+     "id": "biscuit",
+     "x": 0.62,
+     "act": "stare"
+    }
+   ]
+  },
+  {
+   "text": "Big Tony asked for a small loan.",
+   "shot": "medium",
+   "actors": [
+    {
+     "id": "tony",
+     "x": 0.85,
+     "expr": "nervous",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "text": "Biscuit ignored them both. And made one purchase.",
+   "shot": "medium",
+   "focus": "biscuit",
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "One tennis ball. Nine million dollars.",
+   "shot": "close",
+   "focus": "biscuit",
+   "move": "punch",
+   "flash": true,
+   "props": [
+    {
+     "id": "big",
+     "text": "$0"
+    },
+    {
+     "id": "b",
+     "type": "ball",
+     "x": 0.62
+    }
+   ],
+   "actors": [
+    {
+     "id": "biscuit",
+     "act": "wag"
+    },
+    {
+     "id": "mayor",
+     "expr": "crying"
+    },
+    {
+     "id": "tony",
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "And honestly? Best purchase in Blockton history.",
+   "shot": "wide",
+   "pause": 0.4,
+   "sfx": [
+    "sparkle"
+   ],
+   "actors": [
+    {
+     "id": "biscuit",
+     "act": "run",
+     "x": 0.85
+    }
+   ]
+  }
+ ]
+}

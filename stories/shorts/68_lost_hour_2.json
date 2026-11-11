@@ -1,0 +1,283 @@
+{
+ "id": "68_lost_hour_2",
+ "style": "shorts",
+ "music": "mystery",
+ "format": "series",
+ "title": "In this town, nothing that happens at 3 AM counts 🕒 (Part 2) #shorts",
+ "description": "Leo learns the rule of the lost hour and decides to use it. Then he doesn't want it to end.",
+ "comment_prompt": "If nothing you did for one hour counted, what would you do? 🕒 Part 3 is up next.",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "series",
+  "3am",
+  "shorts"
+ ],
+ "series": "The Lost Hour",
+ "lines": [
+  {
+   "text": "In this town, if you see someone at three AM, you keep their secret. Forever.",
+   "scene": "street_night",
+   "label": "BLOCKTON",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "ck",
+     "type": "clock",
+     "x": 0.5,
+     "y": -620,
+     "time": "3:00"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.35,
+     "expr": "nervous",
+     "acc": [
+      "helmet"
+     ]
+    },
+    {
+     "id": "leo",
+     "x": 0.68,
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "Every grown-up has a three AM thing. This one's mine.",
+   "shot": "medium",
+   "focus": "mom"
+  },
+  {
+   "text": "Mom had been secretly skateboarding for fifteen years. She was *really* good.",
+   "shot": "wide",
+   "sfx": [
+    "whoosh"
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "act": "jump",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Leo promised to keep it secret. Then he had an idea.",
+   "shot": "close",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "If nobody remembers three AM, then nothing at three AM *counts*.",
+   "shot": "close",
+   "focus": "leo",
+   "move": "push"
+  },
+  {
+   "text": "So the next night, Leo did everything. He ate a whole cake.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "medium",
+   "props": [
+    {
+     "id": "ck2",
+     "type": "cake",
+     "x": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.35,
+     "expr": "laughing",
+     "act": "eat"
+    }
+   ]
+  },
+  {
+   "text": "He told Mia he liked her.",
+   "scene": "street_night",
+   "label": "BLOCKTON",
+   "shot": "medium",
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.35,
+     "expr": "nervous"
+    },
+    {
+     "id": "mia",
+     "x": 0.65,
+     "expr": "love"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "I like you too, Leo.",
+   "shot": "close",
+   "focus": "mia",
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Then the clock said three fifty-nine.",
+   "shot": "wide",
+   "sfx": [
+    "tick"
+   ],
+   "props": [
+    {
+     "id": "ck",
+     "type": "clock",
+     "x": 0.5,
+     "y": -620,
+     "time": "3:59"
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "And Leo didn't want her to forget. So he climbed the clock tower and held the hands still.",
+   "scene": "town_hall",
+   "label": "CLOCK TOWER",
+   "shot": "medium",
+   "shake": true,
+   "props": [
+    {
+     "id": "ck",
+     "type": "clock",
+     "x": 0.55,
+     "y": -620,
+     "time": "3:59",
+     "scale": 1.4
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.4,
+     "expr": "determined",
+     "act": "reach"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, the hour only ends when everyone lets it go.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "3:59  3:59  3:59",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Leo held on. The sun didn't rise. An hour. A day. A week.",
+   "scene": "street_night",
+   "label": "BLOCKTON",
+   "shot": "wide",
+   "crowd": {
+    "n": 6,
+    "expr": "sleepy"
+   },
+   "props": [
+    {
+     "id": "ck",
+     "type": "clock",
+     "x": 0.5,
+     "y": -620,
+     "time": "3:59"
+    }
+   ]
+  },
+  {
+   "text": "Mayor Grubb had been doing ballet for nine days straight.",
+   "shot": "medium",
+   "actors": [
+    {
+     "id": "mayor",
+     "x": 0.5,
+     "expr": "crying",
+     "act": "dance"
+    }
+   ]
+  },
+  {
+   "text": "Then someone climbed up behind Leo. Someone who'd done this before.",
+   "scene": "town_hall",
+   "label": "CLOCK TOWER",
+   "shot": "wide",
+   "sfx": [
+    "creak"
+   ],
+   "pause": 0.4,
+   "props": [
+    {
+     "id": "ck",
+     "type": "clock",
+     "x": 0.55,
+     "y": -620,
+     "time": "3:59",
+     "scale": 1.4
+    },
+    {
+     "type": "banner",
+     "id": "nxt",
+     "x": 0.5,
+     "y": -640,
+     "text": "PART 3 NEXT",
+     "scale": 0.75
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.55,
+     "expr": "scared",
+     "act": "reach"
+    },
+    {
+     "id": "pearl",
+     "x": 0.25,
+     "expr": "smug",
+     "enter": "left",
+     "hold": {
+      "type": "torch"
+     }
+    }
+   ]
+  }
+ ]
+}

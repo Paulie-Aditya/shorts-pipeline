@@ -121,14 +121,16 @@ def youtube_meta(ep):
     title = ep.get("title", ep["id"])
     if len(title) > 100:  # YouTube's hard limit
         title = title[:99].rstrip() + "…"
-    desc = f"{ep.get('description', '')}\n\n{hashtags(ep.get('tags', []))}".strip()
+    desc = "\n\n".join(x for x in (ep.get("comment_prompt", ""), ep.get("description", ""),
+                                     hashtags(ep.get("tags", []))) if x).strip()
     return title, desc, ep.get("tags", [])
 
 
 def instagram_caption(ep, footer=""):
     title = ep.get("title", ep["id"]).replace("#shorts", "").strip()
     tags = hashtags(ep.get("tags", []), drop=("shorts",))
-    parts = [title, ep.get("description", ""), footer, tags + " #reels"]
+    # the comment prompt goes right under the title so it shows before "more"
+    parts = [title, ep.get("comment_prompt", ""), ep.get("description", ""), footer, tags + " #reels"]
     return "\n\n".join(p.strip() for p in parts if p and p.strip())[:2200]
 
 
@@ -497,6 +499,41 @@ def cmd_report(state, min_age_h=48):
         print(f"  {h:02d}:00  {sum(vs) / len(vs):8.0f}  ({len(vs)} videos)")
 
 
+def cmd_ig_report(eps, state):
+    """Likes and comments per reel (plus views, reach, shares, saves and follows once the token has the
+    insights permission), averaged per story `format` so the 61+ formats can be compared."""
+    ig = Instagram()
+    by_id = {e["id"]: e for e in eps}
+    rows, insights_ok = [], True
+    for ep_id, rec in state["instagram"].items():
+        if rec.get("manual") or "id" not in rec or ep_id not in by_id:
+            continue
+        m = ig._check(ig.rq.get(f"{ig.base}/{rec['id']}", timeout=30, params={
+            "fields": "like_count,comments_count", "access_token": ig.token}))
+        row = {"ep": ep_id, "format": by_id[ep_id].get("format", "classic"),
+               "likes": m.get("like_count", 0), "comments": m.get("comments_count", 0)}
+        if insights_ok:
+            r = ig.rq.get(f"{ig.base}/{rec['id']}/insights", timeout=30, params={
+                "metric": "views,reach,shares,saved,follows", "access_token": ig.token})
+            if r.ok:
+                row.update({d["name"]: d["values"][0]["value"] for d in r.json().get("data", [])})
+            else:
+                insights_ok = False
+        rows.append(row)
+    cols = ["likes", "comments"] + (["views", "reach", "shares", "saved", "follows"] if insights_ok else [])
+    print(f"{'episode':28} {'format':10} " + " ".join(f"{c:>8}" for c in cols))
+    for r in rows:
+        print(f"{r['ep']:28} {r['format']:10} " + " ".join(f"{r.get(c, 0):>8}" for c in cols))
+    print("\naverage per reel, by format:")
+    for f in dict.fromkeys(r["format"] for r in rows):
+        g = [r for r in rows if r["format"] == f]
+        avg = {c: sum(r.get(c, 0) for r in g) / len(g) for c in cols}
+        extra = f"  follows per 1k reach {1000 * avg['follows'] / avg['reach']:.1f}" if insights_ok and avg.get("reach") else ""
+        print(f"  {f:10} n={len(g):<3} " + " ".join(f"{c} {avg[c]:.1f}" for c in cols) + extra)
+    if not insights_ok:
+        print("\n(views, reach, saves and follows need the instagram_manage_insights permission on the token)")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--count", type=int, default=3, help="episodes to post per platform this run (default 3)")
@@ -511,6 +548,7 @@ def main():
     ap.add_argument("--login", choices=("youtube", "instagram"), help="one-time sign-in")
     ap.add_argument("--ig-id", default="", help="with --login instagram and an EAA token: the Instagram account ID")
     ap.add_argument("--report", action="store_true", help="YouTube views grouped by posting hour")
+    ap.add_argument("--ig-report", action="store_true", help="Instagram reels grouped by story format (61+ test)")
     ap.add_argument("--min-gap", type=float, default=0, metavar="HOURS",
                     help="skip a platform that already got a post in the last HOURS (for scheduled runs)")
     ap.add_argument("--max-per-day", type=int, default=0, metavar="N",
@@ -548,6 +586,9 @@ def main():
                 continue
             need += [e["id"] for e in eps if e["id"] not in state[p]][:n]
         print("\n".join(dict.fromkeys(need)))
+        return
+    if a.ig_report:
+        cmd_ig_report(eps, state)
         return
     if a.report:
         try:

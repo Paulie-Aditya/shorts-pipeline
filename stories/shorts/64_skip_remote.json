@@ -1,0 +1,292 @@
+{
+ "id": "64_skip_remote",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "question",
+ "title": "In this town, you get a remote that SKIPS the boring parts of life ⏩ #shorts",
+ "description": "Leo skips every Monday, every line, every chore. Then he skips one boring dinner with Granny Pearl.",
+ "comment_prompt": "Be honest: would you KEEP the remote or THROW it? ⏩ Comment KEEP or THROW.",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "wouldyourather",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "text": "In this town, on your thirteenth birthday, you get a remote that *skips* the boring parts of life.",
+   "scene": "bedroom",
+   "label": "HAPPY 13TH",
+   "shot": "wide",
+   "sfx": [
+    "sparkle"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "starstruck",
+     "hold": {
+      "type": "button",
+      "text": "SKIP"
+     }
+    }
+   ]
+  },
+  {
+   "text": "First day: Leo skipped math class. Click. It was lunch.",
+   "scene": "classroom",
+   "label": "MATH",
+   "shot": "medium",
+   "sfx": [
+    "swoosh_down"
+   ],
+   "props": [
+    {
+     "id": "ck",
+     "type": "clock",
+     "x": 0.75,
+     "y": -560,
+     "time": "12:00",
+     "spin": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.4,
+     "expr": "grin",
+     "act": "eat"
+    }
+   ]
+  },
+  {
+   "text": "He skipped homework. Chores. Every single Monday.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "cal",
+     "type": "screen",
+     "x": 0.6,
+     "y": -520,
+     "text": "MONDAY: SKIPPED",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.35,
+     "expr": "laughing",
+     "act": "dance"
+    }
+   ]
+  },
+  {
+   "text": "Long car rides? Skip. Waiting in line? Skip. The dentist? Oh, absolutely skip.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "wide",
+   "sfx": [
+    "swoosh_down",
+    {
+     "name": "swoosh_down",
+     "at": 0.4
+    },
+    {
+     "name": "swoosh_down",
+     "at": 0.75
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "His whole life was just the good parts.",
+   "shot": "medium",
+   "focus": "leo",
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Then one night, Granny Pearl made him sit through a very long dinner.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "t",
+     "type": "table",
+     "x": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "pearl",
+     "x": 0.3,
+     "expr": "happy",
+     "act": "talk"
+    },
+    {
+     "id": "leo",
+     "x": 0.7,
+     "expr": "bored",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "who": "pearl",
+   "text": "Did I ever tell you how I met your grandpa?",
+   "shot": "medium",
+   "focus": "pearl"
+  },
+  {
+   "text": "Click.",
+   "shot": "close",
+   "focus": "leo",
+   "sfx": [
+    "swoosh_down"
+   ],
+   "flash": true
+  },
+  {
+   "text": "When Leo looked up, he had a beard.",
+   "shot": "medium",
+   "focus": "leo",
+   "sfx": [
+    "gasp"
+   ],
+   "move": "punch",
+   "actors": [
+    {
+     "id": "leo",
+     "beard": "beard",
+     "beard_color": "#3A2416",
+     "expr": "shocked",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, the remote doesn't skip boring parts. It skips every part you weren't paying attention to.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "SKIPPED: 28 YEARS",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "sad",
+     "beard": "beard"
+    }
+   ]
+  },
+  {
+   "text": "Granny Pearl was still at the table. One hundred and four years old.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "t",
+     "type": "table",
+     "x": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "pearl",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit"
+    },
+    {
+     "id": "leo",
+     "x": 0.7,
+     "expr": "crying",
+     "act": "sit",
+     "beard": "beard"
+    }
+   ]
+  },
+  {
+   "who": "pearl",
+   "text": "Oh, there you are, sweetheart. You always looked so busy.",
+   "shot": "medium",
+   "focus": "pearl",
+   "actors": [
+    {
+     "id": "pearl",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Leo threw the remote in the river. And asked her to start the story again.",
+   "shot": "medium",
+   "focus": "leo",
+   "sfx": [
+    "splat"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "happy",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "So... would *you* keep the remote?",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.4,
+   "props": [
+    {
+     "id": "q",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "KEEP  or  THROW?",
+     "scale": 0.9
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug",
+     "hold": {
+      "type": "button",
+      "text": "SKIP"
+     }
+    }
+   ]
+  }
+ ]
+}

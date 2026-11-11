@@ -1,0 +1,286 @@
+{
+ "id": "63_mirror_leo_3",
+ "style": "shorts",
+ "music": "mystery",
+ "format": "series",
+ "title": "In this town, the only way out of a mirror is for someone to notice you 🪞 (Part 3) #shorts",
+ "description": "Mia has to work out which Leo is real. The fake one knows the last three weeks. The real one knows the worst day.",
+ "comment_prompt": "Would YOUR best friend be able to tell the real you from a copy? 🤔",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "series",
+  "mirror",
+  "shorts"
+ ],
+ "series": "Mirror Leo",
+ "cast": {
+  "mleo": {
+   "name": "Mirror Leo",
+   "voice": "am_puck",
+   "skin": "#F2C79B",
+   "hair": "spiky",
+   "hair_color": "#3A2416",
+   "shirt": "#3B82F6",
+   "outfit": "hoodie",
+   "pants": "#1E293B"
+  }
+ },
+ "lines": [
+  {
+   "text": "In this town, the only way out of a mirror is for someone to *notice* you're in there.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "ph",
+     "type": "phone",
+     "x": 0.68,
+     "y": -420,
+     "text": "LEO",
+     "screen": "#111111",
+     "ink": "#FFFFFF",
+     "scale": 1.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "x": 0.3,
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Leo? Why are you in my phone... and also standing in my kitchen?",
+   "shot": "medium",
+   "focus": "mia",
+   "actors": [
+    {
+     "id": "mleo",
+     "x": 0.85,
+     "expr": "grin",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "who": "mleo",
+   "text": "It's a glitch, Mia. Delete it.",
+   "shot": "close",
+   "focus": "mleo",
+   "actors": [
+    {
+     "id": "mleo",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "But Mia had known Leo since kindergarten.",
+   "shot": "medium",
+   "focus": "mia",
+   "actors": [
+    {
+     "id": "mia",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "The real Leo was lazy, rude, and terrible at piano. This one said *please*.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "mleo",
+     "expr": "happy",
+     "act": "bow"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Okay. What happened at my seventh birthday party?",
+   "shot": "close",
+   "focus": "mia",
+   "actors": [
+    {
+     "id": "mia",
+     "act": "point",
+     "expr": "determined"
+    }
+   ]
+  },
+  {
+   "text": "The fake Leo froze. It only knew the last three weeks.",
+   "shot": "close",
+   "focus": "mleo",
+   "sfx": [
+    "tick"
+   ],
+   "actors": [
+    {
+     "id": "mleo",
+     "expr": "nervous",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "In the phone, the real Leo pointed at a cake. Then at his own face.",
+   "shot": "medium",
+   "focus": 0.68,
+   "props": [
+    {
+     "id": "ck",
+     "type": "cake",
+     "x": 0.45,
+     "candles": 7
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "You fell face first into my cake. You cried for an hour.",
+   "shot": "close",
+   "focus": "mia",
+   "actors": [
+    {
+     "id": "mia",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, a copy can learn your best days. Only you remember your worst ones.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "REAL LEO: CONFIRMED",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Mia knocked twice on the screen.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "medium",
+   "sfx": [
+    "knock",
+    {
+     "name": "knock",
+     "at": 0.4
+    }
+   ],
+   "props": [
+    {
+     "id": "ph",
+     "type": "phone",
+     "x": 0.68,
+     "y": -420,
+     "text": "LEO",
+     "screen": "#111111",
+     "ink": "#FFFFFF",
+     "scale": 1.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "x": 0.3,
+     "act": "reach"
+    },
+    {
+     "id": "mleo",
+     "x": 0.85,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "The real Leo tumbled out. The fake one got sucked in.",
+   "shot": "wide",
+   "flash": true,
+   "sfx": [
+    "whoosh"
+   ],
+   "props": [
+    {
+     "id": "ph",
+     "text": "???"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mleo",
+     "remove": true
+    },
+    {
+     "id": "leo",
+     "x": 0.6,
+     "act": "fall",
+     "expr": "dazed"
+    }
+   ]
+  },
+  {
+   "text": "Leo's back. Still lazy. Still terrible at piano.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "mir",
+     "type": "mirror",
+     "x": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.35,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "But he does his own chores now. Because his reflection is watching. And taking notes.",
+   "shot": "medium",
+   "focus": 0.7,
+   "move": "push",
+   "pause": 0.4,
+   "sfx": [
+    "stinger"
+   ],
+   "actors": [
+    {
+     "id": "mleo",
+     "x": 0.7,
+     "expr": "evil",
+     "hold": {
+      "type": "book"
+     }
+    }
+   ]
+  }
+ ]
+}
