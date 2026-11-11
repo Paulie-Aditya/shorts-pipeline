@@ -26,7 +26,8 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   a late twist, ending on the title card. Aim for 1,300-1,800 words (8+ min) for mid-roll ads. No gore.
 - **horror_shorts / Rules After Dark Shorts**: one rule, one test, a twist shown on screen, ending on the rule card again
   so it loops. 12-14 lines, 33-45 s. See the horror shorts rules in STORY_FORMAT.md. Posted by
-  `.github/workflows/publish-horror.yml` (`python publish.py --channel horror`, videos on the `horror-videos` release).
+  `.github/workflows/publish-horror.yml` (`python publish.py --channel horror`, videos on the `horror-videos` release),
+  3 posted live in one batch at 17:00 IST each day.
 - **history / Wait, That Happened?**: true stories and myths only. Web-search and verify every name, date
   and number; when sources disagree, say so in the script. 1,300-1,800 words, chapters via `card`.
 - Vary every episode (premise, scenes, structure) because YouTube demonetises near-identical

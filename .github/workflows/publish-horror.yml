@@ -1,13 +1,11 @@
 name: publish-horror
-# Rules After Dark: posts the next horror short live (never YouTube-scheduled) at 12:00 and 22:30 IST.
-# Each slot has a backup run an hour later in case GitHub starts the first one late or skips it;
-# --min-gap makes whichever runs second do nothing.
+# Rules After Dark: posts the day's batch of horror shorts live (never YouTube-scheduled) at 17:00 IST.
+# The backup run an hour later covers GitHub starting the first one late or skipping it;
+# --min-gap 20 makes whichever runs second do nothing, while the next day's run still goes ahead.
 on:
   schedule:
-    - cron: "30 6 * * *"   # 12:00 IST
-    - cron: "30 7 * * *"   #   backup
-    - cron: "0 17 * * *"   # 22:30 IST
-    - cron: "0 18 * * *"   #   backup
+    - cron: "30 11 * * *"  # 17:00 IST
+    - cron: "30 12 * * *"  #   backup (18:00 IST)
   workflow_dispatch:
     inputs:
       count:
@@ -26,9 +24,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      COUNT: ${{ inputs.count || '1' }}
-      MIN_GAP: ${{ github.event_name == 'schedule' && '3' || '0' }}
-      MAX_PER_DAY: ${{ github.event_name == 'schedule' && '2' || '0' }}   # also keeps both channels inside the shared API quota
+      # 3 a day: with Blockton's 3 that's 6 uploads (9,600 units), the most the shared 10,000-unit
+      # API quota allows. Raise this only after Google grants a quota increase.
+      COUNT: ${{ inputs.count || '3' }}
+      MIN_GAP: ${{ github.event_name == 'schedule' && '20' || '0' }}
+      MAX_PER_DAY: "0"
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
