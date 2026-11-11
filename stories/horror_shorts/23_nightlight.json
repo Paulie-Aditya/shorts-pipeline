@@ -1,0 +1,193 @@
+{
+ "id": "23_nightlight",
+ "style": "horror_shorts",
+ "title": "If Your Little Sister Begs You to Keep the Light Off... DON'T TURN IT ON #shorts",
+ "description": "Lily's nightlight broke. I brought her a new one. She begged me not to plug it in.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If your little sister begs you to keep the light off... don't turn it on.",
+   "scene": "void",
+   "card": {
+    "top": "IF YOUR SISTER BEGS YOU TO LEAVE THE LIGHT OFF",
+    "text": "DON'T TURN IT ON",
+    "red": "TURN IT ON"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "My little sister's nightlight broke. So I brought her a new one.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "lamp",
+     "id": "lamp",
+     "x": 0.5,
+     "scale": 0.6,
+     "color": "#666666",
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.25,
+     "act": "sit",
+     "expr": "scared"
+    },
+    {
+     "id": "you",
+     "x": 0.75,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "who": "sis",
+   "voice": "af_sky",
+   "speed": 1.05,
+   "text": "No! Leave it off. Please.",
+   "shot": "close",
+   "focus": "sis",
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "who": "sis",
+   "voice": "af_sky",
+   "speed": 0.88,
+   "text": "When it's dark, I can see where he is.",
+   "shot": "close",
+   "focus": "sis",
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "She pointed at the corner. I saw nothing. Just shadows.",
+   "shot": "medium",
+   "focus": 0.85,
+   "move": "pan_right",
+   "actors": [
+    {
+     "id": "sis",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "I didn't believe her. So I plugged in the new light.",
+   "shot": "medium",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "act": "reach",
+     "expr": "smug"
+    }
+   ],
+   "props": [
+    {
+     "id": "lamp",
+     "color": "#FFE58A"
+    }
+   ],
+   "dark": 0.15,
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "The corner was empty. See? Nothing there.",
+   "shot": "medium",
+   "focus": 0.85
+  },
+  {
+   "who": "sis",
+   "voice": "af_sky",
+   "speed": 0.85,
+   "text": "Now I can't see him.",
+   "shot": "close",
+   "focus": "sis",
+   "actors": [
+    {
+     "id": "sis",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "Lily was staring at the space right next to me.",
+   "shot": "close",
+   "focus": "sis",
+   "move": "push",
+   "pause": 0.3
+  },
+  {
+   "text": "Then the bulb flickered. Just once.",
+   "shot": "wide",
+   "flicker": true,
+   "dark": 0.5,
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "text": "And for that one second, I saw how close he'd gotten.",
+   "shot": "wide",
+   "move": "punch",
+   "flicker": false,
+   "red": 0.6,
+   "shake": true,
+   "glitch": true,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.6,
+     "act": "lurk",
+     "look": "you",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if your sister begs you to leave the light off...",
+   "scene": "void",
+   "card": {
+    "top": "IF YOUR SISTER BEGS YOU TO LEAVE THE LIGHT OFF",
+    "text": "DON'T TURN IT ON",
+    "red": "TURN IT ON"
+   },
+   "clear": true
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "id": "19_seatbelt_beep",
+ "style": "horror_shorts",
+ "title": "If Your Car Beeps for a Seatbelt in an Empty Seat... DON'T LOOK BACK #shorts",
+ "description": "Just me and Dad, driving home. Then the car started beeping for the back seat.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If your car beeps for a seatbelt in an empty seat... don't look back.",
+   "scene": "void",
+   "card": {
+    "top": "IF THE SEATBELT LIGHT IS ON FOR AN EMPTY SEAT",
+    "text": "DON'T LOOK BACK",
+    "red": "LOOK BACK"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Just me and Dad, driving home from practice. Nobody in the back.",
+   "scene": "car",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.35
+  },
+  {
+   "text": "Then the car started beeping. Seatbelt light. Back seat.",
+   "shot": "medium",
+   "move": "drift",
+   "sfx": [
+    "ding",
+    {
+     "name": "ding",
+     "at": 0.45
+    },
+    {
+     "name": "ding",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "voice": "am_michael",
+   "text": "Probably a bag on the seat, bud. Don't worry about it.",
+   "shot": "medium"
+  },
+  {
+   "text": "There was no bag. I'd checked when I got in.",
+   "shot": "close",
+   "move": "push",
+   "dark": 0.45
+  },
+  {
+   "text": "Then the beeping stopped. Like someone had buckled up.",
+   "shot": "close",
+   "sfx": [
+    "tick"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Dad's eyes went to the rearview mirror. And stayed there.",
+   "shot": "medium",
+   "dark": 0.5,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "voice": "am_michael",
+   "speed": 0.82,
+   "text": "Whatever you do. Don't turn around.",
+   "shot": "close",
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "His hands were shaking on the wheel.",
+   "shot": "medium",
+   "shake": true
+  },
+  {
+   "text": "Then something leaned forward. Between our seats.",
+   "shot": "wide",
+   "red": 0.5,
+   "move": "punch",
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true,
+     "size": 0.85
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "voice": "am_onyx",
+   "speed": 0.72,
+   "text": "Which one of you is getting out?",
+   "shot": "close",
+   "focus": "it",
+   "red": 0.6,
+   "glitch": true,
+   "sfx": [
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if the seatbelt light is on for an empty seat...",
+   "scene": "void",
+   "card": {
+    "top": "IF THE SEATBELT LIGHT IS ON FOR AN EMPTY SEAT",
+    "text": "DON'T LOOK BACK",
+    "red": "LOOK BACK"
+   },
+   "clear": true
+  }
+ ]
+}

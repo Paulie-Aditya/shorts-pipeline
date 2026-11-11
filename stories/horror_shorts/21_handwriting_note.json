@@ -1,0 +1,198 @@
+{
+ "id": "21_handwriting_note",
+ "style": "horror_shorts",
+ "title": "If You Find a Note in Your Own Handwriting... DON'T DO WHAT IT SAYS #shorts",
+ "description": "I woke up with a note on my pillow. My handwriting. I don't remember writing it.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If you find a note in your own handwriting... don't do what it says.",
+   "scene": "void",
+   "card": {
+    "top": "IF YOU FIND A NOTE IN YOUR HANDWRITING",
+    "text": "DON'T DO WHAT IT SAYS",
+    "red": "DO WHAT IT SAYS"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "I woke up with a note on my pillow. In my handwriting.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "act": "sit",
+     "expr": "sleepy",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "id": "note",
+     "text": "GO TO THE BASEMENT. ALONE.",
+     "x": 0.64,
+     "y": -330,
+     "scale": 0.75,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "Go to the basement. Alone.",
+   "shot": "close",
+   "focus": 0.64,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "I don't remember writing it. So I didn't go.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Next morning, another one. Why didn't you come?",
+   "shot": "close",
+   "focus": 0.64,
+   "props": [
+    {
+     "id": "note",
+     "text": "WHY DIDN'T YOU COME?"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "That night I hid every pen in the house.",
+   "shot": "medium",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "determined"
+    }
+   ],
+   "props": [
+    {
+     "id": "note",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "At three a.m., I woke up standing in the hallway. Holding a pencil.",
+   "scene": "hallway",
+   "trans": "fade",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "act": "still",
+     "expr": "dazed"
+    }
+   ],
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "The basement door was open. A note was taped to it.",
+   "shot": "medium",
+   "focus": 0.68,
+   "move": "push",
+   "props": [
+    {
+     "type": "door",
+     "id": "bd",
+     "x": 0.68,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "open": 0.6,
+     "silent": true
+    },
+    {
+     "type": "letter",
+     "id": "n2",
+     "x": 0.68,
+     "y": -470,
+     "scale": 0.5,
+     "text": "THANKS",
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "voice": "am_onyx",
+   "speed": 0.78,
+   "text": "Thanks for the practice. I don't need your hands anymore.",
+   "shot": "close",
+   "focus": 0.68,
+   "red": 0.4,
+   "glitch": true
+  },
+  {
+   "text": "Then something walked up the basement stairs. Writing my name.",
+   "shot": "wide",
+   "move": "punch",
+   "red": 0.6,
+   "shake": true,
+   "props": [
+    {
+     "id": "n2",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.72,
+     "act": "lurk",
+     "look": "you",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if you find a note in your own handwriting...",
+   "scene": "void",
+   "card": {
+    "top": "IF YOU FIND A NOTE IN YOUR HANDWRITING",
+    "text": "DON'T DO WHAT IT SAYS",
+    "red": "DO WHAT IT SAYS"
+   },
+   "clear": true
+  }
+ ]
+}

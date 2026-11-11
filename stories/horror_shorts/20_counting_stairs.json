@@ -1,0 +1,177 @@
+{
+ "id": "20_counting_stairs",
+ "style": "horror_shorts",
+ "title": "If You Hear Something Counting the Stairs... DON'T SAY THE LAST NUMBER #shorts",
+ "description": "Thirteen steps. Something counted them on its way up. It stopped at twelve and waited.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If you hear something counting the stairs... don't say the last number.",
+   "scene": "void",
+   "card": {
+    "top": "IF SOMETHING COUNTS THE STAIRS",
+    "text": "DON'T SAY THE LAST NUMBER",
+    "red": "SAY"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Our staircase has thirteen steps. Remember that.",
+   "scene": "staircase",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.8,
+     "expr": "sleepy",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "text": "Last night, from the bottom of the stairs, a voice started counting.",
+   "shot": "medium",
+   "focus": 0.35,
+   "dark": 0.55,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "voice": "am_onyx",
+   "speed": 0.72,
+   "text": "One. Two. Three.",
+   "shot": "medium",
+   "focus": 0.35,
+   "sfx": [
+    "step",
+    {
+     "name": "step",
+     "at": 0.4
+    },
+    {
+     "name": "step",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "text": "With every number, something climbed one step closer.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "voice": "am_onyx",
+   "speed": 0.72,
+   "text": "Nine. Ten. Eleven. Twelve.",
+   "shot": "medium",
+   "focus": 0.6,
+   "move": "push",
+   "red": 0.2,
+   "sfx": [
+    "step",
+    {
+     "name": "step",
+     "at": 0.3
+    },
+    {
+     "name": "step",
+     "at": 0.55
+    },
+    {
+     "name": "step",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Then it stopped. One step from the top. One step from me.",
+   "shot": "close",
+   "focus": "you",
+   "red": 0,
+   "actors": [
+    {
+     "id": "you",
+     "act": "tremble",
+     "expr": "terrified"
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "It couldn't say thirteen. It needed someone else to say it.",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.6
+  },
+  {
+   "text": "I held my breath. Then, from her room, my little sister mumbled in her sleep.",
+   "shot": "close",
+   "focus": "you",
+   "move": "drift"
+  },
+  {
+   "voice": "af_sky",
+   "speed": 0.8,
+   "text": "Thirteen.",
+   "shot": "close",
+   "focus": "you",
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Lily always counts along.",
+   "shot": "wide",
+   "move": "punch",
+   "red": 0.6,
+   "shake": true,
+   "glitch": true,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.6,
+     "act": "lurk",
+     "look": "you",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if something counts the stairs...",
+   "scene": "void",
+   "card": {
+    "top": "IF SOMETHING COUNTS THE STAIRS",
+    "text": "DON'T SAY THE LAST NUMBER",
+    "red": "SAY"
+   },
+   "clear": true
+  }
+ ]
+}

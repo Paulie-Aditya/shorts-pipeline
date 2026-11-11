@@ -1,0 +1,225 @@
+{
+ "id": "14_wifi_device",
+ "style": "horror_shorts",
+ "title": "If There's an Unknown Device on Your Wi-Fi... DON'T DISCONNECT IT #shorts",
+ "description": "Four phones, the TV, Dad's laptop. Six devices. The router said seven. The seventh was named UNDER YOUR BED.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If there's ever an extra device on your Wi-Fi... don't disconnect it.",
+   "scene": "void",
+   "card": {
+    "top": "IF THERE'S AN EXTRA DEVICE ON YOUR WI-FI",
+    "text": "DON'T DISCONNECT IT",
+    "red": "DISCONNECT"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "I was checking who was hogging our Wi-Fi. Four phones, the TV, Dad's laptop. Six.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "props": [
+    {
+     "type": "table",
+     "id": "stand",
+     "x": 0.3,
+     "scale": 0.75,
+     "color": "#BBBBBB",
+     "silent": true
+    },
+    {
+     "type": "tv",
+     "id": "tv",
+     "x": 0.3,
+     "y": -190,
+     "scale": 1.0,
+     "screen": "#202020",
+     "text": "DEVICES: 6",
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.76,
+     "act": "sit",
+     "look": "left",
+     "expr": "bored"
+    }
+   ]
+  },
+  {
+   "text": "The router said *seven*.",
+   "shot": "medium",
+   "focus": 0.3,
+   "move": "punch",
+   "props": [
+    {
+     "id": "tv",
+     "text": "DEVICES: 7"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "The seventh one was named... under your bed.",
+   "shot": "close",
+   "focus": 0.3,
+   "red": 0.2,
+   "props": [
+    {
+     "id": "tv",
+     "text": "UNDER_YOUR_BED"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Connected for three years. Since the night we moved in.",
+   "shot": "medium",
+   "focus": 0.3,
+   "red": 0,
+   "props": [
+    {
+     "id": "tv",
+     "text": "ONLINE: 3 YEARS"
+    }
+   ]
+  },
+  {
+   "text": "Probably a neighbor, I told myself. I hit disconnect.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "smug"
+    }
+   ],
+   "props": [
+    {
+     "id": "tv",
+     "text": "DISCONNECTED"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "Upstairs, something hit the floor. Hard.",
+   "shot": "wide",
+   "shake": true,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then a new device connected.",
+   "shot": "medium",
+   "focus": 0.3,
+   "flicker": true,
+   "props": [
+    {
+     "id": "tv",
+     "text": "NEW DEVICE"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Behind the couch.",
+   "shot": "close",
+   "focus": 0.3,
+   "flicker": false,
+   "red": 0.3,
+   "props": [
+    {
+     "id": "tv",
+     "text": "BEHIND_THE_COUCH"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "I was sitting on the couch.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "It was never spying on us. It was hiding. And I'd just kicked it out.",
+   "shot": "wide",
+   "red": 0.6,
+   "shake": true,
+   "glitch": true,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.9,
+     "act": "lurk",
+     "look": "you",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "id": "tv",
+     "text": "LET ME BACK IN"
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if there's an extra device on your Wi-Fi...",
+   "scene": "void",
+   "card": {
+    "top": "IF THERE'S AN EXTRA DEVICE ON YOUR WI-FI",
+    "text": "DON'T DISCONNECT IT",
+    "red": "DISCONNECT"
+   },
+   "clear": true
+  }
+ ]
+}

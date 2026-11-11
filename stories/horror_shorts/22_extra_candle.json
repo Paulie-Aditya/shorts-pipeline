@@ -1,0 +1,199 @@
+{
+ "id": "22_extra_candle",
+ "style": "horror_shorts",
+ "title": "If Your Birthday Cake Has One Extra Candle... DON'T BLOW IT OUT #shorts",
+ "description": "Lily turned five. There were six candles on the cake. Grandma always said the extra one is for the guest.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If a birthday cake has one extra candle... don't blow it out.",
+   "scene": "void",
+   "card": {
+    "top": "IF YOUR CAKE HAS ONE EXTRA CANDLE",
+    "text": "DON'T BLOW IT OUT",
+    "red": "BLOW IT OUT"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "My little sister turned five. Mom turned off the lights and brought out the cake.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "table",
+     "id": "tb",
+     "x": 0.5,
+     "scale": 1.0,
+     "color": "#DDDDDD",
+     "silent": true
+    },
+    {
+     "type": "cake",
+     "id": "cake",
+     "x": 0.5,
+     "y": -175,
+     "scale": 0.9,
+     "candles": 6,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.2,
+     "expr": "happy"
+    },
+    {
+     "id": "mom",
+     "x": 0.82,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Six candles.",
+   "shot": "close",
+   "focus": 0.5,
+   "move": "push",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Grandma's rule. The extra candle is for the guest. You never blow it out.",
+   "shot": "medium",
+   "focus": 0.5
+  },
+  {
+   "who": "sis",
+   "voice": "af_sky",
+   "text": "What guest?",
+   "shot": "close",
+   "focus": "sis",
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "who": "mom",
+   "voice": "af_nicole",
+   "text": "Just make a wish, sweetie.",
+   "shot": "close",
+   "focus": "mom"
+  },
+  {
+   "text": "Lily took a huge breath. And blew out *all six*.",
+   "shot": "medium",
+   "focus": 0.4,
+   "props": [
+    {
+     "id": "cake",
+     "candles": 0
+    }
+   ],
+   "dark": 0.85,
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In the dark, someone laughed. Mom wasn't laughing. Neither was I.",
+   "shot": "wide",
+   "dark": 0.85,
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.3
+  },
+  {
+   "voice": "am_onyx",
+   "speed": 0.72,
+   "text": "You blew out my candle. So I get *your* wish.",
+   "shot": "wide",
+   "dark": 0.85,
+   "red": 0.4,
+   "glitch": true
+  },
+  {
+   "who": "mom",
+   "voice": "af_nicole",
+   "speed": 0.9,
+   "text": "Lily... what did you wish for?",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.6,
+   "red": 0,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "who": "sis",
+   "voice": "af_sky",
+   "speed": 0.85,
+   "text": "I wished Mom would never leave.",
+   "shot": "close",
+   "focus": "sis",
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "When the lights came back on, Mom's chair was empty. And something was smiling in it.",
+   "shot": "wide",
+   "dark": 0.3,
+   "red": 0.6,
+   "shake": true,
+   "actors": [
+    {
+     "id": "mom",
+     "remove": true
+    },
+    {
+     "id": "it",
+     "x": 0.72,
+     "act": "sit",
+     "look": "sis",
+     "silent_enter": true,
+     "size": 0.9
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if your cake has one extra candle...",
+   "scene": "void",
+   "card": {
+    "top": "IF YOUR CAKE HAS ONE EXTRA CANDLE",
+    "text": "DON'T BLOW IT OUT",
+    "red": "BLOW IT OUT"
+   },
+   "clear": true
+  }
+ ]
+}

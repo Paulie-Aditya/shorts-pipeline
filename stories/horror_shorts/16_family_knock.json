@@ -1,0 +1,225 @@
+{
+ "id": "16_family_knock",
+ "style": "horror_shorts",
+ "title": "If Someone Knocks Your Family's Secret Knock... Plus One... DON'T OPEN THE DOOR #shorts",
+ "description": "Our family knock is four. That's how you know it's us. Tonight, someone knocked five.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If someone knocks your family's secret knock, plus one... don't open the door.",
+   "scene": "void",
+   "card": {
+    "top": "IF SOMEONE KNOCKS ONE TOO MANY TIMES",
+    "text": "DON'T OPEN THE DOOR",
+    "red": "OPEN"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Our family has a secret knock. Four knocks. That's how you know it's us.",
+   "scene": "front_door",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "look": "right",
+     "expr": "neutral"
+    }
+   ]
+  },
+  {
+   "text": "Tonight I was home alone. Then someone knocked.",
+   "dark": 0.5,
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    {
+     "name": "knock",
+     "at": 0.75
+    }
+   ]
+  },
+  {
+   "text": "One. Two. Three. Four.",
+   "dark": 0.5,
+   "shot": "close",
+   "focus": 0.5,
+   "sfx": [
+    {
+     "name": "knock",
+     "at": 0.05
+    },
+    {
+     "name": "knock",
+     "at": 0.3
+    },
+    {
+     "name": "knock",
+     "at": 0.55
+    },
+    {
+     "name": "knock",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Five.",
+   "dark": 0.5,
+   "shot": "close",
+   "focus": 0.5,
+   "move": "punch",
+   "shake": true,
+   "sfx": [
+    {
+     "name": "knock",
+     "at": 0.0
+    },
+    "heartbeat"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Nobody said a word. The handle didn't move. So I texted Mom.",
+   "dark": 0.5,
+   "shot": "medium",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "hold": {
+      "type": "phone"
+     },
+     "expr": "nervous"
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "Are you at the door? She wrote back: Did you count the knocks?",
+   "dark": 0.3,
+   "shot": "medium",
+   "focus": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "scr",
+     "x": 0.55,
+     "y": -300,
+     "screen": "#111111",
+     "ink": "#000000",
+     "scale": 0.8,
+     "text": "MOM: did you count the knocks?",
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "Yes. Five.",
+   "dark": 0.3,
+   "shot": "medium",
+   "focus": 0.55,
+   "props": [
+    {
+     "id": "scr",
+     "text": "ME: yes. five"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "The fifth one wasn't at the door.",
+   "dark": 0.3,
+   "shot": "close",
+   "focus": 0.55,
+   "red": 0.3,
+   "flicker": true,
+   "props": [
+    {
+     "id": "scr",
+     "text": "MOM: the 5th one wasn't at the door"
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "I hadn't listened to where they came from. I'd just counted.",
+   "dark": 0.55,
+   "shot": "close",
+   "focus": "you",
+   "flicker": false,
+   "props": [
+    {
+     "id": "scr",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "Then, very softly, right behind me... a sixth.",
+   "dark": 0.45,
+   "shot": "wide",
+   "red": 0.6,
+   "shake": true,
+   "glitch": true,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.1,
+     "act": "lurk",
+     "look": "you",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "knock",
+     "at": 0.7
+    },
+    {
+     "name": "stinger",
+     "at": 0.8
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if someone knocks one too many times...",
+   "scene": "void",
+   "card": {
+    "top": "IF SOMEONE KNOCKS ONE TOO MANY TIMES",
+    "text": "DON'T OPEN THE DOOR",
+    "red": "OPEN"
+   },
+   "clear": true
+  }
+ ]
+}

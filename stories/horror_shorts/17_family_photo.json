@@ -1,0 +1,212 @@
+{
+ "id": "17_family_photo",
+ "style": "horror_shorts",
+ "title": "If There's Someone New in Your Family Photo... DON'T SAY ANYTHING #shorts",
+ "description": "Same couch, same pose, four of us, every year. This year's photo came back with five.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If there's ever someone new in your family photo... don't say anything.",
+   "scene": "void",
+   "card": {
+    "top": "IF THERE'S SOMEONE NEW IN THE FAMILY PHOTO",
+    "text": "DON'T SAY ANYTHING",
+    "red": "SAY ANYTHING"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every year we take a family photo. Same couch. Same pose. Four of us.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.15,
+   "flash": true,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.18,
+     "expr": "happy"
+    },
+    {
+     "id": "dad",
+     "x": 0.39,
+     "expr": "happy"
+    },
+    {
+     "id": "sis",
+     "x": 0.61,
+     "expr": "happy"
+    },
+    {
+     "id": "you",
+     "x": 0.82,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "This year, Dad picked up the prints. And went very quiet.",
+   "shot": "medium",
+   "focus": "dad",
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "blank",
+     "hold": {
+      "type": "letter"
+     }
+    }
+   ]
+  },
+  {
+   "text": "There were *five* of us in the picture.",
+   "shot": "close",
+   "focus": "dad",
+   "move": "push",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Standing behind the couch. Right behind me. Smiling.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "who": "mom",
+   "voice": "af_nicole",
+   "speed": 0.85,
+   "text": "Nobody say anything. Just put it in a frame.",
+   "shot": "close",
+   "focus": "mom",
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "who": "sis",
+   "voice": "af_sky",
+   "text": "But who's the tall one?",
+   "shot": "close",
+   "focus": "sis",
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "confused",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "Mom went white. Dad dropped the photo.",
+   "shot": "wide",
+   "shake": true,
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "dad",
+     "act": "idle",
+     "hold": null,
+     "expr": "shocked"
+    },
+    {
+     "id": "mom",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "We looked at it together. The tall one was *gone*.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "letter",
+     "id": "ph",
+     "x": 0.5,
+     "y": -420,
+     "scale": 0.9,
+     "text": "FAMILY 2026",
+     "silent": true
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "And behind me, the couch cushion slowly sank.",
+   "shot": "close",
+   "focus": "you",
+   "props": [
+    {
+     "id": "ph",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "It only steps out of the picture when someone *notices* it.",
+   "shot": "wide",
+   "move": "punch",
+   "red": 0.6,
+   "shake": true,
+   "glitch": true,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.7,
+     "act": "lurk",
+     "look": "you",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if there's someone new in your family photo...",
+   "scene": "void",
+   "card": {
+    "top": "IF THERE'S SOMEONE NEW IN THE FAMILY PHOTO",
+    "text": "DON'T SAY ANYTHING",
+    "red": "SAY ANYTHING"
+   },
+   "clear": true
+  }
+ ]
+}

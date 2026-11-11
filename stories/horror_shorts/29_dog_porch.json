@@ -1,0 +1,185 @@
+{
+ "id": "29_dog_porch",
+ "style": "horror_shorts",
+ "title": "If Your Dog Refuses to Come Back Inside at Night... DON'T GO OUT TO GET HER #shorts",
+ "description": "Pepper always comes running when I call. Tonight she sat on the porch, staring past me into the house.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If your dog refuses to come back inside at night... don't go out to get her.",
+   "scene": "void",
+   "card": {
+    "top": "IF YOUR DOG WON'T COME BACK INSIDE",
+    "text": "DON'T GO OUT TO GET HER",
+    "red": "GO OUT"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every night I let Pepper out. She always comes running when I call.",
+   "scene": "front_door",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "look": "right",
+     "expr": "neutral"
+    },
+    {
+     "id": "dog",
+     "x": 0.75,
+     "act": "sit",
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "who": "you",
+   "voice": "am_puck",
+   "speed": 0.95,
+   "text": "Pepper! Come on, girl. Inside!",
+   "dark": 0.5,
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "act": "wave"
+    }
+   ]
+  },
+  {
+   "text": "She didn't move. She just stared past me. Into the house.",
+   "dark": 0.5,
+   "shot": "close",
+   "focus": "dog",
+   "actors": [
+    {
+     "id": "dog",
+     "act": "stare"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Then she started growling. At the hallway behind me.",
+   "dark": 0.55,
+   "shot": "medium",
+   "focus": 0.3,
+   "move": "pan_left",
+   "actors": [
+    {
+     "id": "dog",
+     "act": "bark"
+    }
+   ]
+  },
+  {
+   "text": "So I stepped out onto the porch to grab her collar.",
+   "dark": 0.55,
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.62,
+     "act": "walk",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "The door swung shut behind me.",
+   "dark": 0.6,
+   "shot": "wide",
+   "shake": true,
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "The porch light clicked off. And the lock turned. From the inside.",
+   "dark": 0.75,
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "tick",
+    {
+     "name": "rattle",
+     "at": 0.6
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Pepper leaned against my legs. Calm. Like we were finally safe.",
+   "dark": 0.75,
+   "shot": "close",
+   "focus": "dog",
+   "actors": [
+    {
+     "id": "dog",
+     "act": "wag"
+    }
+   ]
+  },
+  {
+   "text": "She wasn't keeping me out. She was getting me out.",
+   "dark": 0.75,
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "Through the glass, something walked past. Up the stairs. Toward Mom and Dad's room.",
+   "dark": 0.55,
+   "shot": "wide",
+   "red": 0.6,
+   "shake": true,
+   "glitch": true,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.42,
+     "act": "walk",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "footsteps",
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if your dog won't come back inside...",
+   "scene": "void",
+   "card": {
+    "top": "IF YOUR DOG WON'T COME BACK INSIDE",
+    "text": "DON'T GO OUT TO GET HER",
+    "red": "GO OUT"
+   },
+   "clear": true
+  }
+ ]
+}

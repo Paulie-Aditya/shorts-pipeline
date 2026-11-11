@@ -1,0 +1,203 @@
+{
+ "id": "11_extra_chair",
+ "style": "horror_shorts",
+ "title": "If There's an Extra Chair at Dinner... DON'T ASK WHO IT'S FOR #shorts",
+ "description": "Four of us. Four chairs. Tonight there were five, and Mom set five plates.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If there's ever an extra chair at dinner... don't ask who it's for.",
+   "scene": "void",
+   "card": {
+    "top": "IF THERE'S AN EXTRA CHAIR AT DINNER",
+    "text": "DON'T ASK WHO IT'S FOR",
+    "red": "ASK"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "There are four of us. Four chairs at the table. My whole life.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.25,
+   "props": [
+    {
+     "type": "chair",
+     "id": "c1",
+     "x": 0.14,
+     "color": "#DDDDDD",
+     "scale": 0.7,
+     "silent": true
+    },
+    {
+     "type": "chair",
+     "id": "c2",
+     "x": 0.32,
+     "color": "#DDDDDD",
+     "scale": 0.7,
+     "silent": true
+    },
+    {
+     "type": "chair",
+     "id": "c3",
+     "x": 0.68,
+     "color": "#DDDDDD",
+     "scale": 0.7,
+     "silent": true
+    },
+    {
+     "type": "chair",
+     "id": "c4",
+     "x": 0.86,
+     "color": "#DDDDDD",
+     "scale": 0.7,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "Tonight there were *five*. Squeezed right in the middle.",
+   "shot": "medium",
+   "focus": 0.5,
+   "move": "push",
+   "props": [
+    {
+     "type": "chair",
+     "id": "c5",
+     "x": 0.5,
+     "color": "#BBBBBB",
+     "scale": 0.7
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "Mom set five plates. Nobody said a word about it.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.22,
+     "expr": "blank"
+    },
+    {
+     "id": "you",
+     "x": 0.78,
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "who": "you",
+   "voice": "am_puck",
+   "speed": 0.95,
+   "text": "Mom... who's the fifth chair for?",
+   "shot": "close",
+   "focus": "you"
+  },
+  {
+   "who": "mom",
+   "voice": "af_nicole",
+   "speed": 0.85,
+   "text": "You weren't supposed to ask.",
+   "shot": "close",
+   "focus": "mom",
+   "flicker": true,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "She backed away from the table. Slowly. Like it might bite.",
+   "shot": "wide",
+   "flicker": false,
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.1,
+     "act": "cower"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "Then the fifth chair slid out. By itself.",
+   "shot": "medium",
+   "focus": 0.5,
+   "shake": true,
+   "sfx": [
+    "scratch",
+    "heartbeat"
+   ]
+  },
+  {
+   "who": "mom",
+   "voice": "af_nicole",
+   "speed": 0.8,
+   "text": "The chair is for whoever asks.",
+   "shot": "close",
+   "focus": "mom",
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Something sat down in it. And turned to face *me*.",
+   "shot": "wide",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "sit",
+     "look": "you",
+     "silent_enter": true,
+     "size": 0.9
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Mom says it's been waiting eleven years for someone to ask.",
+   "shot": "close",
+   "focus": "it",
+   "red": 0.6,
+   "sfx": [
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if there's an extra chair at dinner...",
+   "scene": "void",
+   "card": {
+    "top": "IF THERE'S AN EXTRA CHAIR AT DINNER",
+    "text": "DON'T ASK WHO IT'S FOR",
+    "red": "ASK"
+   },
+   "clear": true
+  }
+ ]
+}

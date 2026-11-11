@@ -1,0 +1,197 @@
+{
+ "id": "24_baby_monitor",
+ "style": "horror_shorts",
+ "title": "If the Baby Monitor Picks Up Two People Breathing... DON'T GO IN #shorts",
+ "description": "Lily still has her old baby monitor. Last night it picked up two people breathing. She sleeps alone.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If the baby monitor ever picks up two people breathing... don't go in.",
+   "scene": "void",
+   "card": {
+    "top": "IF THE MONITOR HEARS TWO PEOPLE BREATHING",
+    "text": "DON'T GO IN",
+    "red": "GO IN"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "My sister still has her old baby monitor. The other half lives in my room.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "screen",
+     "id": "scr",
+     "x": 0.66,
+     "y": -360,
+     "screen": "#111111",
+     "ink": "#FFFFFF",
+     "scale": 0.8,
+     "text": "LILY'S ROOM",
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "act": "sit",
+     "expr": "sleepy",
+     "look": "right"
+    }
+   ]
+  },
+  {
+   "text": "Every night, I fall asleep to her breathing. Slow and soft.",
+   "shot": "medium",
+   "focus": 0.66,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Last night, I heard *two*. One slow. One fast.",
+   "shot": "close",
+   "focus": 0.66,
+   "move": "push",
+   "sfx": [
+    "whisper",
+    {
+     "name": "whisper",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "text": "She sleeps alone.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "I crept down the hall and opened her door. Lily was asleep. Alone.",
+   "scene": "bedroom",
+   "trans": "fade",
+   "shot": "wide",
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "bed",
+     "id": "bed",
+     "x": 0.62,
+     "scale": 0.9,
+     "lump": 40,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.2,
+     "act": "sneak",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "I checked the closet. Under the bed. Nothing.",
+   "shot": "medium",
+   "focus": 0.5,
+   "move": "pan_right"
+  },
+  {
+   "text": "Then I heard it on her monitor. Coming from *my* room.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "Fast breathing. In my bed. Waiting for me to come back.",
+   "shot": "close",
+   "focus": "you",
+   "red": 0.3,
+   "actors": [
+    {
+     "id": "you",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "voice": "af_sky",
+   "speed": 0.82,
+   "text": "It used to sleep in here. I told it your bed was warmer.",
+   "shot": "medium",
+   "focus": 0.62,
+   "red": 0.4,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "And down the hall, my bedroom door creaked open.",
+   "shot": "wide",
+   "red": 0.6,
+   "shake": true,
+   "glitch": true,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.8,
+     "act": "lurk",
+     "look": "you",
+     "silent_enter": true,
+     "size": 0.9
+    }
+   ],
+   "sfx": [
+    "creak",
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if the monitor hears two people breathing...",
+   "scene": "void",
+   "card": {
+    "top": "IF THE MONITOR HEARS TWO PEOPLE BREATHING",
+    "text": "DON'T GO IN",
+    "red": "GO IN"
+   },
+   "clear": true
+  }
+ ]
+}

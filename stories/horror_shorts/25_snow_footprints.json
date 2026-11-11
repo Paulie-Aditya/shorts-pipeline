@@ -1,0 +1,203 @@
+{
+ "id": "25_snow_footprints",
+ "style": "horror_shorts",
+ "title": "If Footprints in the Snow Lead to Your Door But Not Away... DON'T OPEN IT #shorts",
+ "description": "Fresh snow. One set of bare footprints from the woods to our front door. None going back.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If footprints in the snow lead to your door, but not away... don't open it.",
+   "scene": "void",
+   "card": {
+    "top": "IF FOOTPRINTS LEAD TO YOUR DOOR",
+    "text": "DON'T OPEN IT TO LOOK",
+    "red": "OPEN IT"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "It snowed all night. In the morning, there was one set of footprints in our yard.",
+   "scene": "outside",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "neutral",
+     "look": "right"
+    }
+   ]
+  },
+  {
+   "text": "From the woods, straight to our front door. But none going back.",
+   "dark": 0.35,
+   "shot": "medium",
+   "focus": 0.55,
+   "move": "pan_right",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "who": "mom",
+   "voice": "af_nicole",
+   "text": "Probably the mail carrier, sweetie.",
+   "dark": 0.35,
+   "shot": "medium",
+   "focus": "mom",
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.78,
+     "expr": "bored"
+    }
+   ]
+  },
+  {
+   "who": "you",
+   "voice": "am_puck",
+   "speed": 0.95,
+   "text": "On a Sunday? Barefoot?",
+   "dark": 0.35,
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "I opened the front door to get a better look.",
+   "scene": "front_door",
+   "shot": "wide",
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.5,
+     "y": -40,
+     "scale": 1.65,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "open": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "look": "right",
+     "expr": "neutral"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "Nothing on the porch. The prints just stopped at our doormat.",
+   "dark": 0.45,
+   "shot": "medium",
+   "focus": 0.5
+  },
+  {
+   "text": "When I turned around, there were wet footprints on the floor. Behind me.",
+   "dark": 0.5,
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "look": "left",
+     "facing": "left",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Up the stairs. Across my room. Under my bed.",
+   "scene": "bedroom",
+   "trans": "fade",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "bed",
+     "id": "bed",
+     "x": 0.55,
+     "scale": 0.9,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "tick",
+    {
+     "name": "tick",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Still wet.",
+   "shot": "close",
+   "focus": 0.55,
+   "dark": 0.5,
+   "pause": 0.4
+  },
+  {
+   "voice": "am_onyx",
+   "speed": 0.72,
+   "text": "Thanks for opening the door. That's all I needed.",
+   "shot": "medium",
+   "focus": 0.55,
+   "move": "punch",
+   "red": 0.6,
+   "shake": true,
+   "glitch": true,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.42,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true,
+     "size": 0.75
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if footprints lead to your door...",
+   "scene": "void",
+   "card": {
+    "top": "IF FOOTPRINTS LEAD TO YOUR DOOR",
+    "text": "DON'T OPEN IT TO LOOK",
+    "red": "OPEN IT"
+   },
+   "clear": true
+  }
+ ]
+}

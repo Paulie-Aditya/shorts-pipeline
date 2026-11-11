@@ -1,0 +1,179 @@
+{
+ "id": "27_foggy_handprints",
+ "style": "horror_shorts",
+ "title": "If Handprints Appear on Your Foggy Bathroom Mirror... DON'T WIPE THEM #shorts",
+ "description": "After every shower, small handprints in the fog. Pressed on the inside of the glass.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If handprints appear on your foggy mirror... don't wipe them away.",
+   "scene": "void",
+   "card": {
+    "top": "IF HANDPRINTS APPEAR ON A FOGGY MIRROR",
+    "text": "DON'T WIPE THEM",
+    "red": "WIPE THEM"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "After every shower, the mirror fogs up. And there are handprints.",
+   "scene": "bathroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.2,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "look": "right",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "Small ones. Like a kid's. Pressed on the *inside* of the glass.",
+   "shot": "close",
+   "focus": 0.5,
+   "move": "push",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "who": "mom",
+   "voice": "af_nicole",
+   "text": "Old smudges, sweetie. Don't be silly.",
+   "shot": "medium",
+   "focus": "mom",
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.78,
+     "expr": "bored"
+    }
+   ]
+  },
+  {
+   "text": "Tonight, there were words in the fog too.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "mom",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "voice": "af_sky",
+   "speed": 0.78,
+   "text": "Don't wipe.",
+   "shot": "close",
+   "focus": 0.5,
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Of course I wiped it.",
+   "shot": "medium",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.38,
+     "act": "reach",
+     "expr": "determined"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In the glass, a little girl was pressed against the other side. Shaking her head.",
+   "shot": "close",
+   "focus": 0.5,
+   "red": 0.25,
+   "glitch": true
+  },
+  {
+   "text": "She wasn't looking at me. She was looking *behind* me.",
+   "shot": "close",
+   "focus": "you",
+   "red": 0.25,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "The fog wasn't hiding her. It was hiding *me*.",
+   "shot": "medium",
+   "focus": 0.4,
+   "red": 0.35
+  },
+  {
+   "text": "I turned around.",
+   "shot": "close",
+   "focus": "you",
+   "move": "pan_left",
+   "actors": [
+    {
+     "id": "you",
+     "look": "left",
+     "facing": "left"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "And now nothing was.",
+   "shot": "wide",
+   "move": "punch",
+   "red": 0.6,
+   "shake": true,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.12,
+     "act": "lurk",
+     "look": "you",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if handprints appear on a foggy mirror...",
+   "scene": "void",
+   "card": {
+    "top": "IF HANDPRINTS APPEAR ON A FOGGY MIRROR",
+    "text": "DON'T WIPE THEM",
+    "red": "WIPE THEM"
+   },
+   "clear": true
+  }
+ ]
+}

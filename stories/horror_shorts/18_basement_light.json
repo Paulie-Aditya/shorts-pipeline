@@ -1,0 +1,170 @@
+{
+ "id": "18_basement_light",
+ "style": "horror_shorts",
+ "title": "If the Basement Light Is On and Nobody Left It On... DON'T TURN IT OFF #shorts",
+ "description": "Dad's only rule since we moved in: if the basement light is on, leave it on. I thought it was about the electric bill.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If the basement light is on, and nobody left it on... don't turn it off.",
+   "scene": "void",
+   "card": {
+    "top": "IF THE BASEMENT LIGHT IS ON",
+    "text": "DON'T TURN IT OFF",
+    "red": "TURN IT OFF"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Since we moved in, Dad had one rule. If the basement light is on, leave it on.",
+   "scene": "basement",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.2,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "bored"
+    },
+    {
+     "id": "dad",
+     "x": 0.72,
+     "expr": "neutral",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "I figured it was about the electric bill.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Last night Dad was away. And the light was on again.",
+   "shot": "wide",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "Nobody had been down there all week. So I flipped the switch.",
+   "shot": "medium",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "act": "reach"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "In the dark, something sighed. Like it had held its breath for years.",
+   "shot": "wide",
+   "dark": 0.92,
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "I flipped it back on. The bulb buzzed. Flickered.",
+   "shot": "wide",
+   "dark": 0.25,
+   "flicker": true,
+   "sfx": [
+    "tick",
+    "zap"
+   ]
+  },
+  {
+   "text": "And in the far corner, something was crouched against the wall.",
+   "shot": "medium",
+   "focus": 0.82,
+   "flicker": false,
+   "red": 0.3,
+   "move": "push",
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.84,
+     "act": "cower",
+     "look": "you",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Squinting. Shielding its eyes from the bulb.",
+   "shot": "close",
+   "focus": "it"
+  },
+  {
+   "text": "The light was never left on by accident. It kept that thing in the corner.",
+   "shot": "medium",
+   "focus": 0.6,
+   "red": 0.4
+  },
+  {
+   "text": "Then the bulb popped.",
+   "shot": "wide",
+   "dark": 0.95,
+   "red": 0.6,
+   "shake": true,
+   "glitch": true,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.6,
+     "act": "lurk"
+    }
+   ],
+   "sfx": [
+    "zap",
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if the basement light is on...",
+   "scene": "void",
+   "card": {
+    "top": "IF THE BASEMENT LIGHT IS ON",
+    "text": "DON'T TURN IT OFF",
+    "red": "TURN IT OFF"
+   },
+   "clear": true
+  }
+ ]
+}

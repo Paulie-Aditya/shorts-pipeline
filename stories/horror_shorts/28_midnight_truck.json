@@ -1,0 +1,187 @@
+{
+ "id": "28_midnight_truck",
+ "style": "horror_shorts",
+ "title": "If an Ice Cream Truck Comes Down Your Street at Midnight... DON'T GO OUTSIDE #shorts",
+ "description": "Midnight. Music outside. An ice cream truck, lights on, parked right in front of our house.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If an ice cream truck comes down your street at midnight... don't go outside.",
+   "scene": "void",
+   "card": {
+    "top": "IF AN ICE CREAM TRUCK COMES AT MIDNIGHT",
+    "text": "DON'T GO OUTSIDE",
+    "red": "GO OUTSIDE"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Midnight. Music outside my window.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "act": "sit",
+     "expr": "sleepy",
+     "look": "right"
+    }
+   ],
+   "sfx": [
+    "bell",
+    {
+     "name": "bell",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "text": "An ice cream truck. Lights on. Parked right in front of our house.",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "car",
+     "id": "truck",
+     "x": 0.62,
+     "scale": 0.85,
+     "color": "#666666",
+     "text": "ICE CREAM",
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "text": "Every other house on the street was dark.",
+   "dark": 0.55,
+   "shot": "wide",
+   "move": "pan_left"
+  },
+  {
+   "text": "And someone was standing at the window of the truck. In pajamas. Barefoot.",
+   "dark": 0.55,
+   "shot": "medium",
+   "focus": 0.3,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.3,
+     "act": "still",
+     "expr": "blank",
+     "look": "right"
+    }
+   ]
+  },
+  {
+   "text": "My little sister.",
+   "dark": 0.55,
+   "shot": "close",
+   "focus": "sis",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "voice": "am_puck",
+   "speed": 0.95,
+   "text": "Lily! Get back inside!",
+   "dark": 0.55,
+   "shot": "medium",
+   "focus": 0.45
+  },
+  {
+   "text": "She didn't turn around. The truck's window slid open.",
+   "dark": 0.55,
+   "shot": "medium",
+   "focus": 0.55,
+   "red": 0.25,
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "voice": "am_onyx",
+   "speed": 0.72,
+   "text": "What flavor, sweetie?",
+   "dark": 0.55,
+   "shot": "close",
+   "focus": 0.6,
+   "glitch": true
+  },
+  {
+   "voice": "af_sky",
+   "speed": 0.82,
+   "text": "The one upstairs. In the window.",
+   "dark": 0.55,
+   "shot": "close",
+   "focus": "sis",
+   "actors": [
+    {
+     "id": "sis",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "The music stopped. And the driver leaned out. And looked up at me.",
+   "dark": 0.55,
+   "shot": "wide",
+   "move": "punch",
+   "red": 0.6,
+   "shake": true,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.72,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true,
+     "size": 0.85
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "It's still parked out there. Lily says it's waiting for its order.",
+   "dark": 0.55,
+   "shot": "close",
+   "focus": "it",
+   "red": 0.5,
+   "sfx": [
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if an ice cream truck comes at midnight...",
+   "scene": "void",
+   "card": {
+    "top": "IF AN ICE CREAM TRUCK COMES AT MIDNIGHT",
+    "text": "DON'T GO OUTSIDE",
+    "red": "GO OUTSIDE"
+   },
+   "clear": true
+  }
+ ]
+}

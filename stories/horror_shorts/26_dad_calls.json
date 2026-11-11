@@ -1,0 +1,203 @@
+{
+ "id": "26_dad_calls",
+ "style": "horror_shorts",
+ "title": "If Dad Calls You While He's Sitting Right Next to You... DON'T PICK UP #shorts",
+ "description": "Movie night. Dad on the couch next to me. Then my phone lit up. Caller ID: Dad.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If Dad calls you while he's sitting right next to you... don't pick up.",
+   "scene": "void",
+   "card": {
+    "top": "IF DAD CALLS WHILE HE'S SITTING NEXT TO YOU",
+    "text": "DON'T PICK UP",
+    "red": "PICK UP"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Movie night. Dad on the couch right next to me.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.24,
+     "act": "sit",
+     "expr": "happy"
+    },
+    {
+     "id": "you",
+     "x": 0.5,
+     "act": "sit",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Then my phone buzzed. Caller ID... Dad.",
+   "shot": "medium",
+   "focus": 0.66,
+   "props": [
+    {
+     "type": "screen",
+     "id": "scr",
+     "x": 0.72,
+     "y": -470,
+     "screen": "#111111",
+     "ink": "#FFFFFF",
+     "scale": 0.8,
+     "text": "DAD CALLING...",
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "phone_buzz",
+    {
+     "name": "phone_buzz",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Dad's phone was face down on the table. Not moving.",
+   "shot": "close",
+   "focus": "dad",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "I didn't pick up. Then a text.",
+   "shot": "medium",
+   "focus": 0.66,
+   "props": [
+    {
+     "id": "scr",
+     "text": "DAD: don't pick up. don't look at him"
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "I'm still at work. Whoever's next to you, it isn't me.",
+   "shot": "close",
+   "focus": 0.66,
+   "red": 0.25,
+   "props": [
+    {
+     "id": "scr",
+     "text": "DAD: i'm still at work. that's not me"
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "Next to me, Dad laughed at the movie. A second too late.",
+   "shot": "close",
+   "focus": "dad",
+   "red": 0,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "grin"
+    }
+   ]
+  },
+  {
+   "who": "dad",
+   "voice": "am_michael",
+   "speed": 0.85,
+   "text": "Who's texting you, bud?",
+   "shot": "close",
+   "focus": "dad",
+   "actors": [
+    {
+     "id": "dad",
+     "look": "you"
+    }
+   ]
+  },
+  {
+   "who": "you",
+   "voice": "am_puck",
+   "speed": 0.95,
+   "text": "Nobody. Just Mom.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "Then headlights swept the window. Dad's car. Pulling into the driveway.",
+   "shot": "wide",
+   "flash": true,
+   "props": [
+    {
+     "id": "scr",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "honk"
+   ]
+  },
+  {
+   "text": "And the thing next to me stopped pretending.",
+   "shot": "medium",
+   "focus": 0.3,
+   "move": "punch",
+   "red": 0.6,
+   "shake": true,
+   "glitch": true,
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    },
+    {
+     "id": "it",
+     "x": 0.24,
+     "act": "lurk",
+     "look": "you",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if Dad calls while he's sitting next to you...",
+   "scene": "void",
+   "card": {
+    "top": "IF DAD CALLS WHILE HE'S SITTING NEXT TO YOU",
+    "text": "DON'T PICK UP",
+    "red": "PICK UP"
+   },
+   "clear": true
+  }
+ ]
+}

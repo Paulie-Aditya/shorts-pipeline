@@ -1,0 +1,181 @@
+{
+ "id": "15_footsteps_above",
+ "style": "horror_shorts",
+ "title": "If You Hear Footsteps Above You... But You Don't Have an Attic... DON'T LOOK UP #shorts",
+ "description": "Footsteps cross my ceiling every night. Dad says it's the attic settling. We live in a one-story house.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If you hear footsteps above you, and you don't have an attic... don't look up.",
+   "scene": "void",
+   "card": {
+    "top": "IF YOU HEAR FOOTSTEPS ABOVE YOU",
+    "text": "DON'T LOOK UP",
+    "red": "LOOK UP"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every night, footsteps cross the ceiling. Slow. Heavy.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "nervous"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "who": "dad",
+   "voice": "am_michael",
+   "text": "It's just the attic settling, bud.",
+   "shot": "medium",
+   "focus": "dad",
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.75,
+     "expr": "bored"
+    }
+   ]
+  },
+  {
+   "text": "We live in a one-story house. We don't *have* an attic.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "Tonight, they followed me down the hall. When I stopped, they stopped.",
+   "shot": "wide",
+   "move": "pan_right",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "x": 0.55,
+     "act": "sneak"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Right above me.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "act": "tremble",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Something dripped onto my shoulder. Warm.",
+   "shot": "close",
+   "focus": "you",
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "Dad was at the end of the hall. Staring at the ceiling. Frozen.",
+   "shot": "medium",
+   "focus": "dad",
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.86,
+     "expr": "terrified",
+     "act": "still",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "who": "dad",
+   "voice": "am_michael",
+   "speed": 0.8,
+   "text": "Don't. Look. Up.",
+   "shot": "close",
+   "focus": "dad",
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "It was never walking on the roof. It was walking on the *ceiling*.",
+   "shot": "wide",
+   "move": "rise",
+   "red": 0.5,
+   "shake": true,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.55,
+     "y": -930,
+     "ceiling": true,
+     "act": "crawl",
+     "look": "you",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Upside down. Right above me. Looking down.",
+   "shot": "medium",
+   "focus": 0.55,
+   "red": 0.7,
+   "glitch": true,
+   "sfx": [
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if you hear footsteps above you...",
+   "scene": "void",
+   "card": {
+    "top": "IF YOU HEAR FOOTSTEPS ABOVE YOU",
+    "text": "DON'T LOOK UP",
+    "red": "LOOK UP"
+   },
+   "clear": true
+  }
+ ]
+}

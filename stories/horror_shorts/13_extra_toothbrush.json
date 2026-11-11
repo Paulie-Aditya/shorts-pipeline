@@ -1,0 +1,206 @@
+{
+ "id": "13_extra_toothbrush",
+ "style": "horror_shorts",
+ "title": "If There's One More Toothbrush Than People in Your House... DON'T THROW IT OUT #shorts",
+ "description": "Four people. Five toothbrushes in the cup. And the fifth one is wet every single morning.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If there's one more toothbrush than people in your house... don't throw it out.",
+   "scene": "void",
+   "card": {
+    "top": "IF THERE'S ONE EXTRA TOOTHBRUSH",
+    "text": "DON'T THROW IT OUT",
+    "red": "THROW IT OUT"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Four people live in my house. There are five toothbrushes in the cup.",
+   "scene": "bathroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.2,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "neutral",
+     "look": "right"
+    }
+   ]
+  },
+  {
+   "text": "Nobody owns the gray one. And every morning, it's *wet*.",
+   "shot": "close",
+   "focus": 0.5,
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "who": "mom",
+   "voice": "af_nicole",
+   "text": "It's probably a spare. Just toss it.",
+   "shot": "medium",
+   "focus": "mom",
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.75,
+     "expr": "bored"
+    }
+   ]
+  },
+  {
+   "text": "So I did. Buried it at the bottom of the trash.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.45,
+     "act": "reach",
+     "expr": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "trash",
+     "id": "bin",
+     "x": 0.58,
+     "scale": 0.8
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "Three a.m., I woke up to a sound from the bathroom. Scrubbing.",
+   "scene": "hallway",
+   "trans": "fade",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "sleepy"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "bath",
+     "x": 0.66,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "open": 0.2,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "scratch",
+    {
+     "name": "scratch",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "text": "The light was off. Something was brushing its teeth in the dark.",
+   "shot": "medium",
+   "focus": 0.66,
+   "move": "push",
+   "red": 0.25,
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "Then it stopped. It knew I was there.",
+   "shot": "close",
+   "focus": "you",
+   "red": 0,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "voice": "am_onyx",
+   "speed": 0.72,
+   "text": "You threw mine away.",
+   "shot": "close",
+   "focus": 0.66,
+   "glitch": true,
+   "red": 0.4
+  },
+  {
+   "text": "It stepped out, smiling. Its teeth were very, very clean.",
+   "shot": "wide",
+   "move": "punch",
+   "red": 0.6,
+   "shake": true,
+   "props": [
+    {
+     "id": "bath",
+     "open": 1
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.6,
+     "act": "lurk",
+     "look": "you",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "creak",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Mom bought a new pack the next day. Five toothbrushes. She didn't say why.",
+   "scene": "bathroom",
+   "trans": "fade",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.15,
+   "red": 0,
+   "sfx": [
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if there's one extra toothbrush...",
+   "scene": "void",
+   "card": {
+    "top": "IF THERE'S ONE EXTRA TOOTHBRUSH",
+    "text": "DON'T THROW IT OUT",
+    "red": "THROW IT OUT"
+   },
+   "clear": true
+  }
+ ]
+}

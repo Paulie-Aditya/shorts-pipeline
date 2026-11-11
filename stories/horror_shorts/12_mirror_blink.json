@@ -1,0 +1,168 @@
+{
+ "id": "12_mirror_blink",
+ "style": "horror_shorts",
+ "title": "If Your Reflection Blinks Before You Do... DON'T LOOK AWAY #shorts",
+ "description": "Every night, a staring contest with my mirror. Always a tie. Last night, my reflection blinked first.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If your reflection ever blinks before you do... don't look away.",
+   "scene": "void",
+   "card": {
+    "top": "IF YOUR REFLECTION BLINKS FIRST",
+    "text": "DON'T LOOK AWAY",
+    "red": "LOOK AWAY"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every night before bed, I have a staring contest with my mirror. It's always a tie.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.3,
+   "props": [
+    {
+     "type": "mirror",
+     "id": "mir",
+     "x": 0.66,
+     "scale": 1.3,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "look": "right",
+     "expr": "determined"
+    }
+   ]
+  },
+  {
+   "text": "Last night, my reflection *blinked*. I didn't.",
+   "shot": "close",
+   "focus": 0.66,
+   "glitch": true,
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "It smiled. Like it was embarrassed. Like it had made a mistake.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "My eyes were burning. But something told me, don't look away.",
+   "shot": "close",
+   "focus": "you",
+   "move": "push",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous",
+     "act": "tremble"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "voice": "af_nicole",
+   "text": "Sweetie! Dinner's ready!",
+   "shot": "medium",
+   "focus": 0.5
+  },
+  {
+   "text": "I looked away. Half a second.",
+   "shot": "medium",
+   "focus": "you",
+   "move": "pan_left",
+   "actors": [
+    {
+     "id": "you",
+     "look": "left",
+     "act": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "When I looked back, the mirror was empty. No me. No room. Just glass.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.5,
+   "pause": 0.3
+  },
+  {
+   "text": "Then footsteps. Down the stairs. Two at a time, the way I do it.",
+   "shot": "wide",
+   "dark": 0.5,
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "voice": "af_nicole",
+   "text": "There you are! Sit down, sweetie.",
+   "shot": "medium",
+   "focus": 0.5
+  },
+  {
+   "text": "I screamed. But on this side of the glass, nobody hears you.",
+   "shot": "wide",
+   "focus": 0.5,
+   "red": 0.6,
+   "shake": true,
+   "glitch": true,
+   "actors": [
+    {
+     "id": "you",
+     "remove": true
+    },
+    {
+     "id": "it",
+     "x": 0.3,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if your reflection blinks first...",
+   "scene": "void",
+   "card": {
+    "top": "IF YOUR REFLECTION BLINKS FIRST",
+    "text": "DON'T LOOK AWAY",
+    "red": "LOOK AWAY"
+   },
+   "clear": true
+  }
+ ]
+}

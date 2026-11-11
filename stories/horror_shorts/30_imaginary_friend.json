@@ -1,0 +1,201 @@
+{
+ "id": "30_imaginary_friend",
+ "style": "horror_shorts",
+ "title": "If Your Sister's Imaginary Friend Wants to Sleep Over... DON'T SAY YES #shorts",
+ "description": "Lily's imaginary friend has lived in her closet for a year. Tonight he wanted to sleep in my room.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If your sister's imaginary friend asks to sleep in your room... don't say yes.",
+   "scene": "void",
+   "card": {
+    "top": "IF HER IMAGINARY FRIEND WANTS A SLEEPOVER",
+    "text": "DON'T SAY YES",
+    "red": "SAY YES"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Lily's had an imaginary friend for a year. She says he lives in her closet.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.28,
+     "expr": "happy"
+    },
+    {
+     "id": "you",
+     "x": 0.72,
+     "expr": "bored"
+    }
+   ]
+  },
+  {
+   "who": "sis",
+   "voice": "af_sky",
+   "text": "Mister Long wants to sleep in your room tonight. Can he?",
+   "shot": "close",
+   "focus": "sis"
+  },
+  {
+   "who": "you",
+   "voice": "am_puck",
+   "speed": 0.95,
+   "text": "Sure. Whatever. He can have the floor.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Lily stopped smiling.",
+   "shot": "close",
+   "focus": "sis",
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "scared"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "who": "sis",
+   "voice": "af_sky",
+   "speed": 0.88,
+   "text": "He asks me every night. I always say no.",
+   "shot": "close",
+   "focus": "sis",
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "That night, my closet door creaked open. By itself.",
+   "scene": "bedroom",
+   "trans": "fade",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "act": "sit",
+     "expr": "sleepy",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "cl",
+     "x": 0.78,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "open": 0.35,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "Something long folded itself out. One limb at a time.",
+   "shot": "medium",
+   "focus": 0.75,
+   "red": 0.3,
+   "props": [
+    {
+     "id": "cl",
+     "open": 1
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.78,
+     "act": "crawl",
+     "look": "you",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "who": "you",
+   "voice": "am_puck",
+   "speed": 0.95,
+   "text": "Lily? This isn't funny.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "voice": "am_onyx",
+   "speed": 0.72,
+   "text": "She always said no. You said yes.",
+   "shot": "close",
+   "focus": "it",
+   "red": 0.5,
+   "glitch": true,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Mister Long isn't imaginary. He was just waiting to be invited.",
+   "shot": "wide",
+   "move": "punch",
+   "red": 0.6,
+   "shake": true,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.55,
+     "act": "lurk"
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if your sister's imaginary friend wants to sleep over...",
+   "scene": "void",
+   "card": {
+    "top": "IF HER IMAGINARY FRIEND WANTS A SLEEPOVER",
+    "text": "DON'T SAY YES",
+    "red": "SAY YES"
+   },
+   "clear": true
+  }
+ ]
+}
