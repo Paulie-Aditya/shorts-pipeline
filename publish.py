@@ -324,6 +324,21 @@ def posted_within(state, platform, hours):
     return False
 
 
+def posted_last_day(state, platform):
+    """How many posts went up on this platform in the last 24 hours (manual marks excluded)."""
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=24)
+    n = 0
+    for rec in state[platform].values():
+        if rec.get("manual"):
+            continue
+        try:
+            at = datetime.fromisoformat(rec["at"])
+        except (KeyError, ValueError):
+            continue
+        n += (at.replace(tzinfo=at.tzinfo or timezone.utc) > cutoff)
+    return n
+
+
 def parse_range(spec, eps):
     ids = [e["id"] for e in eps]
     picked = set()
@@ -401,6 +416,8 @@ def main():
     ap.add_argument("--report", action="store_true", help="YouTube views grouped by posting hour")
     ap.add_argument("--min-gap", type=float, default=0, metavar="HOURS",
                     help="skip a platform that already got a post in the last HOURS (for scheduled runs)")
+    ap.add_argument("--max-per-day", type=int, default=0, metavar="N",
+                    help="post only up to N per platform in any 24 hours (for scheduled runs; 0 = no cap)")
     ap.add_argument("--needed", action="store_true",
                     help="print the episode ids the next run would post (used by CI to fetch videos)")
     a = ap.parse_args()
@@ -426,7 +443,10 @@ def main():
                 continue
             if posted_within(state, p, a.min_gap):
                 continue
-            need += [e["id"] for e in eps if e["id"] not in state[p]][:a.count]
+            n = a.count if not a.max_per_day else min(a.count, a.max_per_day - posted_last_day(state, p))
+            if n <= 0:
+                continue
+            need += [e["id"] for e in eps if e["id"] not in state[p]][:n]
         print("\n".join(dict.fromkeys(need)))
         return
     if a.report:
@@ -451,7 +471,13 @@ def main():
         if posted_within(state, p, a.min_gap):
             print(f"{p}: already posted in the last {a.min_gap:g}h; skipping this run")
             continue
-        todo, missing = queue(p, eps, state, dirs, a.count)
+        count = a.count
+        if a.max_per_day:
+            count = min(count, a.max_per_day - posted_last_day(state, p))
+            if count <= 0:
+                print(f"{p}: already {posted_last_day(state, p)} posts in the last 24h (cap {a.max_per_day}); skipping this run")
+                continue
+        todo, missing = queue(p, eps, state, dirs, count)
         print(f"{p}: {len(todo)} to post" + (f"; stops before {missing} (no {missing}.mp4 found)"
                                                if missing and len(todo) < a.count else ""))
         if a.dry_run:

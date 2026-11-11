@@ -28,6 +28,7 @@ jobs:
     env:
       COUNT: ${{ inputs.count || '1' }}
       MIN_GAP: ${{ github.event_name == 'schedule' && '3' || '0' }}
+      MAX_PER_DAY: ${{ github.event_name == 'schedule' && '2' || '0' }}   # also keeps both channels inside the shared API quota
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
@@ -51,13 +52,13 @@ jobs:
         if: env.SKIP != '1'
         run: |
           mkdir -p out/horror_shorts
-          for id in $(python publish.py --channel horror --needed --count "$COUNT" --min-gap "$MIN_GAP"); do
+          for id in $(python publish.py --channel horror --needed --count "$COUNT" --min-gap "$MIN_GAP" --max-per-day "$MAX_PER_DAY"); do
             gh release download horror-videos --pattern "$id.mp4" --dir out/horror_shorts --clobber
           done
 
       - name: Post
         if: env.SKIP != '1'
-        run: python publish.py --channel horror --count "$COUNT" --min-gap "$MIN_GAP"
+        run: python publish.py --channel horror --count "$COUNT" --min-gap "$MIN_GAP" --max-per-day "$MAX_PER_DAY"
 
       - name: Save what was posted
         if: always() && env.SKIP != '1'

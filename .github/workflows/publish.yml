@@ -36,6 +36,7 @@ jobs:
       COUNT: ${{ inputs.count || '1' }}
       PLATFORM: ${{ inputs.platform || 'both' }}
       MIN_GAP: ${{ github.event_name == 'schedule' && '3' || '0' }}
+      MAX_PER_DAY: ${{ github.event_name == 'schedule' && '3' || '0' }}   # also keeps both channels inside the shared API quota
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
@@ -56,12 +57,12 @@ jobs:
       - name: Download the videos this run needs
         run: |
           mkdir -p out/shorts
-          for id in $(python publish.py --needed --count "$COUNT" --platform "$PLATFORM" --min-gap "$MIN_GAP"); do
+          for id in $(python publish.py --needed --count "$COUNT" --platform "$PLATFORM" --min-gap "$MIN_GAP" --max-per-day "$MAX_PER_DAY"); do
             gh release download videos --pattern "$id.mp4" --dir out/shorts --clobber
           done
 
       - name: Post
-        run: python publish.py --count "$COUNT" --platform "$PLATFORM" --min-gap "$MIN_GAP"
+        run: python publish.py --count "$COUNT" --platform "$PLATFORM" --min-gap "$MIN_GAP" --max-per-day "$MAX_PER_DAY"
 
       - name: Save what was posted
         if: always()
