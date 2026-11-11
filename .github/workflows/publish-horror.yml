@@ -24,9 +24,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      # 3 a day: with Blockton's 3 that's 6 uploads (9,600 units), the most the shared 10,000-unit
-      # API quota allows. Raise this only after Google grants a quota increase.
-      COUNT: ${{ inputs.count || '3' }}
+      # 5 a day (the user's ask: 3-5 at 5 PM). On 11 Nov 8 uploads across both channels went through in
+      # one quota day, so the shared API quota holds more than the 6 first assumed; if a run does hit it,
+      # it stops, shows as failed, and the rest go up the next day.
+      COUNT: ${{ inputs.count || '5' }}
       MIN_GAP: ${{ github.event_name == 'schedule' && '20' || '0' }}
       MAX_PER_DAY: "0"
       GH_TOKEN: ${{ github.token }}

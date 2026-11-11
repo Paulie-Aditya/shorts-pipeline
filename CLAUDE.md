@@ -22,12 +22,14 @@ expression, act and sound effect the engine supports. Don't invent names that ar
 - **shorts / Blockton Stories**: "In this town, ..." premise in line 1, escalation, a "You see," explanation
   in the `dream` scene, then a twist that is shown on screen. 14-18 lines, 35-55 s. Wholesome and original.
   Never use Roblox's name, logo or avatars; the cast is our own.
+  Posted live to YouTube at 09:00/14:00/19:00 IST (`publish.yml`) and as Instagram reels at
+  09:00/10:00/12:00/16:00/18:00/21:00 IST (`publish-instagram.yml`, `--slots`), both from the `videos` release.
 - **horror / Rules After Dark**: "If your X ever does Y... DON'T Z". Rule cards, nights that test each rule,
   a late twist, ending on the title card. Aim for 1,300-1,800 words (8+ min) for mid-roll ads. No gore.
 - **horror_shorts / Rules After Dark Shorts**: one rule, one test, a twist shown on screen, ending on the rule card again
   so it loops. 12-14 lines, 33-45 s. See the horror shorts rules in STORY_FORMAT.md. Posted by
   `.github/workflows/publish-horror.yml` (`python publish.py --channel horror`, videos on the `horror-videos` release),
-  3 posted live in one batch at 17:00 IST each day.
+  5 posted live in one batch at 17:00 IST each day.
   First numbers (11 Nov, ~1h after posting): 04 fifth door 204 views, 01 fourteen stairs 147, the rest under 5.
   Both winners hook on a familiar count in your own house being off by one; 11-30 use that hook for about half.
 - **history / Wait, That Happened?**: true stories and myths only. Web-search and verify every name, date

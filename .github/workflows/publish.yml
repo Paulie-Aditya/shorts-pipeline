@@ -1,5 +1,6 @@
 name: publish
-# Posts the next episode live (never YouTube-scheduled) at 09:00, 14:00 and 19:00 IST.
+# Posts the next episode to YouTube live (never YouTube-scheduled) at 09:00, 14:00 and 19:00 IST.
+# Instagram reels have their own schedule in publish-instagram.yml.
 # GitHub sometimes starts scheduled runs late or skips them when it's busy, so each slot
 # has a backup run an hour later; --min-gap makes whichever runs second do nothing.
 on:
@@ -18,8 +19,8 @@ on:
       platform:
         description: "where to post"
         type: choice
-        options: [both, youtube, instagram]
-        default: "both"
+        options: [youtube, instagram, both]
+        default: "youtube"
 
 permissions:
   contents: write   # to commit published.json
@@ -34,7 +35,7 @@ jobs:
     timeout-minutes: 30
     env:
       COUNT: ${{ inputs.count || '1' }}
-      PLATFORM: ${{ inputs.platform || 'both' }}
+      PLATFORM: ${{ inputs.platform || 'youtube' }}
       MIN_GAP: ${{ github.event_name == 'schedule' && '3' || '0' }}
       MAX_PER_DAY: ${{ github.event_name == 'schedule' && '3' || '0' }}   # also keeps both channels inside the shared API quota
       GH_TOKEN: ${{ github.token }}

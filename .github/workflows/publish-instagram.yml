@@ -1,0 +1,113 @@
+name: publish-instagram
+# Blockton reels on Instagram (@town.animations): one reel live at each of
+# 09:00, 10:00, 12:00, 16:00, 18:00 and 21:00 IST.
+# GitHub sometimes starts scheduled runs late or skips them, so each slot has a backup run
+# 30 minutes later. --slots lets a run post only while today's posts are behind the slots that
+# have come round, so a backup does nothing when its slot already posted and catches up when it didn't.
+on:
+  schedule:
+    - cron: "30 3 * * *"   # 09:00 IST
+    - cron: "0 4 * * *"    #   backup
+    - cron: "30 4 * * *"   # 10:00 IST
+    - cron: "0 5 * * *"    #   backup
+    - cron: "30 6 * * *"   # 12:00 IST
+    - cron: "0 7 * * *"    #   backup
+    - cron: "30 10 * * *"  # 16:00 IST
+    - cron: "0 11 * * *"   #   backup
+    - cron: "30 12 * * *"  # 18:00 IST
+    - cron: "0 13 * * *"   #   backup
+    - cron: "30 15 * * *"  # 21:00 IST
+    - cron: "0 16 * * *"   #   backup
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "reels to post now"
+        default: "1"
+
+permissions:
+  contents: write   # to commit published.json
+
+concurrency:
+  group: publish    # shared with the YouTube workflows so their commits never race
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      COUNT: ${{ inputs.count || '1' }}
+      SLOTS: ${{ github.event_name == 'schedule' && '09:00,10:00,12:00,16:00,18:00,21:00' || '' }}
+      MIN_GAP: ${{ github.event_name == 'schedule' && '0.5' || '0' }}
+      GH_TOKEN: ${{ github.token }}
+      PAUSE_UNTIL: "2026-11-12T03:00:00Z"   # 14 went up by hand on 11 Nov; start at 09:00 IST on 12 Nov
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check for a pause
+        if: github.event_name == 'schedule'
+        run: |
+          if [ -n "$PAUSE_UNTIL" ] && [ "$(date -u +%s)" -lt "$(date -u -d "$PAUSE_UNTIL" +%s)" ]; then
+            echo "::notice::Posting paused until $PAUSE_UNTIL"; echo "SKIP=1" >> "$GITHUB_ENV"
+          fi
+
+      - name: Write credentials
+        if: env.SKIP != '1'
+        env:
+          INSTAGRAM_JSON: ${{ secrets.INSTAGRAM_JSON }}
+        run: |
+          if [ -z "$INSTAGRAM_JSON" ]; then
+            echo "::notice::Instagram isn't connected yet (run: python publish.py --login instagram); nothing to do."
+            echo "SKIP=1" >> "$GITHUB_ENV"; exit 0
+          fi
+          mkdir -p secrets
+          printf '%s' "$INSTAGRAM_JSON" > secrets/instagram.json
+
+      - uses: actions/setup-python@v5
+        if: env.SKIP != '1'
+        with:
+          python-version: "3.11"
+      - if: env.SKIP != '1'
+        run: pip install -q requests
+
+      - name: Download the videos this run needs
+        if: env.SKIP != '1'
+        run: |
+          mkdir -p out/shorts
+          for id in $(python publish.py --needed --platform instagram --count "$COUNT" --min-gap "$MIN_GAP" --slots "$SLOTS"); do
+            gh release download videos --pattern "$id.mp4" --dir out/shorts --clobber
+          done
+
+      - name: Post
+        if: env.SKIP != '1'
+        run: python publish.py --platform instagram --count "$COUNT" --min-gap "$MIN_GAP" --slots "$SLOTS"
+
+      - name: Save what was posted
+        if: always() && env.SKIP != '1'
+        run: |
+          git config user.name "publish-bot"
+          git config user.email "publish-bot@users.noreply.github.com"
+          git add published.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Posted (instagram): $(date -u +%F' '%H:%M) UTC"
+          git pull --rebase && git push
+
+      # Instagram tokens last 60 days; publish.py swaps in a fresh one every 30. A run can only save the
+      # fresh one back to the secret with a SECRETS_PAT secret (a GitHub token allowed to write this
+      # repo's secrets). Without one, re-run `python publish.py --login instagram` on the Mac when warned.
+      - name: Keep the Instagram sign-in fresh
+        if: always() && env.SKIP != '1'
+        env:
+          INSTAGRAM_JSON: ${{ secrets.INSTAGRAM_JSON }}
+          SECRETS_PAT: ${{ secrets.SECRETS_PAT }}
+        run: |
+          [ -f secrets/instagram.json ] || exit 0
+          new=$(jq -r '.token_refreshed_at // ""' secrets/instagram.json)
+          old=$(printf '%s' "$INSTAGRAM_JSON" | jq -r '.token_refreshed_at // ""')
+          [ "$new" = "$old" ] && exit 0
+          if [ -n "$SECRETS_PAT" ]; then
+            GH_TOKEN="$SECRETS_PAT" gh secret set INSTAGRAM_JSON < secrets/instagram.json
+            echo "::notice::Instagram token refreshed and saved"
+          else
+            echo "::warning::Instagram token is due a refresh. Run 'python publish.py --login instagram' on the Mac (or add a SECRETS_PAT secret) before it expires."
+          fi

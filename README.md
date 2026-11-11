@@ -38,6 +38,7 @@ YouTube), and for long-form a `<id>_thumb.png` thumbnail.
 ```bash
 pip install google-api-python-client google-auth-oauthlib requests
 python publish.py --login youtube          # once: browser sign-in, saves a refresh token
+python publish.py --login instagram        # once: paste a token from the Meta app; also sets the GitHub secret
 python publish.py --mark 01-10             # once: record episodes you already posted by hand
 python publish.py --status                 # posted / next / missing videos
 python publish.py --count 3 --dry-run      # preview the next run
@@ -48,8 +49,9 @@ Credentials go in `secrets/` (git-ignored): `youtube_client_secret.json` (Google
 client, Desktop app) and `instagram.json` (`{"user_id": "...", "access_token": "..."}`, optional
 `"caption_footer"`). What's been posted is recorded in `published.json`, so nothing goes up twice.
 
-**Posting runs on GitHub Actions** (`.github/workflows/publish.yml`), so the Mac can be off: one episode
-at 09:00, 14:00 and 19:00 IST, always published live (never YouTube-scheduled). Videos live on the
+**Posting runs on GitHub Actions**, so the Mac can be off: `publish.yml` posts one episode to YouTube
+at 09:00, 14:00 and 19:00 IST, always published live (never YouTube-scheduled), and `publish-instagram.yml`
+posts one reel at 09:00, 10:00, 12:00, 16:00, 18:00 and 21:00 IST. Videos live on the
 private `videos` release; credentials are the repo secrets `YOUTUBE_TOKEN` (contents of
 `secrets/youtube_token.json`) and `INSTAGRAM_JSON` (contents of `secrets/instagram.json`).
 New videos: `gh release upload videos out/shorts/NN_*.mp4`. Run it by hand: Actions → publish → Run workflow.

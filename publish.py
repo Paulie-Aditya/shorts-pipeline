@@ -8,6 +8,7 @@
   python publish.py --videos ~/Downloads           # also look for mp4s here (repeatable)
   python publish.py --mark 01-10                   # record episodes already posted by hand
   python publish.py --login youtube                # one-time browser sign-in (saves a refresh token)
+  python publish.py --login instagram              # paste an Instagram token; saves it and the GitHub secret
   python publish.py --report                       # YouTube views by posting time (which slot works best)
   python publish.py --channel horror ...           # any of the above for the Rules After Dark shorts
 
@@ -25,11 +26,14 @@ platform stops there (so episodes stay in order) and the other platform carries 
 Credentials live in secrets/ (git-ignored), never in this file:
   secrets/youtube_client_secret.json  OAuth client (Desktop app) from Google Cloud
   secrets/youtube_token.json          written by --login youtube (youtube_token_horror.json for --channel horror)
-  secrets/instagram.json              {"user_id": "...", "access_token": "..."}
+  secrets/instagram.json              {"user_id": "...", "access_token": "..."}  (written by --login instagram)
                                       optional: "api_version", "caption_footer"
 """
 import argparse
+import getpass
 import json
+import shutil
+import subprocess
 import sys
 import time
 from datetime import datetime, timedelta, timezone
@@ -344,6 +348,59 @@ def posted_last_day(state, platform):
     return n
 
 
+def slots_due(spec):
+    """How many of today's posting times, India time (e.g. "09:00,10:00,21:00"), have come round."""
+    t = datetime.now(IST).strftime("%H:%M")
+    return sum(x.strip().zfill(5) <= t for x in spec.split(",") if x.strip())
+
+
+def allowance(state, platform, a):
+    """How many this run may post on a platform, and why none if 0 (the scheduled-run guards)."""
+    if posted_within(state, platform, a.min_gap):
+        return 0, f"already posted in the last {a.min_gap:g}h"
+    n, today = a.count, posted_last_day(state, platform)
+    if a.max_per_day:
+        n = min(n, a.max_per_day - today)
+        if n <= 0:
+            return 0, f"already {today} posts today, IST (cap {a.max_per_day})"
+    if a.slots:
+        # one post per time slot that has arrived; a run that was skipped is made up by the next one
+        due = slots_due(a.slots)
+        n = min(n, due - today)
+        if n <= 0:
+            return 0, f"{today} posted today and {due} of today's slots ({a.slots} IST) have come round"
+    return n, ""
+
+
+def instagram_login():
+    """Save a token from the Meta app dashboard to secrets/instagram.json and the INSTAGRAM_JSON GitHub secret."""
+    rq = _requests()
+    print("Paste the Instagram access token from the Meta app dashboard (it won't show as you paste), then Enter.")
+    tok = getpass.getpass("token: ").strip()
+    if not tok:
+        sys.exit("no token given")
+    r = rq.get(f"https://graph.instagram.com/{IG_DEFAULT_VERSION}/me", timeout=30,
+               params={"fields": "user_id,username,account_type", "access_token": tok})
+    me = r.json() if r.headers.get("content-type", "").startswith(("application/json", "text/javascript")) else {}
+    if r.status_code >= 400 or "error" in me or not me:
+        sys.exit(f"Instagram didn't accept that token: {me.get('error', {}).get('message') or r.text[:200]}")
+    path = SECRETS / "instagram.json"
+    cfg = json.loads(path.read_text()) if path.exists() else {}
+    cfg.update(user_id=str(me.get("user_id") or me["id"]), access_token=tok, token_refreshed_at=now())
+    SECRETS.mkdir(exist_ok=True)
+    path.write_text(json.dumps(cfg, indent=2) + "\n")
+    path.chmod(0o600)
+    print(f"Instagram sign-in saved to secrets/instagram.json for @{me.get('username')}"
+          + (f" ({me['account_type'].lower()} account)" if me.get("account_type") else ""))
+    if not shutil.which("gh"):
+        print("To let GitHub Actions post too, run: gh secret set INSTAGRAM_JSON < secrets/instagram.json")
+        return
+    p = subprocess.run(["gh", "secret", "set", "INSTAGRAM_JSON"], input=path.read_text(), text=True, cwd=ROOT,
+                       capture_output=True)
+    print("Also saved as the INSTAGRAM_JSON GitHub secret, so the scheduled runs can post." if p.returncode == 0
+          else f"Couldn't set the GitHub secret ({p.stderr.strip()}); run: gh secret set INSTAGRAM_JSON < secrets/instagram.json")
+
+
 def parse_range(spec, eps):
     ids = [e["id"] for e in eps]
     picked = set()
@@ -417,12 +474,14 @@ def main():
     ap.add_argument("--dry-run", action="store_true", help="print what would be posted, post nothing")
     ap.add_argument("--status", action="store_true")
     ap.add_argument("--mark", metavar="EPISODES", help="record as already posted, e.g. 01-10 or 3,5,07_steps_age")
-    ap.add_argument("--login", choices=("youtube",), help="one-time sign-in")
+    ap.add_argument("--login", choices=("youtube", "instagram"), help="one-time sign-in")
     ap.add_argument("--report", action="store_true", help="YouTube views grouped by posting hour")
     ap.add_argument("--min-gap", type=float, default=0, metavar="HOURS",
                     help="skip a platform that already got a post in the last HOURS (for scheduled runs)")
     ap.add_argument("--max-per-day", type=int, default=0, metavar="N",
                     help="post only up to N per platform per day, India time (for scheduled runs; 0 = no cap)")
+    ap.add_argument("--slots", default="", metavar="HH:MM,...",
+                    help="today's posting times, India time: post only while fewer than the slots passed so far")
     ap.add_argument("--needed", action="store_true",
                     help="print the episode ids the next run would post (used by CI to fetch videos)")
     a = ap.parse_args()
@@ -435,6 +494,9 @@ def main():
     if not set(platforms) <= set(allowed):
         sys.exit(f"--channel {a.channel} posts to {', '.join(allowed)} only")
 
+    if a.login == "instagram":
+        instagram_login()
+        return
     if a.login:
         yt = youtube_client(interactive=True, scopes=YT_SCOPES + [YT_READ])
         ch = yt.channels().list(part="snippet", mine=True).execute().get("items", [])
@@ -446,9 +508,7 @@ def main():
         for p in platforms:
             if p == "instagram" and not (SECRETS / "instagram.json").exists():
                 continue
-            if posted_within(state, p, a.min_gap):
-                continue
-            n = a.count if not a.max_per_day else min(a.count, a.max_per_day - posted_last_day(state, p))
+            n, _ = allowance(state, p, a)
             if n <= 0:
                 continue
             need += [e["id"] for e in eps if e["id"] not in state[p]][:n]
@@ -473,15 +533,10 @@ def main():
 
     failed = False
     for p in platforms:
-        if posted_within(state, p, a.min_gap):
-            print(f"{p}: already posted in the last {a.min_gap:g}h; skipping this run")
+        count, why = allowance(state, p, a)
+        if count <= 0:
+            print(f"{p}: {why}; skipping this run")
             continue
-        count = a.count
-        if a.max_per_day:
-            count = min(count, a.max_per_day - posted_last_day(state, p))
-            if count <= 0:
-                print(f"{p}: already {posted_last_day(state, p)} posts today, IST (cap {a.max_per_day}); skipping this run")
-                continue
         todo, missing = queue(p, eps, state, dirs, count)
         print(f"{p}: {len(todo)} to post" + (f"; stops before {missing} (no {missing}.mp4 found)"
                                                if missing and len(todo) < a.count else ""))
