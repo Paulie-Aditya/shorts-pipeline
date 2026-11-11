@@ -446,7 +446,8 @@ def main():
                     res = client.upload_reel(ep, v)
             except Exception as e:
                 if "quotaExceeded" in str(e) or "uploadLimitExceeded" in str(e):
-                    print("YouTube's daily upload limit reached; the rest go up on the next run")
+                    print(f"YouTube's daily upload limit reached; the rest go up on a later run ({e})")
+                    failed = True  # show the run as failed so it's noticed
                     break
                 print(f"FAILED: {e}")
                 failed = True
