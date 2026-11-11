@@ -266,7 +266,9 @@ class Instagram:
         # 1. container for a resumable upload
         r = self.rq.post(f"{self.base}/{uid}/media", timeout=60, data={
             "media_type": "REELS", "upload_type": "resumable", "caption": cap,
-            "share_to_feed": "true", "access_token": self.token})
+            "share_to_feed": "true", "access_token": self.token,
+            # cover frame: the videos fade in from black, so frame 0 makes a black cover
+            "thumb_offset": str(self.cfg.get("thumb_offset_ms", 2000))})
         cid = self._check(r)["id"]
         # 2. send the bytes
         data = video.read_bytes()  # whole body in one go: a streamed file comes back "ProcessingFailedError"
