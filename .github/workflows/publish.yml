@@ -38,8 +38,16 @@ jobs:
       MIN_GAP: ${{ github.event_name == 'schedule' && '3' || '0' }}
       MAX_PER_DAY: ${{ github.event_name == 'schedule' && '3' || '0' }}   # also keeps both channels inside the shared API quota
       GH_TOKEN: ${{ github.token }}
+      PAUSE_UNTIL: "2026-11-12T03:00:00Z"   # scheduled runs do nothing before this (UTC); manual runs ignore it
     steps:
       - uses: actions/checkout@v4
+
+      - name: Check for a pause
+        if: github.event_name == 'schedule'
+        run: |
+          if [ -n "$PAUSE_UNTIL" ] && [ "$(date -u +%s)" -lt "$(date -u -d "$PAUSE_UNTIL" +%s)" ]; then
+            echo "::notice::Posting paused until $PAUSE_UNTIL"; echo "SKIP=1" >> "$GITHUB_ENV"
+          fi
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -55,6 +63,7 @@ jobs:
           if [ -n "$INSTAGRAM_JSON" ]; then printf '%s' "$INSTAGRAM_JSON" > secrets/instagram.json; fi
 
       - name: Download the videos this run needs
+        if: env.SKIP != '1'
         run: |
           mkdir -p out/shorts
           for id in $(python publish.py --needed --count "$COUNT" --platform "$PLATFORM" --min-gap "$MIN_GAP" --max-per-day "$MAX_PER_DAY"); do
@@ -62,10 +71,11 @@ jobs:
           done
 
       - name: Post
+        if: env.SKIP != '1'
         run: python publish.py --count "$COUNT" --platform "$PLATFORM" --min-gap "$MIN_GAP" --max-per-day "$MAX_PER_DAY"
 
       - name: Save what was posted
-        if: always()
+        if: always() && env.SKIP != '1'
         run: |
           git config user.name "publish-bot"
           git config user.email "publish-bot@users.noreply.github.com"
