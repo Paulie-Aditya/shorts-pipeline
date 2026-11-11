@@ -390,7 +390,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--count", type=int, default=3, help="episodes to post per platform this run (default 3)")
     ap.add_argument("--channel", choices=tuple(CHANNELS), default="blockton")
-    ap.add_argument("--platform", choices=PLATFORMS + ("both",), default="both")
+    ap.add_argument("--platform", type=str.lower, choices=PLATFORMS + ("both",), default="both")
     ap.add_argument("--videos", action="append", default=[], help="extra folder to look for <id>.mp4 in")
     ap.add_argument("--privacy", choices=("public", "unlisted", "private"), default="public",
                     help="YouTube privacy (unaudited API projects are forced to private anyway)")

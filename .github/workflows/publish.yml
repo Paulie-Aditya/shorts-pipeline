@@ -16,7 +16,9 @@ on:
         description: "episodes per platform"
         default: "1"
       platform:
-        description: "youtube, instagram or both"
+        description: "where to post"
+        type: choice
+        options: [both, youtube, instagram]
         default: "both"
 
 permissions:
