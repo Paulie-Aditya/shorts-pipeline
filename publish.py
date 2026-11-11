@@ -32,6 +32,7 @@ Credentials live in secrets/ (git-ignored), never in this file:
 import argparse
 import getpass
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -211,7 +212,9 @@ class Instagram:
                 raise RuntimeError(f"secrets/instagram.json has no {k}")
         self.rq = _requests()
         self.ver = self.cfg.get("api_version", IG_DEFAULT_VERSION)
-        self.base = f"https://graph.instagram.com/{self.ver}"
+        # Meta's dashboard hands out IG... tokens (graph.instagram.com) or EAA... ones (graph.facebook.com)
+        self.host = self.cfg.get("host") or ig_host(self.token)
+        self.base = f"https://{self.host}/{self.ver}"
         self.maybe_refresh_token()
 
     @property
@@ -231,6 +234,13 @@ class Instagram:
     def maybe_refresh_token(self):
         """Long-lived tokens last 60 days. Swap for a fresh one every ~30 days."""
         last = self.cfg.get("token_refreshed_at")
+        if self.host == "graph.facebook.com":  # EAA tokens can't be refreshed this way; warn before they lapse
+            age = (datetime.now(timezone.utc) - datetime.fromisoformat(last)).days if last else 0
+            if age >= 45:
+                msg = (f"Instagram token is {age} days old and lapses at about 60: generate a new one in the Meta "
+                       "dashboard, put it in secrets/instagram_token.txt and run python publish.py --login instagram")
+                print(f"::warning::{msg}" if os.environ.get("GITHUB_ACTIONS") else f"  instagram: {msg}")
+            return
         if last:
             age = datetime.now(timezone.utc) - datetime.fromisoformat(last)
             if age.days < IG_REFRESH_AFTER_DAYS:
@@ -259,11 +269,10 @@ class Instagram:
             "share_to_feed": "true", "access_token": self.token})
         cid = self._check(r)["id"]
         # 2. send the bytes
-        size = video.stat().st_size
-        with open(video, "rb") as fh:
-            r = self.rq.post(f"https://rupload.facebook.com/ig-api-upload/{self.ver}/{cid}", data=fh,
-                             timeout=600, headers={"Authorization": f"OAuth {self.token}",
-                                                   "offset": "0", "file_size": str(size)})
+        data = video.read_bytes()  # whole body in one go: a streamed file comes back "ProcessingFailedError"
+        r = self.rq.post(f"https://rupload.facebook.com/ig-api-upload/{self.ver}/{cid}", data=data,
+                         timeout=600, headers={"Authorization": f"OAuth {self.token}",
+                                               "offset": "0", "file_size": str(len(data))})
         self._check(r)
         # 3. wait for Instagram to process it
         deadline = time.time() + 15 * 60
@@ -372,7 +381,11 @@ def allowance(state, platform, a):
     return n, ""
 
 
-def instagram_login():
+def ig_host(token):
+    return "graph.facebook.com" if token.startswith("EAA") else "graph.instagram.com"
+
+
+def instagram_login(ig_id=""):
     """Save a token from the Meta app dashboard to secrets/instagram.json and the INSTAGRAM_JSON GitHub secret."""
     rq = _requests()
     tok_file = SECRETS / "instagram_token.txt"
@@ -387,17 +400,23 @@ def instagram_login():
     tok = tok[len("Bearer"):] if tok.lower().startswith("bearer") else tok
     if not tok:
         sys.exit("no token given")
-    if tok.startswith("EAA"):
-        sys.exit("That's a Facebook token (starts EAA). Use the Instagram one (starts IG) from Instagram > "
-                 "API setup with Instagram login > Generate token.")
-    r = rq.get(f"https://graph.instagram.com/{IG_DEFAULT_VERSION}/me", timeout=30,
-               params={"fields": "user_id,username,account_type", "access_token": tok})
+    host = ig_host(tok)
+    if host == "graph.facebook.com":
+        # these tokens can't look up their own account, so it needs the account ID shown in the token dialog
+        ig_id = ig_id or input("Instagram account ID (the number under the account name in the token dialog): ")
+        if not ig_id.strip().isdigit():
+            sys.exit("that's not an account ID")
+        r = rq.get(f"https://{host}/{IG_DEFAULT_VERSION}/{ig_id.strip()}", timeout=30,
+                   params={"fields": "id,username", "access_token": tok})
+    else:
+        r = rq.get(f"https://{host}/{IG_DEFAULT_VERSION}/me", timeout=30,
+                   params={"fields": "user_id,username,account_type", "access_token": tok})
     me = r.json() if r.headers.get("content-type", "").startswith(("application/json", "text/javascript")) else {}
     if r.status_code >= 400 or "error" in me or not me:
         sys.exit(f"Instagram didn't accept that token: {me.get('error', {}).get('message') or r.text[:200]}")
     path = SECRETS / "instagram.json"
     cfg = json.loads(path.read_text()) if path.exists() else {}
-    cfg.update(user_id=str(me.get("user_id") or me["id"]), access_token=tok, token_refreshed_at=now())
+    cfg.update(user_id=str(me.get("user_id") or me["id"]), access_token=tok, token_refreshed_at=now(), host=host)
     SECRETS.mkdir(exist_ok=True)
     path.write_text(json.dumps(cfg, indent=2) + "\n")
     path.chmod(0o600)
@@ -488,6 +507,7 @@ def main():
     ap.add_argument("--status", action="store_true")
     ap.add_argument("--mark", metavar="EPISODES", help="record as already posted, e.g. 01-10 or 3,5,07_steps_age")
     ap.add_argument("--login", choices=("youtube", "instagram"), help="one-time sign-in")
+    ap.add_argument("--ig-id", default="", help="with --login instagram and an EAA token: the Instagram account ID")
     ap.add_argument("--report", action="store_true", help="YouTube views grouped by posting hour")
     ap.add_argument("--min-gap", type=float, default=0, metavar="HOURS",
                     help="skip a platform that already got a post in the last HOURS (for scheduled runs)")
@@ -508,7 +528,7 @@ def main():
         sys.exit(f"--channel {a.channel} posts to {', '.join(allowed)} only")
 
     if a.login == "instagram":
-        instagram_login()
+        instagram_login(a.ig_id)
         return
     if a.login:
         yt = youtube_client(interactive=True, scopes=YT_SCOPES + [YT_READ])
