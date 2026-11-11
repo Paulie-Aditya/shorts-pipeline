@@ -9,7 +9,7 @@ on:
     - cron: "30 8 * * *"   # 14:00 IST
     - cron: "30 9 * * *"   #   backup
     - cron: "30 13 * * *"  # 19:00 IST
-    - cron: "30 14 * * *"  #   backup
+    - cron: "30 15 * * *"  #   backup (21:00 IST)
   workflow_dispatch:
     inputs:
       count:
