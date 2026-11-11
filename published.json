@@ -77,6 +77,30 @@
     "08_name_dollar": {
       "at": "2026-11-10T14:47:10+00:00",
       "manual": true
+    },
+    "09_hundred_words": {
+      "at": "2026-11-11T16:18:16+00:00",
+      "manual": true
+    },
+    "10_baby_mayor": {
+      "at": "2026-11-11T16:18:16+00:00",
+      "manual": true
+    },
+    "11_mood_height": {
+      "at": "2026-11-11T16:18:16+00:00",
+      "manual": true
+    },
+    "12_dog_truth": {
+      "at": "2026-11-11T16:18:16+00:00",
+      "manual": true
+    },
+    "13_battery_energy": {
+      "at": "2026-11-11T16:18:16+00:00",
+      "manual": true
+    },
+    "14_apology_trees": {
+      "at": "2026-11-11T16:18:16+00:00",
+      "manual": true
     }
   }
 }

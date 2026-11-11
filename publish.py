@@ -324,9 +324,14 @@ def posted_within(state, platform, hours):
     return False
 
 
+IST = timezone(timedelta(hours=5, minutes=30))
+
+
 def posted_last_day(state, platform):
-    """How many posts went up on this platform in the last 24 hours (manual marks excluded)."""
-    cutoff = datetime.now(timezone.utc) - timedelta(hours=24)
+    """How many posts went up on this platform so far today, India time (manual marks excluded).
+
+    A calendar day rather than a rolling 24h, so a late-evening post doesn't block the next day's slots."""
+    today = datetime.now(IST).date()
     n = 0
     for rec in state[platform].values():
         if rec.get("manual"):
@@ -335,7 +340,7 @@ def posted_last_day(state, platform):
             at = datetime.fromisoformat(rec["at"])
         except (KeyError, ValueError):
             continue
-        n += (at.replace(tzinfo=at.tzinfo or timezone.utc) > cutoff)
+        n += (at.replace(tzinfo=at.tzinfo or timezone.utc).astimezone(IST).date() == today)
     return n
 
 
@@ -417,7 +422,7 @@ def main():
     ap.add_argument("--min-gap", type=float, default=0, metavar="HOURS",
                     help="skip a platform that already got a post in the last HOURS (for scheduled runs)")
     ap.add_argument("--max-per-day", type=int, default=0, metavar="N",
-                    help="post only up to N per platform in any 24 hours (for scheduled runs; 0 = no cap)")
+                    help="post only up to N per platform per day, India time (for scheduled runs; 0 = no cap)")
     ap.add_argument("--needed", action="store_true",
                     help="print the episode ids the next run would post (used by CI to fetch videos)")
     a = ap.parse_args()
@@ -475,7 +480,7 @@ def main():
         if a.max_per_day:
             count = min(count, a.max_per_day - posted_last_day(state, p))
             if count <= 0:
-                print(f"{p}: already {posted_last_day(state, p)} posts in the last 24h (cap {a.max_per_day}); skipping this run")
+                print(f"{p}: already {posted_last_day(state, p)} posts today, IST (cap {a.max_per_day}); skipping this run")
                 continue
         todo, missing = queue(p, eps, state, dirs, count)
         print(f"{p}: {len(todo)} to post" + (f"; stops before {missing} (no {missing}.mp4 found)"
