@@ -1,11 +1,15 @@
 name: publish
 # Posts the next episode live (never YouTube-scheduled) at 09:00, 14:00 and 19:00 IST.
-# GitHub can start scheduled runs a few minutes late when it's busy.
+# GitHub sometimes starts scheduled runs late or skips them when it's busy, so each slot
+# has a backup run an hour later; --min-gap makes whichever runs second do nothing.
 on:
   schedule:
     - cron: "30 3 * * *"   # 09:00 IST
+    - cron: "30 4 * * *"   #   backup
     - cron: "30 8 * * *"   # 14:00 IST
+    - cron: "30 9 * * *"   #   backup
     - cron: "30 13 * * *"  # 19:00 IST
+    - cron: "30 14 * * *"  #   backup
   workflow_dispatch:
     inputs:
       count:
@@ -29,6 +33,7 @@ jobs:
     env:
       COUNT: ${{ inputs.count || '1' }}
       PLATFORM: ${{ inputs.platform || 'both' }}
+      MIN_GAP: ${{ github.event_name == 'schedule' && '3' || '0' }}
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
@@ -49,12 +54,12 @@ jobs:
       - name: Download the videos this run needs
         run: |
           mkdir -p out/shorts
-          for id in $(python publish.py --needed --count "$COUNT" --platform "$PLATFORM"); do
+          for id in $(python publish.py --needed --count "$COUNT" --platform "$PLATFORM" --min-gap "$MIN_GAP"); do
             gh release download videos --pattern "$id.mp4" --dir out/shorts --clobber
           done
 
       - name: Post
-        run: python publish.py --count "$COUNT" --platform "$PLATFORM"
+        run: python publish.py --count "$COUNT" --platform "$PLATFORM" --min-gap "$MIN_GAP"
 
       - name: Save what was posted
         if: always()

@@ -280,6 +280,23 @@ def queue(platform, eps, state, dirs, count):
     return todo, missing
 
 
+def posted_within(state, platform, hours):
+    """True if something went up on this platform in the last `hours` (guards late or duplicate cron runs)."""
+    if not hours:
+        return False
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=hours)
+    for rec in state[platform].values():
+        try:
+            at = datetime.fromisoformat(rec["at"])
+        except (KeyError, ValueError):
+            continue
+        if at.tzinfo is None:
+            at = at.replace(tzinfo=timezone.utc)
+        if at > cutoff:
+            return True
+    return False
+
+
 def parse_range(spec, eps):
     ids = [e["id"] for e in eps]
     picked = set()
@@ -354,6 +371,8 @@ def main():
     ap.add_argument("--mark", metavar="EPISODES", help="record as already posted, e.g. 01-10 or 3,5,07_steps_age")
     ap.add_argument("--login", choices=("youtube",), help="one-time sign-in")
     ap.add_argument("--report", action="store_true", help="YouTube views grouped by posting hour")
+    ap.add_argument("--min-gap", type=float, default=0, metavar="HOURS",
+                    help="skip a platform that already got a post in the last HOURS (for scheduled runs)")
     ap.add_argument("--needed", action="store_true",
                     help="print the episode ids the next run would post (used by CI to fetch videos)")
     a = ap.parse_args()
@@ -371,6 +390,8 @@ def main():
         need = []
         for p in platforms:
             if p == "instagram" and not (SECRETS / "instagram.json").exists():
+                continue
+            if posted_within(state, p, a.min_gap):
                 continue
             need += [e["id"] for e in eps if e["id"] not in state[p]][:a.count]
         print("\n".join(dict.fromkeys(need)))
@@ -394,6 +415,9 @@ def main():
 
     failed = False
     for p in platforms:
+        if posted_within(state, p, a.min_gap):
+            print(f"{p}: already posted in the last {a.min_gap:g}h; skipping this run")
+            continue
         todo, missing = queue(p, eps, state, dirs, a.count)
         print(f"{p}: {len(todo)} to post" + (f"; stops before {missing} (no {missing}.mp4 found)"
                                                if missing and len(todo) < a.count else ""))
