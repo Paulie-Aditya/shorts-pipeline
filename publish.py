@@ -375,10 +375,21 @@ def allowance(state, platform, a):
 def instagram_login():
     """Save a token from the Meta app dashboard to secrets/instagram.json and the INSTAGRAM_JSON GitHub secret."""
     rq = _requests()
-    print("Paste the Instagram access token from the Meta app dashboard (it won't show as you paste), then Enter.")
-    tok = getpass.getpass("token: ").strip()
+    tok_file = SECRETS / "instagram_token.txt"
+    tok = tok_file.read_text() if tok_file.exists() else ""
+    if tok.strip():
+        print(f"Using the token in {tok_file.relative_to(ROOT)}")
+    else:
+        print("Paste the Instagram access token from the Meta app dashboard (it won't show as you paste), then Enter.")
+        tok = getpass.getpass("token: ")
+    # drop whitespace, quotes, a "Bearer " prefix and the terminal's paste markers
+    tok = "".join(tok.replace("\x1b[200~", "").replace("\x1b[201~", "").split()).strip("'\"")
+    tok = tok[len("Bearer"):] if tok.lower().startswith("bearer") else tok
     if not tok:
         sys.exit("no token given")
+    if tok.startswith("EAA"):
+        sys.exit("That's a Facebook token (starts EAA). Use the Instagram one (starts IG) from Instagram > "
+                 "API setup with Instagram login > Generate token.")
     r = rq.get(f"https://graph.instagram.com/{IG_DEFAULT_VERSION}/me", timeout=30,
                params={"fields": "user_id,username,account_type", "access_token": tok})
     me = r.json() if r.headers.get("content-type", "").startswith(("application/json", "text/javascript")) else {}
@@ -390,6 +401,8 @@ def instagram_login():
     SECRETS.mkdir(exist_ok=True)
     path.write_text(json.dumps(cfg, indent=2) + "\n")
     path.chmod(0o600)
+    if tok_file.exists():
+        tok_file.unlink()  # it now lives in instagram.json; don't keep a second copy
     print(f"Instagram sign-in saved to secrets/instagram.json for @{me.get('username')}"
           + (f" ({me['account_type'].lower()} account)" if me.get("account_type") else ""))
     if not shutil.which("gh"):
