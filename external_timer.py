@@ -43,8 +43,14 @@ def read_secret(name, what):
 
 
 def cron_api(method, path, key, body=None):
-    r = requests.request(method, API + path, timeout=30, json=body,
-                         headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
+    import time
+    for wait in (0, 20, 40, 60, 90):
+        time.sleep(wait)  # cron-job.org answers 429 when jobs are created too fast; wait and try again
+        r = requests.request(method, API + path, timeout=30, json=body,
+                             headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
+        if r.status_code != 429:
+            break
+        print(f"  (cron-job.org says slow down; trying again shortly)", flush=True)
     if r.status_code >= 400:
         sys.exit(f"cron-job.org {method} {path}: HTTP {r.status_code} {r.text[:300]}")
     return r.json() if r.text.strip() else {}
