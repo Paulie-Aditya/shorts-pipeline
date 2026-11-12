@@ -24,6 +24,11 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   Never use Roblox's name, logo or avatars; the cast is our own.
   Posted live to YouTube at 09:00/14:00/19:00 IST (`publish.yml`) and as Instagram reels at
   09:00/10:00/12:00/16:00/18:00/21:00 IST (`publish-instagram.yml`, `--slots`), both from the `videos` release.
+  GitHub's cron is unreliable here (Instagram's never fired, others ran hours late), so `trigger_due.py`, run every
+  15 min by a LaunchAgent on the Mac (`python3.11 trigger_due.py --install`, log ~/Library/Logs/toon-trigger.log),
+  starts whichever workflow has a slot due; every workflow uses `--slots`, so extra or late starts are harmless.
+  On GitHub, Instagram reels are created from a signed `video_url` to the release asset: rupload.facebook.com
+  rejects uploads from GitHub's machines (ProcessingFailedError), though it works from the Mac.
   Instagram captions copy the hand-posted ones (they got ~35 likes; the long auto caption on 15 got 1): one line,
   the title without emoji, then `#roblox #story`. No description, comment prompt or tag pile.
   **From episode 61 on** (01-60 stay as they are): written for teens and adults, not kids. Drier humor, sharper or
@@ -37,7 +42,7 @@ expression, act and sound effect the engine supports. Don't invent names that ar
 - **horror_shorts / Rules After Dark Shorts**: one rule, one test, a twist shown on screen, ending on the rule card again
   so it loops. 12-14 lines, 33-45 s. See the horror shorts rules in STORY_FORMAT.md. Posted by
   `.github/workflows/publish-horror.yml` (`python publish.py --channel horror`, videos on the `horror-videos` release),
-  5 posted live in one batch at 17:00 IST each day.
+  5 a day, each live at its own slot: 09:30/11:00/13:00/17:00/18:00 IST (the user's active windows 9-11, 12-2, 5-6).
   First numbers (11 Nov, ~1h after posting): 04 fifth door 204 views, 01 fourteen stairs 147, the rest under 5.
   Both winners hook on a familiar count in your own house being off by one; 11-30 use that hook for about half.
 - **history / Wait, That Happened?**: true stories and myths only. Web-search and verify every name, date
