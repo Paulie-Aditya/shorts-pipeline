@@ -27,11 +27,12 @@ Credentials live in secrets/ (git-ignored), never in this file:
   secrets/youtube_client_secret.json  OAuth client (Desktop app) from Google Cloud
   secrets/youtube_token.json          written by --login youtube (youtube_token_horror.json for --channel horror)
   secrets/instagram.json              {"user_id": "...", "access_token": "..."}  (written by --login instagram)
-                                      optional: "api_version", "caption_footer"
+                                      optional: "api_version", "caption_tags"
 """
 import argparse
 import getpass
 import json
+import re
 import os
 import shutil
 import subprocess
@@ -127,11 +128,14 @@ def youtube_meta(ep):
 
 
 def instagram_caption(ep, footer=""):
-    title = ep.get("title", ep["id"]).replace("#shorts", "").strip()
-    tags = hashtags(ep.get("tags", []), drop=("shorts",))
-    # the comment prompt goes right under the title so it shows before "more"
-    parts = [title, ep.get("comment_prompt", ""), ep.get("description", ""), footer, tags + " #reels"]
-    return "\n\n".join(p.strip() for p in parts if p and p.strip())[:2200]
+    # Match the reels the user posted by hand, which do far better than long captions:
+    # one line, the premise as the title, no emoji, then two tags. e.g.
+    # "In this town, dogs can talk #roblox #story". Override the tags with "caption_tags" in instagram.json.
+    title = ep.get("title", ep["id"]).replace("#shorts", "")
+    title = re.sub(r"[\U0001F000-\U0001FFFF\u2300-\u23FF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200D]", "", title)
+    title = re.sub(r"\s+", " ", title).strip()
+    tags = footer or "#roblox #story"
+    return f"{title} {tags}"[:2200]
 
 
 # ---------------------------------------------------------------- YouTube
@@ -263,7 +267,7 @@ class Instagram:
         print(f"  instagram: token refreshed, valid ~{data.get('expires_in', 0) // 86400} more days")
 
     def upload_reel(self, ep, video):
-        cap = instagram_caption(ep, self.cfg.get("caption_footer", ""))
+        cap = instagram_caption(ep, self.cfg.get("caption_tags", ""))
         uid = self.cfg["user_id"]
         # 1. container for a resumable upload
         r = self.rq.post(f"{self.base}/{uid}/media", timeout=60, data={

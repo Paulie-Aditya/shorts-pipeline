@@ -24,8 +24,10 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   Never use Roblox's name, logo or avatars; the cast is our own.
   Posted live to YouTube at 09:00/14:00/19:00 IST (`publish.yml`) and as Instagram reels at
   09:00/10:00/12:00/16:00/18:00/21:00 IST (`publish-instagram.yml`, `--slots`), both from the `videos` release.
+  Instagram captions copy the hand-posted ones (they got ~35 likes; the long auto caption on 15 got 1): one line,
+  the title without emoji, then `#roblox #story`. No description, comment prompt or tag pile.
   **From episode 61 on** (01-60 stay as they are): written for teens and adults, not kids. Drier humor, sharper or
-  bittersweet twists (still no gore). Every episode has a `comment_prompt` and a `format` tag, and the formats are
+  bittersweet twists (still no gore). Every episode has a `comment_prompt` (YouTube description only) and a `format` tag, and the formats are
   an ongoing test, compared with `python publish.py --ig-report`:
   `series` (3 parts with part numbers and a cliffhanger, "PART N NEXT" banner), `question` (ends by asking the
   viewer to pick a side), `edge` (standalone, adult/relatable humor). Make more of whichever format wins on follows
