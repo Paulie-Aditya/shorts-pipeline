@@ -294,34 +294,31 @@ class Instagram:
     def upload_reel(self, ep, video):
         cap = instagram_caption(ep, self.cfg.get("caption_tags", ""))
         uid = self.cfg["user_id"]
-        data = video.read_bytes()  # whole body in one go: a streamed file comes back "ProcessingFailedError"
-        for attempt in range(1, 4):
-            # 1. container for a resumable upload (a fresh one each try; unused ones expire on their own)
+        url = hosted_video_url(video.name)
+        if url:
+            # On GitHub Actions rupload.facebook.com rejects every upload ("ProcessingFailedError", bytes or
+            # file_url) though the same upload works from the Mac, so there Instagram is handed a signed
+            # ~1 hour link to the release asset instead, and fetches the video itself.
+            print("    (sending Instagram a link to the release video)", flush=True)
+            r = self.rq.post(f"{self.base}/{uid}/media", timeout=60, data={
+                "media_type": "REELS", "video_url": url, "caption": cap,
+                "share_to_feed": "true", "access_token": self.token,
+                "thumb_offset": str(self.cfg.get("thumb_offset_ms", 2000))})
+            cid = self._check(r)["id"]
+        else:
+            data = video.read_bytes()  # whole body in one go: a streamed file comes back "ProcessingFailedError"
+            # 1. container for a resumable upload
             r = self.rq.post(f"{self.base}/{uid}/media", timeout=60, data={
                 "media_type": "REELS", "upload_type": "resumable", "caption": cap,
                 "share_to_feed": "true", "access_token": self.token,
                 # cover frame: the videos fade in from black, so frame 0 makes a black cover
                 "thumb_offset": str(self.cfg.get("thumb_offset_ms", 2000))})
             cid = self._check(r)["id"]
-            # 2. send the video. From GitHub's machines rupload rejects the bytes every time
-            # ("ProcessingFailedError"), while the same upload from the Mac works, so there Instagram is given
-            # a short-lived download link to the release asset and fetches the video itself.
-            url = hosted_video_url(video.name)
-            if url:
-                r = self.rq.post(f"https://rupload.facebook.com/ig-api-upload/{self.ver}/{cid}", timeout=600,
-                                 headers={"Authorization": f"OAuth {self.token}", "file_url": url})
-            else:
-                r = self.rq.post(f"https://rupload.facebook.com/ig-api-upload/{self.ver}/{cid}", data=data,
-                                 timeout=600, headers={"Authorization": f"OAuth {self.token}",
-                                                       "offset": "0", "file_size": str(len(data))})
-            try:
-                self._check(r)
-                break
-            except RuntimeError as e:
-                print(f"    upload try {attempt} failed (HTTP {r.status_code}, {len(data)} bytes): {e}")
-                if attempt == 3:
-                    raise RuntimeError(f"video upload to rupload.facebook.com failed 3 times: {e}")
-                time.sleep(30 * attempt)
+            # 2. send the bytes
+            r = self.rq.post(f"https://rupload.facebook.com/ig-api-upload/{self.ver}/{cid}", data=data,
+                             timeout=600, headers={"Authorization": f"OAuth {self.token}",
+                                                   "offset": "0", "file_size": str(len(data))})
+            self._check(r)
         # 3. wait for Instagram to process it
         deadline = time.time() + 15 * 60
         while True:
