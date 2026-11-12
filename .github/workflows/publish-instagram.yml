@@ -44,6 +44,7 @@ jobs:
       SLOTS: ${{ (github.event_name == 'schedule' || inputs.scheduled) && '09:00,10:00,12:00,16:00,18:00,21:00' || '' }}
       MIN_GAP: ${{ (github.event_name == 'schedule' || inputs.scheduled) && '0.5' || '0' }}
       GH_TOKEN: ${{ github.token }}
+      VIDEO_RELEASE: videos   # Instagram fetches the video from a signed link to this release (rupload rejects bytes from GitHub)
       PAUSE_UNTIL: "2026-11-12T03:00:00Z"   # 14 went up by hand on 11 Nov; start at 09:00 IST on 12 Nov
     steps:
       - uses: actions/checkout@v4

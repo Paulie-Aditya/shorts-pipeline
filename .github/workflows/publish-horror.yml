@@ -1,11 +1,22 @@
 name: publish-horror
-# Rules After Dark: posts the day's batch of horror shorts live (never YouTube-scheduled) at 17:00 IST.
-# The backup run an hour later covers GitHub starting the first one late or skipping it;
-# --min-gap 20 makes whichever runs second do nothing, while the next day's run still goes ahead.
+# Rules After Dark: 5 horror shorts a day, each posted live (never YouTube-scheduled) at its own time,
+# in the user's most active windows (9-11, 12-2, 5-6 IST): 09:30, 11:00, 13:00, 17:00, 18:00 IST.
+# --slots posts only while today's count is below the slots that have come round, so a late or skipped
+# run is made up by the next one, and a duplicate run does nothing. Crons sit a few minutes after each
+# slot (GitHub drops more runs on the hour), with a backup 20 minutes later; an outside timer may also
+# trigger it with scheduled=true.
 on:
   schedule:
-    - cron: "30 11 * * *"  # 17:00 IST
-    - cron: "30 12 * * *"  #   backup (18:00 IST)
+    - cron: "4 4 * * *"    # 09:34 IST
+    - cron: "24 4 * * *"   #   backup
+    - cron: "34 5 * * *"   # 11:04 IST
+    - cron: "54 5 * * *"   #   backup
+    - cron: "34 7 * * *"   # 13:04 IST
+    - cron: "54 7 * * *"   #   backup
+    - cron: "34 11 * * *"  # 17:04 IST
+    - cron: "54 11 * * *"  #   backup
+    - cron: "34 12 * * *"  # 18:04 IST
+    - cron: "54 12 * * *"  #   backup
   workflow_dispatch:
     inputs:
       count:
@@ -20,7 +31,7 @@ permissions:
   contents: write   # to commit published_horror.json
 
 concurrency:
-  group: publish    # shared with the Blockton workflow so their commits never race
+  group: publish-horror   # its own file (published_horror.json), so it needn't queue behind Blockton runs
   cancel-in-progress: false
 
 jobs:
@@ -28,12 +39,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      # 5 a day (the user's ask: 3-5 at 5 PM). On 11 Nov 8 uploads across both channels went through in
-      # one quota day, so the shared API quota holds more than the 6 first assumed; if a run does hit it,
-      # it stops, shows as failed, and the rest go up the next day.
-      COUNT: ${{ inputs.count || '5' }}
-      MIN_GAP: ${{ (github.event_name == 'schedule' || inputs.scheduled) && '20' || '0' }}
-      MAX_PER_DAY: "0"
+      # 5 a day, one per slot (user, 12 Nov: spread across the day, not one batch).
+      COUNT: ${{ inputs.count || '1' }}
+      SLOTS: ${{ (github.event_name == 'schedule' || inputs.scheduled) && '09:30,11:00,13:00,17:00,18:00' || '' }}
+      MIN_GAP: ${{ (github.event_name == 'schedule' || inputs.scheduled) && '0.5' || '0' }}
+      MAX_PER_DAY: ${{ (github.event_name == 'schedule' || inputs.scheduled) && '5' || '0' }}
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
@@ -57,13 +67,13 @@ jobs:
         if: env.SKIP != '1'
         run: |
           mkdir -p out/horror_shorts
-          for id in $(python publish.py --channel horror --needed --count "$COUNT" --min-gap "$MIN_GAP" --max-per-day "$MAX_PER_DAY"); do
+          for id in $(python publish.py --channel horror --needed --count "$COUNT" --min-gap "$MIN_GAP" --max-per-day "$MAX_PER_DAY" --slots "$SLOTS"); do
             gh release download horror-videos --pattern "$id.mp4" --dir out/horror_shorts --clobber
           done
 
       - name: Post
         if: env.SKIP != '1'
-        run: python publish.py --channel horror --count "$COUNT" --min-gap "$MIN_GAP" --max-per-day "$MAX_PER_DAY"
+        run: python publish.py --channel horror --count "$COUNT" --min-gap "$MIN_GAP" --max-per-day "$MAX_PER_DAY" --slots "$SLOTS"
 
       - name: Save what was posted
         if: always() && env.SKIP != '1'

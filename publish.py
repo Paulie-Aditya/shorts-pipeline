@@ -127,6 +127,31 @@ def youtube_meta(ep):
     return title, desc, ep.get("tags", [])
 
 
+def hosted_video_url(name):
+    """On GitHub Actions: a signed, few-minutes download link to `name` on the release in $VIDEO_RELEASE."""
+    tag, repo, tok = os.environ.get("VIDEO_RELEASE"), os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GH_TOKEN")
+    if not (tag and repo and tok):
+        return None
+    import requests
+    h = {"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json"}
+    rel = requests.get(f"https://api.github.com/repos/{repo}/releases/tags/{tag}", headers=h, timeout=30)
+    rel.raise_for_status()
+    page = 1
+    while True:
+        r = requests.get(f"https://api.github.com/repos/{repo}/releases/{rel.json()['id']}/assets",
+                         headers=h, params={"per_page": 100, "page": page}, timeout=30)
+        r.raise_for_status()
+        hit = [a for a in r.json() if a["name"] == name]
+        if hit or len(r.json()) < 100:
+            break
+        page += 1
+    if not hit:
+        return None
+    r = requests.get(hit[0]["url"], headers={**h, "Accept": "application/octet-stream"},
+                     allow_redirects=False, timeout=30)
+    return r.headers.get("Location")
+
+
 def instagram_caption(ep, footer=""):
     # Match the reels the user posted by hand, which do far better than long captions:
     # one line, the premise as the title, no emoji, then two tags. e.g.
@@ -278,10 +303,17 @@ class Instagram:
                 # cover frame: the videos fade in from black, so frame 0 makes a black cover
                 "thumb_offset": str(self.cfg.get("thumb_offset_ms", 2000))})
             cid = self._check(r)["id"]
-            # 2. send the bytes; rupload sometimes answers "ProcessingFailedError" at random, so retry
-            r = self.rq.post(f"https://rupload.facebook.com/ig-api-upload/{self.ver}/{cid}", data=data,
-                             timeout=600, headers={"Authorization": f"OAuth {self.token}",
-                                                   "offset": "0", "file_size": str(len(data))})
+            # 2. send the video. From GitHub's machines rupload rejects the bytes every time
+            # ("ProcessingFailedError"), while the same upload from the Mac works, so there Instagram is given
+            # a short-lived download link to the release asset and fetches the video itself.
+            url = hosted_video_url(video.name)
+            if url:
+                r = self.rq.post(f"https://rupload.facebook.com/ig-api-upload/{self.ver}/{cid}", timeout=600,
+                                 headers={"Authorization": f"OAuth {self.token}", "file_url": url})
+            else:
+                r = self.rq.post(f"https://rupload.facebook.com/ig-api-upload/{self.ver}/{cid}", data=data,
+                                 timeout=600, headers={"Authorization": f"OAuth {self.token}",
+                                                       "offset": "0", "file_size": str(len(data))})
             try:
                 self._check(r)
                 break
