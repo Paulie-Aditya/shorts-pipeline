@@ -349,13 +349,13 @@ IST = timezone(timedelta(hours=5, minutes=30))
 
 
 def posted_last_day(state, platform):
-    """How many posts went up on this platform so far today, India time (manual marks excluded).
+    """How many posts went up on this platform so far today, India time (manual marks and reposts excluded).
 
     A calendar day rather than a rolling 24h, so a late-evening post doesn't block the next day's slots."""
     today = datetime.now(IST).date()
     n = 0
     for rec in state[platform].values():
-        if rec.get("manual"):
+        if rec.get("manual") or rec.get("repost"):
             continue
         try:
             at = datetime.fromisoformat(rec["at"])
