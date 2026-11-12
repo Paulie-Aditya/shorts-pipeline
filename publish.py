@@ -269,19 +269,27 @@ class Instagram:
     def upload_reel(self, ep, video):
         cap = instagram_caption(ep, self.cfg.get("caption_tags", ""))
         uid = self.cfg["user_id"]
-        # 1. container for a resumable upload
-        r = self.rq.post(f"{self.base}/{uid}/media", timeout=60, data={
-            "media_type": "REELS", "upload_type": "resumable", "caption": cap,
-            "share_to_feed": "true", "access_token": self.token,
-            # cover frame: the videos fade in from black, so frame 0 makes a black cover
-            "thumb_offset": str(self.cfg.get("thumb_offset_ms", 2000))})
-        cid = self._check(r)["id"]
-        # 2. send the bytes
         data = video.read_bytes()  # whole body in one go: a streamed file comes back "ProcessingFailedError"
-        r = self.rq.post(f"https://rupload.facebook.com/ig-api-upload/{self.ver}/{cid}", data=data,
-                         timeout=600, headers={"Authorization": f"OAuth {self.token}",
-                                               "offset": "0", "file_size": str(len(data))})
-        self._check(r)
+        for attempt in range(1, 4):
+            # 1. container for a resumable upload (a fresh one each try; unused ones expire on their own)
+            r = self.rq.post(f"{self.base}/{uid}/media", timeout=60, data={
+                "media_type": "REELS", "upload_type": "resumable", "caption": cap,
+                "share_to_feed": "true", "access_token": self.token,
+                # cover frame: the videos fade in from black, so frame 0 makes a black cover
+                "thumb_offset": str(self.cfg.get("thumb_offset_ms", 2000))})
+            cid = self._check(r)["id"]
+            # 2. send the bytes; rupload sometimes answers "ProcessingFailedError" at random, so retry
+            r = self.rq.post(f"https://rupload.facebook.com/ig-api-upload/{self.ver}/{cid}", data=data,
+                             timeout=600, headers={"Authorization": f"OAuth {self.token}",
+                                                   "offset": "0", "file_size": str(len(data))})
+            try:
+                self._check(r)
+                break
+            except RuntimeError as e:
+                print(f"    upload try {attempt} failed (HTTP {r.status_code}, {len(data)} bytes): {e}")
+                if attempt == 3:
+                    raise RuntimeError(f"video upload to rupload.facebook.com failed 3 times: {e}")
+                time.sleep(30 * attempt)
         # 3. wait for Instagram to process it
         deadline = time.time() + 15 * 60
         while True:
