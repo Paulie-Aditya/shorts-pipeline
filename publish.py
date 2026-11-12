@@ -322,9 +322,16 @@ class Instagram:
         # 3. wait for Instagram to process it
         deadline = time.time() + 15 * 60
         while True:
-            r = self.rq.get(f"{self.base}/{cid}", timeout=30,
-                            params={"fields": "status_code,status", "access_token": self.token})
-            st = self._check(r)
+            try:
+                r = self.rq.get(f"{self.base}/{cid}", timeout=60,
+                                params={"fields": "status_code,status", "access_token": self.token})
+                st = self._check(r)
+            except Exception as e:  # a slow or dropped answer while polling: just ask again
+                if time.time() > deadline:
+                    raise
+                print(f"    (status check hiccup, retrying: {str(e)[:120]})", flush=True)
+                time.sleep(15)
+                continue
             code = st.get("status_code")
             if code == "FINISHED":
                 break
