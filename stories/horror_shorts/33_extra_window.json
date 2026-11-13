@@ -1,0 +1,277 @@
+{
+ "id": "33_extra_window",
+ "style": "horror_shorts",
+ "title": "If Your House Has One More Window Outside Than Inside... DON'T LOOK THROUGH IT #shorts",
+ "description": "From the street, I counted six windows. Inside, there are only five. At night, the sixth one has a light on.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "cast": {
+  "me2": {
+   "skin": "#FFFFFF",
+   "hair": null,
+   "shirt": "#FFFFFF",
+   "pants": "#E0E0E0",
+   "shoes": "#CCCCCC",
+   "voice": "am_onyx"
+  }
+ },
+ "lines": [
+  {
+   "text": "If your house has one more window outside than inside... don't look through it.",
+   "scene": "void",
+   "card": {
+    "top": "IF YOU COUNT ONE EXTRA WINDOW",
+    "text": "DON'T LOOK IN",
+    "red": "LOOK IN"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "From the street, our house has six windows.",
+   "scene": "outside",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.3,
+   "props": [
+    {
+     "type": "screen",
+     "id": "n",
+     "x": 0.5,
+     "y": -560,
+     "text": "OUTSIDE: {n}",
+     "count_from": 1,
+     "count_to": 6,
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "neutral",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "I counted from the inside. Every room. Five.",
+   "scene": "hallway",
+   "shot": "wide",
+   "dark": 0.3,
+   "props": [
+    {
+     "type": "screen",
+     "id": "n",
+     "x": 0.5,
+     "y": -560,
+     "text": "INSIDE: {n}",
+     "count_from": 1,
+     "count_to": 5,
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "act": "walk",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "who": "dad",
+   "text": "You counted wrong, bud. Go to bed.",
+   "shot": "medium",
+   "focus": "dad",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.78,
+     "expr": "bored",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "text": "That night, from my bedroom, I could see the side of the house.",
+   "scene": "bedroom",
+   "trans": "fade",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "nervous",
+     "look": "right"
+    }
+   ]
+  },
+  {
+   "text": "The sixth window had a *light* on.",
+   "scene": "outside",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.7,
+   "flicker": true,
+   "props": [
+    {
+     "type": "lamp",
+     "id": "l",
+     "x": 0.6,
+     "y": -300,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "There was a room in there. A room I'd never been in.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.7,
+   "move": "push",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "And in the room, a family. Eating dinner. At midnight.",
+   "shot": "wide",
+   "dark": 0.65,
+   "red": 0.15,
+   "props": [
+    {
+     "type": "table",
+     "id": "t",
+     "x": 0.5,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.28,
+     "expr": "blank",
+     "act": "sit",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.72,
+     "expr": "blank",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "My mom. My dad. And a kid in my chair.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "red": 0.25,
+   "actors": [
+    {
+     "id": "me2",
+     "x": 0.5,
+     "act": "sit",
+     "expr": "blank",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "All three of them stopped chewing.",
+   "shot": "close",
+   "focus": "me2",
+   "dark": 0.6,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "And turned to look at the window. At me.",
+   "shot": "close",
+   "focus": "me2",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "actors": [
+    {
+     "id": "me2",
+     "look": "camera",
+     "expr": "evil"
+    },
+    {
+     "id": "mom",
+     "look": "camera",
+     "expr": "evil"
+    },
+    {
+     "id": "dad",
+     "look": "camera",
+     "expr": "evil"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "The next morning, I counted again. Outside: six. Inside: six. And I don't know which one is mine.",
+   "scene": "hallway",
+   "trans": "fade",
+   "shot": "wide",
+   "move": "pull",
+   "dark": 0.25,
+   "red": 0,
+   "props": [
+    {
+     "type": "screen",
+     "id": "n",
+     "x": 0.5,
+     "y": -560,
+     "text": "INSIDE: 6",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "expr": "blank"
+    }
+   ],
+   "sfx": [
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if you count one extra window...",
+   "scene": "void",
+   "card": {
+    "top": "IF YOU COUNT ONE EXTRA WINDOW",
+    "text": "DON'T LOOK IN",
+    "red": "LOOK IN"
+   },
+   "clear": true
+  }
+ ]
+}

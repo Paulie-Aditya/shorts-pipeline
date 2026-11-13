@@ -1,0 +1,237 @@
+{
+ "id": "40_clock_hour_ahead",
+ "style": "horror_shorts",
+ "title": "If One Clock in Your House Is an Hour Ahead... DON'T FIX IT #shorts",
+ "description": "Every clock in the house says 2. The hallway clock says 3. Dad says it's always been an hour ahead, on purpose.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If one clock in your house is always an hour ahead... don't fix it.",
+   "scene": "void",
+   "card": {
+    "top": "IF ONE CLOCK IS AN HOUR AHEAD",
+    "text": "DON'T FIX IT",
+    "red": "FIX IT"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every clock in our house says two o'clock. The one in the hallway says *three*.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.35,
+   "props": [
+    {
+     "type": "clock",
+     "id": "c",
+     "x": 0.5,
+     "y": -560,
+     "time": "3:00",
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "who": "dad",
+   "text": "Leave it. It's always been an hour ahead.",
+   "shot": "medium",
+   "focus": "dad",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.75,
+     "expr": "nervous",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "text": "Dad checks it every night before bed. Then he checks it again.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "dad",
+     "act": "point",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "text": "It drove me crazy. So when he went to sleep, I set it back an hour.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.55,
+   "props": [
+    {
+     "id": "c",
+     "time": "2:00"
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "x": 0.45,
+     "act": "reach",
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "tick",
+    "ding"
+   ]
+  },
+  {
+   "text": "The whole house went quiet. The fridge. The heater. Even the wind.",
+   "shot": "wide",
+   "dark": 0.6,
+   "pause": 0.3
+  },
+  {
+   "text": "Then, at two a.m., something knocked on the front door.",
+   "scene": "front_door",
+   "shot": "wide",
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "door",
+     "id": "d",
+     "x": 0.5,
+     "y": -40,
+     "scale": 1.6,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "knock",
+    {
+     "name": "knock",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Dad came running down the stairs, white as paper.",
+   "shot": "medium",
+   "focus": "dad",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.25,
+     "act": "run",
+     "expr": "terrified",
+     "enter": "left"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "who": "dad",
+   "text": "The clock. What did you do to the clock?",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.6,
+   "red": 0.2,
+   "actors": [
+    {
+     "id": "dad",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "It shows up at two every night, he said. The clock just makes it think it's late.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "red": 0.3,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "The knocking stopped. The handle started to turn.",
+   "shot": "close",
+   "focus": 0.5,
+   "move": "push",
+   "dark": 0.65,
+   "red": 0.35,
+   "flicker": true,
+   "sfx": [
+    "rattle"
+   ]
+  },
+  {
+   "text": "We ran for the hallway clock. It was already set to three. Someone else had fixed it. From the outside.",
+   "shot": "wide",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "dark": 0.55,
+   "props": [
+    {
+     "id": "d",
+     "open": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.55,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "creak",
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if one clock is an hour ahead...",
+   "scene": "void",
+   "card": {
+    "top": "IF ONE CLOCK IS AN HOUR AHEAD",
+    "text": "DON'T FIX IT",
+    "red": "FIX IT"
+   },
+   "clear": true
+  }
+ ]
+}

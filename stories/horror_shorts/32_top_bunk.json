@@ -1,0 +1,227 @@
+{
+ "id": "32_top_bunk",
+ "style": "horror_shorts",
+ "title": "If Your Sister Asks Who's in Her Bunk... DON'T LOOK UP #shorts",
+ "description": "She sleeps on top. I sleep on the bottom. At 3 a.m. the top bunk creaked, and then she asked from the doorway who was in it.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If your sister asks who's in her bunk... don't look up.",
+   "scene": "void",
+   "card": {
+    "top": "IF YOUR SISTER ASKS WHO'S IN HER BUNK",
+    "text": "DON'T LOOK UP",
+    "red": "LOOK UP"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Lily sleeps on the top bunk. I sleep on the bottom.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.35,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.45,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.45,
+     "act": "lie",
+     "expr": "sleepy"
+    }
+   ]
+  },
+  {
+   "text": "Every time she climbs up, the whole bed *creaks*.",
+   "shot": "medium",
+   "focus": 0.45,
+   "dark": 0.4,
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "Three a.m. It creaked. Someone climbing up. Slowly.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous"
+    }
+   ],
+   "sfx": [
+    "creak",
+    {
+     "name": "creak",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Then I heard Lily's voice. From the doorway.",
+   "shot": "wide",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "door",
+     "id": "d",
+     "x": 0.85,
+     "open": 0.5,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.85,
+     "expr": "sleepy",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "who": "sis",
+   "speed": 0.85,
+   "text": "Hey... who's in my bunk?",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "She'd just come back from the bathroom.",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.6,
+   "pause": 0.3
+  },
+  {
+   "text": "Above me, the mattress sagged. Something heavy rolled over.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "red": 0.2,
+   "shake": true,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ],
+   "sfx": [
+    "thud",
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Dad's rule: if you don't know who's up there, don't look up. Just walk out.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "red": 0.2
+  },
+  {
+   "text": "So I didn't look. I crawled out, took Lily's hand, and walked.",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.72,
+     "act": "sneak",
+     "expr": "scared"
+    },
+    {
+     "id": "sis",
+     "x": 0.86,
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Lily looked back. Just once.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis",
+     "look": "left",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Upside down, hanging over the top bunk, it was waving at her.",
+   "shot": "wide",
+   "move": "rise",
+   "focus": 0.45,
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.45,
+     "act": "crawl",
+     "look": "sis",
+     "silent_enter": true,
+     "y": -930,
+     "ceiling": true
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if your sister asks who's in her bunk...",
+   "scene": "void",
+   "card": {
+    "top": "IF YOUR SISTER ASKS WHO'S IN HER BUNK",
+    "text": "DON'T LOOK UP",
+    "red": "LOOK UP"
+   },
+   "clear": true
+  }
+ ]
+}

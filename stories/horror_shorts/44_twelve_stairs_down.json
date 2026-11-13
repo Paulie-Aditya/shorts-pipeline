@@ -1,0 +1,265 @@
+{
+ "id": "44_twelve_stairs_down",
+ "style": "horror_shorts",
+ "title": "If You Count 12 Stairs Going Down But 13 Coming Up... DON'T GO BACK DOWN #shorts",
+ "description": "Thirteen stairs. Always thirteen. Tonight I counted twelve on the way down and thirteen on the way back up.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If you count twelve stairs going down, but thirteen coming up... don't go back down.",
+   "scene": "void",
+   "card": {
+    "top": "IF THE STAIRS DON'T ADD UP",
+    "text": "DON'T GO BACK DOWN",
+    "red": "GO BACK DOWN"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Our stairs have thirteen steps. I count them every night. Habit.",
+   "scene": "staircase",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "screen",
+     "id": "n",
+     "x": 0.5,
+     "y": -560,
+     "text": "{n}",
+     "count_from": 1,
+     "count_to": 13,
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "act": "walk",
+     "expr": "sleepy"
+    }
+   ],
+   "sfx": [
+    "step"
+   ]
+  },
+  {
+   "text": "Tonight I went down for water. Twelve.",
+   "shot": "medium",
+   "focus": "you",
+   "dark": 0.55,
+   "props": [
+    {
+     "id": "n",
+     "text": "{n}",
+     "count_from": 1,
+     "count_to": 12
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "step",
+    {
+     "name": "step",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "text": "I figured I'd skipped one. I went back up. Thirteen.",
+   "shot": "medium",
+   "focus": "you",
+   "dark": 0.55,
+   "props": [
+    {
+     "id": "n",
+     "count_to": 13
+    }
+   ],
+   "sfx": [
+    "step"
+   ]
+  },
+  {
+   "text": "So the missing step wasn't missing going *down*.",
+   "shot": "close",
+   "focus": "you",
+   "move": "push",
+   "dark": 0.6,
+   "red": 0.15,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Something had been lying on the stairs. And I'd stepped right over it.",
+   "shot": "wide",
+   "dark": 0.65,
+   "red": 0.25,
+   "flicker": true,
+   "props": [
+    {
+     "id": "n",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "who": "dad",
+   "text": "Hey. Why are you up?",
+   "shot": "medium",
+   "focus": "dad",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.75,
+     "expr": "sleepy",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "text": "Dad started down the stairs to get his own glass of water.",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.55,
+     "act": "walk"
+    }
+   ],
+   "sfx": [
+    "step"
+   ]
+  },
+  {
+   "text": "One. Two. Three.",
+   "shot": "medium",
+   "focus": "dad",
+   "dark": 0.65,
+   "red": 0.25,
+   "props": [
+    {
+     "type": "screen",
+     "id": "n",
+     "x": 0.5,
+     "y": -560,
+     "text": "{n}",
+     "count_from": 1,
+     "count_to": 3,
+     "scale": 0.55
+    }
+   ],
+   "sfx": [
+    "step",
+    {
+     "name": "step",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "text": "I grabbed his shirt and pulled him back up.",
+   "shot": "medium",
+   "focus": 0.5,
+   "move": "punch",
+   "dark": 0.6,
+   "shake": true,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.45,
+     "act": "reach",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "We both heard it. Something on the stairs, getting up. Slowly.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.65,
+   "red": 0.35,
+   "props": [
+    {
+     "id": "n",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "creak",
+    "creak"
+   ]
+  },
+  {
+   "text": "It stood on step seven. And started counting up. Out loud.",
+   "shot": "wide",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "expr": "terrified",
+     "x": 0.82
+    },
+    {
+     "id": "you",
+     "x": 0.68
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if the stairs don't add up...",
+   "scene": "void",
+   "card": {
+    "top": "IF THE STAIRS DON'T ADD UP",
+    "text": "DON'T GO BACK DOWN",
+    "red": "GO BACK DOWN"
+   },
+   "clear": true
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "id": "42_extra_gift",
+ "style": "horror_shorts",
+ "title": "If There's One More Present Under the Tree With No Name... DON'T OPEN IT #shorts",
+ "description": "We counted the presents. Twelve. On Christmas morning there were thirteen, and the new one had no name on it.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If there's one more present under the tree, with no name on it... don't open it.",
+   "scene": "void",
+   "card": {
+    "top": "IF THERE'S ONE PRESENT WITH NO NAME",
+    "text": "DON'T OPEN IT",
+    "red": "OPEN IT"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Christmas Eve. Twelve presents under the tree. I counted them twice.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.35,
+   "props": [
+    {
+     "type": "tree",
+     "id": "tr",
+     "x": 0.6,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "n",
+     "x": 0.3,
+     "y": -560,
+     "text": "{n}",
+     "count_from": 1,
+     "count_to": 12,
+     "scale": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Christmas morning, there were thirteen.",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.25,
+   "props": [
+    {
+     "id": "n",
+     "text": "13"
+    },
+    {
+     "type": "gift",
+     "id": "g",
+     "x": 0.6,
+     "y": -60,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "The new one was wrapped in plain gray paper. No tag. No name.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.3,
+   "props": [
+    {
+     "id": "n",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "Don't touch that one. We'll leave it on the porch tonight.",
+   "shot": "medium",
+   "focus": "mom",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.82,
+     "expr": "nervous",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "text": "Lily wasn't listening. She already had it in her lap.",
+   "shot": "medium",
+   "focus": "sis",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.5,
+     "act": "sit",
+     "expr": "happy",
+     "hold": {
+      "type": "gift"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Something inside it shifted. Like it was getting comfortable.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.35,
+   "red": 0.15,
+   "shake": true,
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "who": "sis",
+   "text": "It's warm. I think it likes me.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.35,
+   "red": 0.2,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "love"
+    }
+   ]
+  },
+  {
+   "text": "I grabbed it and threw it out the front door.",
+   "scene": "front_door",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "act": "attack",
+     "expr": "determined"
+    }
+   ],
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "That night, it was back under the tree. With a name on it, this time.",
+   "scene": "living_room",
+   "trans": "fade",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.6,
+   "red": 0.3,
+   "props": [
+    {
+     "type": "tree",
+     "id": "tr",
+     "x": 0.6,
+     "silent": true
+    },
+    {
+     "type": "gift",
+     "id": "g",
+     "x": 0.6,
+     "y": -60,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "*Mine.*",
+   "shot": "close",
+   "focus": 0.6,
+   "move": "punch",
+   "dark": 0.6,
+   "red": 0.4,
+   "props": [
+    {
+     "type": "sign",
+     "id": "tag",
+     "x": 0.6,
+     "y": -330,
+     "text": "FOR: YOU",
+     "scale": 0.6
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "And the paper was already torn open. From the inside.",
+   "shot": "wide",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.75,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if there's one present with no name...",
+   "scene": "void",
+   "card": {
+    "top": "IF THERE'S ONE PRESENT WITH NO NAME",
+    "text": "DON'T OPEN IT",
+    "red": "OPEN IT"
+   },
+   "clear": true
+  }
+ ]
+}

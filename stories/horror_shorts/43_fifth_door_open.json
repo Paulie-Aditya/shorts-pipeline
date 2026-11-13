@@ -1,0 +1,228 @@
+{
+ "id": "43_fifth_door_open",
+ "style": "horror_shorts",
+ "title": "If the New Door in Your Hallway Is Open a Crack... DON'T CLOSE IT #shorts",
+ "description": "The fifth door showed up last month. We never knocked. Tonight it was open a crack, and Mom says that's worse.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If the new door in your hallway is open a crack... don't close it.",
+   "scene": "void",
+   "card": {
+    "top": "IF THE NEW DOOR IS OPEN A CRACK",
+    "text": "DON'T CLOSE IT",
+    "red": "CLOSE IT"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Four doors in our hallway. Then, last month, a *fifth*.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "props": [
+    {
+     "type": "door",
+     "id": "d",
+     "x": 0.6,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "n",
+     "x": 0.3,
+     "y": -560,
+     "text": "DOORS: {n}",
+     "count_from": 1,
+     "count_to": 5,
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "We followed the rule. Nobody knocked. Nobody touched it.",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.45,
+   "props": [
+    {
+     "id": "n",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "Tonight, it was open. Just a crack. Cold air coming through.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.55,
+   "props": [
+    {
+     "id": "d",
+     "open": 0.15
+    }
+   ],
+   "sfx": [
+    "creak",
+    "whisper"
+   ]
+  },
+  {
+   "text": "The crack was exactly as wide as an eye.",
+   "shot": "close",
+   "focus": 0.6,
+   "move": "push",
+   "dark": 0.6,
+   "red": 0.2,
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Lily walked straight up to close it.",
+   "shot": "medium",
+   "focus": "sis",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.45,
+     "act": "reach",
+     "expr": "determined",
+     "enter": "left"
+    }
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "Lily, NO. Open means it's letting something *out*. Not in.",
+   "shot": "medium",
+   "focus": "mom",
+   "dark": 0.55,
+   "move": "punch",
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.85,
+     "expr": "terrified",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "text": "If you close it, whatever came out can't get back in.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.6,
+   "red": 0.25
+  },
+  {
+   "text": "Lily had already pushed it shut.",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.6,
+   "red": 0.3,
+   "props": [
+    {
+     "id": "d",
+     "open": 0
+    }
+   ],
+   "sfx": [
+    "slam"
+   ],
+   "shake": true,
+   "pause": 0.3
+  },
+  {
+   "text": "The door faded into the wall. Gone. Like it was never there.",
+   "shot": "wide",
+   "dark": 0.55,
+   "red": 0.2,
+   "props": [
+    {
+     "id": "d",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "swoosh_down"
+   ]
+  },
+  {
+   "text": "We counted the people in the hallway. Mom, Lily, me...",
+   "shot": "wide",
+   "dark": 0.55,
+   "red": 0.3,
+   "props": [
+    {
+     "type": "screen",
+     "id": "n",
+     "x": 0.5,
+     "y": -560,
+     "text": "{n}",
+     "count_from": 1,
+     "count_to": 4,
+     "scale": 0.55
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "And whatever is standing behind you right now.",
+   "shot": "wide",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "dark": 0.55,
+   "focus": 0.3,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.36,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if the new door is open a crack...",
+   "scene": "void",
+   "card": {
+    "top": "IF THE NEW DOOR IS OPEN A CRACK",
+    "text": "DON'T CLOSE IT",
+    "red": "CLOSE IT"
+   },
+   "clear": true
+  }
+ ]
+}

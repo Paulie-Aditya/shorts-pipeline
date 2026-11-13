@@ -1,0 +1,217 @@
+{
+ "id": "35_hide_seek",
+ "style": "horror_shorts",
+ "title": "If Someone Keeps Counting Past Ten in Hide and Seek... DON'T COME OUT #shorts",
+ "description": "Lily counts to ten. Always ten. Tonight the counting kept going, and Lily was hiding right next to me.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If someone keeps counting past ten in hide and seek... don't come out.",
+   "scene": "void",
+   "card": {
+    "top": "IF THEY COUNT PAST TEN",
+    "text": "DON'T COME OUT",
+    "red": "COME OUT"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Hide and seek after dinner. Lily always counts to ten. Never more.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.6,
+     "expr": "happy",
+     "act": "still",
+     "look": "right"
+    }
+   ]
+  },
+  {
+   "who": "sis",
+   "speed": 1.05,
+   "text": "One, two, three, four...",
+   "shot": "medium",
+   "focus": "sis",
+   "dark": 0.3
+  },
+  {
+   "text": "I hid in the closet and held my breath.",
+   "scene": "closet",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "cower"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "voice": "af_sky",
+   "speed": 0.9,
+   "text": "Eight... nine... ten.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6
+  },
+  {
+   "voice": "af_sky",
+   "speed": 0.8,
+   "text": "Eleven. Twelve. Thirteen.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "red": 0.15,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Then the closet door opened a crack. And Lily squeezed in next to me.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.68,
+     "expr": "terrified",
+     "act": "cower",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "who": "sis",
+   "speed": 0.8,
+   "text": "That's not me counting.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.65,
+   "red": 0.2,
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.3
+  },
+  {
+   "voice": "am_onyx",
+   "speed": 0.72,
+   "text": "Twenty-nine. Thirty. Thirty-one.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.7,
+   "red": 0.3,
+   "flicker": true
+  },
+  {
+   "text": "Mom says it only stops when someone comes out. So you never come out.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "red": 0.3,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "We stayed in there until the sun came up. It counted the whole night.",
+   "shot": "wide",
+   "dark": 0.6,
+   "red": 0.2,
+   "props": [
+    {
+     "type": "screen",
+     "id": "n",
+     "x": 0.5,
+     "y": -560,
+     "text": "{n}",
+     "count_from": 31,
+     "count_to": 4127,
+     "scale": 0.55
+    }
+   ]
+  },
+  {
+   "text": "When we came out, there was a closet I'd never seen. Its door was open. It was empty. It was *its* turn to hide.",
+   "scene": "hallway",
+   "trans": "fade",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "red": 0.5,
+   "glitch": true,
+   "props": [
+    {
+     "type": "door",
+     "id": "d",
+     "x": 0.6,
+     "open": 1,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    },
+    {
+     "id": "sis",
+     "x": 0.38,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if they count past ten...",
+   "scene": "void",
+   "card": {
+    "top": "IF THEY COUNT PAST TEN",
+    "text": "DON'T COME OUT",
+    "red": "COME OUT"
+   },
+   "clear": true
+  }
+ ]
+}

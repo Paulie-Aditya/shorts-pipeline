@@ -1,0 +1,213 @@
+{
+ "id": "41_dad_tv_3am",
+ "style": "horror_shorts",
+ "title": "If Dad Is Watching TV at 3 AM With the Sound Off... DON'T SIT NEXT TO HIM #shorts",
+ "description": "Dad on the couch at three in the morning, watching a silent TV. It's showing our living room. From behind.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If Dad is watching TV at three a.m. with the sound off... don't sit next to him.",
+   "scene": "void",
+   "card": {
+    "top": "IF DAD WATCHES TV AT 3 AM",
+    "text": "DON'T SIT DOWN",
+    "red": "SIT DOWN"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Three a.m. The living room was blue. Dad was on the couch, watching TV. No sound.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "tv",
+     "id": "tv",
+     "x": 0.72,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.35,
+     "act": "sit",
+     "expr": "blank",
+     "look": "right"
+    }
+   ],
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "who": "dad",
+   "speed": 0.85,
+   "text": "Come sit, kiddo. This is the good part.",
+   "shot": "medium",
+   "focus": "dad",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "I walked closer. The TV was showing a living room.",
+   "shot": "medium",
+   "focus": 0.72,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.15,
+     "act": "walk",
+     "expr": "sleepy",
+     "enter": "left"
+    }
+   ]
+  },
+  {
+   "text": "*Our* living room. Filmed from behind the couch.",
+   "shot": "close",
+   "focus": 0.72,
+   "move": "push",
+   "dark": 0.6,
+   "red": 0.15,
+   "props": [
+    {
+     "id": "tv",
+     "text": "LIVE"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "On the screen, Dad was sitting on the couch. And I was walking in.",
+   "shot": "close",
+   "focus": 0.72,
+   "dark": 0.6,
+   "red": 0.2,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Then the me on the TV sat down next to him.",
+   "shot": "close",
+   "focus": 0.72,
+   "dark": 0.65,
+   "red": 0.3,
+   "flicker": true,
+   "sfx": [
+    "static"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "I didn't. I stayed standing.",
+   "shot": "medium",
+   "focus": "you",
+   "dark": 0.6,
+   "red": 0.25,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "still"
+    }
+   ]
+  },
+  {
+   "who": "dad",
+   "speed": 0.8,
+   "text": "Sit down. You're ruining it.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.65,
+   "red": 0.35,
+   "glitch": true,
+   "actors": [
+    {
+     "id": "dad",
+     "look": "camera",
+     "expr": "angry"
+    }
+   ]
+  },
+  {
+   "text": "Upstairs, a door opened. And Dad's real voice called my name.",
+   "shot": "wide",
+   "dark": 0.6,
+   "red": 0.25,
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "The thing on the couch smiled with Dad's face. It never took its eyes off the TV.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.65,
+   "red": 0.4,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "evil",
+     "look": "right"
+    }
+   ]
+  },
+  {
+   "text": "On the screen, something stood up from behind the couch. Right where I was standing.",
+   "shot": "wide",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.2,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if Dad is watching TV at three a.m...",
+   "scene": "void",
+   "card": {
+    "top": "IF DAD WATCHES TV AT 3 AM",
+    "text": "DON'T SIT DOWN",
+    "red": "SIT DOWN"
+   },
+   "clear": true
+  }
+ ]
+}

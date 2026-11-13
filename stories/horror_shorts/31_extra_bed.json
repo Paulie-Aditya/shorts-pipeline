@@ -1,0 +1,257 @@
+{
+ "id": "31_extra_bed",
+ "style": "horror_shorts",
+ "title": "If There's One More Bed in Your House Than People... DON'T CHECK WHO'S IN IT #shorts",
+ "description": "Four people. Five beds. The fifth one is in the basement, and every morning it's been slept in.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "cast": {
+  "me2": {
+   "skin": "#FFFFFF",
+   "hair": null,
+   "shirt": "#FFFFFF",
+   "pants": "#E0E0E0",
+   "shoes": "#CCCCCC",
+   "voice": "am_onyx"
+  }
+ },
+ "lines": [
+  {
+   "text": "If there's one more bed in your house than people... don't check who's in it.",
+   "scene": "void",
+   "card": {
+    "top": "IF THERE'S ONE EXTRA BED",
+    "text": "DON'T CHECK IT",
+    "red": "CHECK IT"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Four of us live here. There are five beds. The fifth one is in the basement.",
+   "scene": "basement",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.3,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.62,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "neutral",
+     "look": "right"
+    }
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "It came with the house, honey. Just leave it.",
+   "shot": "medium",
+   "focus": "mom",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.8,
+     "expr": "bored",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "text": "Every night, I make that bed. Every morning, it's been *slept in*.",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.3,
+   "sfx": [
+    "creak"
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "exit": "right"
+    }
+   ]
+  },
+  {
+   "text": "So last night, I set an alarm for three a.m.",
+   "scene": "bedroom",
+   "trans": "fade",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "clock",
+     "id": "c",
+     "x": 0.5,
+     "y": -560,
+     "time": "3:00",
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "sleepy"
+    }
+   ],
+   "sfx": [
+    "tick",
+    {
+     "name": "tick",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "text": "I crept down the basement stairs.",
+   "scene": "staircase",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "act": "sneak",
+     "expr": "nervous"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "There was a shape under the blanket. Breathing.",
+   "scene": "basement",
+   "shot": "medium",
+   "focus": 0.62,
+   "dark": 0.65,
+   "red": 0.15,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.62,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared"
+    },
+    {
+     "id": "me2",
+     "x": 0.62,
+     "act": "sleep",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "I pulled the blanket back.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.45,
+     "act": "reach",
+     "expr": "nervous"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "It was me. Sleeping. Same face. Same pajamas.",
+   "shot": "close",
+   "focus": "me2",
+   "move": "push",
+   "dark": 0.55,
+   "red": 0.25,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Then its eyes opened.",
+   "shot": "close",
+   "focus": "me2",
+   "red": 0.4,
+   "glitch": true,
+   "actors": [
+    {
+     "id": "me2",
+     "expr": "evil",
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "who": "me2",
+   "speed": 0.72,
+   "text": "Finally. Your turn down here.",
+   "shot": "close",
+   "focus": "me2",
+   "red": 0.5,
+   "glitch": true
+  },
+  {
+   "text": "Mom says I've been acting different since that night. I don't know. I sleep in the basement now.",
+   "shot": "wide",
+   "move": "pull",
+   "dark": 0.4,
+   "red": 0,
+   "actors": [
+    {
+     "id": "me2",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "x": 0.62,
+     "act": "lie",
+     "expr": "blank"
+    }
+   ],
+   "sfx": [
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if there's one extra bed...",
+   "scene": "void",
+   "card": {
+    "top": "IF THERE'S ONE EXTRA BED",
+    "text": "DON'T CHECK IT",
+    "red": "CHECK IT"
+   },
+   "clear": true
+  }
+ ]
+}

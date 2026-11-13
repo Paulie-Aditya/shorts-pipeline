@@ -1,0 +1,239 @@
+{
+ "id": "34_five_heads_car",
+ "style": "horror_shorts",
+ "title": "If You Count Five Heads in the Car and There Are Only Four of You... DON'T SAY IT #shorts",
+ "description": "Dad asked if everyone was buckled in. I counted. Five heads. There are four of us.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If you count five heads in the car, and there are only four of you... don't say it out loud.",
+   "scene": "void",
+   "card": {
+    "top": "IF YOU COUNT ONE EXTRA HEAD",
+    "text": "DON'T SAY IT",
+    "red": "SAY IT"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Late drive home. Dad driving, Mom next to him, me and Lily in the back.",
+   "scene": "car",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.3,
+     "act": "sit",
+     "expr": "bored"
+    },
+    {
+     "id": "you",
+     "x": 0.55,
+     "act": "sit",
+     "expr": "sleepy"
+    },
+    {
+     "id": "sis",
+     "x": 0.75,
+     "act": "sit",
+     "expr": "sleepy"
+    }
+   ]
+  },
+  {
+   "who": "dad",
+   "text": "Everybody buckled in? Head count.",
+   "shot": "medium",
+   "focus": "dad",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "neutral",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Dad counts every time. One. Two. Three. Four.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "n",
+     "x": 0.5,
+     "y": -560,
+     "text": "{n}",
+     "count_from": 1,
+     "count_to": 4,
+     "scale": 0.5
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "I counted too. In the mirror. One. Two. Three. Four.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "mirror",
+     "id": "m",
+     "x": 0.5,
+     "y": -650,
+     "scale": 0.5,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "text": "*Five.*",
+   "shot": "close",
+   "focus": 0.5,
+   "move": "punch",
+   "dark": 0.6,
+   "red": 0.3,
+   "props": [
+    {
+     "id": "n",
+     "text": "5"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Behind Lily. In the trunk. Sitting up very straight.",
+   "shot": "medium",
+   "focus": 0.8,
+   "dark": 0.6,
+   "red": 0.3,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.9,
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true,
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Grandma's rule. If the count is wrong, you don't say it. You never say it.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "red": 0.15,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "who": "dad",
+   "text": "I said four, right? Somebody say four.",
+   "shot": "medium",
+   "focus": "dad",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "Lily opened her mouth.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.55,
+   "pause": 0.3,
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "I put my hand over it. And said four. Clearly. Twice.",
+   "shot": "medium",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "act": "reach",
+     "expr": "determined"
+    }
+   ]
+  },
+  {
+   "text": "We got home. Four of us got out. The trunk is still closed. Nobody has opened it since.",
+   "scene": "outside",
+   "trans": "fade",
+   "shot": "wide",
+   "move": "pull",
+   "dark": 0.6,
+   "red": 0.2,
+   "props": [
+    {
+     "type": "car",
+     "id": "car",
+     "x": 0.5,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.18,
+     "expr": "blank"
+    }
+   ],
+   "sfx": [
+    "knock",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if you count one extra head...",
+   "scene": "void",
+   "card": {
+    "top": "IF YOU COUNT ONE EXTRA HEAD",
+    "text": "DON'T SAY IT",
+    "red": "SAY IT"
+   },
+   "clear": true
+  }
+ ]
+}

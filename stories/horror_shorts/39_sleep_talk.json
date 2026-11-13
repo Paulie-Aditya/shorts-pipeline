@@ -1,0 +1,190 @@
+{
+ "id": "39_sleep_talk",
+ "style": "horror_shorts",
+ "title": "If Your Sister Talks in Her Sleep... and Something Answers... DON'T JOIN IN #shorts",
+ "description": "Lily talks in her sleep. Last night, something in her room talked back, and it asked me a question.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If your sister talks in her sleep... and something answers... don't join in.",
+   "scene": "void",
+   "card": {
+    "top": "IF SOMETHING ANSWERS HER",
+    "text": "DON'T JOIN IN",
+    "red": "JOIN IN"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "My little sister talks in her sleep. Mostly nonsense. Mostly funny.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.55,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.55,
+     "act": "sleep"
+    },
+    {
+     "id": "you",
+     "x": 0.15,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "who": "sis",
+   "speed": 0.85,
+   "text": "No, the pancakes are for the dog...",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.55,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Last night she said something else.",
+   "shot": "medium",
+   "focus": 0.45,
+   "dark": 0.6,
+   "pause": 0.3
+  },
+  {
+   "who": "sis",
+   "speed": 0.8,
+   "text": "Is it my turn yet?",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.6,
+   "red": 0.1
+  },
+  {
+   "voice": "am_onyx",
+   "speed": 0.7,
+   "text": "Not yet. Almost.",
+   "shot": "medium",
+   "focus": 0.8,
+   "dark": 0.65,
+   "red": 0.25,
+   "flicker": true,
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "It came from under her bed.",
+   "shot": "close",
+   "focus": 0.55,
+   "move": "push",
+   "dark": 0.65,
+   "red": 0.25,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "who": "sis",
+   "speed": 0.8,
+   "text": "Can my brother play too?",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.65,
+   "red": 0.2
+  },
+  {
+   "voice": "am_onyx",
+   "speed": 0.7,
+   "text": "Ask him. He's awake. He's listening.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "red": 0.35,
+   "glitch": true,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Dad's rule. Never answer. Not even to say no.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "red": 0.25,
+   "pause": 0.3
+  },
+  {
+   "text": "I put my hand over my mouth until morning.",
+   "shot": "medium",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "act": "cower",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "At breakfast, Lily asked me why I didn't want to play. She wasn't asleep. She never was.",
+   "scene": "kitchen",
+   "trans": "fade",
+   "shot": "close",
+   "focus": "sis",
+   "move": "punch",
+   "dark": 0.2,
+   "red": 0.4,
+   "glitch": true,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.5,
+     "expr": "evil",
+     "look": "camera"
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if something answers her...",
+   "scene": "void",
+   "card": {
+    "top": "IF SOMETHING ANSWERS HER",
+    "text": "DON'T JOIN IN",
+    "red": "JOIN IN"
+   },
+   "clear": true
+  }
+ ]
+}

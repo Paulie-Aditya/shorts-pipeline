@@ -1,0 +1,225 @@
+{
+ "id": "37_warm_bed",
+ "style": "horror_shorts",
+ "title": "If Your Bed Is Already Warm When You Get In... DON'T ROLL OVER #shorts",
+ "description": "I came back from brushing my teeth and the bed was warm. Warm like someone had just gotten out. Or hadn't.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If your bed is already warm when you get in... don't roll over.",
+   "scene": "void",
+   "card": {
+    "top": "IF YOUR BED IS ALREADY WARM",
+    "text": "DON'T ROLL OVER",
+    "red": "ROLL OVER"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "I brushed my teeth, turned off the light, and got into bed.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.5,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "act": "lie",
+     "expr": "sleepy"
+    }
+   ]
+  },
+  {
+   "text": "It was warm. *Body* warm. On the side by the wall.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Nobody else had been in my room. Mom and Dad were downstairs.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6
+  },
+  {
+   "text": "Then the mattress dipped behind me. Slowly. Like someone shifting their weight.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "red": 0.15,
+   "shake": true,
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "I felt breath on the back of my neck. Cold. Even.",
+   "shot": "close",
+   "focus": "you",
+   "move": "push",
+   "dark": 0.65,
+   "red": 0.25,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "voice": "am_onyx",
+   "speed": 0.72,
+   "text": "Roll over. I want to see your face.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.7,
+   "red": 0.35,
+   "glitch": true
+  },
+  {
+   "text": "I didn't. I stared at the door and counted to a thousand.",
+   "shot": "medium",
+   "focus": "you",
+   "dark": 0.65,
+   "red": 0.2,
+   "props": [
+    {
+     "type": "screen",
+     "id": "n",
+     "x": 0.5,
+     "y": -560,
+     "text": "{n}",
+     "count_from": 1,
+     "count_to": 1000,
+     "scale": 0.5
+    }
+   ]
+  },
+  {
+   "text": "At nine hundred, the door opened. Mom.",
+   "shot": "wide",
+   "dark": 0.55,
+   "sfx": [
+    "creak"
+   ],
+   "props": [
+    {
+     "id": "n",
+     "remove": true
+    },
+    {
+     "type": "door",
+     "id": "d",
+     "x": 0.88,
+     "open": 0.6,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.88,
+     "expr": "neutral",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "Honey? Why are there two of you in that bed?",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "confused"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "I rolled out of bed and ran. I didn't look back.",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.75,
+     "act": "run",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "thud",
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Mom did. She still won't tell me whose face it had.",
+   "shot": "wide",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.45,
+     "act": "lie",
+     "look": "camera",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if your bed is already warm...",
+   "scene": "void",
+   "card": {
+    "top": "IF YOUR BED IS ALREADY WARM",
+    "text": "DON'T ROLL OVER",
+    "red": "ROLL OVER"
+   },
+   "clear": true
+  }
+ ]
+}

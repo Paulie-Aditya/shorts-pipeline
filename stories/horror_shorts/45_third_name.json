@@ -1,0 +1,240 @@
+{
+ "id": "45_third_name",
+ "style": "horror_shorts",
+ "title": "If Mom Calls Three Names for Dinner and You're Only Two Kids... DON'T ANSWER #shorts",
+ "description": "Mom yelled up the stairs for dinner. Sam. Lily. And a third name I'd never heard. Something upstairs answered.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If Mom calls three names for dinner, and there are only two kids... don't answer.",
+   "scene": "void",
+   "card": {
+    "top": "IF MOM CALLS A THIRD NAME",
+    "text": "DON'T ANSWER",
+    "red": "ANSWER"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "Sam! Lily! Dinner!",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.25,
+   "props": [
+    {
+     "type": "table",
+     "id": "t",
+     "x": 0.5,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.7,
+     "expr": "happy",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "who": "mom",
+   "speed": 0.9,
+   "text": "...And Rowan! Dinner!",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.25,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "blank"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "There is no Rowan. It's just me and Lily.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "confused"
+    },
+    {
+     "id": "sis",
+     "x": 0.6,
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "Mom didn't even notice she'd said it. Like it was habit.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.4,
+   "pause": 0.3
+  },
+  {
+   "text": "Then, from the room at the end of the hall, a voice answered.",
+   "shot": "wide",
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "door",
+     "id": "d",
+     "x": 0.82,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "flicker": true
+  },
+  {
+   "voice": "am_onyx",
+   "speed": 0.75,
+   "text": "Coming, Mom.",
+   "shot": "close",
+   "focus": 0.82,
+   "dark": 0.55,
+   "red": 0.25,
+   "glitch": true,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "That room is the linen closet.",
+   "shot": "close",
+   "focus": "you",
+   "move": "push",
+   "dark": 0.5,
+   "red": 0.2,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Lily opened her mouth to say *who's Rowan*. I covered it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "act": "reach"
+    },
+    {
+     "id": "sis",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule: if it hears you say its name, it gets a place at the table.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "We went downstairs. There were four plates. Then five.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.35,
+   "red": 0.2,
+   "props": [
+    {
+     "type": "table",
+     "id": "t",
+     "x": 0.5,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "n",
+     "x": 0.5,
+     "y": -560,
+     "text": "PLATES: {n}",
+     "count_from": 4,
+     "count_to": 5,
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.75,
+     "expr": "happy"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "who": "mom",
+   "speed": 0.9,
+   "text": "Rowan, honey, sit next to your brother.",
+   "shot": "wide",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.35,
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.18,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if Mom calls a third name...",
+   "scene": "void",
+   "card": {
+    "top": "IF MOM CALLS A THIRD NAME",
+    "text": "DON'T ANSWER",
+    "red": "ANSWER"
+   },
+   "clear": true
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "id": "38_mom_cooking_3am",
+ "style": "horror_shorts",
+ "title": "If You Hear Mom Cooking at 3 AM... DON'T ASK WHAT SHE'S MAKING #shorts",
+ "description": "Pans clanking at three in the morning. Mom at the stove in her robe. But Mom's car isn't in the driveway.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "lines": [
+  {
+   "text": "If you hear Mom cooking at three a.m.... don't ask what she's making.",
+   "scene": "void",
+   "card": {
+    "top": "IF MOM IS COOKING AT 3 AM",
+    "text": "DON'T ASK WHAT IT IS",
+    "red": "WHAT IT IS"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Three a.m. I heard pans in the kitchen. And humming.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy"
+    }
+   ],
+   "sfx": [
+    "rattle",
+    {
+     "name": "rattle",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Mom was at the stove, in her robe, stirring something.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.65,
+     "expr": "happy",
+     "look": "right"
+    },
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "who": "mom",
+   "speed": 0.9,
+   "text": "Go back to bed, sweetie. It's almost ready.",
+   "shot": "medium",
+   "focus": "mom",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "mom",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Mom works nights at the hospital. She texted me at midnight. Still at work.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "screen",
+     "id": "s",
+     "x": 0.5,
+     "y": -560,
+     "text": "MOM: ON SHIFT TIL 7",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "Her car wasn't in the driveway.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "pause": 0.3,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "The humming stopped. She didn't turn around.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.55,
+   "red": 0.15,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "blank",
+     "act": "still"
+    }
+   ]
+  },
+  {
+   "who": "mom",
+   "speed": 0.8,
+   "text": "Don't you want to know what I'm making?",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.6,
+   "red": 0.25,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Every part of me wanted to ask. I bit my tongue until it bled.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "red": 0.3,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "I backed out of the kitchen. One step at a time.",
+   "shot": "wide",
+   "dark": 0.6,
+   "red": 0.2,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.05,
+     "act": "sneak",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "step"
+   ]
+  },
+  {
+   "text": "Mom came home at seven. The kitchen was spotless. Except for one plate, set for me.",
+   "shot": "wide",
+   "trans": "fade",
+   "dark": 0.2,
+   "red": 0,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.7,
+     "expr": "confused"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "id": "t",
+     "x": 0.4,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "With a note. *You didn't ask. Next time, you'll eat.*",
+   "shot": "close",
+   "focus": 0.4,
+   "move": "punch",
+   "red": 0.5,
+   "glitch": true,
+   "dark": 0.3,
+   "props": [
+    {
+     "type": "letter",
+     "id": "l",
+     "x": 0.4,
+     "y": -300,
+     "scale": 0.7,
+     "text": "NEXT TIME YOU EAT",
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if Mom is cooking at three a.m...",
+   "scene": "void",
+   "card": {
+    "top": "IF MOM IS COOKING AT 3 AM",
+    "text": "DON'T ASK WHAT IT IS",
+    "red": "WHAT IT IS"
+   },
+   "clear": true
+  }
+ ]
+}

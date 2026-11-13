@@ -1,0 +1,245 @@
+{
+ "id": "36_rocking_chair",
+ "style": "horror_shorts",
+ "title": "If Grandma's Chair Rocks After She Goes to Bed... DON'T SIT IN IT #shorts",
+ "description": "Grandma's chair rocks every night after she's asleep. She told me never to sit in it while it's moving.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "cast": {
+  "gran": {
+   "skin": "#FFFFFF",
+   "hair": "bun",
+   "hair_color": "#EEEEEE",
+   "shirt": "#E6E6E6",
+   "outfit": "dress",
+   "pants": "#D8D8D8",
+   "voice": "bf_emma",
+   "size": 0.9
+  }
+ },
+ "lines": [
+  {
+   "text": "If Grandma's chair keeps rocking after she goes to bed... don't sit in it.",
+   "scene": "void",
+   "card": {
+    "top": "IF GRANDMA'S CHAIR ROCKS BY ITSELF",
+    "text": "DON'T SIT IN IT",
+    "red": "SIT IN IT"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Grandma goes to bed at nine. Her chair keeps rocking until midnight.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "chair",
+     "id": "ch",
+     "x": 0.55,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "creak",
+    {
+     "name": "creak",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Nobody pushes it. It just *creaks*. Back and forth.",
+   "shot": "medium",
+   "focus": 0.55,
+   "dark": 0.5,
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "Grandma's rule. Never sit in it while it's moving.",
+   "shot": "medium",
+   "focus": "mom",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.25,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Last night, my friend dared me. On video.",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "mom",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "smug",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "I sat down. The rocking stopped. Instantly.",
+   "shot": "medium",
+   "focus": 0.55,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.55,
+     "act": "sit",
+     "expr": "nervous"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then I felt it. Two cold knees under me.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "red": 0.2,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Something was already sitting there. And now I was in its lap.",
+   "shot": "close",
+   "focus": "you",
+   "move": "push",
+   "dark": 0.6,
+   "red": 0.35,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Two long arms folded around my waist. Like a seatbelt.",
+   "shot": "medium",
+   "focus": 0.55,
+   "dark": 0.6,
+   "red": 0.4,
+   "glitch": true,
+   "shake": true,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.6,
+     "act": "hold",
+     "look": "camera",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Then Grandma's door opened.",
+   "shot": "wide",
+   "dark": 0.55,
+   "red": 0.3,
+   "sfx": [
+    "creak"
+   ],
+   "actors": [
+    {
+     "id": "gran",
+     "x": 0.88,
+     "expr": "angry",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "who": "gran",
+   "text": "That's *my* seat. Off. Both of you.",
+   "shot": "close",
+   "focus": "gran",
+   "dark": 0.5
+  },
+  {
+   "text": "The arms let go. I fell on the floor.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0,
+   "actors": [
+    {
+     "id": "it",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "x": 0.45,
+     "act": "fall",
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "Grandma sat down. The chair started rocking again. She's been rocking with it for forty years.",
+   "shot": "wide",
+   "move": "pull",
+   "dark": 0.5,
+   "red": 0.3,
+   "actors": [
+    {
+     "id": "gran",
+     "x": 0.55,
+     "act": "sit",
+     "expr": "blank",
+     "look": "camera"
+    }
+   ],
+   "sfx": [
+    "creak",
+    "bass_drop"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So if Grandma's chair rocks by itself...",
+   "scene": "void",
+   "card": {
+    "top": "IF GRANDMA'S CHAIR ROCKS BY ITSELF",
+    "text": "DON'T SIT IN IT",
+    "red": "SIT IN IT"
+   },
+   "clear": true
+  }
+ ]
+}
