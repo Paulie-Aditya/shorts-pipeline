@@ -1,0 +1,349 @@
+{
+ "id": "74_last_slice_3ba",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Last Slice",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "title": "In this town, your future self sends you ONE text 📱 (Part 3: you chose TELL MIA) #shorts",
+ "description": "Leo shows Mia the text from future Tony. Then, at midnight, it's Leo's turn to text the past.",
+ "comment_prompt": "YOU decide Part 4: A (warn past Leo) or B (prank past Tony).",
+ "choice_of": "74_last_slice_2b",
+ "branch": "A",
+ "lines": [
+  {
+   "text": "You picked A. Leo tells Mia the truth.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED A: TELL MIA",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "Leo found Mia at prom. And showed her the text.",
+   "scene": "town_hall",
+   "label": "PROM",
+   "shot": "wide",
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "dance"
+   },
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "determined",
+     "hold": {
+      "type": "phone"
+     }
+    },
+    {
+     "id": "mia",
+     "x": 0.58,
+     "expr": "confused"
+    },
+    {
+     "id": "tony",
+     "x": 0.82,
+     "expr": "happy",
+     "act": "dance"
+    }
+   ]
+  },
+  {
+   "text": "From: future Tony.",
+   "shot": "medium",
+   "focus": 0.45,
+   "sfx": [
+    "stinger"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "FROM: FUTURE TONY",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Future Tony texted *you*... to steal your prom date?",
+   "shot": "medium",
+   "focus": "mia",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "expr": "angry",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "who": "tony",
+   "text": "In my defense, it worked.",
+   "shot": "medium",
+   "focus": "tony",
+   "actors": [
+    {
+     "id": "tony",
+     "expr": "smug",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, you get one text from the future in your whole life. Tony spent his on a prom.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "TONY'S FUTURE TEXT: USED",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "x": 0.5,
+     "expr": "grin",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "Mia took off the ring. And walked across the room.",
+   "scene": "town_hall",
+   "label": "PROM",
+   "shot": "medium",
+   "focus": "mia",
+   "crowd": {
+    "n": 5,
+    "expr": "shocked",
+    "act": "idle"
+   },
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "nervous"
+    },
+    {
+     "id": "mia",
+     "x": 0.45,
+     "expr": "determined",
+     "act": "walk"
+    },
+    {
+     "id": "tony",
+     "x": 0.82,
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Leo. That slice was for *you*. Prom?",
+   "shot": "medium",
+   "focus": "mia",
+   "actors": [
+    {
+     "id": "mia",
+     "expr": "love"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Is this a trick? Is there pizza involved?",
+   "shot": "medium",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "They danced all night. Big Tony sulked by the snacks.",
+   "shot": "wide",
+   "sfx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "cheer"
+   },
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.35,
+     "expr": "happy",
+     "act": "dance"
+    },
+    {
+     "id": "mia",
+     "x": 0.55,
+     "expr": "happy",
+     "act": "dance"
+    },
+    {
+     "id": "tony",
+     "x": 0.85,
+     "expr": "sad",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "At midnight, Leo's phone lit up.",
+   "scene": "town_hall",
+   "label": "PROM",
+   "shot": "medium",
+   "focus": 0.5,
+   "clear": true,
+   "crowd": null,
+   "sfx": [
+    "phone_buzz"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "YOUR TURN: SEND ONE TEXT TO THE PAST",
+     "scale": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "shocked",
+     "act": "idle",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "One text. Ever. He could warn his past self. Or give past Tony a taste of his own pizza.",
+   "shot": "medium",
+   "focus": "leo",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "smug",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "So what should Leo do? Comment A or B. Most votes decides Part 4, tomorrow night.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "sfx": [
+    "drumroll"
+   ],
+   "props": [
+    {
+     "id": "qa",
+     "type": "screen",
+     "x": 0.25,
+     "y": -720,
+     "text": "A: WARN PAST LEO",
+     "scale": 0.75
+    },
+    {
+     "id": "qb",
+     "type": "screen",
+     "x": 0.75,
+     "y": -720,
+     "text": "B: PRANK PAST TONY",
+     "scale": 0.75
+    },
+    {
+     "id": "nx",
+     "type": "banner",
+     "x": 0.5,
+     "y": -960,
+     "text": "YOU DECIDE",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "shrug"
+    }
+   ]
+  }
+ ],
+ "choices": {
+  "A": "WARN PAST LEO",
+  "B": "PRANK PAST TONY"
+ },
+ "ig_ask": "Comment A or B",
+ "vote": "74_last_slice_3b"
+}

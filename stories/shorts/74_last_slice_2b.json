@@ -6,7 +6,7 @@
  "series": "The Last Slice",
  "title": "In this town, your future self sends you ONE text 📱 (Part 2: you chose LEAVE IT) #shorts",
  "description": "Leo listened to his future self and left the last slice. Big Tony didn't. There was something baked inside.",
- "comment_prompt": "Should Leo get revenge on Big Tony? YES or NO 👇",
+ "comment_prompt": "YOU decide Part 3: A (tell Mia) or B (crash the prom).",
  "choice_of": "73_last_slice_1",
  "branch": "B",
  "tags": [
@@ -220,7 +220,7 @@
    "scene": "bedroom",
    "label": "LEO'S ROOM",
    "shot": "medium",
-   "focus": "leo",
+   "focus": 0.5,
    "props": [
     {
      "id": "s",
@@ -296,29 +296,53 @@
    ]
   },
   {
-   "text": "Should Leo get revenge? Comment YES or NO.",
+   "text": "So what should Leo do? Comment A or B. Most votes decides Part 3, tomorrow night.",
    "scene": "void",
    "label": "",
    "shot": "wide",
    "pause": 0.5,
+   "sfx": [
+    "drumroll"
+   ],
    "props": [
     {
-     "id": "q",
+     "id": "qa",
      "type": "screen",
+     "x": 0.25,
+     "y": -720,
+     "text": "A: TELL MIA",
+     "scale": 0.75
+    },
+    {
+     "id": "qb",
+     "type": "screen",
+     "x": 0.75,
+     "y": -720,
+     "text": "B: CRASH THE PROM",
+     "scale": 0.75
+    },
+    {
+     "id": "nx",
+     "type": "banner",
      "x": 0.5,
-     "y": -760,
-     "text": "REVENGE?  YES or NO",
-     "scale": 0.8
+     "y": -960,
+     "text": "YOU DECIDE",
+     "scale": 0.7
     }
    ],
    "actors": [
     {
      "id": "leo",
      "x": 0.5,
-     "expr": "confused",
+     "expr": "nervous",
      "act": "shrug"
     }
    ]
   }
- ]
+ ],
+ "choices": {
+  "A": "TELL MIA",
+  "B": "CRASH THE PROM"
+ },
+ "ig_ask": "Comment A or B"
 }

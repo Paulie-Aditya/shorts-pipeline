@@ -1,0 +1,324 @@
+{
+ "id": "74_last_slice_5b",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Last Slice",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "title": "In this town, your future self sends you ONE text 📱 (Part 5: you chose TEXT WAR) #shorts",
+ "description": "Leo and future Tony start a text war across time. Every text changes Blockton. Mia ends it.",
+ "comment_prompt": "Best prom date: Leo, Tony or Biscuit? Comment one 👇",
+ "choice_of": "74_last_slice_4",
+ "branch": "B",
+ "lines": [
+  {
+   "text": "You picked B. It's a text war.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED B: TEXT WAR",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "evil",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "Leo texted the past. Future Tony texted back. Every text changed something.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "wide",
+   "sfx": [
+    "phone_buzz"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.25,
+     "expr": "evil",
+     "hold": {
+      "type": "phone"
+     }
+    },
+    {
+     "id": "tony",
+     "x": 0.75,
+     "expr": "evil",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Text one: Tony's shirt had always been pink.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "pop"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "TEXT #1",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "expr": "shocked",
+     "shirt": "#FF7EB6"
+    }
+   ]
+  },
+  {
+   "text": "Text two: Leo had always been this short.",
+   "shot": "medium",
+   "focus": "leo",
+   "sfx": [
+    "boing"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "text": "TEXT #2"
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "angry",
+     "size": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Text forty: the mayor of Blockton had always been a dog.",
+   "shot": "wide",
+   "sfx": [
+    "pop"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "text": "TEXT #40"
+    }
+   ],
+   "actors": [
+    {
+     "id": "biscuit",
+     "x": 0.5,
+     "act": "sit",
+     "acc": [
+      "tophat"
+     ]
+    }
+   ]
+  },
+  {
+   "who": "biscuit",
+   "text": "Order! Order! Also, treats.",
+   "shot": "medium",
+   "focus": "biscuit",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "biscuit",
+     "act": "wag"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, every text to the past changes the present a little. Forty texts changes it a lot.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "TEXTS SENT: {n}",
+     "scale": 0.7,
+     "count_from": 0,
+     "count_to": 40
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "dazed",
+     "act": "think",
+     "size": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Then Mia walked up and took both phones.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.22,
+     "expr": "nervous",
+     "size": 0.8
+    },
+    {
+     "id": "mia",
+     "x": 0.5,
+     "expr": "angry",
+     "enter": "right"
+    },
+    {
+     "id": "tony",
+     "x": 0.8,
+     "expr": "nervous",
+     "shirt": "#FF7EB6"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Text war's over, boys.",
+   "shot": "medium",
+   "focus": "mia",
+   "actors": [
+    {
+     "id": "mia",
+     "expr": "angry",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "She sent one last text. To past Mia.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "phone_buzz"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "TO PAST MIA: TAKE BISCUIT TO PROM.",
+     "scale": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "expr": "smug",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Mia went to prom with the mayor of Blockton. He's a very good boy.",
+   "scene": "town_hall",
+   "label": "PROM",
+   "shot": "wide",
+   "pause": 0.4,
+   "sfx": [
+    "applause"
+   ],
+   "crowd": {
+    "n": 4,
+    "expr": "happy",
+    "act": "cheer"
+   },
+   "actors": [
+    {
+     "id": "mia",
+     "x": 0.42,
+     "expr": "happy",
+     "act": "dance"
+    },
+    {
+     "id": "biscuit",
+     "x": 0.62,
+     "act": "wag"
+    },
+    {
+     "id": "leo",
+     "x": 0.15,
+     "expr": "crying",
+     "act": "cry",
+     "size": 0.8
+    },
+    {
+     "id": "tony",
+     "x": 0.88,
+     "expr": "crying",
+     "act": "cry",
+     "shirt": "#FF7EB6"
+    }
+   ]
+  },
+  {
+   "text": "Best prom date: Leo, Tony or Biscuit? Comment one.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "props": [
+    {
+     "id": "q",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "LEO, TONY or BISCUIT?",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

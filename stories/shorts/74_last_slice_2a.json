@@ -6,7 +6,7 @@
  "series": "The Last Slice",
  "title": "In this town, your future self sends you ONE text 📱 (Part 2: you chose EAT IT) #shorts",
  "description": "Leo ignored his one text from the future and ate the last slice. Nothing bad happened. That was the problem.",
- "comment_prompt": "Worth it? Would YOU have eaten the slice? YES or NO 👇",
+ "comment_prompt": "Loop 2,342. YOU decide Part 3: A (eat it again) or B (leave it).",
  "choice_of": "73_last_slice_1",
  "branch": "A",
  "tags": [
@@ -106,7 +106,7 @@
    "scene": "shop",
    "label": "PIZZA",
    "shot": "medium",
-   "focus": "leo",
+   "focus": 0.5,
    "crowd": null,
    "props": [
     {
@@ -203,7 +203,7 @@
   {
    "text": "So he typed it. To himself. One year ago.",
    "shot": "medium",
-   "focus": "leo",
+   "focus": 0.5,
    "sfx": [
     "phone_buzz"
    ],
@@ -252,29 +252,53 @@
    ]
   },
   {
-   "text": "Would YOU have eaten it? Comment YES or NO.",
+   "text": "So what should Leo do? Comment A or B. Most votes decides Part 3, tomorrow night.",
    "scene": "void",
    "label": "",
    "shot": "wide",
    "pause": 0.5,
+   "sfx": [
+    "drumroll"
+   ],
    "props": [
     {
-     "id": "q",
+     "id": "qa",
      "type": "screen",
+     "x": 0.25,
+     "y": -720,
+     "text": "A: EAT IT AGAIN",
+     "scale": 0.75
+    },
+    {
+     "id": "qb",
+     "type": "screen",
+     "x": 0.75,
+     "y": -720,
+     "text": "B: LEAVE IT",
+     "scale": 0.75
+    },
+    {
+     "id": "nx",
+     "type": "banner",
      "x": 0.5,
-     "y": -760,
-     "text": "WORTH IT?  YES or NO",
-     "scale": 0.8
+     "y": -960,
+     "text": "YOU DECIDE",
+     "scale": 0.7
     }
    ],
    "actors": [
     {
      "id": "leo",
      "x": 0.5,
-     "expr": "confused",
+     "expr": "nervous",
      "act": "shrug"
     }
    ]
   }
- ]
+ ],
+ "choices": {
+  "A": "EAT IT AGAIN",
+  "B": "LEAVE IT"
+ },
+ "ig_ask": "Comment A or B"
 }

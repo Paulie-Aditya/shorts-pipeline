@@ -1,0 +1,323 @@
+{
+ "id": "74_last_slice_3aa",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Last Slice",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "title": "In this town, your future self sends you ONE text 📱 (Part 3: you chose EAT IT AGAIN) #shorts",
+ "description": "Loop 2,342. Leo eats the last slice again. Then the future sends a second text.",
+ "comment_prompt": "Would YOU share your favorite food to break a loop? YES or NO 👇",
+ "choice_of": "74_last_slice_2a",
+ "branch": "A",
+ "lines": [
+  {
+   "text": "You picked A. Leo eats it. Again.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED A: EAT IT AGAIN",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "eat"
+    }
+   ]
+  },
+  {
+   "text": "Seventeenth birthday. Again. Twelve slices. Again.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "wide",
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "cheer"
+   },
+   "props": [
+    {
+     "id": "t",
+     "type": "table",
+     "x": 0.5
+    },
+    {
+     "id": "p",
+     "type": "pizza",
+     "x": 0.5,
+     "y": -330
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "bored"
+    },
+    {
+     "id": "mia",
+     "x": 0.75,
+     "expr": "happy",
+     "act": "wave"
+    }
+   ]
+  },
+  {
+   "text": "This time, Leo didn't even hesitate.",
+   "shot": "medium",
+   "focus": "leo",
+   "props": [
+    {
+     "id": "p",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "starstruck",
+     "act": "eat",
+     "hold": {
+      "type": "pizza"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Best slice in Blockton history. For the two thousand three hundred and forty-second time.",
+   "shot": "medium",
+   "focus": 0.45,
+   "sfx": [
+    "sparkle"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "SLICES EATEN: 2,342",
+     "scale": 0.55
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Are you okay? You're crying into the pizza.",
+   "shot": "medium",
+   "focus": "mia",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "It's just... *really* good pizza.",
+   "shot": "close",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "crying",
+     "act": "cry"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, a loop only ends when you stop wanting to live it again.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "LOOP: STILL ON",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "dazed",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "Then his phone buzzed. A second text from the future. That never happens.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "medium",
+   "focus": 0.45,
+   "sfx": [
+    "phone_buzz"
+   ],
+   "props": [
+    {
+     "id": "t",
+     "type": "table",
+     "x": 0.5
+    },
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "FROM: FUTURE YOU",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "shocked",
+     "hold": {
+      "type": "phone"
+     }
+    },
+    {
+     "id": "mia",
+     "x": 0.7,
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "It said: *fine. Just share it with Mia.*",
+   "shot": "medium",
+   "focus": 0.45,
+   "props": [
+    {
+     "id": "s",
+     "text": "FINE. JUST SHARE IT WITH MIA."
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "So Leo tore the last slice in half.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.4,
+     "expr": "happy",
+     "hold": {
+      "type": "pizza"
+     }
+    },
+    {
+     "id": "mia",
+     "x": 0.62,
+     "expr": "love",
+     "act": "eat",
+     "hold": {
+      "type": "pizza"
+     }
+    }
+   ]
+  },
+  {
+   "text": "And the next morning, for the first time in two thousand three hundred and forty-two tries, he woke up eighteen.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "wide",
+   "sfx": [
+    "sparkle"
+   ],
+   "pause": 0.4,
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "LOOP ENDED",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "cheer"
+    }
+   ]
+  },
+  {
+   "text": "Would YOU share your favorite food to break a loop? YES or NO?",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "props": [
+    {
+     "id": "q",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "SHARE IT?",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

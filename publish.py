@@ -469,7 +469,8 @@ def pick(platform, eps, state):
     if open_votes(eps, state):
         return []
     chain = [e for e in ready if is_chain(e)]
-    return sorted(chain, key=lambda e: not e.get("choice_of"))[:1]
+    # the next part of a running story first; then new stories by "ig_order" (if set), then file order
+    return sorted(chain, key=lambda e: (not e.get("choice_of"), e.get("ig_order", 99)))[:1]
 
 
 def queue(platform, eps, state, dirs, count):

@@ -1,0 +1,302 @@
+{
+ "id": "74_last_slice_5a",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Last Slice",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "title": "In this town, your future self sends you ONE text 📱 (Part 5: you chose MAKE PEACE) #shorts",
+ "description": "Leo makes peace with Big Tony over pizza. The last slice has one more note in it.",
+ "comment_prompt": "Should Tony and Granny Pearl go to prom again next year? YES or NO 👇",
+ "choice_of": "74_last_slice_4",
+ "branch": "A",
+ "lines": [
+  {
+   "text": "You picked A. Leo makes peace.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED A: MAKE PEACE",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "Leo sent future Tony one word. *Pizza?*",
+   "scene": "shop",
+   "label": "PIZZA",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "TO FUTURE TONY: PIZZA? MY TREAT.",
+     "scale": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "happy",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Five minutes later, present Tony walked in.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "happy"
+    },
+    {
+     "id": "tony",
+     "x": 0.72,
+     "expr": "suspicious",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "who": "tony",
+   "text": "Future me says you're paying.",
+   "shot": "medium",
+   "focus": "tony",
+   "actors": [
+    {
+     "id": "tony",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Future you is right.",
+   "shot": "medium",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "happy",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "They ordered twelve slices. They ate eleven.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "t",
+     "type": "table",
+     "x": 0.5
+    },
+    {
+     "id": "p",
+     "type": "pizza",
+     "x": 0.5,
+     "y": -330
+    },
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "SLICES LEFT: {n}",
+     "scale": 0.55,
+     "count_from": 12,
+     "count_to": 1
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, the last slice is never just pizza.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "LAST SLICE: SUSPICIOUS",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "Tony picked it up. There was something in the cheese.",
+   "scene": "shop",
+   "label": "PIZZA",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "stinger"
+   ],
+   "props": [
+    {
+     "id": "t",
+     "type": "table",
+     "x": 0.5
+    },
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "PROM? -GRANNY PEARL",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "shocked"
+    },
+    {
+     "id": "tony",
+     "x": 0.7,
+     "expr": "shocked",
+     "hold": {
+      "type": "pizza"
+     }
+    }
+   ]
+  },
+  {
+   "who": "pearl",
+   "text": "I'm eighty-one, Anthony. I don't have time to wait for a text.",
+   "shot": "medium",
+   "focus": "pearl",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "pearl",
+     "x": 0.85,
+     "expr": "smug",
+     "enter": "right",
+     "act": "wave"
+    }
+   ]
+  },
+  {
+   "text": "Big Tony went to prom with Granny Pearl. They won best dancers.",
+   "scene": "town_hall",
+   "label": "PROM",
+   "shot": "wide",
+   "pause": 0.4,
+   "sfx": [
+    "applause"
+   ],
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "cheer"
+   },
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "BEST DANCERS: TONY + PEARL",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "x": 0.42,
+     "expr": "happy",
+     "act": "dance"
+    },
+    {
+     "id": "pearl",
+     "x": 0.6,
+     "expr": "laughing",
+     "act": "dance"
+    }
+   ]
+  },
+  {
+   "text": "Should Tony and Granny Pearl go to prom again next year? YES or NO?",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "props": [
+    {
+     "id": "q",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "AGAIN NEXT YEAR?",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

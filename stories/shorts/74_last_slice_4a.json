@@ -1,0 +1,383 @@
+{
+ "id": "74_last_slice_4a",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Last Slice",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "title": "In this town, your future self sends you ONE text 📱 (Part 4: you chose WARN PAST LEO) #shorts",
+ "description": "Leo texts his past self: eat the slice, check the cheese. The past rewinds. Tony remembers.",
+ "comment_prompt": "YOU decide the finale: A (make peace) or B (text war).",
+ "choice_of": "74_last_slice_3b",
+ "branch": "A",
+ "lines": [
+  {
+   "text": "You picked A. Leo warns his past self.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED A: WARN PAST LEO",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "Leo typed it. *Eat the slice. Check the cheese.*",
+   "scene": "town_hall",
+   "label": "PROM",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "TO PAST LEO: EAT IT. CHECK THE CHEESE.",
+     "scale": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "determined",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "He hit send. And the whole night rewound.",
+   "shot": "wide",
+   "flash": true,
+   "sfx": [
+    "whoosh",
+    "rise"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "dazed",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "His seventeenth birthday. Twelve slices. One left.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "wide",
+   "crowd": {
+    "n": 4,
+    "expr": "happy",
+    "act": "cheer"
+   },
+   "props": [
+    {
+     "id": "t",
+     "type": "table",
+     "x": 0.5
+    },
+    {
+     "id": "p",
+     "type": "pizza",
+     "x": 0.5,
+     "y": -330
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "happy"
+    },
+    {
+     "id": "mia",
+     "x": 0.55,
+     "expr": "happy"
+    },
+    {
+     "id": "tony",
+     "x": 0.8,
+     "expr": "grin"
+    }
+   ]
+  },
+  {
+   "text": "And this time, his one text from the future said something different.",
+   "shot": "medium",
+   "focus": 0.45,
+   "sfx": [
+    "phone_buzz"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "FROM: FUTURE YOU: EAT IT. CHECK THE CHEESE.",
+     "scale": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "confused",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "So Leo ate it. Very carefully.",
+   "shot": "medium",
+   "focus": "leo",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    },
+    {
+     "id": "p",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "nervous",
+     "act": "eat",
+     "hold": {
+      "type": "pizza"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Inside the cheese: a ring. And a tiny note.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "sparkle"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "PROM? -MIA",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "starstruck"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "That was for you. Obviously.",
+   "shot": "medium",
+   "focus": "mia",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "expr": "love"
+    }
+   ]
+  },
+  {
+   "who": "tony",
+   "text": "Wait. I remember this *differently*.",
+   "shot": "medium",
+   "focus": "tony",
+   "actors": [
+    {
+     "id": "tony",
+     "expr": "suspicious",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, when the past changes, everyone forgets the old version. Almost everyone.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "PEOPLE WHO REMEMBER: 1",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "x": 0.5,
+     "expr": "evil",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "Then Leo's phone buzzed.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "phone_buzz",
+    "stinger"
+   ],
+   "props": [
+    {
+     "id": "t",
+     "type": "table",
+     "x": 0.5
+    },
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "FUTURE TONY: I REMEMBER EVERYTHING.",
+     "scale": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "terrified",
+     "hold": {
+      "type": "phone"
+     }
+    },
+    {
+     "id": "tony",
+     "x": 0.72,
+     "expr": "evil",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Across the table, Tony was already typing.",
+   "shot": "medium",
+   "focus": "tony",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "expr": "evil",
+     "act": "lurk"
+    }
+   ]
+  },
+  {
+   "text": "So what should Leo do? Comment A or B. Most votes decides Part 5, tomorrow night.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "sfx": [
+    "drumroll"
+   ],
+   "props": [
+    {
+     "id": "qa",
+     "type": "screen",
+     "x": 0.25,
+     "y": -720,
+     "text": "A: MAKE PEACE",
+     "scale": 0.75
+    },
+    {
+     "id": "qb",
+     "type": "screen",
+     "x": 0.75,
+     "y": -720,
+     "text": "B: TEXT WAR",
+     "scale": 0.75
+    },
+    {
+     "id": "nx",
+     "type": "banner",
+     "x": 0.5,
+     "y": -960,
+     "text": "YOU DECIDE",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "shrug"
+    }
+   ]
+  }
+ ],
+ "choices": {
+  "A": "MAKE PEACE",
+  "B": "TEXT WAR"
+ },
+ "ig_ask": "Comment A or B",
+ "vote": "74_last_slice_4"
+}
