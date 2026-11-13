@@ -57,7 +57,9 @@ jobs:
         run: |
           mkdir -p "${{ inputs.outdir }}"
           for id in $(python publish.py --channel ${{ inputs.channel }} --needed --count "${{ inputs.count }}" --min-gap "$MIN_GAP" --max-per-day "$MAX_PER_DAY" --slots "$SLOTS"); do
-            gh release download "${{ inputs.release }}" --pattern "$id.mp4" --dir "${{ inputs.outdir }}" --clobber
+            # not uploaded yet (e.g. next week's long-form): note it and skip; publish.py then posts nothing
+            gh release download "${{ inputs.release }}" --pattern "$id.mp4" --dir "${{ inputs.outdir }}" --clobber \
+              || { echo "::notice::$id isn't on the ${{ inputs.release }} release yet; skipping it"; continue; }
             # long-form extras: custom thumbnail and chapter timestamps (missing ones are fine)
             gh release download "${{ inputs.release }}" --pattern "${id}_thumb.png" --dir "${{ inputs.outdir }}" --clobber || true
             gh release download "${{ inputs.release }}" --pattern "$id.meta.json" --dir "${{ inputs.outdir }}" --clobber || true
