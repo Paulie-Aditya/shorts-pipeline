@@ -1,0 +1,296 @@
+{
+ "id": "80_power_machine_2b",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Power Machine",
+ "title": "In this town, at 18 you get ONE superpower from a vending machine 🥤 (Part 2: you chose READ MINDS) #shorts",
+ "description": "Leo picked mind reading. The mayor thinks about buffets. Mia thinks about nothing at all. Granny Pearl was waiting for him.",
+ "comment_prompt": "Invisibility or mind reading: which would YOU pick? Comment A or B 👇",
+ "choice_of": "79_power_machine_1",
+ "branch": "B",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "text": "You picked B. Leo can read minds.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED B: READ MINDS",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "In this town, the power machine gives you one power forever. Leo can read *minds*.",
+   "scene": "downtown",
+   "label": "POWER MACHINE",
+   "shot": "medium",
+   "focus": "leo",
+   "flash": true,
+   "sfx": [
+    "sparkle"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "starstruck"
+    }
+   ]
+  },
+  {
+   "text": "Mayor Grubb was thinking about the buffet. In great detail.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "medium",
+   "focus": "mayor",
+   "props": [
+    {
+     "id": "th",
+     "type": "screen",
+     "x": 0.5,
+     "y": -800,
+     "text": "BUFFET BUFFET BUFFET",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "x": 0.5,
+     "expr": "love"
+    }
+   ]
+  },
+  {
+   "text": "Big Tony was thinking: *is Leo reading my mind right now?*",
+   "shot": "medium",
+   "focus": "tony",
+   "props": [
+    {
+     "id": "th",
+     "text": "IS LEO IN MY HEAD??"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "remove": true
+    },
+    {
+     "id": "tony",
+     "x": 0.5,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "And Mia was thinking about... nothing. Total static.",
+   "shot": "medium",
+   "focus": "mia",
+   "sfx": [
+    "static"
+   ],
+   "props": [
+    {
+     "id": "th",
+     "text": "..."
+    }
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "remove": true
+    },
+    {
+     "id": "mia",
+     "x": 0.5,
+     "expr": "neutral"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Is that normal? Is she okay?",
+   "shot": "medium",
+   "focus": "leo",
+   "props": [
+    {
+     "id": "th",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "exit": "right"
+    },
+    {
+     "id": "leo",
+     "x": 0.4,
+     "expr": "confused",
+     "enter": "left"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, a mind only goes quiet for one reason.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "QUIET MIND = ?",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "act": "think",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "Then he walked past Granny Pearl. Her thoughts were crystal clear.",
+   "scene": "park",
+   "label": "",
+   "shot": "medium",
+   "focus": "pearl",
+   "props": [
+    {
+     "id": "th",
+     "type": "screen",
+     "x": 0.6,
+     "y": -800,
+     "text": "HELLO, LEO.",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "pearl",
+     "x": 0.6,
+     "expr": "smug",
+     "act": "sit"
+    },
+    {
+     "id": "leo",
+     "x": 0.25,
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "*I picked mind reading too. Nineteen sixty-two. Took you long enough.*",
+   "shot": "medium",
+   "focus": "pearl",
+   "props": [
+    {
+     "id": "th",
+     "text": "SAME POWER. 1962."
+    }
+   ],
+   "actors": [
+    {
+     "id": "pearl",
+     "look": "leo"
+    }
+   ]
+  },
+  {
+   "text": "*Mia's mind goes quiet whenever you walk by. Think about it.*",
+   "shot": "medium",
+   "focus": "pearl",
+   "props": [
+    {
+     "id": "th",
+     "text": "SHE GOES QUIET WHEN YOU WALK BY"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Leo turned around. Mia was already blushing.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "medium",
+   "focus": 0.5,
+   "pause": 0.4,
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.35,
+     "expr": "love"
+    },
+    {
+     "id": "mia",
+     "x": 0.65,
+     "expr": "love"
+    }
+   ]
+  },
+  {
+   "text": "Invisibility or mind reading: which would YOU pick? Comment A or B.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "props": [
+    {
+     "id": "q",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "A: INVISIBLE  B: MINDS",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

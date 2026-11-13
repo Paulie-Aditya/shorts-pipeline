@@ -1,0 +1,326 @@
+{
+ "id": "75_mayor_swap_1",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "Mayor Swap",
+ "title": "In this town, you can switch lives with anyone for 24 hours 🔄 (Part 1: YOU DECIDE) #shorts",
+ "description": "Leo swaps lives with Mayor Grubb for a day. Limo, power, free pizza. Then, one minute before the swap ends, Grubb asks to keep it forever.",
+ "ig_ask": "Comment A or B",
+ "comment_prompt": "YOU decide Part 2: comment A (stay mayor) or B (switch back). Most votes wins.",
+ "choices": {
+  "A": "STAY MAYOR",
+  "B": "SWITCH BACK"
+ },
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "text": "In this town, you can switch lives with anyone. For *twenty-four hours*.",
+   "scene": "town_hall",
+   "label": "LIFE SWAP DESK",
+   "shot": "wide",
+   "flash": true,
+   "sfx": [
+    "zap"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "starstruck"
+    },
+    {
+     "id": "mayor",
+     "x": 0.7,
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Leo picked the most powerful man in Blockton.",
+   "shot": "medium",
+   "focus": "mayor",
+   "actors": [
+    {
+     "id": "mayor",
+     "act": "wave"
+    }
+   ]
+  },
+  {
+   "text": "Mayor Grubb picked... Leo. Which was weird.",
+   "shot": "medium",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "confused"
+    },
+    {
+     "id": "mayor",
+     "expr": "grin"
+    }
+   ]
+  },
+  {
+   "text": "Zap. Leo woke up with a mustache, a limo, and four hundred unread emails.",
+   "scene": "office",
+   "label": "MAYOR'S OFFICE",
+   "shot": "wide",
+   "flash": true,
+   "sfx": [
+    "zap"
+   ],
+   "props": [
+    {
+     "id": "e",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "UNREAD: {n}",
+     "count_from": 0,
+     "count_to": 400,
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "x": 0.5,
+     "expr": "starstruck"
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "voice": "am_puck",
+   "text": "I'm the mayor. I can do *anything*.",
+   "shot": "medium",
+   "focus": "mayor",
+   "actors": [
+    {
+     "id": "mayor",
+     "act": "cheer",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "He cancelled school. He made pizza free. He renamed Main Street after himself.",
+   "scene": "street",
+   "label": "LEO STREET",
+   "shot": "wide",
+   "crowd": {
+    "n": 6,
+    "expr": "happy",
+    "act": "cheer"
+   },
+   "rain": {
+    "type": "pizza",
+    "n": 20
+   },
+   "actors": [
+    {
+     "id": "mayor",
+     "x": 0.5,
+     "act": "wave",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Meanwhile, Mayor Grubb, in Leo's body, did Leo's homework. And *loved* it.",
+   "scene": "classroom",
+   "label": "MATH",
+   "shot": "medium",
+   "focus": "leo",
+   "rain": null,
+   "crowd": null,
+   "props": [
+    {
+     "id": "g",
+     "type": "screen",
+     "x": 0.7,
+     "y": -520,
+     "text": "A+",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.4,
+     "expr": "happy",
+     "act": "show"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, a swap becomes permanent if both people say *stay*.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "BOTH SAY STAY = FOREVER",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "smug"
+    },
+    {
+     "id": "mayor",
+     "x": 0.7,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "At hour twenty-three, the real Leo's phone rang. It was his own number.",
+   "scene": "office",
+   "label": "MAYOR'S OFFICE",
+   "shot": "medium",
+   "focus": "mayor",
+   "sfx": [
+    "phone_buzz"
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "x": 0.5,
+     "expr": "confused",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "voice": "bm_george",
+   "text": "I'm saying stay, kid. Your life is easy. You'd make a great mayor.",
+   "scene": "park",
+   "label": "",
+   "shot": "medium",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "sit",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Leo looked at the limo. The crowds. The four hundred emails.",
+   "scene": "office",
+   "label": "MAYOR'S OFFICE",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "e",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "UNREAD: 400",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "One minute left.",
+   "shot": "close",
+   "focus": "mayor",
+   "sfx": [
+    "tick",
+    "heartbeat"
+   ],
+   "pause": 0.3,
+   "props": [
+    {
+     "id": "e",
+     "remove": true
+    },
+    {
+     "id": "c",
+     "type": "clock",
+     "x": 0.5,
+     "y": -760,
+     "time": "11:59"
+    }
+   ]
+  },
+  {
+   "text": "So what should Leo do? Comment A or B. Most votes decides Part 2.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "sfx": [
+    "drumroll"
+   ],
+   "props": [
+    {
+     "id": "qa",
+     "type": "screen",
+     "x": 0.25,
+     "y": -720,
+     "text": "A: STAY MAYOR",
+     "scale": 0.75
+    },
+    {
+     "id": "qb",
+     "type": "screen",
+     "x": 0.75,
+     "y": -720,
+     "text": "B: SWITCH BACK",
+     "scale": 0.75
+    },
+    {
+     "id": "nx",
+     "type": "banner",
+     "x": 0.5,
+     "y": -960,
+     "text": "YOU DECIDE",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

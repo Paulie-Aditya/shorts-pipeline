@@ -1,0 +1,270 @@
+{
+ "id": "76_mayor_swap_2a",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "Mayor Swap",
+ "title": "In this town, you can switch lives with anyone for 24 hours 🔄 (Part 2: you chose STAY MAYOR) #shorts",
+ "description": "Leo said stay and became mayor of Blockton forever. Then he found out why Grubb wanted out so badly.",
+ "comment_prompt": "Would YOU swap lives with your boss forever? YES or NO 👇",
+ "choice_of": "75_mayor_swap_1",
+ "branch": "A",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "text": "You picked A. Leo says stay.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED A: STAY MAYOR",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "In this town, if both people say stay, a life swap is forever.",
+   "scene": "town_hall",
+   "label": "LIFE SWAP DESK",
+   "shot": "wide",
+   "flash": true,
+   "sfx": [
+    "zap"
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "cheer"
+    }
+   ]
+  },
+  {
+   "text": "Day one as permanent mayor. Alarm at five a.m.",
+   "scene": "bedroom",
+   "label": "MAYOR'S HOUSE",
+   "shot": "medium",
+   "focus": "mayor",
+   "sfx": [
+    "buzzer"
+   ],
+   "props": [
+    {
+     "id": "c",
+     "type": "clock",
+     "x": 0.7,
+     "y": -700,
+     "time": "5:00"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "x": 0.4,
+     "expr": "sleepy"
+    }
+   ]
+  },
+  {
+   "text": "Twelve meetings. Three angry farmers. One lawsuit from a pigeon.",
+   "scene": "office",
+   "label": "MAYOR'S OFFICE",
+   "shot": "wide",
+   "crowd": {
+    "n": 5,
+    "expr": "angry",
+    "act": "point"
+   },
+   "props": [
+    {
+     "id": "e",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "MEETINGS: {n}",
+     "count_from": 1,
+     "count_to": 12,
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "x": 0.5,
+     "expr": "dazed"
+    }
+   ]
+  },
+  {
+   "text": "And free pizza had bankrupted the town.",
+   "shot": "medium",
+   "focus": "mayor",
+   "shake": true,
+   "sfx": [
+    "buzzer"
+   ],
+   "props": [
+    {
+     "id": "e",
+     "text": "TOWN BUDGET: $0"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "voice": "am_puck",
+   "text": "Can I just... go back to doing homework?",
+   "shot": "close",
+   "focus": "mayor",
+   "actors": [
+    {
+     "id": "mayor",
+     "expr": "crying"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, being in charge is just homework that never ends.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "crowd": null,
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "HOMEWORK: FOREVER",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "x": 0.5,
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "Meanwhile, at the park, a kid with Leo's face was eating ice cream on a swing.",
+   "scene": "park",
+   "label": "",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "eat"
+    }
+   ]
+  },
+  {
+   "text": "No meetings. No emails. Just recess.",
+   "shot": "medium",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Grubb had been planning this swap for *eleven years*.",
+   "shot": "medium",
+   "focus": "leo",
+   "sfx": [
+    "stinger"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "SWAP PLAN v11",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "evil",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "text": "And now he had a whole childhood ahead of him. Again.",
+   "shot": "wide",
+   "move": "pull",
+   "pause": 0.4,
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "happy",
+     "act": "cheer"
+    }
+   ]
+  },
+  {
+   "text": "Would YOU swap lives with your boss? Comment YES or NO.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "props": [
+    {
+     "id": "q",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "SWAP?  YES or NO",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

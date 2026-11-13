@@ -160,7 +160,8 @@ def instagram_caption(ep, footer=""):
     title = re.sub(r"[\U0001F000-\U0001FFFF\u2300-\u23FF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200D]", "", title)
     title = re.sub(r"\s+", " ", title).strip()
     tags = footer or "#roblox #story"
-    return f"{title} {tags}"[:2200]
+    # "you decide" Part 1s add a short ask ("Comment A or B") so viewers know their comment counts
+    return re.sub(r"\s+", " ", f"{title} {ep.get('ig_ask', '')} {tags}").strip()[:2200]
 
 
 # ---------------------------------------------------------------- YouTube
@@ -356,12 +357,116 @@ class Instagram:
 
 # ---------------------------------------------------------------- commands
 
-def queue(platform, eps, state, dirs, count):
-    """The next `count` unposted episodes for a platform, stopping at the first missing video."""
-    todo, missing = [], None
-    for ep in eps:
-        if ep["id"] in state[platform]:
+# ---------------------------------------------------------------- "you decide" episodes
+# A Part 1 with "format": "choice" ends on a choice (A or B) and asks for comments. Its Part 2 exists twice,
+# one file per branch, each with "choice_of": "<part 1 id>" and "branch": "A" or "B". Once Part 1 has been
+# up on Instagram for CHOICE_WAIT_H hours, the comments are counted (one vote per account) and the winning
+# branch is recorded in state["choices"]; only that branch is ever posted, on every platform.
+INTERACTIVE = ("series", "question", "choice")  # Instagram alternates these with the classic episodes
+CHOICE_WAIT_H = 16
+
+
+def parse_vote(text, options):
+    """'A', 'b!', 'option A', 'A 100%', or the option's own words ('open it') -> 'A'/'B'; anything else -> None."""
+    t = re.sub(r"\s+", " ", text.lower()).strip()
+    m = re.match(r"^[^a-z0-9]*(?:option |team |choice |vote )?([ab])(?![a-z0-9'])(.*)$", t)
+    rest = m.group(2) if m else ""
+    if m and not re.match(r"\s*(or|and|vs)\b", rest) and (
+            len(rest.split()) <= 3 or re.match(r"\s*([^a-z0-9\s]|because|cuz|bc|for sure|obviously|all the way)", rest)):
+        return m.group(1).upper()
+    hits = [k for k, label in options.items() if label and label.lower() in t]
+    return hits[0] if len(hits) == 1 else None
+
+
+def count_votes(ig, media_id, options):
+    votes, seen = {"A": 0, "B": 0}, set()
+    url = f"{ig.base}/{media_id}/comments"
+    params = {"fields": "text,username", "limit": 50, "access_token": ig.token}
+    while url:
+        d = ig._check(ig.rq.get(url, params=params, timeout=30))
+        params = None  # the "next" link carries them
+        for c in d.get("data", []):
+            who = c.get("username") or c.get("id")
+            v = parse_vote(c.get("text", ""), options)
+            if v and who not in seen:
+                seen.add(who)
+                votes[v] += 1
+        url = d.get("paging", {}).get("next")
+    return votes
+
+
+def hours_since(iso):
+    at = datetime.fromisoformat(iso)
+    return (datetime.now(timezone.utc) - at.replace(tzinfo=at.tzinfo or timezone.utc)).total_seconds() / 3600
+
+
+def decide_choices(eps, state):
+    """Count the votes on every Part 1 that has been on Instagram long enough and record the winner."""
+    by_id = {e["id"]: e for e in eps}
+    decided = state.setdefault("choices", {})
+    for p1 in dict.fromkeys(e["choice_of"] for e in eps if e.get("choice_of")):
+        rec = state["instagram"].get(p1)
+        if p1 in decided or not rec or hours_since(rec["at"]) < CHOICE_WAIT_H:
             continue
+        options = by_id.get(p1, {}).get("choices", {})
+        votes = {"A": 0, "B": 0}
+        if rec.get("id"):
+            try:
+                votes = count_votes(Instagram(), rec["id"], options)
+            except Exception as e:
+                print(f"  couldn't read the comments on {p1} ({e}); trying again next run", file=sys.stderr)
+                continue
+        default = by_id.get(p1, {}).get("choice_default", "A")
+        winner = default if votes["A"] == votes["B"] else max(votes, key=votes.get)
+        decided[p1] = {"winner": winner, "votes": votes, "at": now()}
+        save_state(state)
+        # stderr: --needed's stdout is read as a list of episode ids
+        print(f"  {p1}: viewers chose {winner} ({options.get(winner, '')}), votes A {votes['A']} / B {votes['B']}",
+              file=sys.stderr)
+
+
+def eligible(ep, platform, state, eps):
+    if ep["id"] in state[platform]:
+        return False
+    p1 = ep.get("choice_of")
+    if not p1:
+        return True
+    if p1 not in state[platform] or any(e.get("choice_of") == p1 and e["id"] in state[platform] for e in eps):
+        return False  # Part 1 isn't up here yet, or a branch already went up
+    return state.get("choices", {}).get(p1, {}).get("winner") == ep.get("branch")
+
+
+def is_interactive(ep):
+    return ep.get("format") in INTERACTIVE or bool(ep.get("choice_of"))
+
+
+def pick(platform, eps, state):
+    """Every episode that could go up next on a platform, in posting order.
+
+    Episode order, except that a Part 2 waits for its vote, and Instagram alternates interactive episodes
+    (series, questions, "you decide") with classic ones, since the classics bring views and the interactive
+    ones bring comments and follows."""
+    ready = [e for e in eps if eligible(e, platform, state, eps)]
+    if platform != "instagram":
+        return ready
+    by_id = {e["id"]: e for e in eps}
+    recent = [(r["at"], k) for k, r in state[platform].items() if not r.get("repost") and "at" in r]
+    want = not (recent and is_interactive(by_id.get(max(recent)[1], {})))
+    # "you decide" episodes first: they're the ones built to get comments (and a reason to follow)
+    inter = sorted((e for e in ready if is_interactive(e)), key=lambda e: e.get("format") != "choice")
+    plain = [e for e in ready if not is_interactive(e)]
+    out = []
+    while inter or plain:
+        src = inter if (want and inter) or not plain else plain
+        out.append(src.pop(0))
+        want = not is_interactive(out[-1])
+    return out
+
+
+def queue(platform, eps, state, dirs, count):
+    """The next `count` episodes for a platform (see pick), stopping at the first missing video."""
+    todo, missing = [], None
+    for ep in pick(platform, eps, state):
         v = find_video(ep["id"], dirs)
         if v is None:
             missing = ep["id"]
@@ -507,7 +612,7 @@ def cmd_status(eps, state, dirs, platforms=PLATFORMS):
     print(f"{len(eps)} episodes, {have} with a rendered video in: " + ", ".join(str(d) for d in dirs))
     for p in platforms:
         done = [e["id"] for e in eps if e["id"] in state[p]]
-        nxt = next((e["id"] for e in eps if e["id"] not in state[p]), None)
+        nxt = next((e["id"] for e in pick(p, eps, state)), None)
         print(f"  {p:9s} posted {len(done):3d}/{len(eps)}   next: {nxt or '-'}"
               + ("" if not nxt or find_video(nxt, dirs) else "  (video missing)"))
 
@@ -632,7 +737,9 @@ def main():
             n, _ = allowance(state, p, a)
             if n <= 0:
                 continue
-            need += [e["id"] for e in eps if e["id"] not in state[p]][:n]
+            if p == "instagram":
+                decide_choices(eps, state)
+            need += [e["id"] for e in pick(p, eps, state)][:n]
         print("\n".join(dict.fromkeys(need)))
         return
     if a.ig_report:
@@ -661,6 +768,8 @@ def main():
         if count <= 0:
             print(f"{p}: {why}; skipping this run")
             continue
+        if p == "instagram" and (SECRETS / "instagram.json").exists():
+            decide_choices(eps, state)
         todo, missing = queue(p, eps, state, dirs, count)
         print(f"{p}: {len(todo)} to post" + (f"; stops before {missing} (no {missing}.mp4 found)"
                                                if missing and len(todo) < a.count else ""))

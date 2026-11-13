@@ -1,0 +1,300 @@
+{
+ "id": "78_unsent_text_2a",
+ "style": "shorts",
+ "music": "mystery",
+ "format": "choice",
+ "series": "The Unsent Text",
+ "title": "In this town, the lost and found returns things you didn't know you lost 📦 (Part 2: you chose SEND IT) #shorts",
+ "description": "Leo sent the text he never sent. Mia had one of her own waiting at the lost and found. So did Big Tony.",
+ "comment_prompt": "Would you send YOUR unsent text? YES or NO 👇",
+ "choice_of": "77_unsent_text_1",
+ "branch": "A",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "text": "You picked A. Leo hits send.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED A: SEND IT",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "In this town, the lost and found gives back the things you never sent. Leo sent his.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "wide",
+   "sfx": [
+    "swoosh_down"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.22,
+     "expr": "nervous",
+     "hold": {
+      "type": "phone"
+     }
+    },
+    {
+     "id": "mia",
+     "x": 0.78,
+     "expr": "bored",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Across the street, Mia's phone buzzed.",
+   "shot": "medium",
+   "focus": "mia",
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "She read it. She didn't move.",
+   "shot": "close",
+   "focus": "mia",
+   "pause": 0.4,
+   "actors": [
+    {
+     "id": "mia",
+     "expr": "blank"
+    }
+   ]
+  },
+  {
+   "text": "Then she walked into the lost and found. And came out with a tiny box of her own.",
+   "scene": "shop",
+   "label": "LOST & FOUND",
+   "shot": "medium",
+   "focus": "mia",
+   "props": [
+    {
+     "id": "ct",
+     "type": "counter",
+     "x": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "park",
+     "x": 0.6,
+     "expr": "smug"
+    },
+    {
+     "id": "mia",
+     "x": 0.35,
+     "expr": "nervous",
+     "hold": {
+      "type": "box",
+      "text": "MIA"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Leo's phone buzzed.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "close",
+   "focus": "leo",
+   "sfx": [
+    "phone_buzz"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.4,
+     "expr": "nervous",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "*I liked you too. Mia.* Written two years ago.",
+   "shot": "medium",
+   "focus": "leo",
+   "flash": true,
+   "sfx": [
+    "sparkle"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.4,
+     "y": -670,
+     "text": "MIA: I LIKED YOU TOO",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "love"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Wait. *Liked?* Past tense?",
+   "shot": "close",
+   "focus": "leo",
+   "move": "punch",
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, an unsent message arrives exactly as old as it is.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "MESSAGE AGE: 2 YEARS",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.35,
+     "expr": "nervous"
+    },
+    {
+     "id": "mia",
+     "x": 0.65,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Then both their phones buzzed. A third unsent message. From Big Tony.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "wide",
+   "sfx": [
+    "phone_buzz"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "TONY: I ATE BOTH YOUR LUNCHES IN 9TH GRADE",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "shocked"
+    },
+    {
+     "id": "mia",
+     "x": 0.55,
+     "expr": "shocked"
+    },
+    {
+     "id": "tony",
+     "x": 0.88,
+     "expr": "grin",
+     "act": "wave"
+    }
+   ]
+  },
+  {
+   "text": "Mia laughed so hard she asked Leo to get lunch. A new one. Today.",
+   "shot": "medium",
+   "focus": 0.42,
+   "pause": 0.4,
+   "sfx": [
+    "sparkle"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "love"
+    },
+    {
+     "id": "mia",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Would you send YOUR unsent text? Comment YES or NO.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "props": [
+    {
+     "id": "q",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "SEND IT?  YES or NO",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

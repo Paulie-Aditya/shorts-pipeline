@@ -1,0 +1,280 @@
+{
+ "id": "74_last_slice_2a",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Last Slice",
+ "title": "In this town, your future self sends you ONE text 📱 (Part 2: you chose EAT IT) #shorts",
+ "description": "Leo ignored his one text from the future and ate the last slice. Nothing bad happened. That was the problem.",
+ "comment_prompt": "Worth it? Would YOU have eaten the slice? YES or NO 👇",
+ "choice_of": "73_last_slice_1",
+ "branch": "A",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "text": "You picked A. Leo eats the slice.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED A: EAT IT",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "eat"
+    }
+   ]
+  },
+  {
+   "text": "In this town, your future self texts you one warning. Leo ignored his.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "wide",
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "cheer"
+   },
+   "props": [
+    {
+     "id": "t",
+     "type": "table",
+     "x": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.4,
+     "expr": "happy",
+     "act": "eat",
+     "hold": {
+      "type": "pizza"
+     }
+    },
+    {
+     "id": "tony",
+     "x": 0.78,
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "And nothing happened.",
+   "shot": "medium",
+   "focus": "leo",
+   "pause": 0.3
+  },
+  {
+   "text": "No choking. No curse. Just the best slice of pizza in the history of Blockton.",
+   "shot": "close",
+   "focus": "leo",
+   "flash": true,
+   "sfx": [
+    "sparkle"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "starstruck"
+    }
+   ]
+  },
+  {
+   "text": "The next day, every other pizza tasted like cardboard.",
+   "scene": "shop",
+   "label": "PIZZA",
+   "shot": "medium",
+   "focus": "leo",
+   "crowd": null,
+   "props": [
+    {
+     "id": "r",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "RATING: 2/10",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "bored",
+     "act": "eat",
+     "hold": {
+      "type": "pizza"
+     }
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "So did the next one. And the next. For a whole year.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "r",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "PIZZAS TRIED: {n}",
+     "count_from": 1,
+     "count_to": 365,
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "sad",
+     "act": "walk"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, the best thing you ever taste ruins everything after it.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "BEST SLICE: ALREADY EATEN",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "crying",
+     "act": "cry"
+    }
+   ]
+  },
+  {
+   "text": "On his eighteenth birthday, Leo finally understood his text.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "medium",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "determined",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "So he typed it. To himself. One year ago.",
+   "shot": "medium",
+   "focus": "leo",
+   "sfx": [
+    "phone_buzz"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "DON'T EAT THE LAST SLICE",
+     "scale": 0.6
+    }
+   ]
+  },
+  {
+   "text": "He hit send. And the phone said: *already sent.*",
+   "shot": "medium",
+   "focus": "leo",
+   "shake": true,
+   "sfx": [
+    "stinger"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "text": "ALREADY SENT (2,341 TIMES)"
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "Leo has eaten that slice two thousand three hundred and forty-one times. He has never once left it.",
+   "shot": "wide",
+   "move": "pull",
+   "pause": 0.4,
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "dazed"
+    }
+   ]
+  },
+  {
+   "text": "Would YOU have eaten it? Comment YES or NO.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "props": [
+    {
+     "id": "q",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "WORTH IT?  YES or NO",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

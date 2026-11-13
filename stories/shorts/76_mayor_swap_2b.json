@@ -1,0 +1,257 @@
+{
+ "id": "76_mayor_swap_2b",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "Mayor Swap",
+ "title": "In this town, you can switch lives with anyone for 24 hours 🔄 (Part 2: you chose SWITCH BACK) #shorts",
+ "description": "Leo switched back after 24 hours as mayor. Grubb had spent the day in Leo's life, and he'd been very busy.",
+ "comment_prompt": "Would you let someone run your life for a day? YES or NO 👇",
+ "choice_of": "75_mayor_swap_1",
+ "branch": "B",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "text": "You picked B. Leo switches back.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED B: SWITCH BACK",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "In this town, you can switch lives with anyone for twenty-four hours. Leo's were up.",
+   "scene": "town_hall",
+   "label": "LIFE SWAP DESK",
+   "shot": "wide",
+   "flash": true,
+   "sfx": [
+    "zap"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "dazed"
+    },
+    {
+     "id": "mayor",
+     "x": 0.7,
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "He was back in his own body. Just in time for school.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "medium",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "But his room was clean. And his homework was done. Two weeks ahead.",
+   "shot": "medium",
+   "focus": "leo",
+   "sfx": [
+    "sparkle"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "HOMEWORK: DONE",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "And a text from Mia: *Yes! See you Friday!*",
+   "shot": "medium",
+   "focus": "leo",
+   "sfx": [
+    "phone_buzz"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "text": "MIA: YES! SEE YOU FRIDAY!"
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "hold": {
+      "type": "phone"
+     },
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Yes to *what*?",
+   "shot": "close",
+   "focus": "leo",
+   "move": "punch",
+   "shake": true
+  },
+  {
+   "text": "You see, in Blockton, whatever someone does in your life, you get to keep.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "SWAP RESULTS: KEPT",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Grubb had used Leo's day very well. He'd asked Mia out. For Leo. And booked the table.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "mayor",
+     "x": 0.6,
+     "expr": "smug",
+     "act": "walk"
+    }
+   ]
+  },
+  {
+   "text": "Then Leo found an envelope on his desk.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "medium",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "suspicious",
+     "hold": {
+      "type": "letter"
+     }
+    }
+   ]
+  },
+  {
+   "text": "An invoice. Life management. Four hundred dollars.",
+   "shot": "medium",
+   "focus": "leo",
+   "flash": true,
+   "sfx": [
+    "cash"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "INVOICE: $400",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "Honestly? Cheapest life coach in town.",
+   "shot": "wide",
+   "pause": 0.4,
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "happy",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "Would you let someone run YOUR life for a day? Comment YES or NO.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "props": [
+    {
+     "id": "q",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YES or NO?",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "id": "77_unsent_text_1",
+ "style": "shorts",
+ "music": "mystery",
+ "format": "choice",
+ "series": "The Unsent Text",
+ "title": "In this town, the lost and found returns things you didn't know you lost 📦 (Part 1: YOU DECIDE) #shorts",
+ "description": "The Blockton lost and found hands Leo a tiny box: the text he wrote to Mia two years ago and never sent.",
+ "ig_ask": "Comment A or B",
+ "comment_prompt": "YOU decide Part 2: comment A (send it) or B (delete it). Most votes wins.",
+ "choices": {
+  "A": "SEND IT",
+  "B": "DELETE IT"
+ },
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "text": "In this town, the lost and found returns things you didn't even know you *lost*.",
+   "scene": "shop",
+   "label": "LOST & FOUND",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "ct",
+     "type": "counter",
+     "x": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "park",
+     "x": 0.6,
+     "expr": "happy"
+    },
+    {
+     "id": "pearl",
+     "x": 0.25,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Granny Pearl got back her lucky marble. From nineteen sixty-one.",
+   "shot": "medium",
+   "focus": "pearl",
+   "sfx": [
+    "sparkle"
+   ],
+   "actors": [
+    {
+     "id": "pearl",
+     "act": "show",
+     "hold": {
+      "type": "ball"
+     },
+     "expr": "love"
+    }
+   ]
+  },
+  {
+   "text": "Big Tony got back eleven lunch boxes. Not all of them were his.",
+   "shot": "medium",
+   "focus": 0.3,
+   "actors": [
+    {
+     "id": "pearl",
+     "exit": "left"
+    },
+    {
+     "id": "tony",
+     "x": 0.3,
+     "expr": "nervous",
+     "enter": "left",
+     "hold": {
+      "type": "box"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Then the clerk slid Leo a tiny box with his name on it.",
+   "shot": "medium",
+   "focus": 0.45,
+   "actors": [
+    {
+     "id": "tony",
+     "exit": "left"
+    },
+    {
+     "id": "leo",
+     "x": 0.35,
+     "expr": "confused",
+     "enter": "left",
+     "hold": {
+      "type": "box",
+      "text": "LEO"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Inside was a text message. One he wrote two years ago. And never sent.",
+   "shot": "medium",
+   "focus": "leo",
+   "sfx": [
+    "sparkle"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.4,
+     "y": -670,
+     "text": "DRAFT: I LIKE YOU. -LEO",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Oh no. I wrote that to Mia.",
+   "shot": "close",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "act": "facepalm",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "He'd typed it at two a.m., stared at it for an hour, and chickened out.",
+   "scene": "bedroom",
+   "label": "2 YEARS AGO",
+   "shot": "medium",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "act": "sit",
+     "expr": "nervous",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, nothing is ever really lost. It just waits for you to decide.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "UNSENT: STILL WAITING",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "And right now, Mia was across the street. Looking at her phone.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.22,
+     "expr": "nervous",
+     "hold": {
+      "type": "phone"
+     }
+    },
+    {
+     "id": "mia",
+     "x": 0.78,
+     "expr": "bored",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "His thumb was on *send*.",
+   "shot": "medium",
+   "focus": "leo",
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3,
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.3,
+     "y": -670,
+     "text": "SEND?",
+     "scale": 0.6
+    }
+   ]
+  },
+  {
+   "text": "So what should Leo do? Comment A or B. Most votes decides Part 2.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "sfx": [
+    "drumroll"
+   ],
+   "props": [
+    {
+     "id": "qa",
+     "type": "screen",
+     "x": 0.25,
+     "y": -720,
+     "text": "A: SEND IT",
+     "scale": 0.75
+    },
+    {
+     "id": "qb",
+     "type": "screen",
+     "x": 0.75,
+     "y": -720,
+     "text": "B: DELETE IT",
+     "scale": 0.75
+    },
+    {
+     "id": "nx",
+     "type": "banner",
+     "x": 0.5,
+     "y": -960,
+     "text": "YOU DECIDE",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

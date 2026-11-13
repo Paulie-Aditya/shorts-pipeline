@@ -1,0 +1,323 @@
+{
+ "id": "73_last_slice_1",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Last Slice",
+ "title": "In this town, your future self sends you ONE text 📱 (Part 1: YOU DECIDE) #shorts",
+ "description": "On his 17th birthday Leo gets his one text from the future: DON'T EAT THE LAST SLICE. Then there's one slice left.",
+ "ig_ask": "Comment A or B",
+ "comment_prompt": "YOU decide Part 2: comment A (eat it) or B (leave it). Most votes wins.",
+ "choices": {
+  "A": "EAT IT",
+  "B": "LEAVE IT"
+ },
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "text": "In this town, on your seventeenth birthday, your future self sends you *one* text.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "wide",
+   "sfx": [
+    "phone_buzz"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "FROM: FUTURE YOU",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "starstruck",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Most people get something useful. Which job to take. Which friend to trust.",
+   "shot": "medium",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Leo's said: *don't eat the last slice.*",
+   "shot": "medium",
+   "focus": "leo",
+   "sfx": [
+    "stinger"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "text": "DON'T EAT THE LAST SLICE"
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "That's it? That's my one text from the future?",
+   "shot": "medium",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "act": "shrug",
+     "expr": "angry"
+    }
+   ]
+  },
+  {
+   "text": "That night, Mia threw him a birthday party. Twelve slices of pizza.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "wide",
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "cheer"
+   },
+   "props": [
+    {
+     "id": "t",
+     "type": "table",
+     "x": 0.5
+    },
+    {
+     "id": "p",
+     "type": "pizza",
+     "x": 0.5,
+     "y": -330
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.25,
+     "expr": "nervous"
+    },
+    {
+     "id": "mia",
+     "x": 0.78,
+     "expr": "happy",
+     "act": "wave"
+    }
+   ]
+  },
+  {
+   "text": "Leo watched every single one disappear.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "c",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "SLICES LEFT: {n}",
+     "count_from": 12,
+     "count_to": 1,
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Until there was one left.",
+   "shot": "close",
+   "focus": 0.5,
+   "move": "push",
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "who": "tony",
+   "text": "You gonna eat that, birthday boy?",
+   "shot": "medium",
+   "focus": "tony",
+   "crowd": null,
+   "props": [
+    {
+     "id": "c",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "x": 0.75,
+     "expr": "grin",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "It's your party, Leo. Last slice is yours.",
+   "shot": "medium",
+   "focus": "mia",
+   "actors": [
+    {
+     "id": "mia",
+     "x": 0.55,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, future texts are never wrong. But they never explain themselves either.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "REASON: NOT INCLUDED",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "And the slice was still warm. Extra cheese. His favorite.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "close",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "t",
+     "type": "table",
+     "x": 0.5
+    },
+    {
+     "id": "p",
+     "type": "pizza",
+     "x": 0.5,
+     "y": -330
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "love"
+    },
+    {
+     "id": "tony",
+     "x": 0.75,
+     "expr": "grin"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Leo reached for it... and stopped.",
+   "shot": "medium",
+   "focus": 0.4,
+   "pause": 0.3,
+   "sfx": [
+    "tick"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.4,
+     "act": "reach",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "So what should Leo do? Comment A or B. Most votes decides Part 2.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "sfx": [
+    "drumroll"
+   ],
+   "props": [
+    {
+     "id": "qa",
+     "type": "screen",
+     "x": 0.25,
+     "y": -720,
+     "text": "A: EAT IT",
+     "scale": 0.75
+    },
+    {
+     "id": "qb",
+     "type": "screen",
+     "x": 0.75,
+     "y": -720,
+     "text": "B: LEAVE IT",
+     "scale": 0.75
+    },
+    {
+     "id": "nx",
+     "type": "banner",
+     "x": 0.5,
+     "y": -960,
+     "text": "YOU DECIDE",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

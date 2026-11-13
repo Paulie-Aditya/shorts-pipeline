@@ -1,0 +1,273 @@
+{
+ "id": "80_power_machine_2a",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Power Machine",
+ "title": "In this town, at 18 you get ONE superpower from a vending machine 🥤 (Part 2: you chose INVISIBILITY) #shorts",
+ "description": "Leo picked invisibility. Free snacks, skipped class, front row everywhere. Then he found out it doesn't switch off.",
+ "comment_prompt": "Would you still pick invisibility? YES or NO 👇",
+ "choice_of": "79_power_machine_1",
+ "branch": "A",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "text": "You picked A. Leo goes invisible.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED A: INVISIBILITY",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "In this town, the power machine gives you one power forever. Leo's: *invisibility*.",
+   "scene": "downtown",
+   "label": "POWER MACHINE",
+   "shot": "medium",
+   "focus": "leo",
+   "flash": true,
+   "sfx": [
+    "sparkle"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "starstruck"
+    }
+   ]
+  },
+  {
+   "text": "Poof. Gone.",
+   "shot": "medium",
+   "focus": 0.5,
+   "flash": true,
+   "sfx": [
+    "pop"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "remove": true
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Day one was amazing. Free snacks. Skipped class. Front row at every movie.",
+   "scene": "shop",
+   "label": "SNACKS",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "b",
+     "type": "burger",
+     "x": 0.5,
+     "y": -500
+    },
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -900,
+     "text": "SNACKS: FREE",
+     "scale": 0.6
+    }
+   ],
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "text": "Day two, he realized there was no off switch.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "buzzer"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "INVISIBLE: DAY 2 OF FOREVER",
+     "scale": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Nobody noticed he was gone. Not his teacher. Not Big Tony. Not even Mia.",
+   "scene": "classroom",
+   "label": "ATTENDANCE",
+   "shot": "wide",
+   "crowd": {
+    "n": 4,
+    "expr": "bored"
+   },
+   "actors": [
+    {
+     "id": "mia",
+     "x": 0.5,
+     "expr": "bored"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, invisible means invisible to everyone. Except the ones who never stop looking.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "crowd": null,
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "SEEN BY: ?",
+     "scale": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Then Biscuit trotted straight up to him. And dropped a tennis ball at his feet.",
+   "scene": "park",
+   "label": "",
+   "shot": "medium",
+   "focus": "biscuit",
+   "sfx": [
+    "boing"
+   ],
+   "props": [
+    {
+     "id": "b",
+     "type": "ball",
+     "x": 0.42
+    }
+   ],
+   "actors": [
+    {
+     "id": "biscuit",
+     "x": 0.55,
+     "act": "wag",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "text": "Dogs don't need to see you. They just know.",
+   "shot": "close",
+   "focus": "biscuit",
+   "actors": [
+    {
+     "id": "biscuit",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "That night, Leo walked into the kitchen.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "t",
+     "type": "table",
+     "x": 0.5
+    },
+    {
+     "id": "p",
+     "type": "pizza",
+     "x": 0.35,
+     "y": -330
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.72,
+     "expr": "sad",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "Dinner's on the table, sweetie. I know you're here.",
+   "shot": "medium",
+   "focus": "mom",
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "love",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "text": "She'd set his plate every night. Just in case.",
+   "shot": "wide",
+   "move": "pull",
+   "pause": 0.4,
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Would you still pick invisibility? Comment YES or NO.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "props": [
+    {
+     "id": "q",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "STILL PICK IT?  YES or NO",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

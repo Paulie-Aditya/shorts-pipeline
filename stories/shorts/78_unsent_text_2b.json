@@ -1,0 +1,291 @@
+{
+ "id": "78_unsent_text_2b",
+ "style": "shorts",
+ "music": "mystery",
+ "format": "choice",
+ "series": "The Unsent Text",
+ "title": "In this town, the lost and found returns things you didn't know you lost 📦 (Part 2: you chose DELETE IT) #shorts",
+ "description": "Leo deleted the text he never sent. But in Blockton, lost things always go back to somebody.",
+ "comment_prompt": "Have YOU ever deleted a text you wish you'd sent? YES or NO 👇",
+ "choice_of": "77_unsent_text_1",
+ "branch": "B",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "text": "You picked B. Leo deletes it.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED B: DELETE IT",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "In this town, the lost and found returns whatever you lose. Leo just lost a text on purpose.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "medium",
+   "focus": "leo",
+   "sfx": [
+    "buzzer"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.4,
+     "y": -670,
+     "text": "DELETED",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.4,
+     "expr": "happy",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "He felt great. For about four seconds.",
+   "shot": "close",
+   "focus": "leo",
+   "pause": 0.3
+  },
+  {
+   "text": "Then the lost and found bell rang.",
+   "scene": "shop",
+   "label": "LOST & FOUND",
+   "shot": "wide",
+   "sfx": [
+    "bell"
+   ],
+   "props": [
+    {
+     "id": "ct",
+     "type": "counter",
+     "x": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "park",
+     "x": 0.6,
+     "expr": "smug"
+    },
+    {
+     "id": "leo",
+     "x": 0.25,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "who": "park",
+   "text": "Lost things can't be destroyed, sweetie. Only returned.",
+   "shot": "medium",
+   "focus": "park"
+  },
+  {
+   "text": "And this one got returned to whoever it was meant for.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "pop"
+   ],
+   "props": [
+    {
+     "id": "bx",
+     "type": "box",
+     "x": 0.5,
+     "y": -420,
+     "text": "MIA"
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "Mia opened a tiny box with her name on it.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "medium",
+   "focus": "mia",
+   "sfx": [
+    "sparkle"
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "x": 0.6,
+     "expr": "confused",
+     "hold": {
+      "type": "box",
+      "text": "MIA"
+     }
+    }
+   ]
+  },
+  {
+   "text": "*I like you. Leo.* Delivered by hand. Two years late.",
+   "shot": "medium",
+   "focus": "mia",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.6,
+     "y": -670,
+     "text": "DRAFT: I LIKE YOU. -LEO",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "expr": "starstruck"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, deleting something just means someone else finds it.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "DELETED IS NOT GONE",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "facepalm"
+    }
+   ]
+  },
+  {
+   "text": "Leo's phone buzzed.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "close",
+   "focus": "leo",
+   "sfx": [
+    "phone_buzz"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "terrified",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "*Took you two years?? Friday. Seven p.m.*",
+   "shot": "medium",
+   "focus": "leo",
+   "flash": true,
+   "sfx": [
+    "sparkle"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "MIA: FRIDAY. 7PM.",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "love"
+    }
+   ]
+  },
+  {
+   "text": "Best thing he ever lost.",
+   "shot": "wide",
+   "pause": 0.4,
+   "actors": [
+    {
+     "id": "leo",
+     "act": "cheer",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Ever deleted a text you wish you'd sent? Comment YES or NO.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "props": [
+    {
+     "id": "q",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YES or NO?",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

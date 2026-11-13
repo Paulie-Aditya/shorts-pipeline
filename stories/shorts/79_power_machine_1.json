@@ -1,0 +1,281 @@
+{
+ "id": "79_power_machine_1",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Power Machine",
+ "title": "In this town, at 18 you get ONE superpower from a vending machine 🥤 (Part 1: YOU DECIDE) #shorts",
+ "description": "Every Blockton kid gets one coin on their 18th birthday for the power machine. Leo's down to two buttons.",
+ "ig_ask": "Comment A or B",
+ "comment_prompt": "YOU decide Part 2: comment A (invisibility) or B (read minds). Most votes wins.",
+ "choices": {
+  "A": "INVISIBILITY",
+  "B": "READ MINDS"
+ },
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "text": "In this town, on your eighteenth birthday, you get one coin. For the *power machine*.",
+   "scene": "downtown",
+   "label": "POWER MACHINE",
+   "shot": "wide",
+   "sfx": [
+    "sparkle"
+   ],
+   "props": [
+    {
+     "id": "m",
+     "type": "screen",
+     "x": 0.65,
+     "y": -600,
+     "text": "POWERS: 1 COIN",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "starstruck",
+     "hold": {
+      "type": "coin"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Mayor Grubb got super speed. He uses it to reach the buffet first.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "wide",
+   "sfx": [
+    "whoosh"
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "x": 0.85,
+     "act": "run",
+     "expr": "happy",
+     "enter": "left"
+    }
+   ]
+  },
+  {
+   "text": "Big Tony got super strength. He opens jars for the whole town.",
+   "shot": "medium",
+   "focus": "tony",
+   "actors": [
+    {
+     "id": "mayor",
+     "remove": true
+    },
+    {
+     "id": "tony",
+     "x": 0.5,
+     "act": "cheer",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Granny Pearl's power is a secret. She just smiles when you ask.",
+   "shot": "medium",
+   "focus": "pearl",
+   "actors": [
+    {
+     "id": "tony",
+     "remove": true
+    },
+    {
+     "id": "pearl",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Leo had been planning his pick for years.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "medium",
+   "focus": "leo",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "POWER PLAN v18",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "act": "think",
+     "expr": "determined"
+    }
+   ]
+  },
+  {
+   "text": "But by the time he got there, the machine only had two buttons left.",
+   "scene": "downtown",
+   "label": "POWER MACHINE",
+   "shot": "wide",
+   "sfx": [
+    "buzzer"
+   ],
+   "props": [
+    {
+     "id": "ba",
+     "type": "screen",
+     "x": 0.27,
+     "y": -670,
+     "text": "INVISIBILITY",
+     "scale": 0.5
+    },
+    {
+     "id": "bb",
+     "type": "screen",
+     "x": 0.73,
+     "y": -670,
+     "text": "READ MINDS",
+     "scale": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Invisibility. Or reading minds. Okay. No pressure.",
+   "shot": "medium",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, the machine never gives refunds. Whatever you pick, you keep. Forever.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "NO REFUNDS. EVER.",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "hold": {
+      "type": "coin"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Leo put the coin in.",
+   "scene": "downtown",
+   "label": "POWER MACHINE",
+   "shot": "close",
+   "focus": "leo",
+   "sfx": [
+    "cash"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "reach"
+    }
+   ]
+  },
+  {
+   "text": "His finger hovered between the two buttons.",
+   "shot": "close",
+   "focus": "leo",
+   "move": "push",
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3,
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "So what should Leo do? Comment A or B. Most votes decides Part 2.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "sfx": [
+    "drumroll"
+   ],
+   "props": [
+    {
+     "id": "qa",
+     "type": "screen",
+     "x": 0.25,
+     "y": -720,
+     "text": "A: INVISIBILITY",
+     "scale": 0.75
+    },
+    {
+     "id": "qb",
+     "type": "screen",
+     "x": 0.75,
+     "y": -720,
+     "text": "B: READ MINDS",
+     "scale": 0.75
+    },
+    {
+     "id": "nx",
+     "type": "banner",
+     "x": 0.5,
+     "y": -960,
+     "text": "YOU DECIDE",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

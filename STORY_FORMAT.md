@@ -133,6 +133,12 @@ From episode 61 on, shorts are written for teens and adults (01-60 were wholesom
 - `question`: the last line moves to the `void` scene and asks the viewer to pick a side, with the two options
   on a `screen` prop ("KEEP or THROW?"). The `comment_prompt` asks the same thing.
 - `edge`: standalone, the classic structure, but the humor is aimed at adults.
+- `choice` ("you decide", Instagram's main format from 73): Part 1 `NN_slug_1.json` has `"choices": {"A": "EAT IT",
+  "B": "LEAVE IT"}`, `"ig_ask": "Comment A or B"` (added to the Instagram caption) and ends in the `void` scene with
+  both options on `screen` props, a "YOU DECIDE" `banner` and the line "Comment A or B. Most votes decides Part 2."
+  Part 2 is two files, `NN+1_slug_2a.json` and `_2b.json`, each with `"choice_of": "<part 1 id>"` and `"branch"`;
+  each opens on a `void` "YOU PICKED A: ..." screen, restates the rule, and ends on a YES/NO question. Only the
+  branch the comments pick is posted (publish.py). Optional `"choice_default"` breaks a tie (default A).
 - Every episode gets a `comment_prompt` that invites a specific answer (a choice, a confession, a tag).
 - A prop meant to float over a head goes at y -740 or higher; text props in close shots need a `focus`
   that keeps them in frame.

@@ -1,0 +1,324 @@
+{
+ "id": "74_last_slice_2b",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Last Slice",
+ "title": "In this town, your future self sends you ONE text 📱 (Part 2: you chose LEAVE IT) #shorts",
+ "description": "Leo listened to his future self and left the last slice. Big Tony didn't. There was something baked inside.",
+ "comment_prompt": "Should Leo get revenge on Big Tony? YES or NO 👇",
+ "choice_of": "73_last_slice_1",
+ "branch": "B",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "text": "You picked B. Leo leaves the slice.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED B: LEAVE IT",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "In this town, your future self texts you one warning. Leo listened.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "wide",
+   "crowd": {
+    "n": 4,
+    "expr": "happy"
+   },
+   "props": [
+    {
+     "id": "t",
+     "type": "table",
+     "x": 0.5
+    },
+    {
+     "id": "p",
+     "type": "pizza",
+     "x": 0.5,
+     "y": -330
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.25,
+     "expr": "smug"
+    },
+    {
+     "id": "tony",
+     "x": 0.78,
+     "expr": "grin"
+    }
+   ]
+  },
+  {
+   "who": "tony",
+   "text": "More for me!",
+   "shot": "medium",
+   "focus": "tony",
+   "props": [
+    {
+     "id": "p",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "x": 0.6,
+     "act": "eat",
+     "hold": {
+      "type": "pizza"
+     },
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Big Tony took one bite... and froze.",
+   "shot": "close",
+   "focus": "tony",
+   "sfx": [
+    "thud"
+   ],
+   "pause": 0.3,
+   "actors": [
+    {
+     "id": "tony",
+     "expr": "shocked",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "Something was baked inside the cheese. A ring. And a tiny note.",
+   "shot": "medium",
+   "focus": "tony",
+   "flash": true,
+   "sfx": [
+    "sparkle"
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "act": "show",
+     "hold": {
+      "type": "ring"
+     }
+    }
+   ]
+  },
+  {
+   "text": "*Will you go to prom with me? Mia.*",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "n",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "PROM? -MIA",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "x": 0.85,
+     "expr": "nervous",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "That... was for Leo.",
+   "shot": "close",
+   "focus": "mia",
+   "actors": [
+    {
+     "id": "mia",
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "who": "tony",
+   "text": "Finders keepers. Yes, Mia. I'll go.",
+   "shot": "medium",
+   "focus": "tony",
+   "actors": [
+    {
+     "id": "tony",
+     "expr": "love",
+     "act": "cheer"
+    }
+   ],
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "You see, in Blockton, a future text never lies. It just doesn't say who it's from.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "SENDER: ???",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "suspicious",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Leo opened the text again. And tapped *details*.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "medium",
+   "focus": "leo",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "DON'T EAT THE LAST SLICE",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "suspicious",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "It wasn't from future Leo. It was from future *Tony*.",
+   "shot": "medium",
+   "focus": "leo",
+   "flash": true,
+   "shake": true,
+   "sfx": [
+    "stinger"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "text": "FROM: FUTURE TONY"
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "Wrong number. Right plan.",
+   "scene": "town_hall",
+   "label": "PROM NIGHT",
+   "shot": "wide",
+   "pause": 0.4,
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "dance"
+   },
+   "actors": [
+    {
+     "id": "tony",
+     "x": 0.4,
+     "act": "dance",
+     "expr": "love"
+    },
+    {
+     "id": "mia",
+     "x": 0.6,
+     "expr": "nervous",
+     "act": "dance"
+    },
+    {
+     "id": "leo",
+     "x": 0.9,
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "Should Leo get revenge? Comment YES or NO.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "props": [
+    {
+     "id": "q",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "REVENGE?  YES or NO",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}
