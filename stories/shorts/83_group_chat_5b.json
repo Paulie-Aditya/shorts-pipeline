@@ -1,0 +1,250 @@
+{
+ "id": "83_group_chat_5b",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Group Chat",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "title": "In this town, adding someone to a group chat brings them to your room 💬 (Part 5: you chose LET THEM STAY) #shorts",
+ "description": "Leo lets all 4,012 guests stay. Biggest party in Blockton history. Then Pearl's thumb slips.",
+ "comment_prompt": "Would you go to Granny Pearl's party? YES or NO 👇",
+ "choice_of": "83_group_chat_4",
+ "branch": "B",
+ "lines": [
+  {
+   "text": "You picked B. Everybody stays.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED B: LET THEM STAY",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "cheer"
+    }
+   ]
+  },
+  {
+   "text": "It became the biggest party in Blockton history.",
+   "scene": "bedroom",
+   "label": "PEARL'S HOUSE",
+   "shot": "wide",
+   "sfx": [
+    "applause"
+   ],
+   "crowd": {
+    "n": 10,
+    "expr": "happy",
+    "act": "dance"
+   },
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "happy",
+     "act": "dance"
+    },
+    {
+     "id": "pearl",
+     "x": 0.7,
+     "expr": "laughing",
+     "act": "dance"
+    }
+   ]
+  },
+  {
+   "text": "The mayor was the DJ. In his bathrobe.",
+   "shot": "medium",
+   "focus": "mayor",
+   "actors": [
+    {
+     "id": "mayor",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "dance",
+     "outfit": "robe",
+     "acc": [],
+     "shirt": "#9EC5E8",
+     "trim": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "text": "Biscuit ate the cake. All of it.",
+   "shot": "medium",
+   "focus": "biscuit",
+   "sfx": [
+    "splat"
+   ],
+   "actors": [
+    {
+     "id": "biscuit",
+     "x": 0.5,
+     "act": "wag"
+    }
+   ]
+  },
+  {
+   "who": "pearl",
+   "text": "Best birthday in eighty-two years.",
+   "shot": "medium",
+   "focus": "pearl",
+   "actors": [
+    {
+     "id": "pearl",
+     "expr": "crying",
+     "act": "cheer"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, a party is only as big as the chat. And this chat had no limit.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "CHAT LIMIT: NONE",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "pearl",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "dance",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Then Pearl's thumb slipped.",
+   "scene": "bedroom",
+   "label": "PEARL'S HOUSE",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "stinger"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "PEARL ADDED: THE NEXT TOWN OVER",
+     "scale": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "pearl",
+     "x": 0.5,
+     "expr": "shocked",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Thirteen thousand people. One living room.",
+   "shot": "wide",
+   "sfx": [
+    "rise"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "PEOPLE IN ROOM: {n}",
+     "scale": 0.6,
+     "count_from": 4012,
+     "count_to": 13012
+    }
+   ],
+   "crowd": {
+    "n": 12,
+    "expr": "scared",
+    "act": "tremble"
+   }
+  },
+  {
+   "who": "leo",
+   "text": "Granny *Pearl*!",
+   "shot": "medium",
+   "focus": "leo",
+   "pause": 0.4,
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.4,
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "Would you go to Granny Pearl's party? YES or NO?",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "props": [
+    {
+     "id": "q",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "WOULD YOU GO?",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

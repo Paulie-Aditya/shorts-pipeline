@@ -15,7 +15,7 @@
  ],
  "title": "In this town, adding someone to a group chat brings them to your room 💬 (Part 3: you chose LET MOM IN) #shorts",
  "description": "Mom joined the chat at 2:30 AM, found the mayor in a bathrobe, and called him Gerald.",
- "comment_prompt": "Should Mom give Gerald a second chance? YES or NO 👇",
+ "comment_prompt": "YOU decide Part 4: A (join the chat) or B (decline).",
  "choice_of": "82_group_chat_2",
  "branch": "A",
  "lines": [
@@ -308,29 +308,120 @@
    ]
   },
   {
-   "text": "Should Mom give Gerald a second chance? YES or NO?",
-   "scene": "void",
-   "label": "",
-   "shot": "wide",
-   "pause": 0.5,
+   "text": "Then Leo's phone buzzed. A chat he'd never seen before.",
+   "shot": "medium",
+   "focus": 0.5,
+   "clear": true,
+   "crowd": null,
+   "sfx": [
+    "phone_buzz"
+   ],
    "props": [
     {
-     "id": "q",
+     "id": "s",
      "type": "screen",
      "x": 0.5,
-     "y": -760,
-     "text": "SECOND CHANCE?",
-     "scale": 0.8
+     "y": -670,
+     "text": "ADDED TO: ALL OF BLOCKTON (4,012)",
+     "scale": 0.5
     }
    ],
    "actors": [
     {
      "id": "leo",
      "x": 0.5,
-     "expr": "confused",
+     "expr": "shocked",
+     "act": "idle",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Four thousand people. The whole town. Admin: unknown.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "s",
+     "text": "ADMIN: ???"
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "If he joined, he'd land in the admin's room. With everybody else.",
+   "shot": "medium",
+   "focus": "leo",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "nervous",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "So what should Leo do? Comment A or B. Most votes decides Part 4, tomorrow night.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "sfx": [
+    "drumroll"
+   ],
+   "props": [
+    {
+     "id": "qa",
+     "type": "screen",
+     "x": 0.25,
+     "y": -720,
+     "text": "A: JOIN",
+     "scale": 0.75
+    },
+    {
+     "id": "qb",
+     "type": "screen",
+     "x": 0.75,
+     "y": -720,
+     "text": "B: DECLINE",
+     "scale": 0.75
+    },
+    {
+     "id": "nx",
+     "type": "banner",
+     "x": 0.5,
+     "y": -960,
+     "text": "YOU DECIDE",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
      "act": "shrug"
     }
    ]
   }
- ]
+ ],
+ "choices": {
+  "A": "JOIN",
+  "B": "DECLINE"
+ },
+ "ig_ask": "Comment A or B",
+ "vote": "83_group_chat_3"
 }

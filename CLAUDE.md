@@ -49,8 +49,11 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   before): one reel a day at 21:00 IST; ~24h later (never under CHOICE_WAIT_H = 12h) the comments are counted
   and the winning next part goes up at the next day's 21:00. Nothing else posts there while a vote is open; after a
   finale the next story's Part 1 goes up. Classic/series episodes no longer go to Instagram. YouTube gets each
-  chain reel only after it's been on Instagram. 81-83 (The Group Chat) and 84-86 (The Lie Tax) are 3-part chains
-  where Part 2 asks again (see STORY_FORMAT.md). Keep the queue stocked: one story covers 2-3 days.
+  chain reel only after it's been on Instagram. **Every story is 5 parts** (user, 13 Nov): Parts 1-4 end on A/B,
+  Part 5 is the finale. Both versions of a part end on the same next question (shared `vote` id), so a 5-parter
+  is 9 videos. 74 The Last Slice (its "eat it" path stops at Part 3), 81-83 The Group Chat and 84-86 The Lie Tax
+  are 5-parters; 75-80 (Mayor Swap, Unsent Text, Power Machine) are still 2-parters and need converting before
+  they come up (~28 Nov). `ig_order` on a Part 1 moves a story up the Instagram queue. A 5-parter covers 5 days.
 - **horror / Rules After Dark**: "If your X ever does Y... DON'T Z". Rule cards, nights that test each rule,
   a late twist, ending on the title card. Aim for 1,300-1,800 words (8+ min) for mid-roll ads. No gore.
 - **horror_shorts / Rules After Dark Shorts**: one rule, one test, a twist shown on screen, ending on the rule card again

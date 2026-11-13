@@ -1,0 +1,278 @@
+{
+ "id": "86_lie_tax_5b",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Lie Tax",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "title": "In this town, every lie costs money 💸 (Part 5: you chose BISCUIT) #shorts",
+ "description": "The lie tax audit points at Biscuit. Turns out every woof is a lie.",
+ "comment_prompt": "If your pet could talk, what would it say first? Comment it 👇",
+ "choice_of": "86_lie_tax_4",
+ "branch": "B",
+ "lines": [
+  {
+   "text": "You picked B. Leo asks Biscuit.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED B: BISCUIT",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "Leo put the letter in front of Biscuit.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "l",
+     "type": "letter",
+     "x": 0.55,
+     "y": -120
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "suspicious"
+    },
+    {
+     "id": "biscuit",
+     "x": 0.72,
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "Biscuit stared at him. Like a normal dog.",
+   "shot": "medium",
+   "focus": 0.6,
+   "actors": [
+    {
+     "id": "biscuit",
+     "act": "stare"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "I know you can talk. *Every* dog in Blockton can talk.",
+   "shot": "medium",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "determined",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "who": "biscuit",
+   "text": "...Woof.",
+   "shot": "medium",
+   "focus": 0.6,
+   "sfx": [
+    "cash"
+   ],
+   "props": [
+    {
+     "id": "l",
+     "remove": true
+    },
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "-$500",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "biscuit",
+     "act": "wag"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "That woof just cost you five hundred dollars.",
+   "shot": "medium",
+   "focus": "leo",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "who": "biscuit",
+   "text": "Fine. Yes. I can talk. I've been pretending for nine years.",
+   "shot": "medium",
+   "focus": 0.6,
+   "actors": [
+    {
+     "id": "biscuit",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, a woof from a dog who can talk is a lie. Biscuit had woofed every day.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "WOOFS: {n}",
+     "scale": 0.7,
+     "count_from": 0,
+     "count_to": 3600
+    }
+   ],
+   "actors": [
+    {
+     "id": "biscuit",
+     "x": 0.5,
+     "act": "wag"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Why?",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "medium",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "sad"
+    },
+    {
+     "id": "biscuit",
+     "x": 0.72,
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "who": "biscuit",
+   "text": "Because the second I talk, you'll make me do your homework.",
+   "shot": "medium",
+   "focus": 0.6,
+   "actors": [
+    {
+     "id": "biscuit",
+     "act": "stare"
+    }
+   ]
+  },
+  {
+   "text": "Leo paid the bill. Biscuit now does his math homework. Badly.",
+   "shot": "wide",
+   "pause": 0.4,
+   "sfx": [
+    "buzzer"
+   ],
+   "props": [
+    {
+     "id": "bk",
+     "type": "book",
+     "x": 0.6,
+     "y": -150
+    },
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "MATH: D MINUS",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "bored",
+     "act": "facepalm"
+    },
+    {
+     "id": "biscuit",
+     "x": 0.72,
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "If your pet could talk, what would it say first? Comment it.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "props": [
+    {
+     "id": "q",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "WHAT WOULD YOUR PET SAY?",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

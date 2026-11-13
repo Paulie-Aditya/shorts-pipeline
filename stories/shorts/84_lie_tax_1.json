@@ -13,7 +13,7 @@
   "youdecide",
   "shorts"
  ],
- "title": "In this town, every lie costs money 💸 (Part 1 of 3: YOU DECIDE) #shorts",
+ "title": "In this town, every lie costs money 💸 (Part 1 of 5: YOU DECIDE) #shorts",
  "description": "In Blockton every lie has a price, and it shows up before you say it. Leo has $3. Mia just got a haircut.",
  "ig_ask": "Comment A or B",
  "comment_prompt": "YOU decide Part 2: comment A (lie) or B (truth). Most votes wins.",
@@ -321,5 +321,6 @@
     }
    ]
   }
- ]
+ ],
+ "ig_order": 2
 }

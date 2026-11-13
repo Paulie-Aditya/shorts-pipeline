@@ -13,7 +13,7 @@
   "youdecide",
   "shorts"
  ],
- "title": "In this town, adding someone to a group chat brings them to your room 💬 (Part 1 of 3: YOU DECIDE) #shorts",
+ "title": "In this town, adding someone to a group chat brings them to your room 💬 (Part 1 of 5: YOU DECIDE) #shorts",
  "description": "2 AM. Leo is planning Mia's surprise party in a group chat. He meant to add someone else. He added the mayor.",
  "ig_ask": "Comment A or B",
  "comment_prompt": "YOU decide Part 2: comment A (kick the mayor) or B (add mia). Most votes wins.",
@@ -345,5 +345,6 @@
     }
    ]
   }
- ]
+ ],
+ "ig_order": 1
 }

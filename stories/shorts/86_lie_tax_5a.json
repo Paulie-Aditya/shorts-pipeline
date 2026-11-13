@@ -1,0 +1,270 @@
+{
+ "id": "86_lie_tax_5a",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Lie Tax",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "title": "In this town, every lie costs money 💸 (Part 5: you chose MOM) #shorts",
+ "description": "The lie tax audit points at Mom. Her one lie, every day, for years. And what Leo does about it.",
+ "comment_prompt": "What lie does YOUR mom tell you? Comment it 👇",
+ "choice_of": "86_lie_tax_4",
+ "branch": "A",
+ "lines": [
+  {
+   "text": "You picked A. Leo asks Mom.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED A: MOM",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "Leo put the letter on the kitchen table.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "t",
+     "type": "table",
+     "x": 0.5
+    },
+    {
+     "id": "l",
+     "type": "letter",
+     "x": 0.5,
+     "y": -330
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.28,
+     "expr": "suspicious"
+    },
+    {
+     "id": "mom",
+     "x": 0.72,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Mom. Every day. For years. What's the lie?",
+   "shot": "medium",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "determined",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "...Your music is *great*, sweetie.",
+   "shot": "medium",
+   "focus": 0.6,
+   "sfx": [
+    "cash"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "$500 A DAY",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "nervous",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "That's *it*?",
+   "shot": "medium",
+   "focus": "leo",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "Also, broccoli was never called *tiny trees of power*.",
+   "shot": "medium",
+   "focus": "mom",
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, moms get a discount on lies. Just not a big enough one.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "MOM DISCOUNT: 10%",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.5,
+     "expr": "sad",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "Mom couldn't pay one point eight million dollars. So Leo tried to pay it for her. With a lie.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "medium",
+   "focus": "leo",
+   "props": [
+    {
+     "id": "t",
+     "type": "table",
+     "x": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.28,
+     "expr": "determined"
+    },
+    {
+     "id": "mom",
+     "x": 0.72,
+     "expr": "crying",
+     "act": "cry"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Mom. I *love* your cooking.",
+   "shot": "medium",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "His phone buzzed.",
+   "shot": "medium",
+   "focus": 0.45,
+   "sfx": [
+    "phone_buzz"
+   ],
+   "pause": 0.4,
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "COST: $0. REASON: NOT A LIE.",
+     "scale": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "shocked",
+     "hold": {
+      "type": "phone"
+     }
+    },
+    {
+     "id": "mom",
+     "expr": "love"
+    }
+   ]
+  },
+  {
+   "text": "What lie does YOUR mom tell you? Comment it.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "props": [
+    {
+     "id": "q",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "MOM'S BIGGEST LIE?",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

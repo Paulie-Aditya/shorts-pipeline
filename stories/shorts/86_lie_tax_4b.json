@@ -1,0 +1,324 @@
+{
+ "id": "86_lie_tax_4b",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Lie Tax",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "title": "In this town, every lie costs money 💸 (Part 4: you chose STAY HONEST) #shorts",
+ "description": "Honesty Holiday: lies are free for 24 hours. Leo stays honest. Everyone else doesn't. Then a letter arrives.",
+ "comment_prompt": "Who's been lying to Leo? Comment A (Mom) or B (Biscuit).",
+ "choice_of": "86_lie_tax_3",
+ "branch": "B",
+ "lines": [
+  {
+   "text": "You picked B. Leo stays honest.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED B: STAY HONEST",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "Honesty Holiday. Every lie free. Leo said nothing but the truth.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "wide",
+   "crowd": {
+    "n": 6,
+    "expr": "evil",
+    "act": "idle"
+   },
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "neutral"
+    }
+   ]
+  },
+  {
+   "text": "Everyone else went wild.",
+   "shot": "wide",
+   "crowd": {
+    "n": 6,
+    "expr": "laughing",
+    "act": "dance"
+   },
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "who": "tony",
+   "text": "Leo, you're my best friend. I'd die for you.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "COST: $0",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "x": 0.75,
+     "expr": "grin",
+     "outfit": "suit",
+     "acc": [
+      "sunglasses"
+     ],
+     "shirt": "#2B2B3A",
+     "trim": "#111111"
+    }
+   ]
+  },
+  {
+   "who": "park",
+   "text": "Leo! You got an A plus. On *everything*.",
+   "shot": "medium",
+   "focus": "park",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "remove": true
+    },
+    {
+     "id": "park",
+     "x": 0.75,
+     "expr": "happy",
+     "act": "wave"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Leo... I *don't* like you.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "stinger"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "COST: $0",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "park",
+     "remove": true
+    },
+    {
+     "id": "mia",
+     "x": 0.72,
+     "expr": "smug",
+     "hair": "curly",
+     "hair_color": "#58C934"
+    },
+    {
+     "id": "leo",
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, when lies are free, you can't tell which ones are true.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "TRUE OR FREE?",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "sad",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "That night, a letter came. From the Lie Tax office.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "knock"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "LIE TAX OFFICE: AUDIT",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "idle",
+     "hold": {
+      "type": "letter"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Someone in Leo's house had told him the same lie every day for years. And never paid a cent.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "cash"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "text": "UNPAID: $1,800,000"
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "Only two suspects lived with him.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "suspicious"
+    },
+    {
+     "id": "mom",
+     "x": 0.2,
+     "expr": "nervous"
+    },
+    {
+     "id": "biscuit",
+     "x": 0.8,
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "Who's been lying to Leo? Comment A or B. Most votes decides the finale, tomorrow night.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "sfx": [
+    "drumroll"
+   ],
+   "props": [
+    {
+     "id": "qa",
+     "type": "screen",
+     "x": 0.25,
+     "y": -720,
+     "text": "A: MOM",
+     "scale": 0.75
+    },
+    {
+     "id": "qb",
+     "type": "screen",
+     "x": 0.75,
+     "y": -720,
+     "text": "B: BISCUIT",
+     "scale": 0.75
+    },
+    {
+     "id": "nx",
+     "type": "banner",
+     "x": 0.5,
+     "y": -960,
+     "text": "YOU DECIDE",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "shrug"
+    }
+   ]
+  }
+ ],
+ "choices": {
+  "A": "MOM",
+  "B": "BISCUIT"
+ },
+ "ig_ask": "Comment A or B",
+ "vote": "86_lie_tax_4"
+}

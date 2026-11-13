@@ -1,0 +1,292 @@
+{
+ "id": "83_group_chat_4a",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Group Chat",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "title": "In this town, adding someone to a group chat brings them to your room 💬 (Part 4: you chose JOIN) #shorts",
+ "description": "Leo joins the mystery chat with 4,012 people. They all land in one tiny living room.",
+ "comment_prompt": "YOU decide the finale: A (kick everyone) or B (let them stay).",
+ "choice_of": "83_group_chat_3",
+ "branch": "A",
+ "lines": [
+  {
+   "text": "You picked A. Leo joins.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED A: JOIN",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "Leo tapped join. And landed in a very small living room.",
+   "scene": "bedroom",
+   "label": "PEARL'S HOUSE",
+   "shot": "wide",
+   "sfx": [
+    "pop"
+   ],
+   "crowd": {
+    "n": 8,
+    "expr": "shocked",
+    "act": "idle"
+   },
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "dazed"
+    }
+   ]
+  },
+  {
+   "text": "With four thousand and eleven other people.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "PEOPLE IN ROOM: {n}",
+     "scale": 0.6,
+     "count_from": 1,
+     "count_to": 4012
+    }
+   ],
+   "sfx": [
+    "rise"
+   ],
+   "crowd": {
+    "n": 10,
+    "expr": "scared",
+    "act": "tremble"
+   }
+  },
+  {
+   "who": "mayor",
+   "text": "Not *again*.",
+   "shot": "medium",
+   "focus": "mayor",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "x": 0.72,
+     "expr": "angry",
+     "outfit": "robe",
+     "acc": [],
+     "shirt": "#9EC5E8",
+     "trim": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "text": "And in the corner, holding a phone, was Granny Pearl.",
+   "shot": "medium",
+   "focus": "pearl",
+   "actors": [
+    {
+     "id": "pearl",
+     "x": 0.86,
+     "expr": "smug",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "who": "pearl",
+   "text": "Oh good, everyone's here. It's my birthday.",
+   "shot": "medium",
+   "focus": "pearl",
+   "actors": [
+    {
+     "id": "pearl",
+     "expr": "happy",
+     "act": "cheer"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, the oldest person in town gets one chat with everybody in it. Pearl had waited eighty-two years.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "ADMIN: GRANNY PEARL (82)",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "pearl",
+     "x": 0.5,
+     "expr": "smug",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Pearl had one problem. Four thousand guests. One cake.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "t",
+     "type": "table",
+     "x": 0.5
+    },
+    {
+     "id": "c",
+     "type": "cake",
+     "x": 0.5,
+     "y": -330,
+     "candles": 8
+    },
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "CAKE: 1   GUESTS: 4,012",
+     "scale": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.28,
+     "expr": "nervous"
+    },
+    {
+     "id": "pearl",
+     "x": 0.72,
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "who": "pearl",
+   "text": "And I've never kicked anyone out in my life. You do it, dear.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "text": "LEO IS NOW ADMIN"
+    }
+   ],
+   "actors": [
+    {
+     "id": "pearl",
+     "expr": "happy",
+     "act": "point"
+    },
+    {
+     "id": "leo",
+     "expr": "shocked",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "So what should Leo do? Comment A or B. Most votes decides Part 5, tomorrow night.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "sfx": [
+    "drumroll"
+   ],
+   "props": [
+    {
+     "id": "qa",
+     "type": "screen",
+     "x": 0.25,
+     "y": -720,
+     "text": "A: KICK EVERYONE",
+     "scale": 0.75
+    },
+    {
+     "id": "qb",
+     "type": "screen",
+     "x": 0.75,
+     "y": -720,
+     "text": "B: LET THEM STAY",
+     "scale": 0.75
+    },
+    {
+     "id": "nx",
+     "type": "banner",
+     "x": 0.5,
+     "y": -960,
+     "text": "YOU DECIDE",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "shrug"
+    }
+   ]
+  }
+ ],
+ "choices": {
+  "A": "KICK EVERYONE",
+  "B": "LET THEM STAY"
+ },
+ "ig_ask": "Comment A or B",
+ "vote": "83_group_chat_4"
+}

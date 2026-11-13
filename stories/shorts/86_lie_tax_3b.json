@@ -15,7 +15,7 @@
  ],
  "title": "In this town, every lie costs money 💸 (Part 3: you chose LIE) #shorts",
  "description": "Leo told Mia 'no'. It cost $10,000. It was also the lie of the year.",
- "comment_prompt": "Was the $10,000 worth it? YES or NO 👇",
+ "comment_prompt": "YOU decide Part 4: A (lie big) or B (stay honest).",
  "choice_of": "85_lie_tax_2",
  "branch": "B",
  "lines": [
@@ -272,29 +272,129 @@
    ]
   },
   {
-   "text": "Was the $10,000 worth it? YES or NO?",
+   "text": "The next morning, the mayor made an announcement.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "medium",
+   "focus": 0.5,
+   "crowd": {
+    "n": 5,
+    "expr": "confused",
+    "act": "idle"
+   },
+   "sfx": [
+    "bell"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "HONESTY HOLIDAY: ALL LIES FREE FOR 24 HOURS",
+     "scale": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "wave"
+    }
+   ]
+  },
+  {
+   "text": "Twenty-four hours. Every lie, free. The whole town went quiet. Then everyone started smiling.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "crowd": {
+    "n": 6,
+    "expr": "evil",
+    "act": "idle"
+   },
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "who": "tony",
+   "text": "Leo. You thinking what I'm thinking?",
+   "shot": "medium",
+   "focus": "tony",
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "nervous"
+    },
+    {
+     "id": "tony",
+     "x": 0.72,
+     "expr": "evil",
+     "outfit": "suit",
+     "acc": [
+      "sunglasses"
+     ],
+     "shirt": "#2B2B3A",
+     "trim": "#111111"
+    }
+   ]
+  },
+  {
+   "text": "So what should Leo do? Comment A or B. Most votes decides Part 4, tomorrow night.",
    "scene": "void",
    "label": "",
    "shot": "wide",
    "pause": 0.5,
+   "sfx": [
+    "drumroll"
+   ],
    "props": [
     {
-     "id": "q",
+     "id": "qa",
      "type": "screen",
+     "x": 0.25,
+     "y": -720,
+     "text": "A: LIE BIG",
+     "scale": 0.75
+    },
+    {
+     "id": "qb",
+     "type": "screen",
+     "x": 0.75,
+     "y": -720,
+     "text": "B: STAY HONEST",
+     "scale": 0.75
+    },
+    {
+     "id": "nx",
+     "type": "banner",
      "x": 0.5,
-     "y": -760,
-     "text": "WORTH $10,000?",
-     "scale": 0.8
+     "y": -960,
+     "text": "YOU DECIDE",
+     "scale": 0.7
     }
    ],
    "actors": [
     {
      "id": "leo",
      "x": 0.5,
-     "expr": "confused",
+     "expr": "nervous",
      "act": "shrug"
     }
    ]
   }
- ]
+ ],
+ "choices": {
+  "A": "LIE BIG",
+  "B": "STAY HONEST"
+ },
+ "ig_ask": "Comment A or B",
+ "vote": "86_lie_tax_3"
 }

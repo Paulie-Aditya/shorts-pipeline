@@ -1,0 +1,289 @@
+{
+ "id": "83_group_chat_5a",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Group Chat",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "title": "In this town, adding someone to a group chat brings them to your room 💬 (Part 5: you chose KICK EVERYONE) #shorts",
+ "description": "Leo kicks 4,010 people out of Granny Pearl's birthday chat. Then Pearl adds one back.",
+ "comment_prompt": "Would you visit Granny Pearl every Sunday? YES or NO 👇",
+ "choice_of": "83_group_chat_4",
+ "branch": "A",
+ "lines": [
+  {
+   "text": "You picked A. Leo kicks everyone.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED A: KICK EVERYONE",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "Leo started pressing remove.",
+   "scene": "bedroom",
+   "label": "PEARL'S HOUSE",
+   "shot": "wide",
+   "crowd": {
+    "n": 8,
+    "expr": "shocked",
+    "act": "idle"
+   },
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "GUESTS: {n}",
+     "scale": 0.6,
+     "count_from": 4012,
+     "count_to": 2
+    }
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "determined",
+     "hold": {
+      "type": "phone"
+     }
+    },
+    {
+     "id": "pearl",
+     "x": 0.72,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "The mayor went back to his bath. Again.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "crowd": {
+    "n": 3,
+    "expr": "shocked",
+    "act": "idle"
+   }
+  },
+  {
+   "text": "Until it was just Leo, Granny Pearl, and one cake.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "t",
+     "type": "table",
+     "x": 0.5
+    },
+    {
+     "id": "c",
+     "type": "cake",
+     "x": 0.5,
+     "y": -330,
+     "candles": 8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.28,
+     "expr": "happy"
+    },
+    {
+     "id": "pearl",
+     "x": 0.72,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "who": "pearl",
+   "text": "Finally. Some peace.",
+   "shot": "medium",
+   "focus": "pearl",
+   "actors": [
+    {
+     "id": "pearl",
+     "expr": "love"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, the best parties are the ones where you can actually hear each other.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "GUESTS: 2",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "pearl",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "Then Pearl pressed one more button.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "t",
+     "type": "table",
+     "x": 0.5
+    },
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "PEARL ADDED: MIA",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.28,
+     "expr": "confused"
+    },
+    {
+     "id": "pearl",
+     "x": 0.72,
+     "expr": "smug",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Did somebody say cake?",
+   "shot": "medium",
+   "focus": "mia",
+   "sfx": [
+    "pop"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "wave"
+    },
+    {
+     "id": "leo",
+     "expr": "love"
+    }
+   ]
+  },
+  {
+   "text": "They ate the whole thing. Pearl renamed the chat.",
+   "shot": "medium",
+   "focus": 0.5,
+   "pause": 0.4,
+   "sfx": [
+    "sparkle"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "CHAT: PEARL'S SUNDAY CREW",
+     "scale": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Would you visit Granny Pearl every Sunday? YES or NO?",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "props": [
+    {
+     "id": "q",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "EVERY SUNDAY?",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}
