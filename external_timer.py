@@ -28,7 +28,7 @@ TZ = "Asia/Kolkata"
 # title -> (workflow, hours, minutes) in IST. Each slot is hit a minute after it starts and again 20 minutes later.
 # Keep these in step with SLOTS in each workflow file.
 JOBS = {
-    "toon: Instagram reels (09/10/12/16/18/21)": ("publish-instagram.yml", [9, 10, 12, 16, 18, 21], [1, 21]),
+    "toon: Instagram reels (21)": ("publish-instagram.yml", [21], [1, 21]),
     "toon: Blockton YouTube (09/14/19)": ("publish.yml", [9, 14, 19], [3, 23]),
     "toon: Rules After Dark (11/13/17/18)": ("publish-horror.yml", [11, 13, 17, 18], [1, 21]),
     "toon: Rules After Dark (09:30)": ("publish-horror.yml", [9], [31, 51]),
@@ -100,6 +100,10 @@ def setup():
         else:
             jid = cron_api("PUT", "/jobs", key, body).get("jobId")
             print(f"created  {title} (job {jid})")
+    for title, jid in existing.items():
+        if title.startswith("toon:") and title not in JOBS:
+            cron_api("DELETE", f"/jobs/{jid}", key)
+            print(f"removed  {title} (no longer in JOBS)")
     print("\nDone. Times are IST. Check later with: python3.11 external_timer.py --status")
 
 

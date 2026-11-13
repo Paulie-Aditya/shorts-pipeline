@@ -1,0 +1,300 @@
+{
+ "id": "86_lie_tax_3b",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Lie Tax",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "title": "In this town, every lie costs money 💸 (Part 3: you chose LIE) #shorts",
+ "description": "Leo told Mia 'no'. It cost $10,000. It was also the lie of the year.",
+ "comment_prompt": "Was the $10,000 worth it? YES or NO 👇",
+ "choice_of": "85_lie_tax_2",
+ "branch": "B",
+ "lines": [
+  {
+   "text": "You picked B. Leo says no.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED B: LIE",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "sad",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "Leo typed *no*. Ten thousand dollars. Gone.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "cash",
+    "buzzer"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "BALANCE: -$10,000",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "sad",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Mia replied: *ok cool.*",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "phone_buzz"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "MIA: OK COOL",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "It did not sound cool.",
+   "shot": "close",
+   "focus": "leo",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, the biggest lie of the year goes on a billboard. The town loves a winner.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "LIE OF THE YEAR: DECIDED",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "terrified",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "The next morning, the whole town saw it.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "wide",
+   "crowd": {
+    "n": 6,
+    "expr": "laughing",
+    "act": "point"
+   },
+   "props": [
+    {
+     "id": "b",
+     "type": "billboard",
+     "x": 0.66,
+     "scale": 0.75,
+     "text": "LIE OF THE YEAR: LEO, 'NO'"
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.25,
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "who": "tony",
+   "text": "Ten grand, bro. On *no*.",
+   "shot": "medium",
+   "focus": "tony",
+   "props": [
+    {
+     "id": "b",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "x": 0.75,
+     "expr": "laughing",
+     "enter": "right",
+     "outfit": "suit",
+     "acc": [
+      "sunglasses"
+     ],
+     "shirt": "#2B2B3A",
+     "trim": "#111111"
+    }
+   ]
+  },
+  {
+   "text": "Leo wanted to disappear. Then Mia walked up.",
+   "shot": "medium",
+   "focus": 0.45,
+   "actors": [
+    {
+     "id": "tony",
+     "remove": true
+    },
+    {
+     "id": "leo",
+     "expr": "sad"
+    },
+    {
+     "id": "mia",
+     "x": 0.62,
+     "expr": "neutral",
+     "enter": "right",
+     "hair": "curly",
+     "hair_color": "#58C934"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Ten thousand dollars.",
+   "shot": "medium",
+   "focus": "mia",
+   "actors": [
+    {
+     "id": "mia",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "So *that's* how much you like me.",
+   "shot": "close",
+   "focus": "mia",
+   "pause": 0.3,
+   "actors": [
+    {
+     "id": "mia",
+     "expr": "love"
+    }
+   ]
+  },
+  {
+   "text": "Leo's phone buzzed one more time.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "phone_buzz"
+   ],
+   "pause": 0.4,
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "'I DON'T LIKE HER': $1,000,000",
+     "scale": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "starstruck",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Was the $10,000 worth it? YES or NO?",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "props": [
+    {
+     "id": "q",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "WORTH $10,000?",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

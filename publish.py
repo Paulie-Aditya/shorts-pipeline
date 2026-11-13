@@ -358,12 +358,15 @@ class Instagram:
 # ---------------------------------------------------------------- commands
 
 # ---------------------------------------------------------------- "you decide" episodes
-# A Part 1 with "format": "choice" ends on a choice (A or B) and asks for comments. Its Part 2 exists twice,
-# one file per branch, each with "choice_of": "<part 1 id>" and "branch": "A" or "B". Once Part 1 has been
-# up on Instagram for CHOICE_WAIT_H hours, the comments are counted (one vote per account) and the winning
-# branch is recorded in state["choices"]; only that branch is ever posted, on every platform.
-INTERACTIVE = ("series", "question", "choice")  # Instagram alternates these with the classic episodes
-CHOICE_WAIT_H = 16
+# Instagram runs as one vote chain. A reel with "choices" ({"A": .., "B": ..}) ends on a choice and asks for
+# comments. The next part exists twice, one file per branch, each with "choice_of": "<vote id>" and "branch":
+# "A" or "B". The vote id is the voting reel's own id, or its "vote" field when both branches of a part ask
+# the same next question (Part 2a/2b of a 3-part story share "vote": "NN_slug_2", and Part 3a/3b point to it).
+# Once the voting reel has been up on Instagram for CHOICE_WAIT_H hours, the comments are counted (one vote
+# per account) and the winner is saved in state["choices"]; only that branch is ever posted, on every platform.
+# Instagram posts nothing else: one reel a day at 21:00 IST, the winning next part, or a new story's Part 1
+# once the last one has finished, so each vote runs about 24h. YouTube gets the same reels after Instagram.
+CHOICE_WAIT_H = 12  # at least this long before counting; with one slot a day it's ~24h in practice
 
 
 def parse_vote(text, options):
@@ -400,67 +403,73 @@ def hours_since(iso):
     return (datetime.now(timezone.utc) - at.replace(tzinfo=at.tzinfo or timezone.utc)).total_seconds() / 3600
 
 
+def vote_id(ep):
+    return ep.get("vote") or ep["id"]
+
+
+def is_chain(ep):
+    return ep.get("format") == "choice" or bool(ep.get("choice_of"))
+
+
+def open_votes(eps, state):
+    """Vote ids whose question is up on Instagram and still undecided (and that have a next part to post)."""
+    asked = {e.get("choice_of") for e in eps if e.get("choice_of")}
+    decided = state.get("choices", {})
+    return {vote_id(e) for e in eps if e.get("choices") and e["id"] in state["instagram"]
+            and vote_id(e) in asked and vote_id(e) not in decided}
+
+
 def decide_choices(eps, state):
-    """Count the votes on every Part 1 that has been on Instagram long enough and record the winner."""
-    by_id = {e["id"]: e for e in eps}
+    """Count the votes on every question that has been on Instagram long enough and record the winner."""
     decided = state.setdefault("choices", {})
-    for p1 in dict.fromkeys(e["choice_of"] for e in eps if e.get("choice_of")):
-        rec = state["instagram"].get(p1)
-        if p1 in decided or not rec or hours_since(rec["at"]) < CHOICE_WAIT_H:
+    for key in open_votes(eps, state):
+        ep = next(e for e in eps if e.get("choices") and vote_id(e) == key and e["id"] in state["instagram"])
+        rec = state["instagram"][ep["id"]]
+        if hours_since(rec["at"]) < CHOICE_WAIT_H:
             continue
-        options = by_id.get(p1, {}).get("choices", {})
+        options = ep["choices"]
         votes = {"A": 0, "B": 0}
         if rec.get("id"):
             try:
                 votes = count_votes(Instagram(), rec["id"], options)
             except Exception as e:
-                print(f"  couldn't read the comments on {p1} ({e}); trying again next run", file=sys.stderr)
+                print(f"  couldn't read the comments on {ep['id']} ({e}); trying again next run", file=sys.stderr)
                 continue
-        default = by_id.get(p1, {}).get("choice_default", "A")
+        default = ep.get("choice_default", "A")
         winner = default if votes["A"] == votes["B"] else max(votes, key=votes.get)
-        decided[p1] = {"winner": winner, "votes": votes, "at": now()}
+        decided[key] = {"winner": winner, "votes": votes, "at": now()}
         save_state(state)
         # stderr: --needed's stdout is read as a list of episode ids
-        print(f"  {p1}: viewers chose {winner} ({options.get(winner, '')}), votes A {votes['A']} / B {votes['B']}",
+        print(f"  {ep['id']}: viewers chose {winner} ({options.get(winner, '')}), votes A {votes['A']} / B {votes['B']}",
               file=sys.stderr)
 
 
 def eligible(ep, platform, state, eps):
     if ep["id"] in state[platform]:
         return False
-    p1 = ep.get("choice_of")
-    if not p1:
+    if platform != "instagram" and is_chain(ep) and ep["id"] not in state["instagram"]:
+        return False  # "you decide" reels go up on Instagram first, where the votes are
+    key = ep.get("choice_of")
+    if not key:
         return True
-    if p1 not in state[platform] or any(e.get("choice_of") == p1 and e["id"] in state[platform] for e in eps):
-        return False  # Part 1 isn't up here yet, or a branch already went up
-    return state.get("choices", {}).get(p1, {}).get("winner") == ep.get("branch")
-
-
-def is_interactive(ep):
-    return ep.get("format") in INTERACTIVE or bool(ep.get("choice_of"))
+    asked = any(e.get("choices") and vote_id(e) == key and e["id"] in state[platform] for e in eps)
+    if not asked or any(e.get("choice_of") == key and e["id"] in state[platform] for e in eps):
+        return False  # the question isn't up here yet, or a branch already went up
+    return state.get("choices", {}).get(key, {}).get("winner") == ep.get("branch")
 
 
 def pick(platform, eps, state):
     """Every episode that could go up next on a platform, in posting order.
 
-    Episode order, except that a Part 2 waits for its vote, and Instagram alternates interactive episodes
-    (series, questions, "you decide") with classic ones, since the classics bring views and the interactive
-    ones bring comments and follows."""
+    Episode order, except that a branch waits for its vote. Instagram is one "you decide" chain: nothing
+    while a vote is open, then the winning branch, or the next story's Part 1; one reel at a time."""
     ready = [e for e in eps if eligible(e, platform, state, eps)]
     if platform != "instagram":
         return ready
-    by_id = {e["id"]: e for e in eps}
-    recent = [(r["at"], k) for k, r in state[platform].items() if not r.get("repost") and "at" in r]
-    want = not (recent and is_interactive(by_id.get(max(recent)[1], {})))
-    # "you decide" episodes first: they're the ones built to get comments (and a reason to follow)
-    inter = sorted((e for e in ready if is_interactive(e)), key=lambda e: e.get("format") != "choice")
-    plain = [e for e in ready if not is_interactive(e)]
-    out = []
-    while inter or plain:
-        src = inter if (want and inter) or not plain else plain
-        out.append(src.pop(0))
-        want = not is_interactive(out[-1])
-    return out
+    if open_votes(eps, state):
+        return []
+    chain = [e for e in ready if is_chain(e)]
+    return sorted(chain, key=lambda e: not e.get("choice_of"))[:1]
 
 
 def queue(platform, eps, state, dirs, count):

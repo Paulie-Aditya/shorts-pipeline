@@ -1,21 +1,11 @@
 name: publish-instagram
-# Blockton reels on Instagram (@town.animations): one reel live at each of
-# 09:00, 10:00, 12:00, 16:00, 18:00 and 21:00 IST.
-# GitHub sometimes starts scheduled runs late or skips them, so each slot has a backup run
-# 30 minutes later. --slots lets a run post only while today's posts are behind the slots that
-# have come round, so a backup does nothing when its slot already posted and catches up when it didn't.
+# Blockton reels on Instagram (@town.animations): one "you decide" reel a day, live at 21:00 IST.
+# Each reel asks A or B; publish.py counts the comments ~24h later and posts only the winning next part.
+# GitHub sometimes starts scheduled runs late or skips them (cron-job.org is the real timer), so the slot
+# has a backup run 30 minutes later. --slots lets a run post only while today's posts are behind the
+# slots that have come round, so a backup does nothing when its slot already posted.
 on:
   schedule:
-    - cron: "30 3 * * *"   # 09:00 IST
-    - cron: "0 4 * * *"    #   backup
-    - cron: "30 4 * * *"   # 10:00 IST
-    - cron: "0 5 * * *"    #   backup
-    - cron: "30 6 * * *"   # 12:00 IST
-    - cron: "0 7 * * *"    #   backup
-    - cron: "30 10 * * *"  # 16:00 IST
-    - cron: "0 11 * * *"   #   backup
-    - cron: "30 12 * * *"  # 18:00 IST
-    - cron: "0 13 * * *"   #   backup
     - cron: "30 15 * * *"  # 21:00 IST
     - cron: "0 16 * * *"   #   backup
   workflow_dispatch:
@@ -41,7 +31,7 @@ jobs:
     timeout-minutes: 30
     env:
       COUNT: ${{ inputs.count || '1' }}
-      SLOTS: ${{ (github.event_name == 'schedule' || inputs.scheduled) && '09:00,10:00,12:00,16:00,18:00,21:00' || '' }}
+      SLOTS: ${{ (github.event_name == 'schedule' || inputs.scheduled) && '21:00' || '' }}
       MIN_GAP: ${{ (github.event_name == 'schedule' || inputs.scheduled) && '0.5' || '0' }}
       GH_TOKEN: ${{ github.token }}
       VIDEO_RELEASE: videos   # Instagram fetches the video from a signed link to this release (rupload rejects bytes from GitHub)

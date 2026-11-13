@@ -139,6 +139,10 @@ From episode 61 on, shorts are written for teens and adults (01-60 were wholesom
   Part 2 is two files, `NN+1_slug_2a.json` and `_2b.json`, each with `"choice_of": "<part 1 id>"` and `"branch"`;
   each opens on a `void` "YOU PICKED A: ..." screen, restates the rule, and ends on a YES/NO question. Only the
   branch the comments pick is posted (publish.py). Optional `"choice_default"` breaks a tie (default A).
+  **3-part chains** (from 81): Part 2a and 2b each answer the first vote and then ask the *same* next question, so
+  both carry `"choices"`, `"ig_ask"` and a shared `"vote": "NN+1_slug_2"`; Part 3a/3b have `"choice_of": "NN+1_slug_2"`.
+  Write Part 2 so both branches end in the same situation (Part 3 must make sense after either), and say
+  "Most votes decides Part 3, tomorrow night." Instagram posts only these chains, one reel a day.
 - Every episode gets a `comment_prompt` that invites a specific answer (a choice, a confession, a tag).
 - A prop meant to float over a head goes at y -740 or higher; text props in close shots need a `focus`
   that keeps them in frame.

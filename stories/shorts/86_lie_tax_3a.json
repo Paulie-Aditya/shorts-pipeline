@@ -1,0 +1,320 @@
+{
+ "id": "86_lie_tax_3a",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Lie Tax",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "title": "In this town, every lie costs money 💸 (Part 3: you chose TRUTH) #shorts",
+ "description": "Leo told Mia the truth. Then she showed him her lie tax history.",
+ "comment_prompt": "Would YOU pay $41,000 to keep a secret? YES or NO 👇",
+ "choice_of": "85_lie_tax_2",
+ "branch": "A",
+ "lines": [
+  {
+   "text": "You picked A. Leo tells her the truth.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED A: TRUTH",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "Leo typed it. *Yes. Since fourth grade.*",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "phone_buzz"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "LEO: YES. SINCE 4TH GRADE.",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Cost: zero dollars. His heart disagreed.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "heartbeat"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "COST: $0",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Mia read it. And didn't reply. For eleven minutes.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "tick"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "SEEN {n} MIN AGO",
+     "scale": 0.55,
+     "count_from": 1,
+     "count_to": 11
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "Then the doorbell rang.",
+   "scene": "street_night",
+   "label": "LEO'S HOUSE",
+   "shot": "wide",
+   "sfx": [
+    "doorbell"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "shocked"
+    },
+    {
+     "id": "mia",
+     "x": 0.65,
+     "expr": "nervous",
+     "hold": {
+      "type": "phone"
+     },
+     "hair": "curly",
+     "hair_color": "#58C934"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "I have to show you something.",
+   "shot": "medium",
+   "focus": "mia",
+   "actors": [
+    {
+     "id": "mia",
+     "expr": "nervous",
+     "act": "show"
+    }
+   ]
+  },
+  {
+   "text": "Her lie tax history.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "cash"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "MIA'S LIE DEBT: $41,000",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "Every line said the same thing.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "'I DON'T LIKE LEO': $500",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, the lie you tell the most is the one you can least afford.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "TIMES SAID: {n}",
+     "scale": 0.7,
+     "count_from": 1,
+     "count_to": 82
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "x": 0.5,
+     "expr": "crying",
+     "act": "cry",
+     "hair": "curly",
+     "hair_color": "#58C934"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Eighty-two times, Leo. I'm broke.",
+   "scene": "street_night",
+   "label": "LEO'S HOUSE",
+   "shot": "medium",
+   "focus": "mia",
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "love"
+    },
+    {
+     "id": "mia",
+     "x": 0.65,
+     "expr": "laughing",
+     "hair": "curly",
+     "hair_color": "#58C934"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "I'll help you pay it off.",
+   "shot": "medium",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Big Tony watched from the bushes. He still wants his forty-one grand.",
+   "shot": "wide",
+   "pause": 0.4,
+   "actors": [
+    {
+     "id": "tony",
+     "x": 0.9,
+     "expr": "evil",
+     "act": "lurk",
+     "outfit": "suit",
+     "acc": [
+      "sunglasses"
+     ],
+     "shirt": "#2B2B3A",
+     "trim": "#111111"
+    }
+   ]
+  },
+  {
+   "text": "Would YOU pay $41,000 to keep a secret? YES or NO?",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "props": [
+    {
+     "id": "q",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "WORTH $41,000?",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

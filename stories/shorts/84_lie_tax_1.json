@@ -1,0 +1,325 @@
+{
+ "id": "84_lie_tax_1",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Lie Tax",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "title": "In this town, every lie costs money 💸 (Part 1 of 3: YOU DECIDE) #shorts",
+ "description": "In Blockton every lie has a price, and it shows up before you say it. Leo has $3. Mia just got a haircut.",
+ "ig_ask": "Comment A or B",
+ "comment_prompt": "YOU decide Part 2: comment A (lie) or B (truth). Most votes wins.",
+ "choices": {
+  "A": "LIE",
+  "B": "TRUTH"
+ },
+ "lines": [
+  {
+   "text": "In this town, every lie costs money. And you see the price before you say it.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "p",
+     "type": "screen",
+     "x": 0.3,
+     "y": -670,
+     "text": "THIS LIE: $5",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "x": 0.3,
+     "expr": "grin"
+    },
+    {
+     "id": "park",
+     "x": 0.7,
+     "expr": "happy",
+     "acc": [
+      "party"
+     ]
+    }
+   ]
+  },
+  {
+   "who": "tony",
+   "text": "Love the hat, Ms. Park.",
+   "shot": "medium",
+   "focus": "tony",
+   "sfx": [
+    "cash"
+   ],
+   "props": [
+    {
+     "id": "p",
+     "text": "-$5"
+    }
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Small lies are cheap. *I'm fine* costs two bucks.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "p",
+     "remove": true
+    },
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "'I'M FINE': $2",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "remove": true
+    },
+    {
+     "id": "park",
+     "remove": true
+    },
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "bored",
+     "enter": "left"
+    }
+   ]
+  },
+  {
+   "text": "Leo had three dollars left. He'd been very honest lately. Not by choice.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "LEO'S BALANCE: $3",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "Then Mia came back from the hairdresser.",
+   "shot": "wide",
+   "sfx": [
+    "stinger"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "shocked"
+    },
+    {
+     "id": "mia",
+     "x": 0.7,
+     "expr": "happy",
+     "enter": "right",
+     "hair": "curly",
+     "hair_color": "#58C934"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Be honest. Do you like it?",
+   "shot": "medium",
+   "focus": "mia",
+   "actors": [
+    {
+     "id": "mia",
+     "expr": "happy",
+     "act": "show"
+    }
+   ]
+  },
+  {
+   "text": "Leo looked up. The price of *I love it* was floating over his head.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "cash"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "'I LOVE IT': $500",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, the more someone wants to hear a lie, the more it costs.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "PRICE = HOW MUCH SHE CARES",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "Can't pay? Big Tony collects for the town. Weekends.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "medium",
+   "focus": "tony",
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "nervous"
+    },
+    {
+     "id": "mia",
+     "x": 0.55,
+     "expr": "happy",
+     "hair": "curly",
+     "hair_color": "#58C934"
+    },
+    {
+     "id": "tony",
+     "x": 0.85,
+     "expr": "evil",
+     "act": "lurk",
+     "outfit": "suit",
+     "acc": [
+      "sunglasses"
+     ],
+     "shirt": "#2B2B3A",
+     "trim": "#111111"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Leo? It's a simple question.",
+   "shot": "medium",
+   "focus": "mia",
+   "actors": [
+    {
+     "id": "mia",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "The truth was free. The truth was also: *it looks like a lawn*.",
+   "shot": "close",
+   "focus": "leo",
+   "pause": 0.3,
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "nervous",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "So what should Leo do? Comment A or B. Most votes decides Part 2, tomorrow night.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "sfx": [
+    "drumroll"
+   ],
+   "props": [
+    {
+     "id": "qa",
+     "type": "screen",
+     "x": 0.25,
+     "y": -720,
+     "text": "A: LIE",
+     "scale": 0.75
+    },
+    {
+     "id": "qb",
+     "type": "screen",
+     "x": 0.75,
+     "y": -720,
+     "text": "B: TRUTH",
+     "scale": 0.75
+    },
+    {
+     "id": "nx",
+     "type": "banner",
+     "x": 0.5,
+     "y": -960,
+     "text": "YOU DECIDE",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

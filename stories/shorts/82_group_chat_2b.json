@@ -1,0 +1,384 @@
+{
+ "id": "82_group_chat_2b",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Group Chat",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "title": "In this town, adding someone to a group chat brings them to your room 💬 (Part 2: you chose ADD MIA) #shorts",
+ "description": "Leo added Mia to her own surprise party chat. With the mayor in it. In a bathrobe.",
+ "ig_ask": "Comment A or B",
+ "comment_prompt": "YOU decide Part 3: comment A (let mom in) or B (delete chat).",
+ "choice_of": "81_group_chat_1",
+ "branch": "B",
+ "vote": "82_group_chat_2",
+ "choices": {
+  "A": "LET MOM IN",
+  "B": "DELETE CHAT"
+ },
+ "lines": [
+  {
+   "text": "You picked B. Leo adds Mia.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED B: ADD MIA",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "Mia appeared in Leo's room. Pajamas. Toothbrush still in her mouth.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "wide",
+   "sfx": [
+    "pop"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "MIA JOINED THE CHAT",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.25,
+     "expr": "nervous",
+     "hold": {
+      "type": "phone"
+     }
+    },
+    {
+     "id": "mia",
+     "x": 0.45,
+     "expr": "shocked"
+    },
+    {
+     "id": "mayor",
+     "x": 0.68,
+     "expr": "happy",
+     "act": "wave",
+     "outfit": "robe",
+     "acc": [],
+     "shirt": "#9EC5E8",
+     "trim": "#FFFFFF"
+    },
+    {
+     "id": "tony",
+     "x": 0.87,
+     "expr": "bored"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Leo. Why is the mayor in your room.",
+   "shot": "medium",
+   "focus": "mia",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "And why is this chat called *Mia's party, secret*?",
+   "shot": "medium",
+   "focus": "mia",
+   "actors": [
+    {
+     "id": "mia",
+     "expr": "confused",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "who": "tony",
+   "text": "Told you.",
+   "shot": "medium",
+   "focus": "tony",
+   "actors": [
+    {
+     "id": "tony",
+     "expr": "smug",
+     "act": "facepalm"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, when you join a chat, you can read the whole thing. From the start.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "MESSAGES READ: {n}",
+     "scale": 0.7,
+     "count_from": 0,
+     "count_to": 412
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "think",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Mia read all four hundred and twelve. Including Leo's birthday speech.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "LEO: SPEECH DRAFT #9",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.25,
+     "expr": "terrified"
+    },
+    {
+     "id": "mia",
+     "x": 0.45,
+     "expr": "shocked",
+     "hold": {
+      "type": "phone"
+     }
+    },
+    {
+     "id": "mayor",
+     "x": 0.68,
+     "expr": "happy",
+     "outfit": "robe",
+     "acc": [],
+     "shirt": "#9EC5E8",
+     "trim": "#FFFFFF"
+    },
+    {
+     "id": "tony",
+     "x": 0.87,
+     "expr": "bored"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Draft *nine*?",
+   "shot": "close",
+   "focus": "mia",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Then Mia left the chat. Poof. Back home.",
+   "shot": "wide",
+   "sfx": [
+    "pop"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "MIA LEFT THE CHAT",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "remove": true
+    },
+    {
+     "id": "leo",
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "One second later, a private message.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "phone_buzz"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "MIA: PARTY'S ON. I'LL ACT SURPRISED.",
+     "scale": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "starstruck"
+    }
+   ]
+  },
+  {
+   "text": "Then, at two thirty, Leo's phone buzzed again.",
+   "shot": "medium",
+   "focus": 0.45,
+   "sfx": [
+    "phone_buzz"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "MOM WANTS TO JOIN THE CHAT",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "terrified"
+    },
+    {
+     "id": "mayor",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Is that your *mother*? Son, I'm in a bathrobe.",
+   "shot": "medium",
+   "focus": "mayor",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "So what should Leo do? Comment A or B. Most votes decides Part 3, tomorrow night.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "sfx": [
+    "drumroll"
+   ],
+   "props": [
+    {
+     "id": "qa",
+     "type": "screen",
+     "x": 0.25,
+     "y": -720,
+     "text": "A: LET MOM IN",
+     "scale": 0.75
+    },
+    {
+     "id": "qb",
+     "type": "screen",
+     "x": 0.75,
+     "y": -720,
+     "text": "B: DELETE CHAT",
+     "scale": 0.75
+    },
+    {
+     "id": "nx",
+     "type": "banner",
+     "x": 0.5,
+     "y": -960,
+     "text": "YOU DECIDE",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

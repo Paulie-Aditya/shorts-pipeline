@@ -1,0 +1,349 @@
+{
+ "id": "81_group_chat_1",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Group Chat",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "title": "In this town, adding someone to a group chat brings them to your room 💬 (Part 1 of 3: YOU DECIDE) #shorts",
+ "description": "2 AM. Leo is planning Mia's surprise party in a group chat. He meant to add someone else. He added the mayor.",
+ "ig_ask": "Comment A or B",
+ "comment_prompt": "YOU decide Part 2: comment A (kick the mayor) or B (add mia). Most votes wins.",
+ "choices": {
+  "A": "KICK THE MAYOR",
+  "B": "ADD MIA"
+ },
+ "lines": [
+  {
+   "text": "In this town, when you add someone to a group chat, they show up in your room.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "wide",
+   "sfx": [
+    "pop"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "TONY JOINED THE CHAT",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "sleepy",
+     "hold": {
+      "type": "phone"
+     }
+    },
+    {
+     "id": "tony",
+     "x": 0.75,
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "who": "tony",
+   "text": "Bro. I was in the shower.",
+   "shot": "medium",
+   "focus": "tony",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "expr": "angry",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "Leo was planning Mia's surprise party. At two AM. Very tired.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "CHAT: MIA'S PARTY (SECRET)",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "sleepy"
+    }
+   ]
+  },
+  {
+   "text": "He scrolled to M, for Mia's cousin Max.",
+   "shot": "medium",
+   "focus": "leo",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "bored"
+    }
+   ]
+  },
+  {
+   "text": "He tapped *Mayor*.",
+   "shot": "close",
+   "focus": "leo",
+   "move": "punch",
+   "sfx": [
+    "stinger"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "Mayor Grubb appeared in Leo's bedroom. In a bathrobe. Dripping.",
+   "shot": "wide",
+   "sfx": [
+    "pop"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "MAYOR GRUBB JOINED THE CHAT",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "x": 0.85
+    },
+    {
+     "id": "mayor",
+     "x": 0.6,
+     "expr": "shocked",
+     "outfit": "robe",
+     "acc": [],
+     "shirt": "#9EC5E8",
+     "trim": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Young man. It is two in the morning. I was in the *bath*.",
+   "shot": "medium",
+   "focus": "mayor",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "expr": "angry",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "who": "tony",
+   "text": "Same, sir.",
+   "shot": "medium",
+   "focus": "tony",
+   "actors": [
+    {
+     "id": "tony",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, a chat brings you over. And only the person who made it can send you back.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "ADMIN: LEO",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "Then the mayor read the chat name.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "CHAT: MIA'S PARTY (SECRET)",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "nervous",
+     "hold": {
+      "type": "phone"
+     }
+    },
+    {
+     "id": "mayor",
+     "x": 0.6,
+     "expr": "suspicious",
+     "outfit": "robe",
+     "acc": [],
+     "shirt": "#9EC5E8",
+     "trim": "#FFFFFF"
+    },
+    {
+     "id": "tony",
+     "x": 0.85,
+     "expr": "bored"
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "A party? I *love* a party. I'm staying.",
+   "shot": "close",
+   "focus": "mayor",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "expr": "happy",
+     "act": "cheer"
+    }
+   ]
+  },
+  {
+   "who": "tony",
+   "text": "Whatever you do, don't add Mia. It's *her* surprise.",
+   "shot": "medium",
+   "focus": "tony",
+   "actors": [
+    {
+     "id": "tony",
+     "expr": "suspicious",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "Leo could kick out the mayor. Or add Mia, and let her deal with him.",
+   "shot": "medium",
+   "focus": "leo",
+   "pause": 0.3,
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "nervous",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "So what should Leo do? Comment A or B. Most votes decides Part 2, tomorrow night.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "sfx": [
+    "drumroll"
+   ],
+   "props": [
+    {
+     "id": "qa",
+     "type": "screen",
+     "x": 0.25,
+     "y": -720,
+     "text": "A: KICK THE MAYOR",
+     "scale": 0.75
+    },
+    {
+     "id": "qb",
+     "type": "screen",
+     "x": 0.75,
+     "y": -720,
+     "text": "B: ADD MIA",
+     "scale": 0.75
+    },
+    {
+     "id": "nx",
+     "type": "banner",
+     "x": 0.5,
+     "y": -960,
+     "text": "YOU DECIDE",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

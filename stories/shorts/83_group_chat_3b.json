@@ -1,0 +1,294 @@
+{
+ "id": "83_group_chat_3b",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Group Chat",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "title": "In this town, adding someone to a group chat brings them to your room 💬 (Part 3: you chose DELETE CHAT) #shorts",
+ "description": "Leo deleted the chat. Everyone went home. Including Leo. To the first chat he ever made.",
+ "comment_prompt": "Would you add your dog to the group chat? YES or NO 👇",
+ "choice_of": "82_group_chat_2",
+ "branch": "B",
+ "lines": [
+  {
+   "text": "You picked B. Leo deletes the chat.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED B: DELETE CHAT",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "Leo pressed *delete chat*. The mayor went straight back to his bath.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "pop"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "remove": true
+    },
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "CHAT DELETED",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.4,
+     "expr": "happy",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Then Leo started to disappear too.",
+   "shot": "medium",
+   "focus": "leo",
+   "flash": true,
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "shocked",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, deleting a chat sends everyone home. Even the person who made it. Back to the first chat they ever made.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "LEO'S FIRST CHAT: AGE 7",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "dazed",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "Leo landed in his back yard. Three AM. Barefoot.",
+   "scene": "street_night",
+   "label": "BACK YARD",
+   "shot": "wide",
+   "sfx": [
+    "thud"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.35,
+     "expr": "dazed",
+     "act": "fall"
+    },
+    {
+     "id": "biscuit",
+     "x": 0.72,
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "Next to Biscuit.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "biscuit",
+     "act": "stare"
+    }
+   ]
+  },
+  {
+   "text": "The chat was still there. Two members.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "CHAT: LEO + BISCUIT BEST FRIENDS",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.35,
+     "expr": "confused",
+     "act": "idle",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "who": "biscuit",
+   "text": "Nine years, Leo.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "biscuit",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "who": "biscuit",
+   "text": "You never added me to *anything* else.",
+   "shot": "medium",
+   "focus": 0.6,
+   "pause": 0.3,
+   "actors": [
+    {
+     "id": "biscuit",
+     "act": "stare"
+    }
+   ]
+  },
+  {
+   "text": "There was one unread message. From when Leo was seven.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "BISCUIT: BEST FRIENDS FOREVER?",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "crying",
+     "act": "cry"
+    }
+   ]
+  },
+  {
+   "text": "Leo finally replied.",
+   "shot": "medium",
+   "focus": 0.5,
+   "pause": 0.4,
+   "sfx": [
+    "sparkle"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "LEO: YES. OBVIOUSLY.",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "happy",
+     "act": "kneel"
+    },
+    {
+     "id": "biscuit",
+     "act": "wag"
+    }
+   ]
+  },
+  {
+   "text": "Would you add your dog to the group chat? YES or NO?",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "props": [
+    {
+     "id": "q",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "ADD BISCUIT?",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+{
+ "id": "85_lie_tax_2a",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Lie Tax",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "title": "In this town, every lie costs money 💸 (Part 2: you chose LIE) #shorts",
+ "description": "Leo lied: 'I love it.' $500 he didn't have. Big Tony came to collect.",
+ "ig_ask": "Comment A or B",
+ "comment_prompt": "YOU decide Part 3: comment A (truth) or B (lie).",
+ "choice_of": "84_lie_tax_1",
+ "branch": "A",
+ "vote": "85_lie_tax_2",
+ "choices": {
+  "A": "TRUTH",
+  "B": "LIE"
+ },
+ "lines": [
+  {
+   "text": "You picked A. Leo lies.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED A: LIE",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "grin",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "I *love* it.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "medium",
+   "focus": 0.45,
+   "sfx": [
+    "cash"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "-$500",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "grin"
+    },
+    {
+     "id": "mia",
+     "x": 0.6,
+     "expr": "love",
+     "hair": "curly",
+     "hair_color": "#58C934"
+    }
+   ]
+  },
+  {
+   "text": "Mia hugged him. His phone made a sound he'd never heard before.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "buzzer"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "BALANCE: -$497",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "who": "tony",
+   "text": "Evening, Leo. You owe the town four hundred and ninety-seven dollars.",
+   "shot": "medium",
+   "focus": "tony",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "x": 0.85,
+     "expr": "smug",
+     "enter": "right",
+     "outfit": "suit",
+     "acc": [
+      "sunglasses"
+     ],
+     "shirt": "#2B2B3A",
+     "trim": "#111111"
+    }
+   ]
+  },
+  {
+   "text": "Leo didn't have it. So Tony took his bike. His headphones.",
+   "shot": "wide",
+   "sfx": [
+    "swoosh_down"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "sad"
+    },
+    {
+     "id": "tony",
+     "x": 0.7,
+     "act": "walk",
+     "expr": "grin"
+    }
+   ]
+  },
+  {
+   "text": "And his right to say *I'm fine*, for a month.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "REPOSSESSED: 'I'M FINE'",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "crying",
+     "act": "cry"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, lie debt doesn't go away. It just gets more expensive.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "INTEREST: 20% A DAY",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "dazed",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "Then, at midnight, she texted.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "phone_buzz"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "MIA: BE HONEST. DO YOU LIKE ME?",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "shocked",
+     "act": "idle",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Leo looked up. The price of *no* was already floating over his head.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "cash"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "'NO': $10,000",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "And the truth? Free. Just terrifying.",
+   "shot": "close",
+   "focus": "leo",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "nervous",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "So what should Leo do? Comment A or B. Most votes decides Part 3, tomorrow night.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "sfx": [
+    "drumroll"
+   ],
+   "props": [
+    {
+     "id": "qa",
+     "type": "screen",
+     "x": 0.25,
+     "y": -720,
+     "text": "A: TRUTH",
+     "scale": 0.75
+    },
+    {
+     "id": "qb",
+     "type": "screen",
+     "x": 0.75,
+     "y": -720,
+     "text": "B: LIE",
+     "scale": 0.75
+    },
+    {
+     "id": "nx",
+     "type": "banner",
+     "x": 0.5,
+     "y": -960,
+     "text": "YOU DECIDE",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

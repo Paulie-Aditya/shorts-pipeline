@@ -1,0 +1,336 @@
+{
+ "id": "83_group_chat_3a",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Group Chat",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "title": "In this town, adding someone to a group chat brings them to your room 💬 (Part 3: you chose LET MOM IN) #shorts",
+ "description": "Mom joined the chat at 2:30 AM, found the mayor in a bathrobe, and called him Gerald.",
+ "comment_prompt": "Should Mom give Gerald a second chance? YES or NO 👇",
+ "choice_of": "82_group_chat_2",
+ "branch": "A",
+ "lines": [
+  {
+   "text": "You picked A. Leo lets Mom in.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED A: LET MOM IN",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "scared",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "Mom appeared, saw the mayor in a bathrobe, and marched everyone into her kitchen.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "footsteps"
+   ],
+   "props": [
+    {
+     "id": "t",
+     "type": "table",
+     "x": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.22,
+     "expr": "nervous"
+    },
+    {
+     "id": "mom",
+     "x": 0.5,
+     "expr": "angry",
+     "acc": [
+      "glasses"
+     ]
+    },
+    {
+     "id": "mayor",
+     "x": 0.78,
+     "expr": "scared",
+     "outfit": "robe",
+     "acc": [],
+     "shirt": "#9EC5E8",
+     "trim": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "Gerald?",
+   "shot": "medium",
+   "focus": "mom",
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Linda.",
+   "shot": "medium",
+   "focus": "mayor",
+   "pause": 0.3,
+   "actors": [
+    {
+     "id": "mayor",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Leo had never heard anyone call the mayor Gerald.",
+   "shot": "medium",
+   "focus": "leo",
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "confused",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, every chat you were ever in stays on your phone. Forever.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "CHATS WITH GERALD: 1",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.5,
+     "expr": "suspicious",
+     "hold": {
+      "type": "phone"
+     },
+     "acc": [
+      "glasses"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Mom scrolled. Way down. To 1998.",
+   "scene": "kitchen",
+   "label": "",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "t",
+     "type": "table",
+     "x": 0.5
+    },
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "GERALD: I'LL CALL YOU (1998)",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.22,
+     "expr": "shocked"
+    },
+    {
+     "id": "mom",
+     "x": 0.5,
+     "expr": "angry",
+     "hold": {
+      "type": "phone"
+     },
+     "acc": [
+      "glasses"
+     ]
+    },
+    {
+     "id": "mayor",
+     "x": 0.78,
+     "expr": "terrified",
+     "outfit": "robe",
+     "acc": [],
+     "shirt": "#9EC5E8",
+     "trim": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "Prom night, Gerald. You said you'd call.",
+   "shot": "medium",
+   "focus": "mom",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "angry",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "I was going to! Then I became mayor. Then I became... busy.",
+   "shot": "medium",
+   "focus": "mayor",
+   "actors": [
+    {
+     "id": "mayor",
+     "expr": "sad",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "Mom pressed one button.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "MOM IS NOW ADMIN",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "You're in *my* chat now, Gerald. Sit. I'm making tea.",
+   "shot": "medium",
+   "focus": "mom",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "smug",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "Leo went to bed. At breakfast, the mayor was still there. Laughing.",
+   "shot": "wide",
+   "pause": 0.4,
+   "sfx": [
+    "sparkle"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.22,
+     "expr": "dazed"
+    },
+    {
+     "id": "mom",
+     "x": 0.5,
+     "expr": "laughing",
+     "act": "talk"
+    },
+    {
+     "id": "mayor",
+     "x": 0.78,
+     "expr": "love",
+     "act": "sit",
+     "outfit": "robe",
+     "acc": [],
+     "shirt": "#9EC5E8",
+     "trim": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "text": "Should Mom give Gerald a second chance? YES or NO?",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "props": [
+    {
+     "id": "q",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "SECOND CHANCE?",
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

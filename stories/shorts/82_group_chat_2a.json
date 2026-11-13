@@ -1,0 +1,360 @@
+{
+ "id": "82_group_chat_2a",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Group Chat",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "title": "In this town, adding someone to a group chat brings them to your room 💬 (Part 2: you chose KICK THE MAYOR) #shorts",
+ "description": "Leo kicked the mayor out of the chat. The mayor added him right back. To the town council.",
+ "ig_ask": "Comment A or B",
+ "comment_prompt": "YOU decide Part 3: comment A (let mom in) or B (delete chat).",
+ "choice_of": "81_group_chat_1",
+ "branch": "A",
+ "vote": "82_group_chat_2",
+ "choices": {
+  "A": "LET MOM IN",
+  "B": "DELETE CHAT"
+ },
+ "lines": [
+  {
+   "text": "You picked A. Leo kicks the mayor.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED A: KICK THE MAYOR",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "Leo pressed *remove*. The mayor vanished mid-sentence.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "GRUBB WAS REMOVED",
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "determined",
+     "hold": {
+      "type": "phone"
+     }
+    },
+    {
+     "id": "mayor",
+     "remove": true
+    },
+    {
+     "id": "tony",
+     "x": 0.8,
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "who": "tony",
+   "text": "Dude. You just kicked the *mayor*.",
+   "shot": "medium",
+   "focus": "tony",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "tony",
+     "expr": "shocked",
+     "act": "facepalm"
+    }
+   ]
+  },
+  {
+   "text": "Two seconds later, Leo's phone buzzed.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "phone_buzz"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "GRUBB ADDED YOU TO: TOWN COUNCIL",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "And Leo was in the town hall. The council meets at two AM. Nobody knows why.",
+   "scene": "town_hall",
+   "label": "TOWN HALL",
+   "shot": "wide",
+   "crowd": {
+    "n": 5,
+    "expr": "bored",
+    "act": "idle"
+   },
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "shocked",
+     "hold": {
+      "type": "phone"
+     }
+    },
+    {
+     "id": "mayor",
+     "x": 0.68,
+     "expr": "smug",
+     "outfit": "robe",
+     "acc": [],
+     "shirt": "#9EC5E8",
+     "trim": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Nobody kicks the mayor, son. You're in *my* chat now.",
+   "shot": "medium",
+   "focus": "mayor",
+   "actors": [
+    {
+     "id": "mayor",
+     "expr": "evil",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, if you're in the council chat, you're on the council.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "NEW MEMBER: LEO (16)",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "dazed",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "They voted Leo in as deputy mayor. Unpaid.",
+   "scene": "town_hall",
+   "label": "TOWN HALL",
+   "shot": "medium",
+   "focus": 0.5,
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "cheer"
+   },
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "VOTES: {n} TO 0",
+     "scale": 0.55,
+     "count_from": 0,
+     "count_to": 5
+    }
+   ],
+   "sfx": [
+    "applause"
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "shocked",
+     "hold": {
+      "type": "phone"
+     }
+    },
+    {
+     "id": "mayor",
+     "x": 0.68,
+     "expr": "happy",
+     "outfit": "robe",
+     "acc": [],
+     "shirt": "#9EC5E8",
+     "trim": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "I was planning a birthday party!",
+   "shot": "medium",
+   "focus": "leo",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "angry",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "Then, at two thirty, Leo's phone buzzed again.",
+   "shot": "medium",
+   "focus": 0.45,
+   "sfx": [
+    "phone_buzz"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "MOM WANTS TO JOIN THE CHAT",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "terrified"
+    },
+    {
+     "id": "mayor",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Is that your *mother*? Son, I'm in a bathrobe.",
+   "shot": "medium",
+   "focus": "mayor",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mayor",
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "So what should Leo do? Comment A or B. Most votes decides Part 3, tomorrow night.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "sfx": [
+    "drumroll"
+   ],
+   "props": [
+    {
+     "id": "qa",
+     "type": "screen",
+     "x": 0.25,
+     "y": -720,
+     "text": "A: LET MOM IN",
+     "scale": 0.75
+    },
+    {
+     "id": "qb",
+     "type": "screen",
+     "x": 0.75,
+     "y": -720,
+     "text": "B: DELETE CHAT",
+     "scale": 0.75
+    },
+    {
+     "id": "nx",
+     "type": "banner",
+     "x": 0.5,
+     "y": -960,
+     "text": "YOU DECIDE",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,319 @@
+{
+ "id": "85_lie_tax_2b",
+ "style": "shorts",
+ "music": "quirky",
+ "format": "choice",
+ "series": "The Lie Tax",
+ "tags": [
+  "animation",
+  "story",
+  "inthistown",
+  "cartoon",
+  "storytime",
+  "youdecide",
+  "shorts"
+ ],
+ "title": "In this town, every lie costs money 💸 (Part 2: you chose TRUTH) #shorts",
+ "description": "Leo told Mia the truth about her haircut. It was free. It cost him three days of silence.",
+ "ig_ask": "Comment A or B",
+ "comment_prompt": "YOU decide Part 3: comment A (truth) or B (lie).",
+ "choice_of": "84_lie_tax_1",
+ "branch": "B",
+ "vote": "85_lie_tax_2",
+ "choices": {
+  "A": "TRUTH",
+  "B": "LIE"
+ },
+ "lines": [
+  {
+   "text": "You picked B. Leo tells the truth.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "pk",
+     "type": "screen",
+     "x": 0.5,
+     "y": -760,
+     "text": "YOU PICKED B: TRUTH",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Honestly? It looks like a lawn.",
+   "scene": "street",
+   "label": "BLOCKTON",
+   "shot": "medium",
+   "focus": 0.45,
+   "sfx": [
+    "ding"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "COST: $0",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.3,
+     "expr": "nervous"
+    },
+    {
+     "id": "mia",
+     "x": 0.6,
+     "expr": "shocked",
+     "hair": "curly",
+     "hair_color": "#58C934"
+    }
+   ]
+  },
+  {
+   "text": "It was free. It was also the quietest Blockton has ever been.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "crowd": {
+    "n": 5,
+    "expr": "shocked",
+    "act": "idle"
+   },
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "A *lawn*.",
+   "shot": "close",
+   "focus": "mia",
+   "actors": [
+    {
+     "id": "mia",
+     "expr": "angry"
+    }
+   ]
+  },
+  {
+   "text": "Then the town did something it does about twice a year.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "cash",
+    "applause"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "TRUTH BONUS: +$50",
+     "scale": 0.55
+    }
+   ],
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "cheer"
+   },
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "You see, in Blockton, the truth pays. Just never as much as it costs.",
+   "scene": "dream",
+   "label": "you see,",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "MIA SPEAKING TO LEO: NO",
+     "scale": 0.65
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "sad",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "Mia didn't speak to him for three days.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "DAYS: {n}",
+     "scale": 0.55,
+     "count_from": 1,
+     "count_to": 3
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "sad",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "Then, at midnight, she texted.",
+   "scene": "bedroom",
+   "label": "LEO'S ROOM",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "phone_buzz"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "MIA: BE HONEST. DO YOU LIKE ME?",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "shocked",
+     "act": "idle",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Leo looked up. The price of *no* was already floating over his head.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "cash"
+   ],
+   "props": [
+    {
+     "id": "s",
+     "type": "screen",
+     "x": 0.5,
+     "y": -670,
+     "text": "'NO': $10,000",
+     "scale": 0.55
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "And the truth? Free. Just terrifying.",
+   "shot": "close",
+   "focus": "leo",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "expr": "nervous",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "So what should Leo do? Comment A or B. Most votes decides Part 3, tomorrow night.",
+   "scene": "void",
+   "label": "",
+   "shot": "wide",
+   "pause": 0.5,
+   "sfx": [
+    "drumroll"
+   ],
+   "props": [
+    {
+     "id": "qa",
+     "type": "screen",
+     "x": 0.25,
+     "y": -720,
+     "text": "A: TRUTH",
+     "scale": 0.75
+    },
+    {
+     "id": "qb",
+     "type": "screen",
+     "x": 0.75,
+     "y": -720,
+     "text": "B: LIE",
+     "scale": 0.75
+    },
+    {
+     "id": "nx",
+     "type": "banner",
+     "x": 0.5,
+     "y": -960,
+     "text": "YOU DECIDE",
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "shrug"
+    }
+   ]
+  }
+ ]
+}
