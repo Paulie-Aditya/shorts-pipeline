@@ -1,0 +1,4 @@
+{"id": "hist_pfp", "style": "history", "title": "x",
+ "cast": {"cae": {"skin": "#F2C79B", "hair": "short", "hair_color": "#4A3526", "shirt": "#E8E2D0", "outfit": "toga", "trim": "#B5473A", "acc": ["laurel"]}},
+ "lines": [{"text": "Hello.", "scene": "title", "shot": "close", "focus": "cae",
+            "actors": [{"id": "cae", "x": 0.5, "expr": "shocked", "act": "still", "silent_enter": true, "look": "camera"}]}]}

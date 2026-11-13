@@ -1,0 +1,207 @@
+{
+ "id": "06_petrov",
+ "style": "history_shorts",
+ "title": "The Man Who Ignored a Nuclear Alarm #shorts",
+ "description": "On 26 September 1983, a Soviet early-warning system said American missiles were on their way. One officer decided it was wrong.\n\nSources: Wikipedia (1983 Soviet nuclear false alarm incident), History Revealed, Hackaday.",
+ "tags": [
+  "stanislav petrov",
+  "cold war",
+  "1983",
+  "nuclear",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Would you have reported it, or trusted your gut?",
+ "cast": {
+  "petrov": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#4A3526",
+   "shirt": "#5C6A3E",
+   "outfit": "uniform",
+   "pants": "#4A5530",
+   "acc": [
+    "military_cap"
+   ],
+   "hat_color": "#4A5530"
+  },
+  "officer": {
+   "skin": "#F2C79B",
+   "hair": "short",
+   "hair_color": "#2A1D17",
+   "shirt": "#5C6A3E",
+   "outfit": "uniform",
+   "pants": "#4A5530"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1983, one man's gut feeling may have stopped a nuclear war.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "petrov",
+   "lower": "Serpukhov-15, near Moscow",
+   "actors": [
+    {
+     "id": "petrov",
+     "x": 0.5,
+     "expr": "nervous"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Stanislav Petrov was the duty officer in a secret bunker watching Soviet early warning satellites.",
+   "shot": "wide",
+   "lower": "Lt. Col. Stanislav Petrov",
+   "actors": [
+    {
+     "id": "petrov",
+     "x": 0.4,
+     "expr": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "id": "scr",
+     "type": "screen",
+     "x": 0.64,
+     "y": -470,
+     "scale": 0.5,
+     "text": "ALL CLEAR"
+    }
+   ]
+  },
+  {
+   "text": "Just after midnight, the alarms went off. The screen said: *launch*. One American missile, heading for the Soviet Union.",
+   "shot": "wide",
+   "red": 0.3,
+   "flash": true,
+   "props": [
+    {
+     "id": "scr",
+     "type": "screen",
+     "x": 0.64,
+     "y": -470,
+     "scale": 0.5,
+     "text": "LAUNCH"
+    }
+   ],
+   "actors": [
+    {
+     "id": "petrov",
+     "x": 0.4,
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "Then a second. Then more. Five in total.",
+   "shot": "medium",
+   "focus": 0.5,
+   "red": 0.3,
+   "stat": {
+    "text": "5",
+    "sub": "missiles detected"
+   },
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "His job was to report it up the chain. And it was the middle of the Cold War. A report like that could have led to a counterattack.",
+   "shot": "medium",
+   "focus": "petrov",
+   "red": 0.25,
+   "actors": [
+    {
+     "id": "petrov",
+     "x": 0.4,
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "But something felt wrong.",
+   "card": {
+    "top": "26 SEPTEMBER 1983",
+    "text": "SOMETHING FELT WRONG"
+   }
+  },
+  {
+   "text": "If America really attacked, why only five missiles? It would be hundreds. And ground radar showed nothing at all.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "petrov",
+   "actors": [
+    {
+     "id": "petrov",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "So Petrov reported it as a false alarm. Then he waited.",
+   "shot": "close",
+   "focus": "petrov",
+   "actors": [
+    {
+     "id": "petrov",
+     "x": 0.5,
+     "expr": "nervous"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "Minutes passed. Nothing hit. He was right.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "petrov",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "cheer"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "The cause? Sunlight reflecting off high clouds. The satellites mistook it for rocket engines.",
+   "scene": "title",
+   "label": "SUNLIGHT ON CLOUDS",
+   "shot": "wide"
+  },
+  {
+   "text": "He wasn't given a medal. He was reprimanded, partly over his logbook. The story stayed secret until 1998.",
+   "scene": "newspaper",
+   "label": "SECRET UNTIL 1998"
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "STANISLAV PETROV",
+    "text": "THE ALARM HE IGNORED"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

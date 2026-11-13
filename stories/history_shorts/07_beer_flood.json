@@ -1,0 +1,187 @@
+{
+ "id": "07_beer_flood",
+ "style": "history_shorts",
+ "title": "London Was Flooded by Beer #shorts",
+ "description": "On 17 October 1814, a vat burst at the Meux brewery and a wave of beer poured into the streets of St Giles.\n\nSources: Wikipedia (London Beer Flood), Historic UK, History News Network.",
+ "tags": [
+  "london",
+  "beer flood",
+  "1814",
+  "disaster",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Which flood is weirder: beer or molasses?",
+ "cast": {
+  "brewer": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#C98B3A",
+   "shirt": "#E8E2D0",
+   "outfit": "apron",
+   "trim": "#7A5A3C",
+   "pants": "#4A3A2E"
+  },
+  "lady": {
+   "skin": "#F2C79B",
+   "hair": "bun",
+   "hair_color": "#4A3526",
+   "shirt": "#5A7FB0",
+   "outfit": "dress",
+   "pants": "#5A7FB0"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1814, part of London was flooded with *beer*.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "lower": "London, 17 October 1814",
+   "actors": [
+    {
+     "id": "lady",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "The Meux brewery stood near Tottenham Court Road. Inside were giant wooden vats of porter, one over twenty feet tall.",
+   "scene": "treasury",
+   "label": "MEUX BREWERY",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "brewer",
+     "x": 0.3,
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "id": "vat",
+     "type": "box",
+     "x": 0.74,
+     "scale": 1.2,
+     "text": "PORTER",
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "That afternoon, a worker noticed one of the iron hoops around the vat had slipped. He was told it was nothing to worry about.",
+   "shot": "medium",
+   "focus": "brewer",
+   "actors": [
+    {
+     "id": "brewer",
+     "x": 0.3,
+     "expr": "nervous",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "About an hour later, the vat burst.",
+   "shot": "wide",
+   "flash": true,
+   "shake": true,
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "It smashed the vats next to it, and a wave of beer broke through the brewery wall.",
+   "scene": "village",
+   "shot": "wide",
+   "red": 0.1,
+   "shake": true,
+   "actors": [
+    {
+     "id": "lady",
+     "x": 0.5,
+     "expr": "terrified",
+     "act": "run"
+    }
+   ],
+   "sfx": [
+    "thud",
+    "splat"
+   ]
+  },
+  {
+   "text": "Estimates of how much range from about a hundred thousand to over three hundred thousand gallons.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "lady",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ],
+   "stat": {
+    "text": "128-323K",
+    "sub": "gallons, estimates vary"
+   }
+  },
+  {
+   "text": "It poured into the streets of St Giles, one of the poorest parts of London, where families lived in basements.",
+   "shot": "medium",
+   "focus": "lady",
+   "actors": [
+    {
+     "id": "lady",
+     "x": 0.5,
+     "expr": "terrified",
+     "act": "run"
+    }
+   ]
+  },
+  {
+   "text": "Eight people died. Among them a mother and daughter having tea, and mourners at a wake in a basement.",
+   "shot": "wide",
+   "stat": {
+    "text": "8",
+    "sub": "killed"
+   }
+  },
+  {
+   "text": "Stories say crowds came to scoop up the beer. Historians doubt the wilder versions, but they're still told in London pubs.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "brewer",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "The court ruled it an act of God. Nobody was blamed. The brewery even got its tax on the lost beer refunded.",
+   "scene": "office_old",
+   "shot": "wide",
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "LONDON, 1814",
+    "text": "THE BEER FLOOD"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

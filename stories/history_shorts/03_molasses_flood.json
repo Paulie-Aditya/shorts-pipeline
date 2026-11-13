@@ -1,0 +1,205 @@
+{
+ "id": "03_molasses_flood",
+ "style": "history_shorts",
+ "title": "Boston Was Hit by a Wave of Molasses #shorts",
+ "description": "On 15 January 1919, a giant tank of molasses burst in Boston's North End.\n\nSources: Wikipedia (Great Molasses Flood), New England Historical Society, American Ancestors.",
+ "tags": [
+  "boston",
+  "molasses flood",
+  "disaster",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Would you have been able to outrun it?",
+ "cast": {
+  "worker": {
+   "skin": "#E0A878",
+   "hair": "cap",
+   "hair_color": "#3A2A1E",
+   "shirt": "#5A7FB0",
+   "outfit": "vest",
+   "trim": "#7A5A3C",
+   "pants": "#4A3A2E"
+  },
+  "kid": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#8B5E3C",
+   "shirt": "#B5473A",
+   "pants": "#3D3D46",
+   "size": 0.8
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1919, a wave of *molasses* swept through a city and killed twenty one people.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "lower": "Boston, 15 January 1919",
+   "actors": [
+    {
+     "id": "kid",
+     "x": 0.4,
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In Boston's North End stood a steel tank fifty feet tall, holding about two point three million gallons of molasses.",
+   "shot": "wide",
+   "clear": true,
+   "props": [
+    {
+     "id": "tank",
+     "type": "box",
+     "x": 0.5,
+     "y": 0,
+     "scale": 1.4,
+     "text": "MOLASSES",
+     "silent": true
+    }
+   ],
+   "stat": {
+    "text": "2.3M",
+    "sub": "gallons"
+   }
+  },
+  {
+   "text": "It leaked from the day it was built. The company's fix? They painted it brown, so the leaks wouldn't show.",
+   "shot": "medium",
+   "focus": "worker",
+   "actors": [
+    {
+     "id": "worker",
+     "x": 0.3,
+     "expr": "nervous",
+     "act": "shrug"
+    }
+   ],
+   "props": [
+    {
+     "id": "tank",
+     "type": "box",
+     "x": 0.74,
+     "scale": 1.1,
+     "text": "MOLASSES",
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "On a warm January afternoon, people heard a roar, and a sound like machine gun fire. The rivets were popping out.",
+   "shot": "close",
+   "focus": "worker",
+   "actors": [
+    {
+     "id": "worker",
+     "x": 0.35,
+     "expr": "terrified"
+    }
+   ],
+   "shake": true,
+   "sfx": [
+    "rattle",
+    "thud"
+   ]
+  },
+  {
+   "text": "The tank split open.",
+   "scene": "village",
+   "shot": "wide",
+   "flash": true,
+   "shake": true,
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "A brown wave about *twenty five feet* high rolled through the streets at around thirty five miles an hour.",
+   "shot": "wide",
+   "red": 0.15,
+   "actors": [
+    {
+     "id": "kid",
+     "x": 0.8,
+     "expr": "terrified",
+     "act": "run",
+     "exit": "right"
+    }
+   ],
+   "stat": {
+    "text": "35",
+    "sub": "mph"
+   }
+  },
+  {
+   "text": "It knocked buildings off their foundations and bent the steel of an elevated railway.",
+   "scene": "newspaper",
+   "label": "MOLASSES DISASTER"
+  },
+  {
+   "text": "And here's the cruel part. As it cooled, the molasses got thicker. People caught in it couldn't get out.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": "worker",
+   "actors": [
+    {
+     "id": "worker",
+     "x": 0.5,
+     "expr": "crying",
+     "act": "reach"
+    }
+   ]
+  },
+  {
+   "text": "Twenty one people died. About a hundred and fifty were injured.",
+   "shot": "wide",
+   "stat": {
+    "text": "21",
+    "sub": "killed"
+   }
+  },
+  {
+   "text": "The company said anarchists blew it up. The court said no. The tank was just badly built, and the company paid for it.",
+   "scene": "office_old",
+   "shot": "wide",
+   "stat": {
+    "text": "~150",
+    "sub": "injured"
+   }
+  },
+  {
+   "text": "For decades afterwards, locals swore the North End still smelled sweet on hot summer days.",
+   "scene": "village",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "kid",
+     "x": 0.5,
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "BOSTON, 1919",
+    "text": "THE MOLASSES FLOOD"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

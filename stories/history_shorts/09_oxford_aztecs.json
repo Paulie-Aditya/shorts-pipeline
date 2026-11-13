@@ -1,0 +1,175 @@
+{
+ "id": "09_oxford_aztecs",
+ "style": "history_shorts",
+ "title": "Oxford University Is Older Than the Aztec Empire #shorts",
+ "description": "Teaching at Oxford was underway before the Aztecs founded their capital, Tenochtitlan.\n\nSources: University of Oxford (history), Wikipedia (Tenochtitlan), Britannica.",
+ "tags": [
+  "oxford",
+  "aztecs",
+  "history timeline",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What's your favourite 'that can't be right' history fact?",
+ "cast": {
+  "scholar": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#8B5E3C",
+   "shirt": "#1E1E2A",
+   "outfit": "robe",
+   "trim": "#B5473A"
+  },
+  "aztec": {
+   "skin": "#B97A4A",
+   "hair": "long",
+   "hair_color": "#14100E",
+   "shirt": "#2E7A6A",
+   "outfit": "tunic",
+   "trim": "#C9A227",
+   "pants": "#C9B48A"
+  }
+ },
+ "lines": [
+  {
+   "text": "Oxford University is older than the *Aztec Empire*.",
+   "scene": "temple",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "aztec",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Teaching was happening at Oxford by 1096. Nobody knows the exact year it began, which tells you how old it is.",
+   "scene": "museum",
+   "label": "OXFORD",
+   "shot": "wide",
+   "lower": "Oxford, England",
+   "actors": [
+    {
+     "id": "scholar",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "talk",
+     "hold": {
+      "type": "book",
+      "scale": 0.5
+     }
+    }
+   ],
+   "stat": {
+    "text": "1096",
+    "sub": "teaching at oxford"
+   }
+  },
+  {
+   "text": "By 1167, it was growing fast, partly because the English king banned students from studying in Paris.",
+   "shot": "medium",
+   "focus": "scholar",
+   "actors": [
+    {
+     "id": "scholar",
+     "x": 0.5,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Now cross the ocean.",
+   "scene": "map",
+   "label": "@generic:Mexico",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The Aztecs founded their great city, Tenochtitlan, on an island in a lake, in 1325.",
+   "scene": "temple",
+   "shot": "wide",
+   "lower": "Tenochtitlan, Mexico",
+   "actors": [
+    {
+     "id": "aztec",
+     "x": 0.5,
+     "expr": "determined"
+    }
+   ],
+   "stat": {
+    "text": "1325",
+    "sub": "tenochtitlan founded"
+   }
+  },
+  {
+   "text": "That's over two hundred years after Oxford students were already taking classes.",
+   "shot": "wide",
+   "stat": {
+    "text": "{n} yrs",
+    "count_from": 0,
+    "count_to": 229,
+    "sub": "oxford came first"
+   }
+  },
+  {
+   "text": "Tenochtitlan grew into one of the biggest cities in the world. Canals, causeways, huge temples.",
+   "shot": "medium",
+   "focus": "aztec",
+   "actors": [
+    {
+     "id": "aztec",
+     "x": 0.5,
+     "expr": "starstruck"
+    }
+   ]
+  },
+  {
+   "text": "And it fell to the Spanish in 1521. While Oxford just kept teaching.",
+   "scene": "museum",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "scholar",
+     "x": 0.5,
+     "expr": "bored"
+    }
+   ],
+   "stat": {
+    "text": "1521",
+    "sub": "tenochtitlan falls"
+   }
+  },
+  {
+   "text": "The empire rose and fell in the time one university kept running.",
+   "shot": "medium",
+   "focus": "scholar",
+   "actors": [
+    {
+     "id": "scholar",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "1096  >  1325",
+    "text": "OXFORD CAME FIRST"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

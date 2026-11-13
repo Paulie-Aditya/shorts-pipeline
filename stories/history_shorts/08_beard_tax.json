@@ -1,0 +1,222 @@
+{
+ "id": "08_beard_tax",
+ "style": "history_shorts",
+ "title": "Russia Once Taxed Beards #shorts",
+ "description": "Peter the Great wanted Russia to look European. So he went after the beards.\n\nSources: Wikipedia (Beard tax), Smithsonian Magazine.",
+ "tags": [
+  "peter the great",
+  "russia",
+  "beard tax",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Would you pay the tax or shave?",
+ "cast": {
+  "peter": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#2A1D17",
+   "beard": "mustache",
+   "beard_color": "#2A1D17",
+   "shirt": "#2E4A7A",
+   "outfit": "coat",
+   "trim": "#C9A227",
+   "pants": "#2B2B3A",
+   "size": 1.1
+  },
+  "boyar": {
+   "skin": "#F2C79B",
+   "hair": null,
+   "beard": "long_beard",
+   "beard_color": "#6B4A2E",
+   "shirt": "#7A2E2E",
+   "outfit": "robe",
+   "trim": "#C9A227",
+   "acc": [
+    "tophat"
+   ],
+   "hat_color": "#4A2E2E"
+  },
+  "merchant": {
+   "skin": "#E0A878",
+   "hair": "short",
+   "hair_color": "#3A2A1E",
+   "beard": "beard",
+   "beard_color": "#3A2A1E",
+   "shirt": "#4A6A3E",
+   "outfit": "vest",
+   "pants": "#3D3D46"
+  }
+ },
+ "lines": [
+  {
+   "text": "In Russia, there was once a tax on *beards*.",
+   "scene": "throne_room",
+   "shot": "wide",
+   "move": "push",
+   "lower": "Russia, around 1700",
+   "actors": [
+    {
+     "id": "boyar",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1698, Tsar Peter the Great came home from a long trip through western Europe.",
+   "scene": "map",
+   "label": "@generic:Europe",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "He wanted Russia to look modern. European. And to him, nothing looked less modern than a big Russian beard.",
+   "scene": "throne_room",
+   "shot": "medium",
+   "focus": "peter",
+   "lower": "Peter the Great",
+   "actors": [
+    {
+     "id": "peter",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "So, at a reception for his nobles, Peter reportedly pulled out a razor and started shaving them himself.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "peter",
+     "x": 0.35,
+     "expr": "evil",
+     "act": "attack"
+    },
+    {
+     "id": "boyar",
+     "x": 0.68,
+     "expr": "terrified",
+     "act": "cower"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "Then came the tax. Keep your beard, and you pay every year.",
+   "scene": "treasury",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "merchant",
+     "x": 0.5,
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "id": "c",
+     "type": "coin",
+     "x": 0.5,
+     "y": -560,
+     "scale": 0.8
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "Rich merchants paid the most, around a hundred rubles a year by some accounts. Peasants paid a small fee each time they entered a city.",
+   "shot": "medium",
+   "focus": "merchant",
+   "stat": {
+    "text": "100",
+    "sub": "rubles a year"
+   }
+  },
+  {
+   "text": "Pay up, and you got a little token to carry, proof that your beard was legal.",
+   "shot": "close",
+   "focus": "merchant",
+   "actors": [
+    {
+     "id": "merchant",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "show",
+     "hold": {
+      "type": "coin",
+      "scale": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "text": "No token? Your beard could be shaved off by force.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "peter",
+     "x": 0.3,
+     "expr": "smug",
+     "act": "point"
+    },
+    {
+     "id": "merchant",
+     "x": 0.65,
+     "expr": "scared",
+     "act": "cower"
+    }
+   ]
+  },
+  {
+   "text": "The tax lasted for decades. Catherine the Great finally scrapped it in 1772.",
+   "scene": "palace",
+   "shot": "wide",
+   "stat": {
+    "text": "1772",
+    "sub": "tax abolished"
+   }
+  },
+  {
+   "text": "Some of those beard tokens survive today, in museums.",
+   "scene": "museum",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "c",
+     "type": "coin",
+     "x": 0.5,
+     "y": -420,
+     "scale": 0.9
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "RUSSIA",
+    "text": "THE BEARD TAX"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,6 +1,7 @@
 # Toon Factory: notes for Claude Code
 
-This repo turns story JSON files into finished animated videos for three YouTube channels.
+This repo turns story JSON files into finished animated videos for the YouTube channels (Blockton, Rules After Dark,
+Wait, That Happened?) and the Blockton Instagram.
 Read `STORY_FORMAT.md` before writing or editing any story; it lists every scene, prop,
 expression, act and sound effect the engine supports. Don't invent names that aren't listed.
 
@@ -67,8 +68,23 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   home or abstract (3 AM text, wrong moon, warm closet, wifi device, dog at closet). The user: keep making the
   tried and tested kind, no format experiments here. 31-45 (13 Nov) = off-by-one counts at home, family acting
   wrong at night, and sequels to 01 and 04.
-- **history / Wait, That Happened?**: true stories and myths only. Web-search and verify every name, date
-  and number; when sources disagree, say so in the script. 1,300-1,800 words, chapters via `card`.
+- **horror long-form / Rules After Dark** (user, 14 Nov: shorts pull people in, long-form earns): one 8-12 min video a
+  week, Saturday 19:00 IST (`publish-horror-long.yml`, `--channel horror_long`, same sign-in as the shorts). Must run
+  8:00+ (mid-roll ads); check with `Story(...).duration`. Mark chapters with `"chapter": "Night One"` on lines; they go
+  in the description. Long-form videos live on the `longform-videos` release with `<id>_thumb.png` (set as the
+  custom thumbnail; needs a phone-verified channel) and `<id>.meta.json` (chapters). 01 Don't Answer posts 14 Nov.
+  Stick to what works on the shorts: the family home, counts off by one, family acting wrong at night.
+- **history / Wait, That Happened?** (second channel, 14 Nov): same model as Rules After Dark. Shorts
+  (`stories/history_shorts`, style `history_shorts`, vertical, 45-65 s, 10-13 lines) 3 a day at 10:00/12:30/17:30 IST
+  (`publish-history.yml`, `--channel history`, `history-videos` release), plus one long-form a week, Sunday 19:00 IST
+  (`publish-history-long.yml`, `--channel history_long`, `longform-videos`). Category Education. Sign-in:
+  `secrets/youtube_token_history.json` and the `YOUTUBE_TOKEN_HISTORY` secret. Shorts end on the card
+  "Wait, that happened? It really did." and list their sources in the description. Tease each week's long-form topic
+  in a short. True stories only: web-search and verify every name, date and number; when sources disagree, say so
+  in the script (or pick a hedged figure). Long-form: 1,300-1,800 words, chapters via `card` ("Chapter N").
+  The vertical style redraws `title` and `newspaper` to fit; keep stat boxes off faces (they sit at y 400).
+- Profile pictures: `assets/branding/*_profile.png` (made by `assets/branding/pfp.py`); uploaded by hand in
+  YouTube Studio (the API can't set them).
 - Vary every episode (premise, scenes, structure) because YouTube demonetises near-identical
   template videos. The user occasionally sends their own story ideas; use them.
 

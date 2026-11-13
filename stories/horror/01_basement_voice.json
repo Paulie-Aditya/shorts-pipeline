@@ -104,7 +104,8 @@
      "x": 0.6,
      "expr": "nervous"
     }
-   ]
+   ],
+   "chapter": "Grandma's House"
   },
   {
    "text": "Mom said it was temporary. Just until she found a job in the city.",
@@ -171,7 +172,8 @@
     "top": "RULE #1",
     "text": "IF YOU HEAR YOUR NAME FROM THE BASEMENT, DON'T ANSWER",
     "red": "DON'T ANSWER"
-   }
+   },
+   "chapter": "The Four Rules"
   },
   {
    "text": "Rule two. If the basement light turns on by itself, turn on every other light in the house.",
@@ -250,6 +252,67 @@
    ]
   },
   {
+   "text": "That afternoon, I found the basement door. It's at the end of the hall, painted the same white as the wall, like someone wanted you to miss it.",
+   "scene": "front_door",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.15,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "suspicious",
+     "act": "walk",
+     "enter": "left"
+    }
+   ],
+   "props": [
+    {
+     "id": "bd",
+     "type": "door",
+     "x": 0.72,
+     "scale": 1.2,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "It had three locks. A key lock, a chain, and a heavy steel bolt.",
+   "shot": "medium",
+   "focus": 0.65,
+   "sfx": [
+    "rattle"
+   ]
+  },
+  {
+   "text": "All three were on the outside.",
+   "shot": "close",
+   "focus": 0.7,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Locks on the outside of a door aren't there to keep people out. They're there to keep something in.",
+   "shot": "medium",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Near the bottom, the paint was scratched. Long, thin lines. All of them going up.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.25,
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
    "text": "The first night, I woke up at three oh seven.",
    "scene": "bedroom",
    "shot": "wide",
@@ -266,7 +329,8 @@
      "act": "lie",
      "expr": "sleepy"
     }
-   ]
+   ],
+   "chapter": "Night One"
   },
   {
    "text": "The house was completely silent. No radiators. No wind.",
@@ -529,6 +593,81 @@
    ]
   },
   {
+   "text": "And there were other things. Small things. The kind you only notice later.",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.1,
+   "scene": "kitchen",
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "suspicious"
+    }
+   ],
+   "props": [
+    {
+     "id": "list",
+     "type": "letter",
+     "x": 0.86,
+     "y": -330,
+     "text": "HOUSE RULES",
+     "scale": 0.7,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "Her coffee was still full when she went to bed. It was full the next morning too. Cold. Untouched.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "blank",
+     "act": "hold",
+     "hold": {
+      "type": "box",
+      "text": "",
+      "scale": 0.25
+     },
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "text": "She called me by my full name. She hasn't done that since I was little.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "And she hummed while she washed the dishes. A slow, old song I'd never heard her sing. But I'd heard it before. Grandma used to hum it.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared"
+    },
+    {
+     "id": "mom",
+     "x": 0.66,
+     "expr": "neutral",
+     "act": "idle",
+     "enter": "right"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
    "text": "The second night, the basement light turned on.",
    "scene": "basement",
    "shot": "wide",
@@ -536,7 +675,8 @@
    "sfx": [
     "zap"
    ],
-   "flicker": true
+   "flicker": true,
+   "chapter": "Night Two"
   },
   {
    "text": "I saw it from the top of the stairs. A thin yellow line under the basement door.",
@@ -571,6 +711,96 @@
      "expr": "terrified",
      "act": "run",
      "enter": "left"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Every switch worked. Except one.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared",
+     "act": "reach"
+    }
+   ],
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "text": "The hallway light. I flipped it up and down, again and again. Click. Click. Nothing.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "sfx": [
+    "tick",
+    {
+     "name": "tick",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Rule two said every light. Not most of them. Every one.",
+   "card": {
+    "top": "RULE #2",
+    "text": "EVERY LIGHT",
+    "red": "EVERY"
+   }
+  },
+  {
+   "text": "And in the one dark stretch of hallway, right outside the basement door, something said my name.",
+   "scene": "hallway",
+   "shot": "wide",
+   "dark": 0.7,
+   "red": 0.15,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "tremble"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Not from below the floor this time. From the hallway. Close enough that I could hear it breathe in first.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "I grabbed the lamp from my bedroom, ripped the cord out of the wall, ran back and plugged it in right there on the floor.",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "lamp",
+     "type": "lamp",
+     "x": 0.62,
+     "scale": 0.8
     }
    ],
    "sfx": [
@@ -652,7 +882,8 @@
       "scale": 0.45
      }
     }
-   ]
+   ],
+   "chapter": "The Shoebox"
   },
   {
    "text": "They were all the same four rules. Except the oldest one. It only had one line.",
@@ -694,7 +925,7 @@
      "x": 0.5,
      "y": -320,
      "text": "LOCAL MAN MISSING. LAST SEEN AT HOME.",
-     "scale": 0.9
+     "scale": 0.75
     }
    ],
    "sfx": [
@@ -746,6 +977,69 @@
      "text": "HOUSE RULES",
      "scale": 0.9,
      "silent": true
+    }
+   ]
+  },
+  {
+   "text": "The next day, I knocked on the house across the road. An old woman named Mrs. Okafor had lived there almost as long as Grandma.",
+   "scene": "outside",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "nervous",
+     "act": "walk",
+     "enter": "left"
+    }
+   ],
+   "sfx": [
+    "knock"
+   ],
+   "chapter": "The Neighbor"
+  },
+  {
+   "text": "She didn't ask why I wanted to know. She just said, your grandmother kept her lights on. Every night. Forty years.",
+   "shot": "medium",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "Then she asked how my mother was doing. And when I said fine, she looked at me for a long time.",
+   "shot": "close",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "Your grandmother said that too, she said. The week after your grandfather went missing. She said he was fine. That he was right upstairs.",
+   "shot": "close",
+   "focus": "you",
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "And then she closed the door.",
+   "shot": "wide",
+   "sfx": [
+    "slam"
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "terrified"
     }
    ]
   },
@@ -885,6 +1179,82 @@
    ]
   },
   {
+   "text": "On the third morning, Mom made breakfast. Eggs, toast, the works. She hasn't cooked since we moved.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "nervous"
+    },
+    {
+     "id": "mom",
+     "x": 0.65,
+     "expr": "happy",
+     "act": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "list",
+     "type": "letter",
+     "x": 0.86,
+     "y": -330,
+     "text": "HOUSE RULES",
+     "scale": 0.7,
+     "silent": true
+    }
+   ],
+   "chapter": "The Third Morning"
+  },
+  {
+   "text": "She put a plate in front of me and sat down to watch me eat. She didn't make one for herself.",
+   "shot": "medium",
+   "focus": "mom",
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "blank"
+    }
+   ]
+  },
+  {
+   "text": "When she reached over to fix my collar, her hand was ice cold. And there was black dirt under every one of her nails.",
+   "shot": "close",
+   "focus": "mom",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "She saw me looking. She smiled, and said, I was gardening, sweetheart.",
+   "who": "mom",
+   "shot": "close",
+   "focus": "mom",
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "grin"
+    }
+   ]
+  },
+  {
+   "text": "We don't have a garden. It's November. The ground outside is frozen solid.",
+   "shot": "medium",
+   "focus": "you",
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
    "text": "The third night, I didn't sleep. I sat on my bed with the door open and every light I owned switched on.",
    "scene": "bedroom",
    "shot": "wide",
@@ -895,7 +1265,8 @@
      "expr": "nervous",
      "act": "cower"
     }
-   ]
+   ],
+   "chapter": "Night Three"
   },
   {
    "text": "At three oh seven, I heard my name again.",
@@ -1083,6 +1454,39 @@
    ]
   },
   {
+   "text": "I didn't move until the sun came up. Then I walked down the hall, past the basement door.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.25,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "sneak"
+    }
+   ]
+  },
+  {
+   "text": "All three locks were closed. From the outside.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.25,
+   "sfx": [
+    "rattle"
+   ]
+  },
+  {
+   "text": "And Mom's door was open. Her bed was made. Her slippers were lined up neatly by the bed, still wet with black dirt.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.2,
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
    "text": "I still don't know where my real mom is.",
    "scene": "void",
    "label": "Where is my real mom?",
@@ -1144,5 +1548,6 @@
  "narrator": {
   "voice": "am_fenrir",
   "speed": 0.92
- }
+ },
+ "comment_prompt": "Would you have answered? Be honest."
 }

@@ -11,6 +11,7 @@ and Skia for the animation. Nothing is downloaded per video and nothing is licen
 | **Rules After Dark**: rules horror | `horror` (white doodles on black) | 1920x1080, 8-12 min | `stories/horror/01_basement_voice.json` |
 | **Rules After Dark**: horror shorts | `horror_shorts` (same look, vertical, captions) | 1080x1920 Shorts, 33-45 s | `stories/horror_shorts/01_fourteen_stairs.json` |
 | **Wait, That Happened?**: true history & myths | `history` (flat explainer) | 1920x1080, 8-12 min | `stories/history/01_emu_war.json` |
+| **Wait, That Happened?**: history shorts | `history_shorts` (same look, vertical, captions) | 1080x1920 Shorts, 45-65 s | `stories/history_shorts/01_emu_war.json` |
 
 ## Setup (once)
 
@@ -55,6 +56,10 @@ posts one reel at 09:00, 10:00, 12:00, 16:00, 18:00 and 21:00 IST. Videos live o
 private `videos` release; credentials are the repo secrets `YOUTUBE_TOKEN` (contents of
 `secrets/youtube_token.json`) and `INSTAGRAM_JSON` (contents of `secrets/instagram.json`).
 New videos: `gh release upload videos out/shorts/NN_*.mp4`. Run it by hand: Actions → publish → Run workflow.
+Rules After Dark also gets one long-form video a week (Saturday 19:00 IST, `publish-horror-long.yml`), and
+Wait, That Happened? posts 3 history shorts a day (10:00, 12:30, 17:30 IST, `publish-history.yml`) plus a
+long-form every Sunday 19:00 IST (`publish-history-long.yml`). Long-form uploads set the custom thumbnail and
+chapter timestamps; their files go on the `longform-videos` release (`<id>.mp4`, `<id>_thumb.png`, `<id>.meta.json`).
 
 ## New stories
 

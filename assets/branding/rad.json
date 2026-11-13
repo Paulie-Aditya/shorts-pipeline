@@ -1,0 +1,4 @@
+{"id": "rad_pfp", "style": "horror", "title": "x",
+ "cast": {"it": {"type": "creature", "skin": "#E8E4E4", "eyes": "#E8F030", "grin": true}},
+ "lines": [{"text": "Hello.", "scene": "void", "shot": "close", "focus": "it",
+            "actors": [{"id": "it", "x": 0.5, "expr": "grin", "act": "still", "silent_enter": true, "look": "camera"}]}]}

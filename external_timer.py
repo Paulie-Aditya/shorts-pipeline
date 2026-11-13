@@ -25,13 +25,17 @@ SECRETS = HERE / "secrets"
 API = "https://api.cron-job.org"
 TZ = "Asia/Kolkata"
 
-# title -> (workflow, hours, minutes) in IST. Each slot is hit a minute after it starts and again 20 minutes later.
-# Keep these in step with SLOTS in each workflow file.
+# title -> (workflow, hours, minutes[, weekdays]) in IST; weekdays 0=Sun..6=Sat, all days if left out.
+# Each slot is hit a minute after it starts and again 20 minutes later. Keep these in step with each workflow's slots.
 JOBS = {
     "toon: Instagram reels (21)": ("publish-instagram.yml", [21], [1, 21]),
     "toon: Blockton YouTube (09/14/19)": ("publish.yml", [9, 14, 19], [3, 23]),
     "toon: Rules After Dark (11/13/17/18)": ("publish-horror.yml", [11, 13, 17, 18], [1, 21]),
     "toon: Rules After Dark (09:30)": ("publish-horror.yml", [9], [31, 51]),
+    "toon: Rules After Dark long-form (Sat 19)": ("publish-horror-long.yml", [19], [1, 21], [6]),
+    "toon: History shorts (10/17:30)": ("publish-history.yml", [10, 17], [1, 31, 51]),
+    "toon: History shorts (12:30)": ("publish-history.yml", [12], [31, 51]),
+    "toon: History long-form (Sun 19)": ("publish-history-long.yml", [19], [1, 21], [0]),
 }
 
 
@@ -63,12 +67,12 @@ def check_pat(pat):
         sys.exit(f"The GitHub token can't see this repo's workflows (HTTP {r.status_code}). "
                  "It needs access to shorts-pipeline with Actions: Read and write.")
     names = {Path(w["path"]).name for w in r.json().get("workflows", [])}
-    missing = {wf for wf, _, _ in JOBS.values()} - names
+    missing = {j[0] for j in JOBS.values()} - names
     if missing:
         sys.exit(f"Workflows not found on GitHub: {', '.join(sorted(missing))}")
 
 
-def job_body(title, wf, hours, minutes, pat):
+def job_body(title, wf, hours, minutes, pat, wdays=(-1,)):
     return {"job": {
         "title": title,
         "url": f"https://api.github.com/repos/{REPO}/actions/workflows/{wf}/dispatches",
@@ -77,7 +81,7 @@ def job_body(title, wf, hours, minutes, pat):
         "requestMethod": 1,  # POST
         "requestTimeout": 30,
         "schedule": {"timezone": TZ, "expiresAt": 0, "hours": hours, "minutes": minutes,
-                     "mdays": [-1], "months": [-1], "wdays": [-1]},
+                     "mdays": [-1], "months": [-1], "wdays": list(wdays)},
         "extendedData": {
             "headers": {"Authorization": f"Bearer {pat}", "Accept": "application/vnd.github+json",
                         "Content-Type": "application/json", "X-GitHub-Api-Version": "2022-11-28"},
@@ -92,8 +96,8 @@ def setup():
     key = read_secret("cronjob_api_key.txt", "the cron-job.org API key")
     check_pat(pat)
     existing = {j["title"]: j["jobId"] for j in cron_api("GET", "/jobs", key).get("jobs", [])}
-    for title, (wf, hours, minutes) in JOBS.items():
-        body = job_body(title, wf, hours, minutes, pat)
+    for title, (wf, hours, minutes, *wdays) in JOBS.items():
+        body = job_body(title, wf, hours, minutes, pat, *wdays)
         if title in existing:
             cron_api("PATCH", f"/jobs/{existing[title]}", key, body)
             print(f"updated  {title}")

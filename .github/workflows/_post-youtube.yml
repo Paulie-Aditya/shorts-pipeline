@@ -1,0 +1,78 @@
+name: post-youtube (reusable)
+# Shared job for the YouTube-only channels added on 14 Nov: Rules After Dark long-form and the history
+# channel (shorts + long-form). Each caller (publish-horror-long, publish-history, publish-history-long)
+# passes its channel, slots and limits. Always posted live, never YouTube-scheduled.
+on:
+  workflow_call:
+    inputs:
+      channel:     { type: string, required: true }   # publish.py --channel
+      release:     { type: string, required: true }   # GitHub release holding the videos
+      outdir:      { type: string, required: true }   # out/<style>
+      token_file:  { type: string, required: true }   # secrets/<name>
+      slots:       { type: string, required: true }   # IST posting times for scheduled runs
+      min_gap:     { type: string, required: true }   # hours; 144 for weekly
+      max_per_day: { type: string, required: true }
+      scheduled:   { type: boolean, default: false }
+      count:       { type: string, default: "1" }
+    secrets:
+      token: { required: false }
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      SCHED: ${{ github.event_name == 'schedule' || inputs.scheduled }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q google-api-python-client google-auth-oauthlib requests
+
+      - name: Limits for this run
+        run: |
+          if [ "$SCHED" = "true" ]; then
+            echo "SLOTS=${{ inputs.slots }}" >> "$GITHUB_ENV"
+            echo "MIN_GAP=${{ inputs.min_gap }}" >> "$GITHUB_ENV"
+            echo "MAX_PER_DAY=${{ inputs.max_per_day }}" >> "$GITHUB_ENV"
+          else
+            echo "SLOTS=" >> "$GITHUB_ENV"; echo "MIN_GAP=0" >> "$GITHUB_ENV"; echo "MAX_PER_DAY=0" >> "$GITHUB_ENV"
+          fi
+
+      - name: Write credentials
+        env:
+          TOKEN: ${{ secrets.token }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "::notice::${{ inputs.channel }} isn't connected yet (no YouTube token secret); nothing to do."
+            echo "SKIP=1" >> "$GITHUB_ENV"; exit 0
+          fi
+          mkdir -p secrets
+          printf '%s' "$TOKEN" > "secrets/${{ inputs.token_file }}"
+
+      - name: Download the videos this run needs
+        if: env.SKIP != '1'
+        run: |
+          mkdir -p "${{ inputs.outdir }}"
+          for id in $(python publish.py --channel ${{ inputs.channel }} --needed --count "${{ inputs.count }}" --min-gap "$MIN_GAP" --max-per-day "$MAX_PER_DAY" --slots "$SLOTS"); do
+            gh release download "${{ inputs.release }}" --pattern "$id.mp4" --dir "${{ inputs.outdir }}" --clobber
+            # long-form extras: custom thumbnail and chapter timestamps (missing ones are fine)
+            gh release download "${{ inputs.release }}" --pattern "${id}_thumb.png" --dir "${{ inputs.outdir }}" --clobber || true
+            gh release download "${{ inputs.release }}" --pattern "$id.meta.json" --dir "${{ inputs.outdir }}" --clobber || true
+          done
+
+      - name: Post
+        if: env.SKIP != '1'
+        run: python publish.py --channel ${{ inputs.channel }} --count "${{ inputs.count }}" --min-gap "$MIN_GAP" --max-per-day "$MAX_PER_DAY" --slots "$SLOTS"
+
+      - name: Save what was posted
+        if: always() && env.SKIP != '1'
+        run: |
+          git config user.name "publish-bot"
+          git config user.email "publish-bot@users.noreply.github.com"
+          git add published_*.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Posted (${{ inputs.channel }}): $(date -u +%F' '%H:%M) UTC"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done; exit 1

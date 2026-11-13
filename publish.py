@@ -13,10 +13,15 @@
   python publish.py --channel horror ...           # any of the above for the Rules After Dark shorts
 
 Channels (--channel, default blockton):
-  blockton  stories/shorts         out/shorts         youtube_token.json         published.json  (YouTube + Instagram)
-  horror    stories/horror_shorts  out/horror_shorts  youtube_token_horror.json  published_horror.json  (YouTube only)
-Each channel has its own YouTube sign-in: run --login youtube with --channel and pick that channel in Google's
-account chooser.
+  blockton      stories/shorts          youtube_token.json          published.json  (YouTube + Instagram)
+  horror        stories/horror_shorts   youtube_token_horror.json   published_horror.json
+  horror_long   stories/horror          youtube_token_horror.json   published_horror_long.json   (8-12 min, weekly)
+  history       stories/history_shorts  youtube_token_history.json  published_history.json
+  history_long  stories/history         youtube_token_history.json  published_history_long.json  (8-12 min, weekly)
+Videos are read from out/<the stories folder's name>. Each YouTube channel has its own sign-in: run
+--login youtube with --channel and pick that channel in Google's account chooser (a channel's shorts and
+long-form share one sign-in). Long-form uploads also set the custom thumbnail (<id>_thumb.png) and put
+chapter timestamps (<id>.meta.json) in the description.
 
 Titles, descriptions and tags come from stories/shorts/<id>.json, so they always match the
 episode. Each successful post is written to published.json straight away, so a crash or a
@@ -55,16 +60,25 @@ CHANNELS = {
                  "state": "published.json", "platforms": PLATFORMS},
     "horror": {"stories": "stories/horror_shorts", "videos": "out/horror_shorts", "token": "youtube_token_horror.json",
                "state": "published_horror.json", "platforms": ("youtube",)},
+    "horror_long": {"stories": "stories/horror", "videos": "out/horror", "token": "youtube_token_horror.json",
+                    "state": "published_horror_long.json", "platforms": ("youtube",), "long": True},
+    "history": {"stories": "stories/history_shorts", "videos": "out/history_shorts", "token": "youtube_token_history.json",
+                "state": "published_history.json", "platforms": ("youtube",), "category": "27"},
+    "history_long": {"stories": "stories/history", "videos": "out/history", "token": "youtube_token_history.json",
+                     "state": "published_history_long.json", "platforms": ("youtube",), "long": True, "category": "27"},
 }
+LONG = False  # long-form channel: watch URL, custom thumbnail, chapters
 
 
 def use_channel(name):
     """Point the module at one channel's stories, videos, sign-in and posting record."""
-    global STORIES, VIDEOS, YT_TOKEN, STATE, CH_FLAG
+    global STORIES, VIDEOS, YT_TOKEN, STATE, CH_FLAG, LONG, YT_CATEGORY
     c = CHANNELS[name]
     CH_FLAG = "" if name == "blockton" else f" --channel {name}"
     STORIES, VIDEOS, STATE = ROOT / c["stories"], ROOT / c["videos"], ROOT / c["state"]
     YT_TOKEN = c["token"]
+    LONG = c.get("long", False)
+    YT_CATEGORY = c.get("category", "1")  # 1 Film & Animation, 27 Education
     return c["platforms"]
 
 YT_SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
@@ -84,6 +98,8 @@ def episodes():
     """Story dicts in episode order (file name order: 01_, 02_, ...)."""
     out = []
     for f in sorted(STORIES.glob("[0-9]*.json")):
+        if f.name.startswith("00_"):  # 00_test.json etc. are engine tests, never posted
+            continue
         d = json.loads(f.read_text())
         d.setdefault("id", f.stem)
         out.append(d)
@@ -118,11 +134,22 @@ def hashtags(tags, drop=()):
     return " ".join("#" + t.replace(" ", "") for t in tags if t not in drop)
 
 
-def youtube_meta(ep):
+def chapters_text(video):
+    """YouTube chapters ("0:00 Intro" ...) from the <id>.meta.json the renderer writes next to the video."""
+    meta = video.with_suffix(".meta.json") if video else None
+    if not meta or not meta.exists():
+        return ""
+    ch = json.loads(meta.read_text()).get("chapters") or []
+    if len(ch) < 3:  # YouTube needs 3+ chapters, the first at 0:00
+        return ""
+    return "\n".join(f"{int(t // 60)}:{int(t % 60):02d} {name}" for t, name in ch)
+
+
+def youtube_meta(ep, video=None):
     title = ep.get("title", ep["id"])
     if len(title) > 100:  # YouTube's hard limit
         title = title[:99].rstrip() + "…"
-    desc = "\n\n".join(x for x in (ep.get("comment_prompt", ""), ep.get("description", ""),
+    desc = "\n\n".join(x for x in (ep.get("comment_prompt", ""), ep.get("description", ""), chapters_text(video),
                                      hashtags(ep.get("tags", []))) if x).strip()
     return title, desc, ep.get("tags", [])
 
@@ -205,7 +232,7 @@ def youtube_client(interactive=False, scopes=None):
 def youtube_upload(yt, ep, video, privacy):
     """Upload and publish immediately. Never uses YouTube's scheduled publishing."""
     from googleapiclient.http import MediaFileUpload
-    title, desc, tags = youtube_meta(ep)
+    title, desc, tags = youtube_meta(ep, video)
     status = {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}
     body = {
         "snippet": {"title": title, "description": desc, "tags": tags, "categoryId": YT_CATEGORY},
@@ -217,8 +244,17 @@ def youtube_upload(yt, ep, video, privacy):
     while resp is None:
         _, resp = req.next_chunk(num_retries=5)
     st = resp.get("status", {})
-    out = {"id": resp["id"], "url": f"https://youtube.com/shorts/{resp['id']}",
+    out = {"id": resp["id"], "url": f"https://youtube.com/{'watch?v=' if LONG else 'shorts/'}{resp['id']}",
            "privacy": st.get("privacyStatus", privacy)}
+    thumb = video.with_name(f"{ep['id']}_thumb.png")
+    if LONG and thumb.exists():
+        # custom thumbnails need a phone-verified channel; the video is already up, so a refusal only warns
+        try:
+            yt.thumbnails().set(videoId=resp["id"], media_body=MediaFileUpload(str(thumb), mimetype="image/png")).execute()
+            out["thumbnail"] = True
+        except Exception as e:
+            print(f"(custom thumbnail not set: {str(e)[:200]}; verify the channel's phone number in YouTube Studio)",
+                  end=" ")
     return out
 
 
@@ -785,7 +821,7 @@ def main():
                                                if missing and len(todo) < a.count else ""))
         if a.dry_run:
             for ep, v in todo:
-                title = youtube_meta(ep)[0] if p == "youtube" else instagram_caption(ep).split("\n")[0]
+                title = youtube_meta(ep, v)[0] if p == "youtube" else instagram_caption(ep).split("\n")[0]
                 print(f"  {ep['id']}  {title}\n    {v}")
             continue
         if not todo:

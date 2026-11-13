@@ -1,0 +1,190 @@
+{
+ "id": "04_cleopatra_timeline",
+ "style": "history_shorts",
+ "title": "Cleopatra Lived Closer to the Moon Landing Than the Pyramids #shorts",
+ "description": "The Great Pyramid was already ancient when Cleopatra was born.\n\nSources: Wikipedia (Great Pyramid of Giza; Cleopatra), Britannica.",
+ "tags": [
+  "cleopatra",
+  "ancient egypt",
+  "pyramids",
+  "history timeline",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What's the most mind-bending date fact you know?",
+ "cast": {
+  "cleo": {
+   "skin": "#C68B59",
+   "hair": "bob",
+   "hair_color": "#14100E",
+   "shirt": "#F2EEE6",
+   "outfit": "dress",
+   "trim": "#C9A227",
+   "pants": "#F2EEE6",
+   "acc": [
+    "crown"
+   ]
+  },
+  "builder": {
+   "skin": "#B97A4A",
+   "hair": null,
+   "shirt": "#E8E2D0",
+   "outfit": "tunic",
+   "pants": "#C9B48A"
+  }
+ },
+ "lines": [
+  {
+   "text": "Cleopatra lived closer in time to the moon landing than to the building of the Great Pyramid.",
+   "scene": "desert",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "cleo",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Let's do the math.",
+   "card": {
+    "top": "WAIT, THAT HAPPENED?",
+    "text": "THE MATH"
+   }
+  },
+  {
+   "text": "The Great Pyramid of Giza was finished around twenty five sixty B.C.",
+   "scene": "desert",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "builder",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "hold",
+     "hold": {
+      "type": "box",
+      "text": "",
+      "scale": 0.4
+     }
+    }
+   ],
+   "stat": {
+    "text": "2560 BC",
+    "sub": "great pyramid"
+   }
+  },
+  {
+   "text": "Cleopatra was born in sixty nine B.C.",
+   "scene": "palace",
+   "shot": "medium",
+   "focus": "cleo",
+   "lower": "Cleopatra VII, Egypt",
+   "actors": [
+    {
+     "id": "cleo",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "wave"
+    }
+   ],
+   "stat": {
+    "text": "69 BC",
+    "sub": "cleopatra born"
+   }
+  },
+  {
+   "text": "That's about *twenty five hundred years* after the pyramid.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "cleo",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "think"
+    }
+   ],
+   "stat": {
+    "text": "{n} yrs",
+    "count_from": 0,
+    "count_to": 2491,
+    "sub": "pyramid to cleopatra"
+   }
+  },
+  {
+   "text": "Now go forward. Apollo eleven landed on the moon in nineteen sixty nine.",
+   "scene": "title",
+   "label": "1969",
+   "shot": "wide",
+   "stat": {
+    "text": "1969",
+    "sub": "moon landing"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "From Cleopatra's birth to the moon landing: about two thousand years.",
+   "shot": "wide",
+   "stat": {
+    "text": "{n} yrs",
+    "count_from": 0,
+    "count_to": 2037,
+    "sub": "cleopatra to the moon"
+   }
+  },
+  {
+   "text": "So when Cleopatra visited the pyramids, they were already older to her than she is to us.",
+   "scene": "desert",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "cleo",
+     "x": 0.5,
+     "expr": "starstruck"
+    }
+   ]
+  },
+  {
+   "text": "To her, they were ancient ruins. Tourist attractions. Romans and Greeks came to stare at them, just like we do.",
+   "shot": "medium",
+   "focus": "cleo",
+   "actors": [
+    {
+     "id": "cleo",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "Ancient Egypt lasted so long that it had its own ancient history.",
+   "scene": "museum",
+   "shot": "wide",
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "2560 BC  >  69 BC  >  1969",
+    "text": "CLEOPATRA WAS CLOSER TO US"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

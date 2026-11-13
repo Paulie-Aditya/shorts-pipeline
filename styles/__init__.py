@@ -1,7 +1,8 @@
 import importlib
 
 STYLES = {"shorts": "styles.blocky", "horror": "styles.doodle", "history": "styles.flat",
-          "horror_shorts": "styles.doodle_vertical"}
+          "horror_shorts": "styles.doodle_vertical",
+          "history_shorts": "styles.flat_vertical"}
 
 
 def get_style(name):

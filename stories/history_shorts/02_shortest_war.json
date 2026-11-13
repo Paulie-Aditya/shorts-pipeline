@@ -1,0 +1,251 @@
+{
+ "id": "02_shortest_war",
+ "style": "history_shorts",
+ "title": "The Shortest War in History Lasted 38 Minutes #shorts",
+ "description": "On 27 August 1896, Britain and Zanzibar fought a war that was over before most people finished breakfast.\n\nSources: Wikipedia (Anglo-Zanzibar War), Historic UK, History Today.",
+ "tags": [
+  "zanzibar",
+  "anglo zanzibar war",
+  "shortest war",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What's the shortest thing YOU have ever lost?",
+ "cast": {
+  "khalid": {
+   "skin": "#8D5A3B",
+   "hair": null,
+   "beard": "beard",
+   "beard_color": "#1E1A18",
+   "shirt": "#F2EEE6",
+   "outfit": "robe",
+   "trim": "#C9A227",
+   "acc": [
+    "turban"
+   ]
+  },
+  "admiral": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#BDBDBD",
+   "beard": "mustache",
+   "beard_color": "#BDBDBD",
+   "shirt": "#1F2A44",
+   "outfit": "uniform",
+   "trim": "#C9A227",
+   "pants": "#1F2A44",
+   "acc": [
+    "military_cap"
+   ],
+   "hat_color": "#1F2A44"
+  }
+ },
+ "lines": [
+  {
+   "text": "The shortest war in history lasted about *thirty eight minutes*.",
+   "scene": "palace",
+   "shot": "wide",
+   "move": "push",
+   "lower": "Zanzibar, 1896",
+   "props": [
+    {
+     "id": "clk",
+     "type": "clock",
+     "x": 0.5,
+     "y": -520,
+     "scale": 0.8,
+     "spin": true
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "In August 1896, the Sultan of Zanzibar died suddenly. Within hours, his cousin Khalid moved into the palace and declared himself sultan.",
+   "shot": "medium",
+   "focus": "khalid",
+   "actors": [
+    {
+     "id": "khalid",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Britain had a different man in mind. And Britain had warships in the harbour.",
+   "scene": "sea",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s1",
+     "type": "ship",
+     "x": 0.35,
+     "scale": 0.8
+    },
+    {
+     "id": "s2",
+     "type": "ship",
+     "x": 0.72,
+     "scale": 0.65
+    }
+   ]
+  },
+  {
+   "text": "The British admiral sent an ultimatum. Lower your flag and leave by nine a.m.",
+   "scene": "army_camp",
+   "shot": "medium",
+   "focus": "admiral",
+   "actors": [
+    {
+     "id": "admiral",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "point"
+    }
+   ],
+   "stat": {
+    "text": "9:00",
+    "sub": "deadline"
+   }
+  },
+  {
+   "text": "Khalid barricaded himself inside with a few thousand defenders and a handful of old guns.",
+   "scene": "palace",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "khalid",
+     "x": 0.4,
+     "expr": "determined"
+    }
+   ],
+   "props": [
+    {
+     "id": "c",
+     "type": "cannon",
+     "x": 0.68,
+     "scale": 0.7
+    }
+   ]
+  },
+  {
+   "text": "At nine o'clock exactly, the ships opened fire.",
+   "scene": "sea",
+   "shot": "wide",
+   "shake": true,
+   "flash": true,
+   "props": [
+    {
+     "id": "s1",
+     "type": "ship",
+     "x": 0.4,
+     "scale": 0.8
+    },
+    {
+     "id": "g",
+     "type": "cannon",
+     "x": 0.7,
+     "scale": 0.6,
+     "firing": true
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "Within minutes the palace was on fire. Khalid slipped out the back and ran to the German consulate.",
+   "scene": "palace",
+   "shot": "wide",
+   "red": 0.2,
+   "actors": [
+    {
+     "id": "khalid",
+     "x": 0.9,
+     "expr": "terrified",
+     "act": "run",
+     "exit": "right"
+    }
+   ],
+   "sfx": [
+    "rattle"
+   ]
+  },
+  {
+   "text": "By about nine forty, the flag came down. War over.",
+   "shot": "wide",
+   "stat": {
+    "text": "~38",
+    "sub": "minutes"
+   },
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Around five hundred people on Zanzibar's side were killed or wounded. On the British side, *one sailor* was hurt.",
+   "scene": "sea",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s1",
+     "type": "ship",
+     "x": 0.5,
+     "scale": 0.8
+    }
+   ],
+   "stat": {
+    "text": "1",
+    "sub": "british sailor wounded"
+   }
+  },
+  {
+   "text": "Historians still argue whether it was thirty eight minutes or forty five. Either way, it's shorter than most movies.",
+   "scene": "museum",
+   "shot": "wide",
+   "stat": {
+    "text": "38-45",
+    "sub": "minutes"
+   }
+  },
+  {
+   "text": "And afterwards, Britain made Khalid's supporters pay for the shells it had fired at them.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "admiral",
+   "actors": [
+    {
+     "id": "admiral",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "show",
+     "hold": {
+      "type": "letter",
+      "text": "INVOICE",
+      "scale": 0.5
+     }
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "27 AUGUST 1896",
+    "text": "THE 38 MINUTE WAR"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

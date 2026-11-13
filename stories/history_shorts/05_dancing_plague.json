@@ -1,0 +1,232 @@
+{
+ "id": "05_dancing_plague",
+ "style": "history_shorts",
+ "title": "The Town That Couldn't Stop Dancing #shorts",
+ "description": "In July 1518, a woman in Strasbourg started dancing in the street. Within weeks, hundreds had joined her.\n\nSources: Wikipedia (Dancing plague of 1518), The Public Domain Review, John Waller, A Time to Dance, a Time to Die (2008).",
+ "tags": [
+  "dancing plague",
+  "strasbourg",
+  "1518",
+  "mystery",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What do you think caused it?",
+ "cast": {
+  "troffea": {
+   "skin": "#F6D7BF",
+   "hair": "bun",
+   "hair_color": "#8B5E3C",
+   "shirt": "#7A8B5C",
+   "outfit": "dress",
+   "pants": "#7A8B5C"
+  },
+  "council": {
+   "skin": "#F2C79B",
+   "hair": "balding",
+   "hair_color": "#BDBDBD",
+   "beard": "beard",
+   "beard_color": "#BDBDBD",
+   "shirt": "#4A2E5A",
+   "outfit": "robe",
+   "trim": "#C9A227"
+  },
+  "piper": {
+   "skin": "#E0A878",
+   "hair": "short",
+   "hair_color": "#3A2A1E",
+   "shirt": "#B5473A",
+   "outfit": "tunic",
+   "pants": "#3D3D46"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1518, a whole town started dancing. And it couldn't stop.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "lower": "Strasbourg, July 1518",
+   "actors": [
+    {
+     "id": "troffea",
+     "x": 0.5,
+     "expr": "dazed",
+     "act": "dance"
+    }
+   ],
+   "crowd": {
+    "n": 4,
+    "act": "dance",
+    "expr": "dazed"
+   }
+  },
+  {
+   "text": "It started with one woman, remembered as Frau Troffea. She walked into the street and began to dance.",
+   "shot": "medium",
+   "focus": "troffea",
+   "crowd": null,
+   "actors": [
+    {
+     "id": "troffea",
+     "x": 0.5,
+     "expr": "dazed",
+     "act": "dance"
+    }
+   ]
+  },
+  {
+   "text": "There was no music. She didn't look happy. She just couldn't stop.",
+   "shot": "close",
+   "focus": "troffea",
+   "actors": [
+    {
+     "id": "troffea",
+     "x": 0.5,
+     "expr": "crying",
+     "act": "dance"
+    }
+   ]
+  },
+  {
+   "text": "She danced for days. Then her neighbours started dancing too.",
+   "scene": "village",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "troffea",
+     "x": 0.35,
+     "expr": "dazed",
+     "act": "dance"
+    }
+   ],
+   "crowd": {
+    "n": 3,
+    "act": "dance",
+    "expr": "dazed"
+   }
+  },
+  {
+   "text": "Within weeks, accounts say dozens. Then *hundreds*.",
+   "shot": "wide",
+   "crowd": {
+    "n": 6,
+    "act": "dance",
+    "expr": "dazed"
+   },
+   "stat": {
+    "text": "{n}",
+    "count_from": 1,
+    "count_to": 400,
+    "sub": "dancers, by some accounts"
+   }
+  },
+  {
+   "text": "The town council asked the doctors. Their diagnosis: hot blood. And the cure? More dancing.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "council",
+   "actors": [
+    {
+     "id": "council",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "So, according to the records, they hired musicians and built a stage, to help the dancers dance it out.",
+   "scene": "village",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "piper",
+     "x": 0.3,
+     "expr": "nervous",
+     "act": "talk"
+    },
+    {
+     "id": "troffea",
+     "x": 0.65,
+     "expr": "dazed",
+     "act": "dance"
+    }
+   ],
+   "sfx": [
+    "jam"
+   ]
+  },
+  {
+   "text": "It made things worse. More people joined.",
+   "shot": "wide",
+   "crowd": {
+    "n": 6,
+    "act": "dance",
+    "expr": "dazed"
+   },
+   "actors": [
+    {
+     "id": "piper",
+     "x": 0.3,
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "Some chroniclers say dancers collapsed, and some died. Historians still argue about how many, or if any.",
+   "shot": "medium",
+   "focus": "troffea",
+   "crowd": null,
+   "actors": [
+    {
+     "id": "piper",
+     "x": 0.5,
+     "remove": true
+    },
+    {
+     "id": "troffea",
+     "x": 0.5,
+     "expr": "sleepy",
+     "act": "faint"
+    }
+   ]
+  },
+  {
+   "text": "Finally the council banned public dancing and sent the dancers to a shrine in the mountains to pray. And slowly, it ended.",
+   "scene": "temple",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "troffea",
+     "x": 0.5,
+     "expr": "sad",
+     "act": "pray"
+    }
+   ]
+  },
+  {
+   "text": "Today, many historians think it was mass psychogenic illness. Fear and famine, spreading from person to person like a virus.",
+   "scene": "museum",
+   "shot": "wide",
+   "stat": {
+    "text": "1518",
+    "sub": "still unexplained"
+   }
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "STRASBOURG, 1518",
+    "text": "THE DANCING PLAGUE"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

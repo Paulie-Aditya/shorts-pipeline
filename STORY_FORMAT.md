@@ -100,13 +100,14 @@ Many are added automatically (pops, boings, whooshes on scene changes, thuds on 
 | horror (1920x1080, 24fps) | bedroom, hallway, living_room, kitchen, bathroom, front_door, outside, staircase, basement, closet, car, void |
 | horror_shorts (1080x1920, 30fps) | same scenes as horror, cropped vertical: the camera sees the middle quarter of each room, so place actors and props at x 0.1-0.9 |
 | history (1920x1080, 24fps) | title, map, wheat_field, outback, office_old, newspaper, army_camp, palace, treasury, garden, river, mountain, dig_site, temple, sea, village, battlefield, olympus, throne_room, museum, desert |
+| history_shorts (1080x1920, 30fps) | same scenes as history, cropped vertical (camera sees the middle quarter; x 0.2-0.8), word captions, `lower` top-left, `stat` near the top |
 
 `map` labels can start with a shape: `"@australia:Western Australia"`, `@anatolia:`, `@greece:`, `@generic:`.
 
 ### Style-only line extras
 - **horror** and **horror_shorts**: `"card": {"top": "RULE #1", "text": "DON'T ANSWER", "red": "ANSWER"}` (full-screen rule card),
   `"dark": 0..1` (lights off), `"flicker": true`, `"red": 0..1` (red tint), `"glitch": true`.
-- **history**: `"card": {"top": "Chapter 2", "text": "Declaring War"}`, `"lower": "Sir George Pearce, Minister of Defence"`,
+- **history** and **history_shorts**: `"card": {"top": "Chapter 2", "text": "Declaring War"}`, `"lower": "Sir George Pearce, Minister of Defence"`,
   `"stat": {"text": "{n}", "count_from": 0, "count_to": 20000, "sub": "emus"}`.
 
 ## Voices (Kokoro, free and local)
@@ -161,6 +162,14 @@ From episode 61 on, shorts are written for teens and adults (01-60 were wholesom
 - Set `dark` on every line in bright rooms (front_door, outside). Use `"silent_enter": true` for anything
   that appears mid-scene (otherwise it pops in with a cartoon sound) and `"remove": true` on an actor to take it out.
 - Vary the premise, room and twist type across episodes (impostor voices are already used in 01, 02 and 04).
+
+**Any long-form**: `"chapter": "Name"` on a line starts a YouTube chapter there (history cards with top "Chapter N"
+count too); 3+ chapters, 10 s apart, go in the description.
+
+**History shorts (Wait, That Happened?, vertical)**, 45-65 s, 10-13 lines, 120-180 words:
+- Line 1 is the craziest true fact, already on screen. Then the setup, the turn, a number on a `stat`, the payoff.
+- Last line: the card "Wait, that happened? It really did." with the topic. Sources go in the description.
+- Hedge anything disputed in the script ("by some accounts", "historians argue").
 
 **History / mythology**, 8-12 min, 1,300-1,800 words:
 - True stories only. Verify every number, name and date before writing, and say so when sources disagree.

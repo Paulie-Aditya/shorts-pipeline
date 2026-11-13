@@ -1,0 +1,343 @@
+{
+ "id": "01_emu_war",
+ "style": "history_shorts",
+ "title": "Australia Lost a War to Emus #shorts",
+ "description": "In 1932 the Australian Army took machine guns to fight 20,000 emus. It did not go well. Sources: Wikipedia (Emu War), Britannica, Australian Geographic.",
+ "tags": [
+  "history",
+  "emu war",
+  "australia",
+  "weird history",
+  "history facts",
+  "animated history"
+ ],
+ "comment_prompt": "Which side would you have bet on?",
+ "cast": {
+  "meredith": {
+   "skin": "#F2C79B",
+   "hair": "short",
+   "hair_color": "#4A3526",
+   "beard": "mustache",
+   "beard_color": "#4A3526",
+   "shirt": "#6B7A4A",
+   "outfit": "uniform",
+   "pants": "#5C6A3E",
+   "acc": [
+    "military_cap"
+   ],
+   "hat_color": "#5C6A3E"
+  },
+  "pearce": {
+   "skin": "#F6D7BF",
+   "hair": "balding",
+   "hair_color": "#BDBDBD",
+   "beard": "mustache",
+   "beard_color": "#BDBDBD",
+   "shirt": "#2B2B3A",
+   "outfit": "suit",
+   "trim": "#1F3B8A",
+   "pants": "#2B2B3A",
+   "acc": [
+    "glasses"
+   ]
+  },
+  "farmer": {
+   "skin": "#E0A878",
+   "hair": "balding",
+   "hair_color": "#8B5E3C",
+   "beard": "beard",
+   "shirt": "#5A7FB0",
+   "outfit": "vest",
+   "trim": "#7A5A3C",
+   "pants": "#4A3A2E"
+  },
+  "emu": {
+   "type": "bird"
+  },
+  "emu2": {
+   "type": "bird",
+   "size": 0.9
+  },
+  "emu3": {
+   "type": "bird",
+   "size": 1.05,
+   "angry": true
+  },
+  "mcmurray": {
+   "skin": "#E0A878",
+   "hair": "short",
+   "hair_color": "#2A1D17",
+   "shirt": "#6B7A4A",
+   "outfit": "uniform",
+   "pants": "#5C6A3E",
+   "acc": [
+    "helmet"
+   ],
+   "hat_color": "#5D6B3A"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1932, Australia sent soldiers with machine guns to fight *birds*.",
+   "scene": "outback",
+   "shot": "wide",
+   "move": "push",
+   "lower": "Western Australia, 1932",
+   "actors": [
+    {
+     "id": "emu",
+     "x": 0.28,
+     "act": "walk"
+    },
+    {
+     "id": "emu2",
+     "x": 0.75,
+     "act": "idle"
+    }
+   ],
+   "sfx": [
+    "drumroll"
+   ]
+  },
+  {
+   "text": "About twenty thousand emus were eating the wheat farms.",
+   "scene": "wheat_field",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "emu3",
+     "x": 0.4,
+     "act": "walk"
+    },
+    {
+     "id": "emu",
+     "x": 0.7,
+     "act": "idle"
+    }
+   ],
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 20000,
+    "sub": "emus"
+   }
+  },
+  {
+   "text": "The farmers asked for help. So the Defence Minister sent the army.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "pearce",
+   "lower": "Sir George Pearce, Minister of Defence",
+   "actors": [
+    {
+     "id": "pearce",
+     "x": 0.5,
+     "act": "point",
+     "expr": "determined"
+    }
+   ]
+  },
+  {
+   "text": "Major Meredith arrived with two soldiers, two Lewis guns, and *ten thousand* rounds.",
+   "scene": "army_camp",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "meredith",
+     "x": 0.35,
+     "expr": "smug"
+    },
+    {
+     "id": "mcmurray",
+     "x": 0.68,
+     "expr": "determined"
+    }
+   ],
+   "props": [
+    {
+     "id": "g",
+     "type": "gun",
+     "x": 0.5,
+     "scale": 0.8
+    }
+   ],
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 10000,
+    "sub": "rounds"
+   }
+  },
+  {
+   "text": "They set an ambush at a dam. Over a thousand emus walked right up to the guns.",
+   "scene": "river",
+   "label": "THE DAM",
+   "shot": "wide",
+   "move": "pull",
+   "actors": [
+    {
+     "id": "meredith",
+     "x": 0.22,
+     "expr": "happy"
+    },
+    {
+     "id": "emu",
+     "x": 0.62,
+     "act": "walk",
+     "enter": "right"
+    },
+    {
+     "id": "emu2",
+     "x": 0.85,
+     "act": "walk",
+     "enter": "right"
+    }
+   ],
+   "props": [
+    {
+     "id": "g",
+     "type": "gun",
+     "x": 0.4,
+     "scale": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Then the gun *jammed*.",
+   "shot": "close",
+   "focus": "meredith",
+   "actors": [
+    {
+     "id": "meredith",
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "About a dozen birds down. The rest scattered.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "meredith",
+     "expr": "sad"
+    },
+    {
+     "id": "emu",
+     "x": 0.95,
+     "act": "run",
+     "exit": "right"
+    },
+    {
+     "id": "emu2",
+     "x": 0.95,
+     "act": "run",
+     "exit": "right"
+    }
+   ],
+   "stat": {
+    "text": "~12",
+    "sub": "emus"
+   }
+  },
+  {
+   "text": "So they put a gun on a truck. The emus *outran the truck*.",
+   "scene": "outback",
+   "shot": "wide",
+   "move": "pan_right",
+   "actors": [
+    {
+     "id": "emu3",
+     "x": 0.75,
+     "act": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "car",
+     "type": "car",
+     "x": 0.3,
+     "moving": true,
+     "color": "#6B7A4A"
+    }
+   ]
+  },
+  {
+   "text": "After a week: twenty five hundred rounds fired, and maybe fifty dead birds. Some say a few hundred.",
+   "scene": "army_camp",
+   "shot": "medium",
+   "focus": "meredith",
+   "actors": [
+    {
+     "id": "meredith",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ],
+   "stat": {
+    "text": "2,500",
+    "sub": "rounds fired"
+   }
+  },
+  {
+   "text": "The army pulled out. Then the farmers begged, and it came back.",
+   "scene": "newspaper",
+   "label": "THE EMU WAR",
+   "sfx": [
+    "swoosh_down"
+   ]
+  },
+  {
+   "text": "By December, Meredith claimed nine hundred eighty six kills. With almost *ten thousand* bullets.",
+   "scene": "outback",
+   "shot": "medium",
+   "focus": "meredith",
+   "actors": [
+    {
+     "id": "meredith",
+     "x": 0.5,
+     "expr": "nervous"
+    }
+   ],
+   "stat": {
+    "text": "986",
+    "sub": "claimed kills"
+   }
+  },
+  {
+   "text": "That's ten bullets per emu. And the emus were still there.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "meredith",
+     "x": 0.3,
+     "expr": "sad"
+    },
+    {
+     "id": "emu",
+     "x": 0.65,
+     "act": "idle",
+     "expr": "smug"
+    }
+   ],
+   "stat": {
+    "text": "10",
+    "sub": "bullets per emu"
+   }
+  },
+  {
+   "text": "History calls it the Great Emu War. The emus won.",
+   "card": {
+    "top": "1932",
+    "text": "EMUS 1, ARMY 0"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

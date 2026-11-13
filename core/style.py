@@ -159,10 +159,29 @@ class Style:
     def music(self, duration, mood, seed=1):
         return A.music_cartoon(duration, mood, seed)
 
+    def chapters(self, story):
+        """[(start_s, name)] for YouTube chapters: lines with "chapter": "Name", or a card whose top line is
+        "Chapter N" (its text is the name). The first chapter is moved to 0:00 ("Intro" is added if needed).
+        Empty unless there are 3+ chapters at least 10 s apart, as YouTube requires."""
+        out = []
+        for ls in story.lines:
+            c = ls.raw.get("card") or {}
+            name = ls.raw.get("chapter") or (c.get("text") if str(c.get("top", "")).lower().startswith("chapter") else None)
+            if name and (not out or ls.start - out[-1][0] >= 10):
+                out.append((round(ls.start, 1), name if name.lower() != name.upper() else name.title()))
+        if out and out[0][0] >= 10:
+            out.insert(0, (0.0, "Intro"))
+        elif out:
+            out[0] = (0.0, out[0][1])
+        return out if len(out) >= 3 else []
+
     def write_meta(self, story, out_dir):
         d = story.data
         meta = {"title": d.get("title", story.id), "description": d.get("description", ""),
-                "tags": d.get("tags", []), "duration_s": round(story.duration, 1)}
+                "tags": d.get("tags", []), "duration_s": round(story.duration, 1),
+                "chapters": self.chapters(story)}
         (out_dir / f"{story.id}.meta.json").write_text(json.dumps(meta, indent=2))
-        txt = f"{meta['title']}\n\n{meta['description']}\n\n" + " ".join("#" + t.replace(" ", "") for t in meta["tags"])
+        ch = "\n".join(f"{int(t // 60)}:{int(t % 60):02d} {n}" for t, n in meta["chapters"])
+        txt = f"{meta['title']}\n\n{meta['description']}\n\n" + (ch + "\n\n" if ch else "") + \
+            " ".join("#" + t.replace(" ", "") for t in meta["tags"])
         (out_dir / f"{story.id}.txt").write_text(txt)
