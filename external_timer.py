@@ -29,12 +29,12 @@ TZ = "Asia/Kolkata"
 # Each slot is hit a minute after it starts and again 20 minutes later. Keep these in step with each workflow's slots.
 JOBS = {
     "toon: Instagram reels (21)": ("publish-instagram.yml", [21], [1, 21]),
-    "toon: Blockton YouTube (09/14/19)": ("publish.yml", [9, 14, 19], [3, 23]),
     "toon: Rules After Dark (11/13/17/18)": ("publish-horror.yml", [11, 13, 17, 18], [1, 21]),
     "toon: Rules After Dark (09:30)": ("publish-horror.yml", [9], [31, 51]),
     "toon: Rules After Dark long-form (Sat 19)": ("publish-horror-long.yml", [19], [1, 21], [6]),
     "toon: History shorts (10/17:30)": ("publish-history.yml", [10, 17], [1, 31, 51]),
     "toon: History shorts (12:30)": ("publish-history.yml", [12], [31, 51]),
+    "toon: History shorts (15/20)": ("publish-history.yml", [15, 20], [1, 21]),
     "toon: History long-form (Sun 19)": ("publish-history-long.yml", [19], [1, 21], [0]),
 }
 

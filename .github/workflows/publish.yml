@@ -1,16 +1,12 @@
 name: publish
-# Posts the next episode to YouTube live (never YouTube-scheduled) at 09:00, 14:00 and 19:00 IST.
+# RETIRED 14 Nov 2026: Blockton is no longer posted to YouTube. Kept for manual runs only.
+# Used to post the next episode to YouTube live at 09:00, 14:00 and 19:00 IST.
 # Instagram reels have their own schedule in publish-instagram.yml.
 # GitHub sometimes starts scheduled runs late or skips them when it's busy, so each slot
 # has a backup run an hour later; --min-gap makes whichever runs second do nothing.
 on:
-  schedule:
-    - cron: "30 3 * * *"   # 09:00 IST
-    - cron: "30 4 * * *"   #   backup
-    - cron: "30 8 * * *"   # 14:00 IST
-    - cron: "30 9 * * *"   #   backup
-    - cron: "30 13 * * *"  # 19:00 IST
-    - cron: "30 15 * * *"  #   backup (21:00 IST)
+  # Blockton on YouTube was dropped on 14 Nov 2026 (no path to monetise it there; Instagram carries Blockton now).
+  # No schedule: this only runs if started by hand.
   workflow_dispatch:
     inputs:
       count:
