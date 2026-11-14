@@ -84,6 +84,9 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   in a short. True stories only: web-search and verify every name, date and number; when sources disagree, say so
   in the script (or pick a hedged figure). Long-form: 1,300-1,800 words, chapters via `card` ("Chapter N").
   The vertical style redraws `title` and `newspaper` to fit; keep stat boxes off faces (they sit at y 400).
+  Narrator: its own voice, the blend `bm_george+bm_fable` (British, en-gb, set in styles/flat*.py; user's pick,
+  14 Nov), so it doesn't share a stock voice with Blockton (am_michael) or Rules After Dark (am_fenrir). Keep each
+  channel's voice distinct and don't override it per story (YouTube's inauthentic-content review).
   Scene gotchas: `desert` always has pyramids (Egypt only; use `outback` for other deserts), `ship` is a sailing ship
   (no modern navies), a `hold` stays in the hands until `"hold": null`, and long map labels get clipped.
   01-09 (14 Nov) and 10-39 (14 Nov, topics: Violet Jessop ... mammoths and pyramids) are written; at 5 a day,

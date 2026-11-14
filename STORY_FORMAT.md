@@ -114,7 +114,7 @@ Many are added automatically (pops, boings, whooshes on scene changes, thuds on 
 Best quality: af_heart, af_bella, af_nicole, am_michael, am_fenrir, am_puck, bm_george, bf_emma.
 Others: af_alloy, af_aoede, af_jessica, af_kore, af_nova, af_river, af_sarah, af_sky, am_adam,
 am_echo, am_eric, am_liam, am_onyx, bf_alice, bf_isabella, bf_lily, bm_daniel, bm_fable, bm_lewis.
-Blend two with `"am_michael+am_onyx"`.
+Blend two with `"am_michael+am_onyx"`. British voices (and blends of only British voices) are read with en-gb pronunciation.
 
 ## Writing rules that make the videos work
 
