@@ -1,0 +1,223 @@
+{
+ "id": "28_roosevelt_speech",
+ "style": "history_shorts",
+ "title": "Teddy Roosevelt Was Shot, Then Gave His Speech Anyway #shorts",
+ "description": "On 14 October 1912 in Milwaukee, Theodore Roosevelt was shot in the chest. A folded speech in his pocket helped save him.\n\nSources: History.com, Theodore Roosevelt Presidential Library, Wisconsin Public Radio.",
+ "tags": [
+  "theodore roosevelt",
+  "teddy roosevelt",
+  "us presidents",
+  "1912",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Would you have gone to hospital first?",
+ "cast": {
+  "teddy": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#8B5E3C",
+   "beard": "mustache",
+   "beard_color": "#8B5E3C",
+   "shirt": "#3A3026",
+   "outfit": "suit",
+   "pants": "#3A3026",
+   "acc": [
+    "glasses"
+   ],
+   "size": 1.05
+  }
+ },
+ "lines": [
+  {
+   "text": "Teddy Roosevelt was shot in the chest. Then he gave a *speech*.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "lower": "Milwaukee, 14 October 1912",
+   "actors": [
+    {
+     "id": "teddy",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "talk"
+    }
+   ],
+   "crowd": {
+    "n": 4,
+    "act": "cheer",
+    "expr": "happy"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1912, the former president was running for president again, for his new Bull Moose party.",
+   "shot": "medium",
+   "focus": "teddy",
+   "lower": "Theodore Roosevelt",
+   "actors": [
+    {
+     "id": "teddy",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "wave"
+    }
+   ]
+  },
+  {
+   "text": "Outside his hotel in Milwaukee, a man in the crowd fired a pistol at him from close range.",
+   "shot": "wide",
+   "flash": true,
+   "shake": true,
+   "crowd": {
+    "n": 4,
+    "act": "cower",
+    "expr": "terrified"
+   },
+   "actors": [
+    {
+     "id": "teddy",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "The bullet went into his chest. But first it hit his metal glasses case, and a fifty page speech, folded in his coat pocket.",
+   "shot": "close",
+   "focus": "teddy",
+   "actors": [
+    {
+     "id": "teddy",
+     "x": 0.5,
+     "expr": "dazed",
+     "act": "show",
+     "hold": {
+      "type": "book",
+      "scale": 0.45
+     }
+    }
+   ],
+   "stat": {
+    "text": "50",
+    "sub": "pages"
+   }
+  },
+  {
+   "text": "Roosevelt coughed into his hand. No blood. So he figured his lungs were fine.",
+   "shot": "medium",
+   "focus": "teddy",
+   "actors": [
+    {
+     "id": "teddy",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "think",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "He refused to go to hospital, and went to the hall to give the speech.",
+   "scene": "palace",
+   "shot": "wide",
+   "crowd": {
+    "n": 5,
+    "act": "idle",
+    "expr": "shocked"
+   },
+   "actors": [
+    {
+     "id": "teddy",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "walk"
+    }
+   ]
+  },
+  {
+   "text": "He told the crowd he'd just been shot, but, quote, it takes more than that to kill a Bull Moose.",
+   "shot": "medium",
+   "focus": "teddy",
+   "actors": [
+    {
+     "id": "teddy",
+     "x": 0.5,
+     "expr": "grin",
+     "act": "show",
+     "hold": {
+      "type": "book",
+      "scale": 0.45
+     }
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "He held up the speech with a bullet hole through it. And kept talking for over an hour.",
+   "shot": "wide",
+   "crowd": {
+    "n": 5,
+    "act": "cheer",
+    "expr": "starstruck"
+   },
+   "props": [
+    {
+     "id": "ck",
+     "type": "clock",
+     "x": 0.82,
+     "y": -640,
+     "scale": 0.5,
+     "spin": true
+    }
+   ],
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "Doctors decided it was safer to leave the bullet where it was. He carried it in his chest for the rest of his life.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "teddy",
+   "crowd": null,
+   "props": [
+    {
+     "id": "ck",
+     "type": "clock",
+     "x": 0.5,
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "teddy",
+     "x": 0.5,
+     "expr": "smug",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "MILWAUKEE, 1912",
+    "text": "SHOT, THEN SPOKE"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

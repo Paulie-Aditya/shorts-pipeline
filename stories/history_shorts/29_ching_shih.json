@@ -1,0 +1,260 @@
+{
+ "id": "29_ching_shih",
+ "style": "history_shorts",
+ "title": "The Pirate Queen Who Negotiated Her Own Pardon #shorts",
+ "description": "Zheng Yi Sao, often called Ching Shih, led one of the biggest pirate fleets in history in the South China Sea, then negotiated her own pardon in 1810.\n\nSources: History Hit, Wikipedia (Zheng Yi Sao), HowStuffWorks.",
+ "tags": [
+  "ching shih",
+  "zheng yi sao",
+  "pirates",
+  "china history",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Should she get her own movie?",
+ "cast": {
+  "ching": {
+   "skin": "#F2D3B0",
+   "hair": "bun",
+   "hair_color": "#14100E",
+   "shirt": "#7A2E2E",
+   "outfit": "robe",
+   "trim": "#C9A227"
+  },
+  "pirate": {
+   "skin": "#E0B48A",
+   "hair": "short",
+   "hair_color": "#14100E",
+   "shirt": "#3A5A7A",
+   "outfit": "tunic",
+   "pants": "#3D3D46",
+   "acc": [
+    "bandana"
+   ]
+  },
+  "official": {
+   "skin": "#F2D3B0",
+   "hair": "short",
+   "hair_color": "#14100E",
+   "beard": "long_beard",
+   "beard_color": "#3A3A3A",
+   "shirt": "#1F3B8A",
+   "outfit": "robe",
+   "trim": "#C9A227"
+  }
+ },
+ "lines": [
+  {
+   "text": "One of the most powerful pirates in history was a *woman*. And she retired rich.",
+   "scene": "sea",
+   "shot": "wide",
+   "move": "push",
+   "lower": "South China Sea, 1800s",
+   "props": [
+    {
+     "id": "s",
+     "type": "ship",
+     "x": 0.5,
+     "scale": 0.9
+    }
+   ],
+   "actors": [
+    {
+     "id": "ching",
+     "x": 0.5,
+     "y": -60,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "She's known as Zheng Yi Sao, or Ching Shih. Her husband led a huge pirate alliance. In 1807, he died.",
+   "shot": "medium",
+   "focus": "ching",
+   "lower": "Zheng Yi Sao (Ching Shih)",
+   "actors": [
+    {
+     "id": "ching",
+     "x": 0.5,
+     "y": -60,
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "She didn't step aside. She took command.",
+   "shot": "close",
+   "focus": "ching",
+   "actors": [
+    {
+     "id": "ching",
+     "x": 0.5,
+     "y": -60,
+     "expr": "determined",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "Under her, the fleet grew to hundreds of ships and tens of thousands of pirates. Some estimates say over a thousand ships.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "ship",
+     "x": 0.3,
+     "scale": 0.6
+    },
+    {
+     "id": "s2",
+     "type": "ship",
+     "x": 0.72,
+     "scale": 0.6
+    }
+   ],
+   "stat": {
+    "text": "{n}+",
+    "count_from": 0,
+    "count_to": 1000,
+    "sub": "ships, by some estimates"
+   }
+  },
+  {
+   "text": "She ran it with strict rules. Loot was registered and shared. Disobeying orders was punished harshly.",
+   "scene": "army_camp",
+   "shot": "medium",
+   "focus": "pirate",
+   "actors": [
+    {
+     "id": "pirate",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "show",
+     "hold": {
+      "type": "scroll",
+      "scale": 0.45
+     }
+    }
+   ]
+  },
+  {
+   "text": "The Chinese navy came after her, with help from Portuguese and British ships. They couldn't destroy her fleet.",
+   "scene": "sea",
+   "shot": "wide",
+   "shake": true,
+   "props": [
+    {
+     "id": "s",
+     "type": "ship",
+     "x": 0.3,
+     "scale": 0.6
+    },
+    {
+     "id": "s2",
+     "type": "ship",
+     "x": 0.72,
+     "scale": 0.6
+    },
+    {
+     "id": "g",
+     "type": "cannon",
+     "x": 0.5,
+     "y": -60,
+     "scale": 0.5,
+     "firing": true
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "So in 1810, the government offered a deal. She negotiated it herself.",
+   "scene": "palace",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "g",
+     "type": "cannon",
+     "x": 0.5,
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "ching",
+     "x": 0.35,
+     "expr": "smug",
+     "act": "talk"
+    },
+    {
+     "id": "official",
+     "x": 0.68,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Most of her pirates were pardoned. And by most accounts, many kept their loot.",
+   "shot": "medium",
+   "focus": "ching",
+   "actors": [
+    {
+     "id": "ching",
+     "x": 0.35,
+     "expr": "happy",
+     "act": "show",
+     "hold": {
+      "type": "moneybag",
+      "scale": 0.5
+     }
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "She retired, and by most accounts ran a gambling house. She died in 1844, aged about sixty nine.",
+   "scene": "treasury",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "official",
+     "x": 0.5,
+     "remove": true
+    },
+    {
+     "id": "ching",
+     "x": 0.5,
+     "expr": "smug",
+     "hold": null
+    }
+   ],
+   "stat": {
+    "text": "1844",
+    "sub": "died in peace"
+   }
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "ZHENG YI SAO",
+    "text": "THE PIRATE WHO RETIRED"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

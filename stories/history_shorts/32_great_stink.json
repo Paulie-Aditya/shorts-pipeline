@@ -1,0 +1,219 @@
+{
+ "id": "32_great_stink",
+ "style": "history_shorts",
+ "title": "London Smelled So Bad, Parliament Fixed It in 18 Days #shorts",
+ "description": "In the hot summer of 1858, the sewage-filled Thames stank so badly that Parliament, sitting right on the river, finally acted.\n\nSources: Museum of London, Historic UK, History UK, Today I Found Out.",
+ "tags": [
+  "great stink",
+  "london",
+  "1858",
+  "victorian",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What's the worst smell you've ever lived near?",
+ "cast": {
+  "mp": {
+   "skin": "#F6D7BF",
+   "hair": "balding",
+   "hair_color": "#8B5E3C",
+   "shirt": "#1E1E2A",
+   "outfit": "suit",
+   "pants": "#1E1E2A",
+   "beard": "beard",
+   "beard_color": "#8B5E3C",
+   "acc": [
+    "tophat"
+   ],
+   "hat_color": "#1E1E2A"
+  },
+  "bazalgette": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#2A1D17",
+   "shirt": "#3A3026",
+   "outfit": "suit",
+   "pants": "#3A3026",
+   "beard": "mustache",
+   "beard_color": "#2A1D17"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1858, London smelled so bad that it *changed history*.",
+   "scene": "river",
+   "shot": "wide",
+   "move": "push",
+   "lower": "London, summer 1858",
+   "actors": [
+    {
+     "id": "mp",
+     "x": 0.5,
+     "expr": "angry",
+     "act": "facepalm"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "For years, the city's sewage had flowed straight into the River Thames. The same river many people drew their water from.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "mp",
+     "x": 0.5,
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "id": "t",
+     "type": "trash",
+     "x": 0.25,
+     "y": -20,
+     "scale": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Then came a heatwave. The river baked. The smell became known as the Great Stink.",
+   "shot": "wide",
+   "red": 0.15,
+   "stat": {
+    "text": "1858",
+    "sub": "the great stink"
+   },
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "And Parliament sat right on the river, in its newly rebuilt Houses of Parliament.",
+   "scene": "palace",
+   "shot": "wide",
+   "crowd": {
+    "n": 3,
+    "act": "idle",
+    "expr": "sad"
+   },
+   "actors": [
+    {
+     "id": "mp",
+     "x": 0.5,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "They soaked the curtains in chloride of lime to block the smell. It didn't work.",
+   "shot": "medium",
+   "focus": "mp",
+   "crowd": null,
+   "actors": [
+    {
+     "id": "mp",
+     "x": 0.5,
+     "expr": "dazed",
+     "act": "cower"
+    }
+   ]
+  },
+  {
+   "text": "So, after years of delay, a new law was rushed through in about eighteen days.",
+   "scene": "office_old",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "mp",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "show",
+     "hold": {
+      "type": "scroll",
+      "scale": 0.45
+     }
+    }
+   ],
+   "stat": {
+    "text": "18",
+    "sub": "days"
+   }
+  },
+  {
+   "text": "The engineer Joseph Bazalgette built a giant new sewer system to carry the waste away from the city.",
+   "shot": "medium",
+   "focus": "bazalgette",
+   "lower": "Joseph Bazalgette, engineer",
+   "actors": [
+    {
+     "id": "mp",
+     "x": 0.5,
+     "remove": true
+    },
+    {
+     "id": "bazalgette",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "Around eighty miles of huge main sewers, and about eleven hundred miles of street sewers. Much of it still works today.",
+   "scene": "map",
+   "label": "@generic:London",
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 1100,
+    "sub": "miles of street sewers"
+   }
+  },
+  {
+   "text": "Here's the twist. Most people then thought disease spread through bad smells. That was wrong. Cholera spread through dirty water.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "bazalgette",
+   "actors": [
+    {
+     "id": "bazalgette",
+     "x": 0.5,
+     "expr": "shocked",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "But by moving the sewage away, the sewers helped wipe out cholera in London anyway. Right result, wrong reason.",
+   "scene": "river",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "bazalgette",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "shrug"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "LONDON, 1858",
+    "text": "THE GREAT STINK"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

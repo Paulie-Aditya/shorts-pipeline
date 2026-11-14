@@ -23,8 +23,9 @@ expression, act and sound effect the engine supports. Don't invent names that ar
 - **shorts / Blockton Stories**: "In this town, ..." premise in line 1, escalation, a "You see," explanation
   in the `dream` scene, then a twist that is shown on screen. 13-18 lines, 35-55 s. Original.
   Never use Roblox's name, logo or avatars; the cast is our own.
-  Posted live to YouTube at 09:00/14:00/19:00 IST (`publish.yml`) and as Instagram reels once a day at
-  21:00 IST (`publish-instagram.yml`, `--slots`), both from the `videos` release.
+  Posted as Instagram reels once a day at 21:00 IST (`publish-instagram.yml`, `--slots`, `videos` release).
+  **Blockton on YouTube was dropped on 14 Nov 2026** (user: no way to monetise it there; Instagram builds the
+  audience). `publish.yml` has no schedule now, and its cron-job.org job is gone. Don't make YouTube-only Blockton work.
   GitHub's cron is unreliable here (Instagram's never fired, others ran hours late or not at all), so cron-job.org
   starts the workflows at each slot + 20 min (`external_timer.py --setup` / `--status`; keys in secrets/). Every
   workflow uses `--slots`, so extra or late starts are harmless. Keep JOBS in external_timer.py in step with SLOTS.
@@ -75,7 +76,7 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   custom thumbnail; needs a phone-verified channel) and `<id>.meta.json` (chapters). 01 Don't Answer posts 14 Nov.
   Stick to what works on the shorts: the family home, counts off by one, family acting wrong at night.
 - **history / Wait, That Happened?** (second channel, 14 Nov): same model as Rules After Dark. Shorts
-  (`stories/history_shorts`, style `history_shorts`, vertical, 45-65 s, 10-13 lines) 3 a day at 10:00/12:30/17:30 IST
+  (`stories/history_shorts`, style `history_shorts`, vertical, 45-65 s, 10-13 lines) 5 a day at 10:00/12:30/15:00/17:30/20:00 IST (user, 14 Nov: doubling down on the two YouTube channels)
   (`publish-history.yml`, `--channel history`, `history-videos` release), plus one long-form a week, Sunday 19:00 IST
   (`publish-history-long.yml`, `--channel history_long`, `longform-videos`). Category Education. Sign-in:
   `secrets/youtube_token_history.json` and the `YOUTUBE_TOKEN_HISTORY` secret. Shorts end on the card
@@ -83,6 +84,10 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   in a short. True stories only: web-search and verify every name, date and number; when sources disagree, say so
   in the script (or pick a hedged figure). Long-form: 1,300-1,800 words, chapters via `card` ("Chapter N").
   The vertical style redraws `title` and `newspaper` to fit; keep stat boxes off faces (they sit at y 400).
+  Scene gotchas: `desert` always has pyramids (Egypt only; use `outback` for other deserts), `ship` is a sailing ship
+  (no modern navies), a `hold` stays in the hands until `"hold": null`, and long map labels get clipped.
+  01-09 (14 Nov) and 10-39 (14 Nov, topics: Violet Jessop ... mammoths and pyramids) are written; at 5 a day,
+  39 shorts last until about 22 Nov, so write the next batch before then. Don't repeat a topic.
 - Profile pictures: `assets/branding/*_profile.png` (made by `assets/branding/pfp.py`); uploaded by hand in
   YouTube Studio (the API can't set them).
 - Vary every episode (premise, scenes, structure) because YouTube demonetises near-identical

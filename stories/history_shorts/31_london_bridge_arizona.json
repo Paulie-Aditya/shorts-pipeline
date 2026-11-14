@@ -1,0 +1,237 @@
+{
+ "id": "31_london_bridge_arizona",
+ "style": "history_shorts",
+ "title": "London Bridge Is in Arizona #shorts",
+ "description": "In 1968, the City of London sold the old London Bridge to an American businessman, who rebuilt it in the Arizona desert.\n\nSources: History.com, Historical Marker Database, AAA Via, Wikipedia (London Bridge (Lake Havasu City)).",
+ "tags": [
+  "london bridge",
+  "arizona",
+  "lake havasu",
+  "1968",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What landmark would you buy, if you could?",
+ "cast": {
+  "mcculloch": {
+   "skin": "#F2C79B",
+   "hair": "short",
+   "hair_color": "#BDBDBD",
+   "shirt": "#C9B48A",
+   "outfit": "suit",
+   "pants": "#C9B48A",
+   "acc": [
+    "sunglasses"
+   ]
+  },
+  "worker": {
+   "skin": "#E0A878",
+   "hair": "cap",
+   "hair_color": "#3A2A1E",
+   "shirt": "#E8A23A",
+   "outfit": "vest",
+   "trim": "#3A2A1E",
+   "pants": "#3D5A7A",
+   "acc": [
+    "helmet"
+   ],
+   "hat_color": "#F2C230"
+  }
+ },
+ "lines": [
+  {
+   "text": "London Bridge is in *Arizona*.",
+   "scene": "outback",
+   "shot": "wide",
+   "move": "push",
+   "lower": "Lake Havasu City, Arizona",
+   "actors": [
+    {
+     "id": "mcculloch",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "wave"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In the 1960s, the old London Bridge, built in the 1830s, was too weak for modern traffic, and slowly sinking into the Thames.",
+   "scene": "river",
+   "shot": "wide",
+   "lower": "London, 1960s",
+   "props": [
+    {
+     "id": "s",
+     "type": "sign",
+     "x": 0.5,
+     "y": -240,
+     "scale": 0.7,
+     "text": "LONDON BRIDGE"
+    }
+   ]
+  },
+  {
+   "text": "So the City of London did something unusual. It put the bridge up for sale.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "sign",
+     "x": 0.5,
+     "y": -240,
+     "scale": 0.7,
+     "text": "FOR SALE"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "In 1968 the buyer was Robert McCulloch, an American businessman building a brand new town in the Arizona desert.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "mcculloch",
+   "lower": "Robert McCulloch",
+   "actors": [
+    {
+     "id": "mcculloch",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "show",
+     "hold": {
+      "type": "cash",
+      "scale": 0.4
+     }
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "He paid two million, four hundred and sixty thousand dollars.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "mcculloch",
+     "x": 0.5,
+     "expr": "smug",
+     "hold": null
+    }
+   ],
+   "stat": {
+    "text": "${n}",
+    "count_from": 0,
+    "count_to": 2460000,
+    "sub": "for a bridge"
+   }
+  },
+  {
+   "text": "The outer stones were numbered, taken apart, and shipped across the Atlantic.",
+   "scene": "sea",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "sh",
+     "type": "ship",
+     "x": 0.5,
+     "scale": 0.8
+    },
+    {
+     "id": "bx",
+     "type": "box",
+     "x": 0.5,
+     "y": -260,
+     "scale": 0.5,
+     "text": "STONE 1,247",
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "Then they were rebuilt, piece by piece, over a new concrete core, in the desert.",
+   "scene": "outback",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "worker",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "show",
+     "hold": {
+      "type": "box",
+      "text": "",
+      "scale": 0.4
+     }
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "It opened in 1971. A canal was dug underneath, so the bridge would have water to cross.",
+   "shot": "wide",
+   "stat": {
+    "text": "1971",
+    "sub": "reopened"
+   },
+   "actors": [
+    {
+     "id": "worker",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "cheer",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "There's a popular story that he thought he was buying Tower Bridge. He always denied it.",
+   "scene": "title",
+   "label": "TOWER BRIDGE? NO.",
+   "shot": "wide"
+  },
+  {
+   "text": "And it worked. The bridge became one of Arizona's big tourist attractions.",
+   "scene": "outback",
+   "shot": "wide",
+   "crowd": {
+    "n": 4,
+    "act": "cheer",
+    "expr": "happy"
+   },
+   "actors": [
+    {
+     "id": "worker",
+     "x": 0.5,
+     "remove": true
+    },
+    {
+     "id": "mcculloch",
+     "x": 0.5,
+     "expr": "laughing",
+     "act": "cheer"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "LONDON, ARIZONA",
+    "text": "THE BRIDGE THAT MOVED"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "id": "27_dagen_h",
+ "style": "history_shorts",
+ "title": "The Day Sweden Switched Sides of the Road #shorts",
+ "description": "At 5 a.m. on 3 September 1967, every driver in Sweden moved from the left side of the road to the right.\n\nSources: Wikipedia (Dagen H), 99% Invisible, Mental Floss.",
+ "tags": [
+  "sweden",
+  "dagen h",
+  "driving",
+  "1967",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Could your country pull this off?",
+ "cast": {
+  "driver": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#E8C66A",
+   "shirt": "#3A5A7A",
+   "outfit": "collar",
+   "pants": "#3D3D46"
+  },
+  "cop": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#C98B3A",
+   "shirt": "#1F2A44",
+   "outfit": "police",
+   "pants": "#1F2A44"
+  }
+ },
+ "lines": [
+  {
+   "text": "One morning in 1967, an entire country switched to driving on the *other side* of the road.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "lower": "Sweden, 3 September 1967",
+   "props": [
+    {
+     "id": "c1",
+     "type": "car",
+     "x": 0.5,
+     "moving": true,
+     "color": "#2E7A6A"
+    }
+   ],
+   "sfx": [
+    "honk"
+   ]
+  },
+  {
+   "text": "Sweden drove on the left, like Britain. But all its neighbours drove on the right.",
+   "scene": "map",
+   "label": "@generic:Sweden"
+  },
+  {
+   "text": "Worse, most Swedes bought cars with the steering wheel on the left. Overtaking was a nightmare.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": "driver",
+   "actors": [
+    {
+     "id": "driver",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "Voters had rejected the change, by a huge margin. Parliament did it anyway.",
+   "scene": "office_old",
+   "shot": "wide",
+   "stat": {
+    "text": "83%",
+    "sub": "voted no in 1955"
+   }
+  },
+  {
+   "text": "The government spent years preparing. Songs, TV shows, road signs, and a logo everywhere: a big letter H.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "h",
+     "type": "sign",
+     "x": 0.5,
+     "y": -280,
+     "scale": 0.9,
+     "text": "H"
+    }
+   ]
+  },
+  {
+   "text": "Then, early on Dagen H, H Day, almost all traffic was stopped.",
+   "scene": "village",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "h",
+     "type": "sign",
+     "x": 0.5,
+     "remove": true
+    },
+    {
+     "id": "ck",
+     "type": "clock",
+     "x": 0.5,
+     "y": -640,
+     "scale": 0.6,
+     "time": "4:50"
+    }
+   ],
+   "actors": [
+    {
+     "id": "cop",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "At exactly five a.m., drivers carefully moved over to the right.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "ck",
+     "type": "clock",
+     "x": 0.5,
+     "y": -640,
+     "scale": 0.6,
+     "time": "5:00"
+    },
+    {
+     "id": "c1",
+     "type": "car",
+     "x": 0.5,
+     "moving": true,
+     "color": "#2E7A6A"
+    }
+   ],
+   "actors": [
+    {
+     "id": "cop",
+     "x": 0.5,
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Everyone expected chaos. Instead, accidents went down. On the next Monday there were fewer than usual.",
+   "scene": "newspaper",
+   "label": "ACCIDENTS DOWN!"
+  },
+  {
+   "text": "Drivers were simply being extra careful. Within a couple of years, accident rates went back to normal.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": "driver",
+   "props": [
+    {
+     "id": "ck",
+     "type": "clock",
+     "x": 0.5,
+     "remove": true
+    },
+    {
+     "id": "c1",
+     "type": "car",
+     "x": 0.5,
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "driver",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "wave"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "SWEDEN, 1967",
+    "text": "DAGEN H"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

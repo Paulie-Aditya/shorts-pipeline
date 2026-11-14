@@ -1,0 +1,198 @@
+{
+ "id": "34_nero_fiddle",
+ "style": "history_shorts",
+ "title": "Nero Didn't Fiddle While Rome Burned #shorts",
+ "description": "The Great Fire of Rome broke out in July 64 AD. The famous image of Nero playing the fiddle can't be true: the fiddle didn't exist yet.\n\nSources: Tacitus, Annals 15.38-44; History.com; Live Science; History Revealed.",
+ "tags": [
+  "nero",
+  "ancient rome",
+  "great fire of rome",
+  "history myths",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Do you think Nero was guilty?",
+ "cast": {
+  "nero": {
+   "skin": "#F6D7BF",
+   "hair": "curly",
+   "hair_color": "#C98B3A",
+   "beard": "beard",
+   "beard_color": "#C98B3A",
+   "shirt": "#7A2E5A",
+   "outfit": "toga",
+   "trim": "#C9A227",
+   "acc": [
+    "laurel"
+   ]
+  },
+  "roman": {
+   "skin": "#E0A878",
+   "hair": "short",
+   "hair_color": "#2A1D17",
+   "shirt": "#C9B48A",
+   "outfit": "tunic",
+   "pants": "#7A6A4A"
+  }
+ },
+ "lines": [
+  {
+   "text": "Nero did not fiddle while Rome burned. For one thing, the *fiddle* hadn't been invented.",
+   "scene": "palace",
+   "shot": "wide",
+   "move": "push",
+   "red": 0.3,
+   "actors": [
+    {
+     "id": "nero",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "show",
+     "hold": {
+      "type": "letter",
+      "text": "FIDDLE?",
+      "scale": 0.35
+     }
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "In July 64 AD, a fire broke out near the Circus Maximus, and spread fast through Rome's crowded streets.",
+   "scene": "village",
+   "shot": "wide",
+   "red": 0.4,
+   "lower": "Rome, July 64 AD",
+   "actors": [
+    {
+     "id": "roman",
+     "x": 0.5,
+     "expr": "terrified",
+     "act": "run"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "It burned for days. Of the city's fourteen districts, only four escaped damage.",
+   "scene": "map",
+   "label": "@generic:Rome",
+   "red": 0.3,
+   "stat": {
+    "text": "10 of 14",
+    "sub": "districts hit"
+   }
+  },
+  {
+   "text": "And where was Nero? Most likely at his villa in Antium, more than thirty miles away.",
+   "scene": "garden",
+   "shot": "medium",
+   "focus": "nero",
+   "lower": "Antium, 30+ miles away",
+   "actors": [
+    {
+     "id": "nero",
+     "x": 0.5,
+     "expr": "sleepy",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "According to the historian Tacitus, he rushed back, opened his own gardens to the homeless, and brought in food.",
+   "scene": "village",
+   "shot": "wide",
+   "red": 0.15,
+   "actors": [
+    {
+     "id": "nero",
+     "x": 0.35,
+     "expr": "determined",
+     "act": "point"
+    },
+    {
+     "id": "roman",
+     "x": 0.68,
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "But a rumour spread that, as the city burned, he'd sung about the fall of Troy.",
+   "scene": "palace",
+   "shot": "medium",
+   "focus": "nero",
+   "red": 0.3,
+   "actors": [
+    {
+     "id": "roman",
+     "x": 0.5,
+     "remove": true
+    },
+    {
+     "id": "nero",
+     "x": 0.5,
+     "expr": "evil",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "If he played anything, it would have been a lyre, a small harp. Bowed instruments came almost a thousand years later. The violin, about fifteen hundred.",
+   "scene": "museum",
+   "shot": "wide",
+   "red": 0.0,
+   "stat": {
+    "text": "~1,500",
+    "sub": "years until the violin"
+   }
+  },
+  {
+   "text": "Rome still didn't trust him. Especially when he used the burned land to build himself a huge new palace, the Golden House.",
+   "scene": "palace",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "nero",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "cheer"
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "So Nero needed someone to blame. He chose the city's small Christian community.",
+   "shot": "medium",
+   "focus": "nero",
+   "actors": [
+    {
+     "id": "nero",
+     "x": 0.5,
+     "expr": "evil",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "ROME, 64 AD",
+    "text": "NO FIDDLE"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

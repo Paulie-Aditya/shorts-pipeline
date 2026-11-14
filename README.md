@@ -50,14 +50,14 @@ Credentials go in `secrets/` (git-ignored): `youtube_client_secret.json` (Google
 client, Desktop app) and `instagram.json` (`{"user_id": "...", "access_token": "..."}`, optional
 `"caption_footer"`). What's been posted is recorded in `published.json`, so nothing goes up twice.
 
-**Posting runs on GitHub Actions**, so the Mac can be off: `publish.yml` posts one episode to YouTube
-at 09:00, 14:00 and 19:00 IST, always published live (never YouTube-scheduled), and `publish-instagram.yml`
-posts one reel at 09:00, 10:00, 12:00, 16:00, 18:00 and 21:00 IST. Videos live on the
+**Posting runs on GitHub Actions**, so the Mac can be off, and every video is published live (never
+YouTube-scheduled). Blockton is Instagram-only since 14 Nov 2026: `publish-instagram.yml` posts one vote-chain reel
+a day at 21:00 IST (`publish.yml`, the old Blockton YouTube poster, has no schedule now; manual runs only). Videos live on the
 private `videos` release; credentials are the repo secrets `YOUTUBE_TOKEN` (contents of
 `secrets/youtube_token.json`) and `INSTAGRAM_JSON` (contents of `secrets/instagram.json`).
 New videos: `gh release upload videos out/shorts/NN_*.mp4`. Run it by hand: Actions → publish → Run workflow.
 Rules After Dark also gets one long-form video a week (Saturday 19:00 IST, `publish-horror-long.yml`), and
-Wait, That Happened? posts 3 history shorts a day (10:00, 12:30, 17:30 IST, `publish-history.yml`) plus a
+Wait, That Happened? posts 5 history shorts a day (10:00, 12:30, 15:00, 17:30, 20:00 IST, `publish-history.yml`) plus a
 long-form every Sunday 19:00 IST (`publish-history-long.yml`). Long-form uploads set the custom thumbnail and
 chapter timestamps; their files go on the `longform-videos` release (`<id>.mp4`, `<id>_thumb.png`, `<id>.meta.json`).
 

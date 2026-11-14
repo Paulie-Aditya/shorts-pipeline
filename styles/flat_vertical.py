@@ -97,6 +97,9 @@ class FlatVertical(Flat):
             while size > 72 and len(lines) > 1 and len(lines[-1]) <= 3:  # no orphan "0" on its own line
                 size -= 6
                 lines = wrap_text(font("Black", size), txt, self.W * 0.86)
+            while size > 56 and any(font("Black", size).measureText(l) > self.W * 0.9 for l in lines):  # one long word
+                size -= 6
+                lines = wrap_text(font("Black", size), txt, self.W * 0.86)
             f = font("Black", size)
             if c.get("top"):
                 ft = font("ExtraBold", 54)

@@ -1,0 +1,186 @@
+{
+ "id": "19_moon_hoax",
+ "style": "history_shorts",
+ "title": "A Newspaper Said Bat-People Lived on the Moon #shorts",
+ "description": "In August 1835, the New York Sun ran a series claiming a famous astronomer had seen unicorns and winged humans on the moon.\n\nSources: Wikipedia (Great Moon Hoax), Smithsonian Libraries, JSTOR Daily, History.com.",
+ "tags": [
+  "great moon hoax",
+  "fake news",
+  "1835",
+  "new york sun",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Would you have believed it in 1835?",
+ "cast": {
+  "editor": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#4A3526",
+   "shirt": "#3A2A1E",
+   "outfit": "suit",
+   "pants": "#3A2A1E",
+   "beard": "mustache",
+   "beard_color": "#4A3526"
+  },
+  "reader": {
+   "skin": "#F2C79B",
+   "hair": "bun",
+   "hair_color": "#8B5E3C",
+   "shirt": "#5A7FB0",
+   "outfit": "dress",
+   "pants": "#5A7FB0"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1835, a newspaper told New York there were *bat-people* on the moon.",
+   "scene": "newspaper",
+   "label": "LIFE ON THE MOON!",
+   "move": "push",
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "The New York Sun ran a series of six articles, starting on August twenty fifth.",
+   "scene": "village",
+   "shot": "wide",
+   "lower": "New York, August 1835",
+   "actors": [
+    {
+     "id": "reader",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "show",
+     "hold": {
+      "type": "book",
+      "scale": 0.45
+     }
+    }
+   ]
+  },
+  {
+   "text": "It claimed the famous astronomer John Herschel had built a giant new telescope in South Africa, and pointed it at the moon.",
+   "scene": "mountain",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "scr",
+     "type": "screen",
+     "x": 0.5,
+     "y": -420,
+     "scale": 0.6,
+     "text": "MOON"
+    }
+   ]
+  },
+  {
+   "text": "And what did he see? Forests. Seas. Herds of tiny bison. Blue unicorns.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "scr",
+     "type": "screen",
+     "x": 0.5,
+     "y": -420,
+     "scale": 0.6,
+     "text": "UNICORNS"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "And then, flying between the cliffs, *winged people*, covered in short hair, with wings like bats.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "scr",
+     "type": "screen",
+     "x": 0.5,
+     "y": -420,
+     "scale": 0.6,
+     "text": "BAT-MEN"
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "None of it was true. Herschel was real, and really in South Africa. But he had no idea any of this was being written.",
+   "scene": "office_old",
+   "shot": "wide",
+   "stat": {
+    "text": "0%",
+    "sub": "true"
+   }
+  },
+  {
+   "text": "The writer was most likely a Sun reporter, Richard Adams Locke. He never openly admitted it.",
+   "shot": "medium",
+   "focus": "editor",
+   "lower": "Richard Adams Locke (probably)",
+   "actors": [
+    {
+     "id": "editor",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "Plenty of readers believed it. Other papers rushed to reprint the story.",
+   "scene": "village",
+   "shot": "wide",
+   "crowd": {
+    "n": 4,
+    "act": "idle",
+    "expr": "shocked"
+   },
+   "actors": [
+    {
+     "id": "reader",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "When people realised it was a hoax, most of them laughed. And the Sun stayed one of the most-read papers in the country.",
+   "shot": "wide",
+   "crowd": {
+    "n": 4,
+    "act": "idle",
+    "expr": "laughing"
+   },
+   "actors": [
+    {
+     "id": "reader",
+     "x": 0.5,
+     "expr": "laughing"
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "NEW YORK, 1835",
+    "text": "THE GREAT MOON HOAX"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

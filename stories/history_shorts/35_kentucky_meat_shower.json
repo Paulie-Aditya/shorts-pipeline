@@ -1,0 +1,177 @@
+{
+ "id": "35_kentucky_meat_shower",
+ "style": "history_shorts",
+ "title": "It Rained Meat in Kentucky #shorts",
+ "description": "On 3 March 1876, chunks of meat fell from a clear sky onto a farm in Bath County, Kentucky.\n\nSources: Scientific American, Skeptoid, Wikipedia (Kentucky meat shower), Transylvania University.",
+ "tags": [
+  "kentucky meat shower",
+  "kentucky",
+  "1876",
+  "mystery",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What's your theory?",
+ "cast": {
+  "crouch": {
+   "skin": "#F6D7BF",
+   "hair": "bun",
+   "hair_color": "#8B5E3C",
+   "shirt": "#7A8B5C",
+   "outfit": "apron",
+   "trim": "#F2EEE6",
+   "pants": "#7A8B5C"
+  },
+  "farmer": {
+   "skin": "#F2C79B",
+   "hair": "beanie",
+   "hair_color": "#3A2A1E",
+   "beard": "beard",
+   "beard_color": "#3A2A1E",
+   "shirt": "#B5473A",
+   "outfit": "vest",
+   "trim": "#3A2A1E",
+   "pants": "#3D5A7A"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1876, it rained *meat* in Kentucky.",
+   "scene": "wheat_field",
+   "shot": "wide",
+   "move": "push",
+   "lower": "Bath County, Kentucky, 1876",
+   "actors": [
+    {
+     "id": "crouch",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ],
+   "rain": {
+    "type": "meat",
+    "n": 18
+   },
+   "sfx": [
+    "splat"
+   ]
+  },
+  {
+   "text": "On the third of March, Mrs. Crouch was outside her farmhouse, making soap. The sky was clear.",
+   "shot": "wide",
+   "rain": null,
+   "actors": [
+    {
+     "id": "crouch",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "hold",
+     "hold": {
+      "type": "box",
+      "text": "SOAP",
+      "scale": 0.35
+     }
+    }
+   ]
+  },
+  {
+   "text": "Then chunks of red meat began to fall around her. For a minute or two, it just kept coming.",
+   "shot": "wide",
+   "rain": {
+    "type": "meat",
+    "n": 22
+   },
+   "actors": [
+    {
+     "id": "crouch",
+     "x": 0.5,
+     "expr": "terrified",
+     "act": "cower",
+     "hold": null
+    }
+   ],
+   "sfx": [
+    "splat"
+   ]
+  },
+  {
+   "text": "It covered a strip of land about a hundred yards long.",
+   "scene": "map",
+   "label": "@generic:Crouch Farm",
+   "rain": null,
+   "stat": {
+    "text": "~100",
+    "sub": "yards of meat"
+   }
+  },
+  {
+   "text": "Two men reportedly tasted it. They guessed mutton, or venison.",
+   "scene": "wheat_field",
+   "shot": "medium",
+   "focus": "farmer",
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "eat"
+    }
+   ]
+  },
+  {
+   "text": "Newspapers went wild. Scientists studied samples. Some turned out to be lung tissue. Others, muscle and cartilage.",
+   "scene": "newspaper",
+   "label": "SHOWER OF MEAT!"
+  },
+  {
+   "text": "So what happened? The favourite theory is gross. Vultures.",
+   "scene": "title",
+   "label": "VULTURES?",
+   "shot": "wide"
+  },
+  {
+   "text": "Vultures sometimes throw up their food all at once, to lighten up and fly away fast. A flock passing over could have done it.",
+   "scene": "wheat_field",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.5,
+     "expr": "dazed",
+     "act": "facepalm"
+    }
+   ]
+  },
+  {
+   "text": "Nobody can prove it. But a jar of the meat is still kept at Transylvania University in Kentucky.",
+   "scene": "museum",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "jar",
+     "type": "potion",
+     "x": 0.5,
+     "y": -120,
+     "scale": 0.8
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "KENTUCKY, 1876",
+    "text": "THE MEAT SHOWER"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

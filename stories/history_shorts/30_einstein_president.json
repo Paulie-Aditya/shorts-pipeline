@@ -1,0 +1,209 @@
+{
+ "id": "30_einstein_president",
+ "style": "history_shorts",
+ "title": "Einstein Was Offered a Country's Presidency #shorts",
+ "description": "In November 1952, after Israel's first president died, the government asked Albert Einstein to take the job. He said no.\n\nSources: Jewish Virtual Library (the Eban and Einstein letters), History.com, Britannica.",
+ "tags": [
+  "albert einstein",
+  "israel",
+  "1952",
+  "science history",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Would you take a job like that if you were offered it?",
+ "cast": {
+  "einstein": {
+   "skin": "#F6D7BF",
+   "hair": "curly",
+   "hair_color": "#EDEDED",
+   "beard": "mustache",
+   "beard_color": "#DADADA",
+   "shirt": "#7A7A6A",
+   "outfit": "coat",
+   "pants": "#4A4A44"
+  },
+  "eban": {
+   "skin": "#F2C79B",
+   "hair": "balding",
+   "hair_color": "#4A3526",
+   "shirt": "#1E1E2A",
+   "outfit": "suit",
+   "pants": "#1E1E2A",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Albert Einstein was once offered the job of *president* of a country.",
+   "scene": "office_old",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "einstein",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In November 1952, Chaim Weizmann, Israel's first president, died.",
+   "scene": "map",
+   "label": "@generic:Israel",
+   "lower": "November 1952"
+  },
+  {
+   "text": "Prime Minister David Ben-Gurion had an idea. The most famous Jewish person on Earth. The scientist who gave us relativity.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "einstein",
+   "actors": [
+    {
+     "id": "einstein",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "think"
+    }
+   ],
+   "stat": {
+    "text": "E=mc²",
+    "sub": "that guy"
+   }
+  },
+  {
+   "text": "Israel's ambassador, Abba Eban, wrote to Einstein at his home in Princeton, making the offer.",
+   "shot": "wide",
+   "lower": "Abba Eban, ambassador",
+   "actors": [
+    {
+     "id": "eban",
+     "x": 0.35,
+     "expr": "nervous",
+     "act": "show",
+     "hold": {
+      "type": "letter",
+      "text": "OFFER",
+      "scale": 0.35
+     }
+    },
+    {
+     "id": "einstein",
+     "x": 0.68,
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "Einstein was seventy three. He was moved. And he said no.",
+   "shot": "medium",
+   "focus": "einstein",
+   "actors": [
+    {
+     "id": "einstein",
+     "x": 0.68,
+     "expr": "sad",
+     "act": "shrug"
+    }
+   ],
+   "stat": {
+    "text": "73",
+    "sub": "years old"
+   }
+  },
+  {
+   "text": "In his letter, he wrote that he didn't have the natural ability, or the experience, to deal properly with people and official duties.",
+   "shot": "close",
+   "focus": "einstein",
+   "actors": [
+    {
+     "id": "eban",
+     "x": 0.5,
+     "hold": null
+    },
+    {
+     "id": "einstein",
+     "x": 0.68,
+     "expr": "sad",
+     "act": "show",
+     "hold": {
+      "type": "letter",
+      "text": "NO, THANKS",
+      "scale": 0.26
+     }
+    }
+   ]
+  },
+  {
+   "text": "The man who explained gravity, saying people were too hard.",
+   "scene": "title",
+   "label": "PEOPLE: TOO HARD",
+   "shot": "wide"
+  },
+  {
+   "text": "And Ben-Gurion? He reportedly asked an aide, privately: tell me what to do if he says yes.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "eban",
+   "actors": [
+    {
+     "id": "einstein",
+     "x": 0.5,
+     "remove": true
+    },
+    {
+     "id": "eban",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "facepalm"
+    }
+   ]
+  },
+  {
+   "text": "The job went to Yitzhak Ben-Zvi instead. Einstein went back to his physics.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "eban",
+     "x": 0.5,
+     "remove": true
+    },
+    {
+     "id": "einstein",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "think",
+     "hold": null
+    }
+   ],
+   "props": [
+    {
+     "id": "bk",
+     "type": "book",
+     "x": 0.78,
+     "y": -60,
+     "scale": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "PRINCETON, 1952",
+    "text": "PRESIDENT EINSTEIN?"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

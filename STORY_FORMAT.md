@@ -82,7 +82,7 @@ and rolls the number up while the line is spoken.
 apple, ball, banner, bed, billboard, book, box, burger, button, cake (`candles`), cannon/gun
 (`firing`), car (`moving`, `color`), cash (`stacks`), chair, chest (`glow`), clock (`time`,
 `spin`), coin, counter (`pole`), door (`open` 0..1), flag, gift, hammer, house, lamp, laptop,
-letter, mirror, moneybag, phone, pin (map pin), pizza, plant, potion, ring, screen, scroll,
+letter, meat, mirror, moneybag, phone, pin (map pin), pizza, plant, potion, ring, screen, scroll,
 shield, ship, sign, skull, spear, sword, table, torch, trash, tree, trophy, tv.
 `"remove": true` takes a prop away; `"silent": true` places it without the pop.
 

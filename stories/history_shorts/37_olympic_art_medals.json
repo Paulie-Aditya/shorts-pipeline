@@ -1,0 +1,210 @@
+{
+ "id": "37_olympic_art_medals",
+ "style": "history_shorts",
+ "title": "The Olympics Used to Give Medals for Art #shorts",
+ "description": "From 1912 to 1948, the Olympics awarded medals for painting, sculpture, music, literature and architecture.\n\nSources: Olympedia, Olympics.com, NPR, Mental Floss.",
+ "tags": [
+  "olympics",
+  "olympic history",
+  "art",
+  "pierre de coubertin",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Should art come back to the Olympics?",
+ "cast": {
+  "coubertin": {
+   "skin": "#F6D7BF",
+   "hair": "balding",
+   "hair_color": "#DADADA",
+   "shirt": "#1E1E2A",
+   "outfit": "suit",
+   "pants": "#1E1E2A",
+   "beard": "mustache",
+   "beard_color": "#DADADA"
+  },
+  "winans": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#8B5E3C",
+   "beard": "mustache",
+   "beard_color": "#8B5E3C",
+   "shirt": "#3A5A3A",
+   "outfit": "coat",
+   "pants": "#3D3D46"
+  }
+ },
+ "lines": [
+  {
+   "text": "You could once win an Olympic gold medal for *art*.",
+   "scene": "olympus",
+   "shot": "wide",
+   "move": "push",
+   "props": [
+    {
+     "id": "tr",
+     "type": "trophy",
+     "x": 0.5,
+     "y": -120,
+     "scale": 0.8
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "From 1912 to 1948, the Olympics held art competitions alongside the sport.",
+   "scene": "museum",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "tr",
+     "type": "trophy",
+     "x": 0.5,
+     "remove": true
+    }
+   ],
+   "stat": {
+    "text": "1912-1948",
+    "sub": "art at the olympics"
+   }
+  },
+  {
+   "text": "Five events. Painting, sculpture, music, literature, and architecture. Every entry had to be about sport.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "bk",
+     "type": "book",
+     "x": 0.3,
+     "y": -60,
+     "scale": 0.6
+    },
+    {
+     "id": "hm",
+     "type": "hammer",
+     "x": 0.7,
+     "y": -60,
+     "scale": 0.6
+    }
+   ]
+  },
+  {
+   "text": "It was the dream of Pierre de Coubertin, the man who revived the modern Olympics.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "coubertin",
+   "lower": "Pierre de Coubertin",
+   "props": [
+    {
+     "id": "bk",
+     "type": "book",
+     "x": 0.5,
+     "remove": true
+    },
+    {
+     "id": "hm",
+     "type": "hammer",
+     "x": 0.5,
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "coubertin",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "And in 1912, the gold medal for literature went to an Ode to Sport, by two writers nobody had heard of.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "coubertin",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "show",
+     "hold": {
+      "type": "scroll",
+      "scale": 0.4
+     }
+    }
+   ],
+   "stat": {
+    "text": "GOLD",
+    "sub": "literature, 1912"
+   }
+  },
+  {
+   "text": "Because they didn't exist. The poem was by Coubertin himself, under two fake names.",
+   "shot": "close",
+   "focus": "coubertin",
+   "actors": [
+    {
+     "id": "coubertin",
+     "x": 0.5,
+     "expr": "grin",
+     "act": "shrug",
+     "hold": null
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "One American, Walter Winans, won Olympic gold in shooting in 1908, then gold for a horse sculpture in 1912.",
+   "scene": "olympus",
+   "shot": "medium",
+   "focus": "winans",
+   "lower": "Walter Winans",
+   "actors": [
+    {
+     "id": "winans",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "show",
+     "hold": {
+      "type": "trophy",
+      "scale": 0.4
+     }
+    }
+   ],
+   "stat": {
+    "text": "2",
+    "sub": "golds, 2 skills"
+   }
+  },
+  {
+   "text": "So why did it stop? The Olympics were meant for amateurs, and artists sell their work. After 1948, the medals were dropped.",
+   "scene": "museum",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "winans",
+     "x": 0.5,
+     "expr": "sad",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "1912-1948",
+    "text": "OLYMPIC ART MEDALS"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+ "id": "18_onoda",
+ "style": "history_shorts",
+ "title": "The Soldier Who Kept Fighting for 29 Years #shorts",
+ "description": "Hiroo Onoda stayed in the jungle of Lubang Island in the Philippines until 1974, refusing to believe the Second World War was over.\n\nSources: Wikipedia (Hiroo Onoda), History Hit, The Guardian (obituary, 2014).",
+ "tags": [
+  "hiroo onoda",
+  "ww2",
+  "japan",
+  "philippines",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Would you have believed the leaflets?",
+ "cast": {
+  "onoda": {
+   "skin": "#F2D3B0",
+   "hair": "short",
+   "hair_color": "#14100E",
+   "shirt": "#6B6A3E",
+   "outfit": "uniform",
+   "pants": "#5A5A34",
+   "acc": [
+    "military_cap"
+   ],
+   "hat_color": "#5A5A34"
+  },
+  "suzuki": {
+   "skin": "#F2D3B0",
+   "hair": "short",
+   "hair_color": "#14100E",
+   "shirt": "#B5473A",
+   "outfit": "hoodie",
+   "pants": "#3D3D46"
+  },
+  "taniguchi": {
+   "skin": "#F2D3B0",
+   "hair": "balding",
+   "hair_color": "#BDBDBD",
+   "shirt": "#3D3D46",
+   "outfit": "suit",
+   "pants": "#3D3D46",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "One soldier kept fighting the Second World War until *1974*.",
+   "scene": "mountain",
+   "shot": "wide",
+   "move": "push",
+   "lower": "Lubang Island, Philippines",
+   "actors": [
+    {
+     "id": "onoda",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "sneak"
+    }
+   ],
+   "props": [
+    {
+     "id": "t",
+     "type": "tree",
+     "x": 0.22,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1944, Lieutenant Hiroo Onoda was sent to Lubang Island with one order: never surrender.",
+   "shot": "medium",
+   "focus": "onoda",
+   "lower": "Lt. Hiroo Onoda",
+   "actors": [
+    {
+     "id": "onoda",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "still"
+    }
+   ]
+  },
+  {
+   "text": "In 1945 the war ended. Leaflets were dropped on the island saying so.",
+   "shot": "wide",
+   "rain": {
+    "type": "letter",
+    "n": 18
+   }
+  },
+  {
+   "text": "Onoda decided they were enemy tricks. He stayed hidden in the jungle.",
+   "shot": "medium",
+   "focus": "onoda",
+   "rain": null,
+   "actors": [
+    {
+     "id": "onoda",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "think",
+     "hold": {
+      "type": "letter",
+      "text": "WAR OVER",
+      "scale": 0.45
+     }
+    }
+   ]
+  },
+  {
+   "text": "Search parties came. Letters and photos from his family were left for him. He still didn't believe it.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "onoda",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "lurk",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "Years passed. Then decades.",
+   "shot": "wide",
+   "stat": {
+    "text": "{n} yrs",
+    "count_from": 0,
+    "count_to": 29,
+    "sub": "still hiding"
+   },
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "In 1974, a young Japanese traveller, Norio Suzuki, went looking for him. He'd told friends he was searching for Onoda, a panda, and the abominable snowman.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "suzuki",
+     "x": 0.35,
+     "expr": "happy",
+     "act": "wave"
+    },
+    {
+     "id": "onoda",
+     "x": 0.7,
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "He found him. But Onoda said he'd only stop if his commanding officer ordered it.",
+   "shot": "medium",
+   "focus": "onoda",
+   "actors": [
+    {
+     "id": "onoda",
+     "x": 0.7,
+     "expr": "determined",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "So Japan found his old commander, Major Taniguchi, by then a bookseller. He flew out to the island.",
+   "shot": "wide",
+   "lower": "Major Yoshimi Taniguchi",
+   "actors": [
+    {
+     "id": "suzuki",
+     "x": 0.5,
+     "remove": true
+    },
+    {
+     "id": "taniguchi",
+     "x": 0.35,
+     "expr": "sad",
+     "act": "show",
+     "hold": {
+      "type": "letter",
+      "text": "ORDERS",
+      "scale": 0.45
+     }
+    }
+   ]
+  },
+  {
+   "text": "On the ninth of March 1974, he read Onoda his orders. Twenty nine years after the war ended, Onoda's war was over.",
+   "shot": "medium",
+   "focus": "onoda",
+   "actors": [
+    {
+     "id": "onoda",
+     "x": 0.7,
+     "expr": "crying",
+     "act": "bow"
+    }
+   ],
+   "stat": {
+    "text": "1974",
+    "sub": "his war ends"
+   }
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "HIROO ONODA",
+    "text": "THE WAR THAT DIDN'T END"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

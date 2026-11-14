@@ -1,0 +1,236 @@
+{
+ "id": "12_marathon_1904",
+ "style": "history_shorts",
+ "title": "The Worst Olympic Marathon Ever #shorts",
+ "description": "The 1904 St. Louis Olympic marathon had a winner who rode in a car, a winner fed rat poison, and a runner who stopped for a nap.\n\nSources: Smithsonian Magazine, Olympedia, Wikipedia (1904 men's marathon).",
+ "tags": [
+  "olympics",
+  "marathon",
+  "1904 olympics",
+  "st louis",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Which runner is your favourite?",
+ "cast": {
+  "lorz": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#8B5E3C",
+   "shirt": "#F2EEE6",
+   "pants": "#1E1E2A",
+   "number": 31
+  },
+  "hicks": {
+   "skin": "#F2C79B",
+   "hair": "short",
+   "hair_color": "#2A1D17",
+   "beard": "mustache",
+   "beard_color": "#2A1D17",
+   "shirt": "#F2EEE6",
+   "pants": "#1E1E2A",
+   "number": 20
+  },
+  "carvajal": {
+   "skin": "#C68B59",
+   "hair": "short",
+   "hair_color": "#14100E",
+   "beard": "mustache",
+   "beard_color": "#14100E",
+   "shirt": "#F2EEE6",
+   "pants": "#3D3D46",
+   "acc": [
+    "tophat"
+   ],
+   "hat_color": "#1E1E2A"
+  }
+ },
+ "lines": [
+  {
+   "text": "The 1904 Olympic marathon might be the strangest race ever run.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "lower": "St. Louis, USA, 1904",
+   "actors": [
+    {
+     "id": "lorz",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "run"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "It was hot. The roads were dusty. And there was barely any water on the course.",
+   "shot": "medium",
+   "focus": "lorz",
+   "actors": [
+    {
+     "id": "lorz",
+     "x": 0.5,
+     "expr": "sleepy",
+     "act": "walk"
+    }
+   ]
+  },
+  {
+   "text": "Fred Lorz quit after about nine miles. So he got a ride in a car.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "car",
+     "type": "car",
+     "x": 0.5,
+     "moving": true,
+     "color": "#7A2E2E"
+    }
+   ],
+   "actors": [
+    {
+     "id": "lorz",
+     "x": 0.5,
+     "y": -80,
+     "expr": "happy",
+     "act": "wave"
+    }
+   ],
+   "sfx": [
+    "honk"
+   ]
+  },
+  {
+   "text": "When the car broke down, he jogged the rest, crossed the finish line first, and was nearly given the gold.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "car",
+     "type": "car",
+     "x": 0.5,
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "lorz",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "cheer"
+    }
+   ],
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "He was found out and banned. He said it was a joke.",
+   "scene": "office_old",
+   "shot": "close",
+   "focus": "lorz",
+   "actors": [
+    {
+     "id": "lorz",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "The real winner, Thomas Hicks, was kept going by his trainers with egg whites, brandy, and strychnine. Rat poison.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": "hicks",
+   "lower": "Thomas Hicks",
+   "actors": [
+    {
+     "id": "hicks",
+     "x": 0.5,
+     "expr": "dazed",
+     "act": "walk"
+    }
+   ]
+  },
+  {
+   "text": "He crossed the line barely conscious. His time is still the slowest winning Olympic marathon on record.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "hicks",
+     "x": 0.5,
+     "expr": "dazed",
+     "act": "faint"
+    }
+   ],
+   "stat": {
+    "text": "3:28:53",
+    "sub": "winning time"
+   }
+  },
+  {
+   "text": "Then there was Andarín Carvajal, a Cuban mailman, who ran in street clothes.",
+   "shot": "medium",
+   "focus": "carvajal",
+   "lower": "Andarín Carvajal, Cuba",
+   "actors": [
+    {
+     "id": "hicks",
+     "x": 0.5,
+     "remove": true
+    },
+    {
+     "id": "carvajal",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "run"
+    }
+   ]
+  },
+  {
+   "text": "Reportedly he ate some rotten apples on the way, felt sick, lay down for a nap, and still finished fourth.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "ap",
+     "type": "apple",
+     "x": 0.3,
+     "y": -40,
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "carvajal",
+     "x": 0.8,
+     "expr": "sleepy",
+     "act": "sleep"
+    }
+   ]
+  },
+  {
+   "text": "Out of thirty two starters, only fourteen finished.",
+   "shot": "wide",
+   "stat": {
+    "text": "14/32",
+    "sub": "finished"
+   }
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "ST. LOUIS, 1904",
+    "text": "THE WORST MARATHON EVER"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

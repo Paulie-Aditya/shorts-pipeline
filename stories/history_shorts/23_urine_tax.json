@@ -1,0 +1,214 @@
+{
+ "id": "23_urine_tax",
+ "style": "history_shorts",
+ "title": "Ancient Rome Had a Tax on Pee #shorts",
+ "description": "The Roman emperor Vespasian taxed the urine collected from Rome's public toilets. When his son complained, he had a famous reply.\n\nSources: Suetonius, Life of Vespasian 23; Wikipedia (Pecunia non olet); Amusing Planet.",
+ "tags": [
+  "ancient rome",
+  "vespasian",
+  "taxes",
+  "weird history",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What's the weirdest tax in your country?",
+ "cast": {
+  "vespasian": {
+   "skin": "#F2C79B",
+   "hair": "balding",
+   "hair_color": "#8B8B8B",
+   "shirt": "#F2EEE6",
+   "outfit": "toga",
+   "trim": "#7A2E5A",
+   "acc": [
+    "laurel"
+   ],
+   "size": 1.05
+  },
+  "titus": {
+   "skin": "#F6D7BF",
+   "hair": "curly",
+   "hair_color": "#3A2A1E",
+   "shirt": "#F2EEE6",
+   "outfit": "toga",
+   "trim": "#2E4A7A"
+  },
+  "fuller": {
+   "skin": "#C68B59",
+   "hair": "short",
+   "hair_color": "#14100E",
+   "shirt": "#C9B48A",
+   "outfit": "tunic",
+   "pants": "#7A6A4A"
+  }
+ },
+ "lines": [
+  {
+   "text": "Ancient Rome had a tax on *pee*.",
+   "scene": "treasury",
+   "shot": "wide",
+   "move": "push",
+   "lower": "Rome, around 70 AD",
+   "actors": [
+    {
+     "id": "vespasian",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "show",
+     "hold": {
+      "type": "coin",
+      "scale": 0.5
+     }
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "Romans used urine for a lot of things. It contains ammonia, so it was great for cleaning.",
+   "scene": "village",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "fuller",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "show",
+     "hold": {
+      "type": "box",
+      "text": "",
+      "scale": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "text": "Laundry workers called fullers soaked dirty togas in it, and stomped on them to get them clean.",
+   "shot": "medium",
+   "focus": "fuller",
+   "actors": [
+    {
+     "id": "fuller",
+     "x": 0.5,
+     "expr": "bored",
+     "act": "jump",
+     "hold": null
+    }
+   ],
+   "sfx": [
+    "splat"
+   ]
+  },
+  {
+   "text": "So urine was collected from public toilets and sold. And Emperor Vespasian, who needed money badly, put a tax on it.",
+   "scene": "treasury",
+   "shot": "medium",
+   "focus": "vespasian",
+   "lower": "Emperor Vespasian",
+   "actors": [
+    {
+     "id": "vespasian",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "talk",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "His son Titus thought this was disgusting. A tax on pee? Beneath an emperor.",
+   "shot": "wide",
+   "lower": "Titus, his son",
+   "actors": [
+    {
+     "id": "vespasian",
+     "x": 0.35,
+     "expr": "neutral"
+    },
+    {
+     "id": "titus",
+     "x": 0.68,
+     "expr": "angry",
+     "act": "facepalm"
+    }
+   ]
+  },
+  {
+   "text": "According to the historian Suetonius, Vespasian held up a coin from the first payment, put it under his son's nose, and asked: does it smell?",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "vespasian",
+     "x": 0.4,
+     "expr": "smug",
+     "act": "show",
+     "hold": {
+      "type": "coin",
+      "scale": 0.5
+     }
+    },
+    {
+     "id": "titus",
+     "x": 0.62,
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "Titus said no. And yet, said Vespasian, it comes from urine.",
+   "shot": "close",
+   "focus": "titus",
+   "actors": [
+    {
+     "id": "titus",
+     "x": 0.62,
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "That gave us the Latin saying pecunia non olet. Money doesn't stink.",
+   "scene": "title",
+   "label": "PECUNIA NON OLET",
+   "shot": "wide",
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "And Vespasian's name stuck too. Public urinals in France were called vespasiennes. In Italy, vespasiani.",
+   "scene": "village",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "titus",
+     "x": 0.5,
+     "remove": true
+    },
+    {
+     "id": "vespasian",
+     "x": 0.5,
+     "expr": "sad",
+     "act": "facepalm",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "ANCIENT ROME",
+    "text": "THE PEE TAX"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

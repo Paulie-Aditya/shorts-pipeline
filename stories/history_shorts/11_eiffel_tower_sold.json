@@ -1,0 +1,195 @@
+{
+ "id": "11_eiffel_tower_sold",
+ "style": "history_shorts",
+ "title": "The Con Man Who Sold the Eiffel Tower #shorts",
+ "description": "In 1925, Victor Lustig convinced a Paris scrap dealer that the Eiffel Tower was being sold for scrap. Then he tried it again.\n\nSources: Smithsonian Magazine, Mental Floss, Wikipedia (Victor Lustig).",
+ "tags": [
+  "eiffel tower",
+  "victor lustig",
+  "con man",
+  "paris",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Would you have fallen for it?",
+ "cast": {
+  "lustig": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#2A1D17",
+   "shirt": "#1E1E2A",
+   "outfit": "suit",
+   "pants": "#1E1E2A",
+   "beard": "mustache",
+   "beard_color": "#2A1D17",
+   "acc": [
+    "tophat"
+   ],
+   "hat_color": "#1E1E2A"
+  },
+  "poisson": {
+   "skin": "#F2C79B",
+   "hair": "balding",
+   "hair_color": "#5A4030",
+   "shirt": "#6B5A3E",
+   "outfit": "suit",
+   "pants": "#6B5A3E"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1925, a con man *sold* the Eiffel Tower.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "lower": "Paris, 1925",
+   "props": [
+    {
+     "id": "s",
+     "type": "sign",
+     "x": 0.33,
+     "y": -260,
+     "scale": 0.75,
+     "text": "EIFFEL TOWER: FOR SALE"
+    }
+   ],
+   "actors": [
+    {
+     "id": "lustig",
+     "x": 0.66,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Victor Lustig read a newspaper story. The tower was expensive to maintain, and some people wanted it gone.",
+   "scene": "newspaper",
+   "label": "TOWER IN NEED OF REPAIR"
+  },
+  {
+   "text": "So he posed as a government official, and invited scrap metal dealers to a secret meeting at a fancy hotel.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "lustig",
+   "lower": "Victor Lustig, \"official\"",
+   "actors": [
+    {
+     "id": "lustig",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "The government, he said, was quietly selling the tower for scrap. Keep it secret, or there'll be an outcry.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "lustig",
+     "x": 0.3,
+     "expr": "suspicious",
+     "act": "point"
+    },
+    {
+     "id": "poisson",
+     "x": 0.7,
+     "expr": "starstruck"
+    }
+   ]
+  },
+  {
+   "text": "One dealer, André Poisson, wanted it badly. Lustig even let him pay a bribe to win the deal.",
+   "shot": "medium",
+   "focus": "poisson",
+   "actors": [
+    {
+     "id": "poisson",
+     "x": 0.7,
+     "expr": "happy",
+     "act": "show",
+     "hold": {
+      "type": "cash",
+      "scale": 0.5
+     }
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "Then Lustig took the money and fled to Vienna.",
+   "scene": "title",
+   "label": "GONE",
+   "shot": "wide",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "And Poisson? He was so embarrassed, he never went to the police.",
+   "scene": "office_old",
+   "shot": "close",
+   "focus": "poisson",
+   "actors": [
+    {
+     "id": "poisson",
+     "x": 0.5,
+     "expr": "sad",
+     "act": "facepalm"
+    }
+   ]
+  },
+  {
+   "text": "So a few months later, Lustig came back and tried the exact same trick on a new group of dealers.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "lustig",
+     "x": 0.5,
+     "expr": "evil",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "This time, a dealer called the police. Lustig escaped to America.",
+   "scene": "newspaper",
+   "label": "TOWER SWINDLE"
+  },
+  {
+   "text": "He was finally caught years later, for printing fake money, and sent to Alcatraz.",
+   "scene": "museum",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "lustig",
+     "x": 0.5,
+     "expr": "sad"
+    }
+   ],
+   "stat": {
+    "text": "2x",
+    "sub": "tower \"sold\""
+   }
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "VICTOR LUSTIG",
+    "text": "HE SOLD THE EIFFEL TOWER"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

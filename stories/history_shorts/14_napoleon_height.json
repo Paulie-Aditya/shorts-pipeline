@@ -1,0 +1,175 @@
+{
+ "id": "14_napoleon_height",
+ "style": "history_shorts",
+ "title": "Napoleon Wasn't Short #shorts",
+ "description": "Napoleon was about average height for his time. The 'tiny Napoleon' came from a measurement mix-up and British cartoons.\n\nSources: Britannica, History.com, National Geographic.",
+ "tags": [
+  "napoleon",
+  "napoleon bonaparte",
+  "history myths",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What other history 'fact' do you think is a myth?",
+ "cast": {
+  "napoleon": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#2A1D17",
+   "shirt": "#1F2A44",
+   "outfit": "uniform",
+   "trim": "#C9A227",
+   "pants": "#F2EEE6",
+   "acc": [
+    "military_cap"
+   ],
+   "hat_color": "#14100E"
+  },
+  "cartoonist": {
+   "skin": "#F2C79B",
+   "hair": "curly",
+   "hair_color": "#BDBDBD",
+   "shirt": "#7A2E2E",
+   "outfit": "coat",
+   "pants": "#3D3D46"
+  }
+ },
+ "lines": [
+  {
+   "text": "Napoleon was *not* short.",
+   "scene": "palace",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "napoleon",
+     "x": 0.5,
+     "expr": "angry"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "After he died, his height was recorded as five foot two. Sounds tiny.",
+   "shot": "medium",
+   "focus": "napoleon",
+   "stat": {
+    "text": "5'2\"",
+    "sub": "recorded height"
+   }
+  },
+  {
+   "text": "But that was in French feet and inches. And the French inch was longer than the English inch.",
+   "scene": "office_old",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "sc",
+     "type": "scroll",
+     "x": 0.5,
+     "y": -150,
+     "scale": 0.7,
+     "text": "5 PIEDS 2 POUCES"
+    }
+   ]
+  },
+  {
+   "text": "Converted, he was about five foot six or seven. Around average for a Frenchman of his time.",
+   "shot": "wide",
+   "stat": {
+    "text": "~5'7\"",
+    "sub": "in english inches"
+   }
+  },
+  {
+   "text": "So where did tiny Napoleon come from?",
+   "scene": "title",
+   "label": "SO WHO DID THIS?",
+   "shot": "wide"
+  },
+  {
+   "text": "British cartoonists. Especially one named James Gillray.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "cartoonist",
+   "lower": "James Gillray, cartoonist",
+   "actors": [
+    {
+     "id": "cartoonist",
+     "x": 0.5,
+     "expr": "evil",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Britain was at war with Napoleon, and Gillray drew him again and again as a tiny, stomping, furious man. Little Boney.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "cartoonist",
+     "x": 0.3,
+     "expr": "laughing",
+     "act": "point"
+    },
+    {
+     "id": "napoleon",
+     "x": 0.7,
+     "expr": "angry",
+     "act": "jump",
+     "size": 0.55
+    }
+   ],
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "text": "It didn't help that he was usually surrounded by his Imperial Guard, who had to be tall.",
+   "scene": "army_camp",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "napoleon",
+     "x": 0.5,
+     "expr": "smug",
+     "size": 1
+    }
+   ],
+   "crowd": {
+    "n": 4,
+    "act": "idle",
+    "expr": "determined"
+   }
+  },
+  {
+   "text": "The cartoons stuck. Two hundred years later, it's still the first thing people think of.",
+   "scene": "museum",
+   "shot": "wide",
+   "crowd": null,
+   "actors": [
+    {
+     "id": "napoleon",
+     "x": 0.5,
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "NAPOLEON BONAPARTE",
+    "text": "AVERAGE HEIGHT, ACTUALLY"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "id": "22_viking_helmets",
+ "style": "history_shorts",
+ "title": "Vikings Never Wore Horned Helmets #shorts",
+ "description": "The horned Viking helmet comes from an 1876 opera costume, not from history.\n\nSources: History.com, National Geographic, History Hit, University of Oslo Museum of Cultural History.",
+ "tags": [
+  "vikings",
+  "history myths",
+  "norse",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What's the biggest movie history mistake you know?",
+ "cast": {
+  "viking": {
+   "skin": "#F6D7BF",
+   "hair": "long",
+   "hair_color": "#C98B3A",
+   "beard": "long_beard",
+   "beard_color": "#C98B3A",
+   "shirt": "#5A4030",
+   "outfit": "tunic",
+   "pants": "#3D3D46",
+   "acc": [
+    "helmet_viking"
+   ]
+  },
+  "designer": {
+   "skin": "#F2C79B",
+   "hair": "balding",
+   "hair_color": "#8B5E3C",
+   "shirt": "#4A2E5A",
+   "outfit": "suit",
+   "pants": "#4A2E5A",
+   "beard": "beard",
+   "beard_color": "#8B5E3C"
+  }
+ },
+ "lines": [
+  {
+   "text": "Vikings never wore helmets with *horns*.",
+   "scene": "battlefield",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "viking",
+     "x": 0.5,
+     "expr": "angry",
+     "act": "attack"
+    }
+   ],
+   "props": [
+    {
+     "id": "sw",
+     "type": "sword",
+     "x": 0.72,
+     "y": -120,
+     "scale": 0.6
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "Archaeologists have found only one fairly complete Viking Age helmet. It was dug up in Norway in 1943.",
+   "scene": "dig_site",
+   "shot": "wide",
+   "lower": "Gjermundbu, Norway",
+   "props": [
+    {
+     "id": "sw",
+     "type": "sword",
+     "x": 0.5,
+     "remove": true
+    }
+   ],
+   "stat": {
+    "text": "1",
+    "sub": "complete helmet found"
+   }
+  },
+  {
+   "text": "It's a simple iron cap, with a guard around the eyes. No horns.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": "viking",
+   "actors": [
+    {
+     "id": "viking",
+     "x": 0.5,
+     "expr": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "hat_color": "#8C939C"
+    }
+   ]
+  },
+  {
+   "text": "Horns would be a terrible idea in a fight anyway. Something to grab, something to get stuck.",
+   "scene": "battlefield",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "viking",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug",
+     "acc": [
+      "helmet_viking"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So where did the horns come from? An opera.",
+   "scene": "title",
+   "label": "AN OPERA?",
+   "shot": "wide",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In 1876, Richard Wagner's huge opera cycle, The Ring of the Nibelung, premiered in Germany.",
+   "scene": "palace",
+   "shot": "wide",
+   "lower": "Bayreuth, Germany, 1876",
+   "crowd": {
+    "n": 4,
+    "act": "idle",
+    "expr": "starstruck"
+   },
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "The costume designer, Carl Emil Doepler, gave the Norse characters dramatic horned helmets.",
+   "shot": "medium",
+   "focus": "designer",
+   "crowd": null,
+   "lower": "Carl Emil Doepler, costume designer",
+   "actors": [
+    {
+     "id": "designer",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "show",
+     "hold": {
+      "type": "book",
+      "scale": 0.45
+     }
+    }
+   ]
+  },
+  {
+   "text": "It looked amazing on stage. And it stuck. Paintings, books, cartoons, sports teams.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "designer",
+     "x": 0.3,
+     "expr": "happy",
+     "act": "point"
+    },
+    {
+     "id": "viking",
+     "x": 0.7,
+     "expr": "smug",
+     "act": "cheer"
+    }
+   ]
+  },
+  {
+   "text": "Horned helmets did exist in Scandinavia. But from the Bronze Age, around two thousand years before the Vikings.",
+   "scene": "museum",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "designer",
+     "x": 0.5,
+     "remove": true
+    },
+    {
+     "id": "viking",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ],
+   "stat": {
+    "text": "~900 BC",
+    "sub": "real horned helmets"
+   }
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "THE VIKING AGE",
+    "text": "NO HORNS. EVER."
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

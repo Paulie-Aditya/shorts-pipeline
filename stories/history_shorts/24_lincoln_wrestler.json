@@ -1,0 +1,218 @@
+{
+ "id": "24_lincoln_wrestler",
+ "style": "history_shorts",
+ "title": "Abraham Lincoln Is in the Wrestling Hall of Fame #shorts",
+ "description": "Before politics, Abraham Lincoln was a feared wrestler in frontier Illinois. The National Wrestling Hall of Fame honoured him in 1992.\n\nSources: National Wrestling Hall of Fame, Snopes, Mental Floss, Olympics.com.",
+ "tags": [
+  "abraham lincoln",
+  "wrestling",
+  "us presidents",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Which world leader would win a wrestling match?",
+ "cast": {
+  "lincoln": {
+   "skin": "#F2C79B",
+   "hair": "short",
+   "hair_color": "#14100E",
+   "shirt": "#F2EEE6",
+   "outfit": "vest",
+   "trim": "#5A4030",
+   "pants": "#3A2A1E",
+   "size": 1.18
+  },
+  "armstrong": {
+   "skin": "#F6D7BF",
+   "hair": "spiky",
+   "hair_color": "#8B5E3C",
+   "beard": "beard",
+   "beard_color": "#8B5E3C",
+   "shirt": "#B5473A",
+   "outfit": "vest",
+   "trim": "#3A2A1E",
+   "pants": "#4A3A2E"
+  }
+ },
+ "lines": [
+  {
+   "text": "Abraham Lincoln is in the *wrestling* Hall of Fame.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "lincoln",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "tr",
+     "type": "trophy",
+     "x": 0.78,
+     "scale": 0.5
+    }
+   ],
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "Long before he was president, young Lincoln was six foot four, strong from years of splitting logs, in frontier Illinois.",
+   "shot": "medium",
+   "focus": "lincoln",
+   "props": [
+    {
+     "id": "tr",
+     "type": "trophy",
+     "x": 0.5,
+     "remove": true
+    }
+   ],
+   "lower": "New Salem, Illinois, 1831",
+   "actors": [
+    {
+     "id": "lincoln",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "cheer"
+    }
+   ]
+  },
+  {
+   "text": "Wrestling was the big entertainment in frontier towns. And Lincoln was very, very good at it.",
+   "shot": "wide",
+   "crowd": {
+    "n": 4,
+    "act": "cheer",
+    "expr": "happy"
+   },
+   "actors": [
+    {
+     "id": "lincoln",
+     "x": 0.5,
+     "expr": "smug",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "His most famous match was against Jack Armstrong, the leader of a rough local gang.",
+   "shot": "wide",
+   "crowd": {
+    "n": 4,
+    "act": "cheer",
+    "expr": "shocked"
+   },
+   "actors": [
+    {
+     "id": "lincoln",
+     "x": 0.32,
+     "expr": "determined",
+     "act": "attack"
+    },
+    {
+     "id": "armstrong",
+     "x": 0.68,
+     "expr": "angry",
+     "act": "attack"
+    }
+   ],
+   "lower": "Jack Armstrong",
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "Stories of how it ended differ. But afterwards, Armstrong and his gang became Lincoln's loyal friends.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "lincoln",
+     "x": 0.4,
+     "expr": "happy",
+     "act": "wave"
+    },
+    {
+     "id": "armstrong",
+     "x": 0.62,
+     "expr": "happy",
+     "act": "cheer"
+    }
+   ]
+  },
+  {
+   "text": "Legend says Lincoln wrestled about three hundred matches and lost only one.",
+   "scene": "title",
+   "label": "300 MATCHES, 1 LOSS?",
+   "shot": "wide"
+  },
+  {
+   "text": "Historians say that record is more legend than paperwork. Nobody was keeping score.",
+   "scene": "museum",
+   "shot": "wide",
+   "crowd": null,
+   "actors": [
+    {
+     "id": "armstrong",
+     "x": 0.5,
+     "remove": true
+    },
+    {
+     "id": "lincoln",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "But the skill was real enough. In 1992, the National Wrestling Hall of Fame honoured him as an Outstanding American.",
+   "shot": "medium",
+   "focus": "lincoln",
+   "actors": [
+    {
+     "id": "lincoln",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "show",
+     "hold": {
+      "type": "trophy",
+      "scale": 0.45
+     },
+     "outfit": "suit",
+     "shirt": "#1E1E2A",
+     "pants": "#1E1E2A",
+     "beard": "beard",
+     "beard_color": "#14100E",
+     "acc": [
+      "tophat"
+     ],
+     "hat_color": "#14100E"
+    }
+   ],
+   "stat": {
+    "text": "1992",
+    "sub": "hall of fame"
+   }
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "ABRAHAM LINCOLN",
+    "text": "THE WRESTLER PRESIDENT"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

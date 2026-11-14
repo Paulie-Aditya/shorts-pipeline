@@ -1,0 +1,203 @@
+{
+ "id": "39_mammoths_pyramids",
+ "style": "history_shorts",
+ "title": "Mammoths Were Still Alive After the Great Pyramid Was Built #shorts",
+ "description": "The last woolly mammoths lived on Wrangel Island in the Arctic until about 4,000 years ago, centuries after the Great Pyramid of Giza was finished.\n\nSources: Gizmodo, Business Insider, Cell (2024, Wrangel Island mammoth genomes), Explorersweb.",
+ "tags": [
+  "woolly mammoth",
+  "pyramids",
+  "ancient egypt",
+  "history timeline",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What's the most surprising 'same time in history' fact you know?",
+ "cast": {
+  "builder": {
+   "skin": "#B97A4A",
+   "hair": null,
+   "shirt": "#E8E2D0",
+   "outfit": "tunic",
+   "pants": "#C9B48A"
+  },
+  "scientist": {
+   "skin": "#F6D7BF",
+   "hair": "ponytail",
+   "hair_color": "#C98B3A",
+   "shirt": "#5A7FB0",
+   "outfit": "coat",
+   "pants": "#3D3D46",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Woolly mammoths were still alive *after* the Great Pyramid was built.",
+   "scene": "desert",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "builder",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "The Great Pyramid of Giza was finished around twenty five sixty B.C.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "builder",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "show",
+     "hold": {
+      "type": "box",
+      "text": "",
+      "scale": 0.35
+     }
+    }
+   ],
+   "stat": {
+    "text": "2560 BC",
+    "sub": "great pyramid"
+   }
+  },
+  {
+   "text": "Most mammoths had died out long before that. But not all of them.",
+   "scene": "mountain",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "builder",
+     "x": 0.5,
+     "remove": true
+    }
+   ],
+   "props": [
+    {
+     "id": "sk",
+     "type": "skull",
+     "x": 0.5,
+     "y": -20,
+     "scale": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Far to the north, off the coast of Siberia, is Wrangel Island.",
+   "scene": "map",
+   "label": "@generic:Wrangel",
+   "props": [
+    {
+     "id": "pn",
+     "type": "pin",
+     "x": 0.5,
+     "y": -300,
+     "scale": 0.8
+    }
+   ]
+  },
+  {
+   "text": "When the sea rose after the last ice age, a small group of mammoths was cut off there.",
+   "scene": "sea",
+   "shot": "wide",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "And they kept going. For thousands of years. Shrinking in number, but surviving.",
+   "scene": "mountain",
+   "shot": "wide",
+   "stat": {
+    "text": "{n} yrs",
+    "count_from": 0,
+    "count_to": 6000,
+    "sub": "alone on the island"
+   }
+  },
+  {
+   "text": "Scientists date the last ones to about four thousand years ago. Around two thousand B.C.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": "scientist",
+   "lower": "Wrangel Island, Arctic",
+   "actors": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "show",
+     "hold": {
+      "type": "skull",
+      "scale": 0.4
+     }
+    }
+   ],
+   "stat": {
+    "text": "~2000 BC",
+    "sub": "last mammoths"
+   }
+  },
+  {
+   "text": "That's roughly five hundred years after the Great Pyramid was finished.",
+   "scene": "desert",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "remove": true
+    },
+    {
+     "id": "builder",
+     "x": 0.5,
+     "expr": "dazed",
+     "hold": null
+    }
+   ],
+   "stat": {
+    "text": "~{n}",
+    "count_from": 0,
+    "count_to": 500,
+    "sub": "years later"
+   }
+  },
+  {
+   "text": "What finally killed them is still a mystery. Humans don't seem to have reached the island until after they were gone.",
+   "scene": "museum",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "sk2",
+     "type": "skull",
+     "x": 0.5,
+     "y": -100,
+     "scale": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "2560 BC  >  ~2000 BC",
+    "text": "MAMMOTHS OUTLIVED THE PYRAMID"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

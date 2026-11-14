@@ -1,0 +1,222 @@
+{
+ "id": "10_violet_jessop",
+ "style": "history_shorts",
+ "title": "She Survived the Titanic. And Its Two Sister Ships #shorts",
+ "description": "Violet Jessop worked as a stewardess on all three Olympic-class liners, and was aboard for each one's disaster.\n\nSources: Wikipedia (Violet Jessop; Olympic-Hawke collision), History UK, Today I Found Out.",
+ "tags": [
+  "titanic",
+  "violet jessop",
+  "britannic",
+  "olympic",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Would you have gone back to sea after the Titanic?",
+ "cast": {
+  "violet": {
+   "skin": "#F6D7BF",
+   "hair": "bun",
+   "hair_color": "#4A3526",
+   "shirt": "#1E1E2A",
+   "outfit": "apron",
+   "trim": "#F2EEE6",
+   "pants": "#1E1E2A"
+  }
+ },
+ "lines": [
+  {
+   "text": "One woman was on board the *Titanic* when it sank. And on both of its sister ships when they had disasters too.",
+   "scene": "sea",
+   "shot": "wide",
+   "move": "push",
+   "props": [
+    {
+     "id": "s",
+     "type": "ship",
+     "x": 0.5,
+     "scale": 0.9
+    }
+   ],
+   "actors": [
+    {
+     "id": "violet",
+     "x": 0.5,
+     "y": -60,
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Her name was Violet Jessop, and she was a stewardess for the White Star Line.",
+   "shot": "medium",
+   "focus": "violet",
+   "lower": "Violet Jessop, stewardess",
+   "actors": [
+    {
+     "id": "violet",
+     "x": 0.5,
+     "y": -60,
+     "expr": "happy",
+     "act": "wave"
+    }
+   ]
+  },
+  {
+   "text": "In 1911 she was working on the Olympic, the biggest liner in the world, when it collided with a British warship.",
+   "shot": "wide",
+   "shake": true,
+   "props": [
+    {
+     "id": "s",
+     "type": "ship",
+     "x": 0.35,
+     "scale": 0.8
+    },
+    {
+     "id": "w",
+     "type": "ship",
+     "x": 0.72,
+     "scale": 0.6
+    }
+   ],
+   "stat": {
+    "text": "1911",
+    "sub": "olympic collision"
+   },
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "Nobody died. The ship limped back to port.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "w",
+     "type": "ship",
+     "x": 0.5,
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "violet",
+     "x": 0.5,
+     "y": -60,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "In April 1912, she moved to the brand new sister ship. The Titanic.",
+   "scene": "title",
+   "label": "TITANIC",
+   "shot": "wide",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "When it hit the iceberg, she was ordered into a lifeboat. She survived.",
+   "scene": "sea",
+   "shot": "wide",
+   "red": 0.15,
+   "props": [
+    {
+     "id": "s",
+     "type": "ship",
+     "x": 0.5,
+     "scale": 0.9
+    }
+   ],
+   "actors": [
+    {
+     "id": "violet",
+     "x": 0.5,
+     "y": -60,
+     "expr": "terrified"
+    }
+   ],
+   "stat": {
+    "text": "1912",
+    "sub": "titanic sinks"
+   }
+  },
+  {
+   "text": "Then came the First World War. She served as a nurse on the third sister, the Britannic, now a hospital ship.",
+   "shot": "medium",
+   "focus": "violet",
+   "actors": [
+    {
+     "id": "violet",
+     "x": 0.5,
+     "y": -60,
+     "expr": "determined",
+     "outfit": "dress",
+     "shirt": "#F2EEE6",
+     "pants": "#F2EEE6"
+    }
+   ]
+  },
+  {
+   "text": "In November 1916, the Britannic hit a mine and sank in under an hour.",
+   "shot": "wide",
+   "flash": true,
+   "shake": true,
+   "red": 0.2,
+   "stat": {
+    "text": "1916",
+    "sub": "britannic sinks"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Violet jumped from a lifeboat, hit her head, and survived again.",
+   "shot": "close",
+   "focus": "violet",
+   "actors": [
+    {
+     "id": "violet",
+     "x": 0.5,
+     "y": -60,
+     "expr": "dazed"
+    }
+   ]
+  },
+  {
+   "text": "And she kept working at sea for years after that. She died in 1971, at eighty three.",
+   "scene": "village",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "violet",
+     "x": 0.5,
+     "expr": "happy"
+    }
+   ],
+   "stat": {
+    "text": "3 of 3",
+    "sub": "disasters survived"
+   }
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "MISS UNSINKABLE",
+    "text": "VIOLET JESSOP"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "id": "25_mona_lisa_theft",
+ "style": "history_shorts",
+ "title": "The Theft That Made the Mona Lisa Famous #shorts",
+ "description": "In August 1911, a Louvre handyman walked out with the Mona Lisa under his smock. It was gone for over two years.\n\nSources: History.com, NPR, History Hit, Wikipedia (Vincenzo Peruggia).",
+ "tags": [
+  "mona lisa",
+  "louvre",
+  "art heist",
+  "paris",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Would you have gone to see the empty wall?",
+ "cast": {
+  "peruggia": {
+   "skin": "#F2C79B",
+   "hair": "short",
+   "hair_color": "#14100E",
+   "beard": "mustache",
+   "beard_color": "#14100E",
+   "shirt": "#F2EEE6",
+   "outfit": "labcoat",
+   "pants": "#3D3D46"
+  },
+  "picasso": {
+   "skin": "#E0A878",
+   "hair": "short",
+   "hair_color": "#14100E",
+   "shirt": "#F2EEE6",
+   "outfit": "stripe",
+   "trim": "#1F3B8A",
+   "pants": "#3D3D46"
+  },
+  "guard": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#8B5E3C",
+   "shirt": "#1F2A44",
+   "outfit": "police",
+   "pants": "#1F2A44"
+  }
+ },
+ "lines": [
+  {
+   "text": "The Mona Lisa wasn't the world's most famous painting. Until someone *stole* it.",
+   "scene": "museum",
+   "shot": "wide",
+   "move": "push",
+   "lower": "The Louvre, Paris, 1911",
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "On a Monday in August 1911, when the Louvre was closed, a handyman named Vincenzo Peruggia took it off the wall.",
+   "shot": "wide",
+   "lower": "Vincenzo Peruggia",
+   "actors": [
+    {
+     "id": "peruggia",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "sneak"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "He hid it under his work smock, and walked out.",
+   "shot": "medium",
+   "focus": "peruggia",
+   "actors": [
+    {
+     "id": "peruggia",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "walk",
+     "hold": {
+      "type": "box",
+      "text": "",
+      "scale": 0.4
+     },
+     "exit": "right"
+    }
+   ]
+  },
+  {
+   "text": "Nobody noticed until the next day. Guards assumed it had been taken away to be photographed.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "guard",
+     "x": 0.5,
+     "expr": "bored",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "When they realised, Paris went wild. The Louvre shut for a week. The story was on front pages around the world.",
+   "scene": "newspaper",
+   "label": "MONA LISA STOLEN!"
+  },
+  {
+   "text": "Police even questioned a young artist named Pablo Picasso. He was cleared.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "picasso",
+   "lower": "Pablo Picasso, suspect",
+   "actors": [
+    {
+     "id": "picasso",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "And crowds came to the Louvre, just to stare at the empty space where it used to hang.",
+   "scene": "museum",
+   "shot": "wide",
+   "crowd": {
+    "n": 5,
+    "act": "idle",
+    "expr": "sad"
+   }
+  },
+  {
+   "text": "For over two years, Peruggia kept it in his apartment in Paris.",
+   "scene": "village",
+   "shot": "wide",
+   "crowd": null,
+   "stat": {
+    "text": "2+",
+    "sub": "years missing"
+   },
+   "actors": [
+    {
+     "id": "peruggia",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "show",
+     "hold": {
+      "type": "box",
+      "text": "",
+      "scale": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "text": "In December 1913 he took it to Florence and tried to sell it to an art dealer. The dealer called the police.",
+   "scene": "office_old",
+   "shot": "wide",
+   "lower": "Florence, December 1913",
+   "actors": [
+    {
+     "id": "peruggia",
+     "x": 0.5,
+     "expr": "terrified",
+     "act": "cower",
+     "hold": null
+    }
+   ],
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "The painting came home in January 1914. And now, everyone knew its name.",
+   "scene": "museum",
+   "shot": "wide",
+   "crowd": {
+    "n": 6,
+    "act": "cheer",
+    "expr": "starstruck"
+   },
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "PARIS, 1911",
+    "text": "THE MONA LISA HEIST"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "id": "13_mansa_musa",
+ "style": "history_shorts",
+ "title": "The King Who Gave Away So Much Gold, Prices Fell #shorts",
+ "description": "In 1324, Mansa Musa of Mali passed through Cairo on his way to Mecca and spent so much gold that its value there dropped.\n\nSources: Boston University African Studies Center, Ancient Origins fact check, al-Umari via University of Houston Digital History.",
+ "tags": [
+  "mansa musa",
+  "mali empire",
+  "africa history",
+  "gold",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What would you do with that much gold?",
+ "cast": {
+  "musa": {
+   "skin": "#6B4226",
+   "hair": null,
+   "beard": "beard",
+   "beard_color": "#14100E",
+   "shirt": "#F2EEE6",
+   "outfit": "robe",
+   "trim": "#C9A227",
+   "acc": [
+    "crown"
+   ],
+   "size": 1.1
+  },
+  "trader": {
+   "skin": "#C68B59",
+   "hair": null,
+   "beard": "mustache",
+   "beard_color": "#2A1D17",
+   "shirt": "#3A5A7A",
+   "outfit": "robe",
+   "trim": "#E8E2D0",
+   "acc": [
+    "turban"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "One king spent so much gold in one city that gold itself got *cheaper*.",
+   "scene": "treasury",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "musa",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "wave"
+    }
+   ],
+   "props": [
+    {
+     "id": "ch",
+     "type": "chest",
+     "x": 0.78,
+     "scale": 0.7,
+     "glow": true
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "His name was Mansa Musa, ruler of the Mali Empire in West Africa, which had some of the richest gold fields in the world.",
+   "scene": "map",
+   "label": "@generic:Mali Empire",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In 1324 he set off on pilgrimage to Mecca, with a huge caravan of people, camels, and gold.",
+   "scene": "desert",
+   "shot": "wide",
+   "lower": "Mansa Musa, Mali, 1324",
+   "actors": [
+    {
+     "id": "musa",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "walk"
+    }
+   ],
+   "crowd": {
+    "n": 4,
+    "act": "walk",
+    "expr": "neutral"
+   }
+  },
+  {
+   "text": "On the way he stopped in Cairo. And he spent. And gave. Gifts for officials, for the poor, for almost everyone.",
+   "scene": "palace",
+   "shot": "wide",
+   "crowd": null,
+   "actors": [
+    {
+     "id": "musa",
+     "x": 0.4,
+     "expr": "happy",
+     "act": "show",
+     "hold": {
+      "type": "moneybag",
+      "scale": 0.5
+     }
+    },
+    {
+     "id": "trader",
+     "x": 0.72,
+     "expr": "starstruck"
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "So much gold poured into the city that its value dropped.",
+   "shot": "medium",
+   "focus": "trader",
+   "actors": [
+    {
+     "id": "trader",
+     "x": 0.6,
+     "expr": "shocked"
+    }
+   ],
+   "rain": {
+    "type": "coin",
+    "n": 25
+   }
+  },
+  {
+   "text": "A historian who visited Cairo a few years later, al-Umari, wrote that gold still hadn't recovered its old price.",
+   "scene": "office_old",
+   "shot": "wide",
+   "rain": null,
+   "lower": "al-Umari, historian",
+   "actors": [
+    {
+     "id": "trader",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "think",
+     "hold": {
+      "type": "scroll",
+      "scale": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "text": "How long the slump lasted is argued about. He said twelve years. Some modern historians think it was much shorter.",
+   "shot": "wide",
+   "stat": {
+    "text": "12 yrs?",
+    "sub": "historians disagree"
+   }
+  },
+  {
+   "text": "Either way, the story spread. Mansa Musa appeared on a famous European map, sitting on a throne, holding a gold nugget.",
+   "scene": "museum",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "musa",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "show",
+     "hold": {
+      "type": "coin",
+      "scale": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "text": "Back home, he built mosques and helped turn Timbuktu into a centre of learning.",
+   "scene": "temple",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "musa",
+     "x": 0.5,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "MALI, 1324",
+    "text": "MANSA MUSA'S GOLD"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

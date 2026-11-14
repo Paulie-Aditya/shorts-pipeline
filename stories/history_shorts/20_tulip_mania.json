@@ -1,0 +1,205 @@
+{
+ "id": "20_tulip_mania",
+ "style": "history_shorts",
+ "title": "One Tulip Bulb Cost as Much as a House #shorts",
+ "description": "In the 1630s, rare tulip bulbs in the Dutch Republic sold for astonishing prices. Then, in February 1637, the market collapsed.\n\nSources: Smithsonian Magazine, Anne Goldgar, Tulipmania (2007), Wikipedia (Tulip mania).",
+ "tags": [
+  "tulip mania",
+  "dutch golden age",
+  "bubble",
+  "economics",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What's today's tulip? Name it.",
+ "cast": {
+  "trader": {
+   "skin": "#F6D7BF",
+   "hair": "long",
+   "hair_color": "#8B5E3C",
+   "beard": "mustache",
+   "beard_color": "#8B5E3C",
+   "shirt": "#1E1E2A",
+   "outfit": "coat",
+   "trim": "#F2EEE6",
+   "pants": "#1E1E2A",
+   "acc": [
+    "tophat"
+   ],
+   "hat_color": "#1E1E2A"
+  },
+  "grower": {
+   "skin": "#F2C79B",
+   "hair": "cap",
+   "hair_color": "#C98B3A",
+   "shirt": "#7A8B5C",
+   "outfit": "apron",
+   "trim": "#5A4030",
+   "pants": "#4A3A2E"
+  }
+ },
+ "lines": [
+  {
+   "text": "People once paid the price of a *house* for one flower bulb.",
+   "scene": "garden",
+   "shot": "wide",
+   "move": "push",
+   "lower": "Dutch Republic, 1630s",
+   "props": [
+    {
+     "id": "pl",
+     "type": "plant",
+     "x": 0.5,
+     "y": -60,
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "trader",
+     "x": 0.72,
+     "expr": "starstruck"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In the 1600s, tulips were new in Europe, and the Dutch were obsessed with them.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "grower",
+     "x": 0.3,
+     "expr": "happy",
+     "act": "show",
+     "hold": {
+      "type": "plant",
+      "scale": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "text": "The most prized were the striped ones. Nobody knew it then, but the stripes came from a virus.",
+   "shot": "medium",
+   "focus": "grower",
+   "actors": [
+    {
+     "id": "grower",
+     "x": 0.3,
+     "expr": "love",
+     "hold": null
+    }
+   ],
+   "props": [
+    {
+     "id": "pl",
+     "type": "plant",
+     "x": 0.55,
+     "y": -60,
+     "scale": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Bulbs were traded in taverns, on paper, often before they'd even been dug up.",
+   "scene": "office_old",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "trader",
+     "x": 0.35,
+     "expr": "smug",
+     "act": "show",
+     "hold": {
+      "type": "letter",
+      "text": "1 BULB",
+      "scale": 0.28
+     }
+    },
+    {
+     "id": "grower",
+     "x": 0.7,
+     "expr": "starstruck"
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "The most famous bulb, the Semper Augustus, was said to be offered for up to ten thousand guilders. Enough, by some accounts, for a grand Amsterdam house.",
+   "shot": "medium",
+   "focus": "trader",
+   "stat": {
+    "text": "10,000",
+    "sub": "guilders, reportedly"
+   }
+  },
+  {
+   "text": "Then, in February 1637, buyers stopped showing up. Prices crashed almost overnight.",
+   "shot": "wide",
+   "red": 0.2,
+   "shake": true,
+   "actors": [
+    {
+     "id": "trader",
+     "x": 0.35,
+     "expr": "terrified",
+     "hold": null
+    },
+    {
+     "id": "grower",
+     "x": 0.7,
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "For centuries it was told as the first great financial bubble, that ruined the whole country.",
+   "scene": "newspaper",
+   "label": "TULIP CRASH RUINS NATION?"
+  },
+  {
+   "text": "But historian Anne Goldgar went through the Dutch archives, and couldn't find a single bankruptcy caused by tulips.",
+   "scene": "museum",
+   "shot": "wide",
+   "stat": {
+    "text": "0",
+    "sub": "bankruptcies found"
+   }
+  },
+  {
+   "text": "It hit a fairly small group of traders. Much of the panic story came from preachy pamphlets, and a book written two hundred years later.",
+   "shot": "medium",
+   "focus": "trader",
+   "actors": [
+    {
+     "id": "trader",
+     "x": 0.5,
+     "expr": "sad",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "THE NETHERLANDS, 1637",
+    "text": "TULIP MANIA"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

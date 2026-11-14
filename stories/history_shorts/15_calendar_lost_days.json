@@ -1,0 +1,181 @@
+{
+ "id": "15_calendar_lost_days",
+ "style": "history_shorts",
+ "title": "Britain Skipped 11 Days in 1752 #shorts",
+ "description": "In 1752 Britain switched to the Gregorian calendar, so Wednesday 2 September was followed by Thursday 14 September.\n\nSources: Historic UK, History Today, Mental Floss, Robert Poole, 'Give us our eleven days!' (Past & Present).",
+ "tags": [
+  "calendar",
+  "gregorian calendar",
+  "1752",
+  "britain",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "If you lost 11 days, which ones would you skip?",
+ "cast": {
+  "clerk": {
+   "skin": "#F2C79B",
+   "hair": "balding",
+   "hair_color": "#BDBDBD",
+   "shirt": "#4A3A2E",
+   "outfit": "suit",
+   "pants": "#4A3A2E"
+  },
+  "farmer": {
+   "skin": "#E0A878",
+   "hair": "cap",
+   "hair_color": "#3A2A1E",
+   "shirt": "#7A8B5C",
+   "outfit": "vest",
+   "trim": "#5A4030",
+   "pants": "#4A3A2E"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1752, Britain went to bed on September second and woke up on September *fourteenth*.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "lower": "Britain, 1752",
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Eleven days just never happened.",
+   "scene": "title",
+   "label": "SEPT 3-13: CANCELLED",
+   "shot": "wide",
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "Here's why. Britain was still using the old Julian calendar from Roman times, which ran a little too long every year.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "clerk",
+   "actors": [
+    {
+     "id": "clerk",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Over the centuries, it had drifted out of line with the sun and the seasons.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "c",
+     "type": "clock",
+     "x": 0.5,
+     "y": -680,
+     "scale": 0.6,
+     "spin": true
+    }
+   ]
+  },
+  {
+   "text": "Most of Europe had already fixed it back in 1582, with the Gregorian calendar.",
+   "scene": "map",
+   "label": "@generic:Europe",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Britain took another hundred and seventy years. By then it was eleven days behind.",
+   "scene": "office_old",
+   "shot": "wide",
+   "stat": {
+    "text": "11",
+    "sub": "days behind"
+   }
+  },
+  {
+   "text": "So Parliament simply deleted them. Wednesday the second, then Thursday the fourteenth.",
+   "shot": "medium",
+   "focus": "clerk",
+   "actors": [
+    {
+     "id": "clerk",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "show",
+     "hold": {
+      "type": "letter",
+      "text": "2 > 14",
+      "scale": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "text": "You may have heard there were riots, with crowds chanting give us our eleven days.",
+   "scene": "village",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.5,
+     "expr": "angry",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "Historians say that's mostly a myth. It seems to come from a painting by William Hogarth, with that slogan on a banner.",
+   "scene": "museum",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "b",
+     "type": "banner",
+     "x": 0.5,
+     "y": -520,
+     "scale": 0.7,
+     "text": "GIVE US OUR 11 DAYS"
+    }
+   ]
+  },
+  {
+   "text": "There was grumbling. Some people kept celebrating Christmas on the old date for years.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": "farmer",
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "SEPTEMBER 1752",
+    "text": "11 DAYS THAT NEVER HAPPENED"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

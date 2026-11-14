@@ -1,0 +1,237 @@
+{
+ "id": "17_louis_xix",
+ "style": "history_shorts",
+ "title": "The King Who Ruled for 20 Minutes #shorts",
+ "description": "On 2 August 1830, Charles X of France abdicated. His son was king for about 20 minutes before he abdicated too.\n\nSources: Guinness World Records (shortest reign), Wikipedia (Louis Antoine, Duke of Angoulême), Unofficial Royalty.",
+ "tags": [
+  "france",
+  "louis xix",
+  "kings",
+  "july revolution",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What's the most you've done in 20 minutes?",
+ "cast": {
+  "charles": {
+   "skin": "#F6D7BF",
+   "hair": "balding",
+   "hair_color": "#DADADA",
+   "shirt": "#2E4A7A",
+   "outfit": "robe",
+   "trim": "#C9A227",
+   "acc": [
+    "crown"
+   ]
+  },
+  "louis": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#8B5E3C",
+   "shirt": "#1F2A44",
+   "outfit": "coat",
+   "trim": "#C9A227",
+   "pants": "#F2EEE6"
+  }
+ },
+ "lines": [
+  {
+   "text": "One king of France ruled for about *twenty minutes*.",
+   "scene": "throne_room",
+   "shot": "wide",
+   "move": "push",
+   "props": [
+    {
+     "id": "c",
+     "type": "clock",
+     "x": 0.78,
+     "y": -560,
+     "scale": 0.6,
+     "spin": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "louis",
+     "x": 0.4,
+     "expr": "nervous"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "In July 1830, Paris rose up against King Charles the Tenth. Barricades went up in the streets.",
+   "scene": "village",
+   "shot": "wide",
+   "lower": "Paris, July 1830",
+   "crowd": {
+    "n": 5,
+    "act": "cheer",
+    "expr": "angry"
+   },
+   "props": [
+    {
+     "id": "f",
+     "type": "flag",
+     "x": 0.5,
+     "y": -200,
+     "scale": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Within days, Charles knew he'd lost. On August second, he signed his abdication.",
+   "scene": "throne_room",
+   "shot": "medium",
+   "focus": "charles",
+   "crowd": null,
+   "props": [
+    {
+     "id": "c",
+     "type": "clock",
+     "x": 0.5,
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "charles",
+     "x": 0.5,
+     "expr": "sad",
+     "act": "show",
+     "hold": {
+      "type": "letter",
+      "text": "I ABDICATE",
+      "scale": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "text": "That made his son, Louis Antoine, the next king. Louis the Nineteenth.",
+   "shot": "medium",
+   "focus": "louis",
+   "lower": "Louis Antoine, Duke of Angoulême",
+   "actors": [
+    {
+     "id": "charles",
+     "x": 0.5,
+     "remove": true
+    },
+    {
+     "id": "louis",
+     "x": 0.5,
+     "expr": "shocked",
+     "acc": [
+      "crown"
+     ]
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "His reign had begun.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "c",
+     "type": "clock",
+     "x": 0.78,
+     "y": -560,
+     "scale": 0.6,
+     "spin": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "louis",
+     "x": 0.4,
+     "expr": "nervous"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "About twenty minutes later, he signed his own abdication, in favour of his young nephew.",
+   "shot": "close",
+   "focus": "louis",
+   "props": [
+    {
+     "id": "c",
+     "type": "clock",
+     "x": 0.5,
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "louis",
+     "x": 0.5,
+     "expr": "sad",
+     "acc": [],
+     "act": "show",
+     "hold": {
+      "type": "letter",
+      "text": "ME TOO",
+      "scale": 0.5
+     }
+    }
+   ],
+   "stat": {
+    "text": "~20",
+    "sub": "minutes as king"
+   }
+  },
+  {
+   "text": "The nephew never got to rule either. Parliament handed the crown to a cousin, Louis Philippe.",
+   "scene": "palace",
+   "shot": "wide",
+   "crowd": {
+    "n": 4,
+    "act": "cheer",
+    "expr": "happy"
+   }
+  },
+  {
+   "text": "Historians still argue whether Louis the Nineteenth was ever really king. His own document just called him Louis Antoine.",
+   "scene": "museum",
+   "shot": "wide",
+   "crowd": null
+  },
+  {
+   "text": "But his loyal supporters called him king for the rest of his life.",
+   "shot": "medium",
+   "focus": "louis",
+   "actors": [
+    {
+     "id": "louis",
+     "x": 0.5,
+     "expr": "smug",
+     "acc": [
+      "crown"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "2 AUGUST 1830",
+    "text": "KING FOR 20 MINUTES"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

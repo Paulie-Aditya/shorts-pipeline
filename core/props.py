@@ -474,6 +474,14 @@ def prop_apple(cv, pen, p, t, k):
     return 160
 
 
+def prop_meat(cv, pen, p, t, k):  # a raw steak/chunk (Kentucky meat shower); "color" to tint
+    shape(cv, pen, poly_path([(-70, -20), (-60, -80), (-10, -105), (55, -90), (75, -40), (50, -5), (-20, 0)]),
+          p.get("color", "#C8414B"), shade_side=1)
+    cv.drawPath(skia.Path().moveTo(-40, -70).quadTo(0, -50, 40, -75), paint(0xFFF2D7C9, stroke=8))
+    cv.drawPath(skia.Path().moveTo(-30, -35).quadTo(10, -20, 45, -40), paint(0xFFF2D7C9, stroke=8))
+    return 110
+
+
 def prop_skull(cv, pen, p, t, k):
     shape(cv, pen, oval_path(0, -110, 90, 85), "#EDE7D9")
     shape(cv, pen, rrect_path(-50, -60, 100, 60, 14), "#EDE7D9")

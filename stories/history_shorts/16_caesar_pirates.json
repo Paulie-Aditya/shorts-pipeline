@@ -1,0 +1,228 @@
+{
+ "id": "16_caesar_pirates",
+ "style": "history_shorts",
+ "title": "Julius Caesar Was Kidnapped by Pirates. He Raised His Own Ransom #shorts",
+ "description": "As a young man, Julius Caesar was captured by pirates. He was insulted by their ransom demand.\n\nSources: Plutarch, Life of Caesar 1-2 (via Livius), Britannica, History.com.",
+ "tags": [
+  "julius caesar",
+  "pirates",
+  "ancient rome",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What would your ransom be? Be honest.",
+ "cast": {
+  "caesar": {
+   "skin": "#F2C79B",
+   "hair": "short",
+   "hair_color": "#3A2A1E",
+   "shirt": "#F2EEE6",
+   "outfit": "toga",
+   "trim": "#7A2E5A",
+   "acc": [
+    "laurel"
+   ]
+  },
+  "pirate": {
+   "skin": "#C68B59",
+   "hair": null,
+   "beard": "beard",
+   "beard_color": "#2A1D17",
+   "shirt": "#7A2E2E",
+   "outfit": "vest",
+   "trim": "#3A2A1E",
+   "pants": "#3D3D46",
+   "acc": [
+    "bandana"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "When pirates kidnapped Julius Caesar, he told them to *raise* his ransom.",
+   "scene": "sea",
+   "shot": "wide",
+   "move": "push",
+   "props": [
+    {
+     "id": "s",
+     "type": "ship",
+     "x": 0.5,
+     "scale": 0.9
+    }
+   ],
+   "actors": [
+    {
+     "id": "caesar",
+     "x": 0.5,
+     "y": -60,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Caesar was in his twenties, sailing across the Aegean Sea, when pirates captured his ship.",
+   "shot": "wide",
+   "lower": "Aegean Sea, around 75 BC",
+   "actors": [
+    {
+     "id": "pirate",
+     "x": 0.35,
+     "y": -60,
+     "expr": "evil",
+     "act": "attack"
+    },
+    {
+     "id": "caesar",
+     "x": 0.68,
+     "y": -60,
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "They demanded twenty talents of silver. A fortune.",
+   "shot": "medium",
+   "focus": "pirate",
+   "stat": {
+    "text": "20",
+    "sub": "talents"
+   },
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "According to the historian Plutarch, Caesar laughed. Did they not know who he was? Ask for fifty.",
+   "scene": "army_camp",
+   "shot": "medium",
+   "focus": "caesar",
+   "actors": [
+    {
+     "id": "caesar",
+     "x": 0.5,
+     "expr": "laughing",
+     "act": "point"
+    }
+   ],
+   "stat": {
+    "text": "50",
+    "sub": "talents"
+   }
+  },
+  {
+   "text": "While his friends went to raise the money, he stayed with the pirates for over a month.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "caesar",
+     "x": 0.35,
+     "expr": "bored",
+     "act": "sit"
+    },
+    {
+     "id": "pirate",
+     "x": 0.68,
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "He bossed them around. He told them to be quiet when he wanted to sleep. He read them his poems, and called them barbarians when they didn't clap.",
+   "shot": "medium",
+   "focus": "caesar",
+   "actors": [
+    {
+     "id": "caesar",
+     "x": 0.35,
+     "expr": "angry",
+     "act": "talk",
+     "hold": {
+      "type": "scroll",
+      "scale": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "text": "And he joked that one day, he'd come back and have them all executed. They laughed.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "pirate",
+     "x": 0.68,
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "The ransom was paid. Caesar was freed.",
+   "scene": "sea",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "type": "ship",
+     "x": 0.5,
+     "scale": 0.9
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Then he raised a small fleet, sailed back, captured the pirates, and did exactly what he'd promised.",
+   "shot": "wide",
+   "flash": true,
+   "props": [
+    {
+     "id": "s2",
+     "type": "ship",
+     "x": 0.3,
+     "scale": 0.6
+    },
+    {
+     "id": "s",
+     "type": "ship",
+     "x": 0.7,
+     "scale": 0.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "caesar",
+     "x": 0.3,
+     "y": -60,
+     "expr": "evil",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "Historians note the story may be polished. But Plutarch and others tell it the same way.",
+   "scene": "museum",
+   "shot": "wide"
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "JULIUS CAESAR",
+    "text": "HE RAISED HIS OWN RANSOM"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "id": "38_war_of_the_worlds",
+ "style": "history_shorts",
+ "title": "The War of the Worlds Panic Mostly Didn't Happen #shorts",
+ "description": "On 30 October 1938, Orson Welles' radio play about a Martian invasion aired on CBS. The famous nationwide panic was mostly a newspaper story.\n\nSources: Jefferson Pooley and Michael Socolow (Slate, 2013), Poynter, International Journal of Communication.",
+ "tags": [
+  "war of the worlds",
+  "orson welles",
+  "1938",
+  "radio",
+  "history myths",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What modern 'panic' do you think is overblown?",
+ "cast": {
+  "welles": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#2A1D17",
+   "shirt": "#1E1E2A",
+   "outfit": "suit",
+   "pants": "#1E1E2A"
+  },
+  "listener": {
+   "skin": "#F2C79B",
+   "hair": "short",
+   "hair_color": "#8B5E3C",
+   "shirt": "#3A5A7A",
+   "outfit": "collar",
+   "pants": "#3D3D46"
+  }
+ },
+ "lines": [
+  {
+   "text": "The night a radio show made America panic about *Martians*? It mostly didn't happen.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "crowd": {
+    "n": 4,
+    "act": "run",
+    "expr": "terrified"
+   },
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "On the night before Halloween, 1938, a young Orson Welles broadcast The War of the Worlds on CBS radio.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "welles",
+   "lower": "Orson Welles, 23",
+   "crowd": null,
+   "actors": [
+    {
+     "id": "welles",
+     "x": 0.5,
+     "expr": "evil",
+     "act": "talk"
+    }
+   ],
+   "stat": {
+    "text": "1938",
+    "sub": "cbs radio"
+   }
+  },
+  {
+   "text": "It was a drama, done as fake news bulletins. Martians landing in New Jersey.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "tv",
+     "type": "tv",
+     "x": 0.5,
+     "y": -260,
+     "scale": 0.6
+    }
+   ],
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "The next morning, newspapers screamed that the country had panicked. People fleeing, jamming phone lines.",
+   "scene": "newspaper",
+   "label": "RADIO FAKE SCARES NATION"
+  },
+  {
+   "text": "But a ratings survey that night suggested only about two percent of people asked were even listening. Most were tuned to a comedy show.",
+   "scene": "village",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "listener",
+     "x": 0.5,
+     "expr": "bored",
+     "act": "sit"
+    }
+   ],
+   "stat": {
+    "text": "~2%",
+    "sub": "were listening"
+   }
+  },
+  {
+   "text": "The show also said it was fiction, at the start and during the broadcast.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "welles",
+   "actors": [
+    {
+     "id": "welles",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "So why the huge headlines? Historians point out that newspapers were losing advertisers to radio, and this was a chance to call radio dangerous.",
+   "scene": "newspaper",
+   "label": "RADIO IS DANGEROUS"
+  },
+  {
+   "text": "Some people really were scared. But a nationwide panic? Mostly a story.",
+   "scene": "village",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "listener",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "The real panic was about fake news. And it was spread by the news.",
+   "shot": "medium",
+   "focus": "listener",
+   "actors": [
+    {
+     "id": "listener",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "think"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "30 OCTOBER 1938",
+    "text": "THE PANIC THAT WASN'T"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

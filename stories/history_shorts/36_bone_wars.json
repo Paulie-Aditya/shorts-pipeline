@@ -1,0 +1,246 @@
+{
+ "id": "36_bone_wars",
+ "style": "history_shorts",
+ "title": "Two Scientists Fought a War Over Dinosaur Bones #shorts",
+ "description": "In the late 1800s, palaeontologists Edward Drinker Cope and Othniel Charles Marsh spent decades sabotaging each other in the American West.\n\nSources: Earth Magazine, Houston Museum of Natural Science, Wikipedia (Bone Wars).",
+ "tags": [
+  "bone wars",
+  "dinosaurs",
+  "cope",
+  "marsh",
+  "palaeontology",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Team Cope or Team Marsh?",
+ "cast": {
+  "cope": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#3A2A1E",
+   "shirt": "#5A4030",
+   "outfit": "suit",
+   "pants": "#5A4030",
+   "beard": "beard",
+   "beard_color": "#3A2A1E"
+  },
+  "marsh": {
+   "skin": "#F2C79B",
+   "hair": "balding",
+   "hair_color": "#8B8B8B",
+   "shirt": "#2B3A4A",
+   "outfit": "suit",
+   "pants": "#2B3A4A",
+   "beard": "long_beard",
+   "beard_color": "#8B8B8B"
+  }
+ },
+ "lines": [
+  {
+   "text": "Two scientists once fought a decades-long *war* over dinosaur bones.",
+   "scene": "dig_site",
+   "shot": "wide",
+   "move": "push",
+   "lower": "The American West, 1870s",
+   "actors": [
+    {
+     "id": "cope",
+     "x": 0.32,
+     "expr": "angry",
+     "act": "point"
+    },
+    {
+     "id": "marsh",
+     "x": 0.68,
+     "expr": "angry",
+     "act": "point"
+    }
+   ],
+   "props": [
+    {
+     "id": "sk",
+     "type": "skull",
+     "x": 0.5,
+     "y": -20,
+     "scale": 0.6
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Edward Drinker Cope and Othniel Charles Marsh started out as friends.",
+   "scene": "museum",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "sk",
+     "type": "skull",
+     "x": 0.5,
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "cope",
+     "x": 0.32,
+     "expr": "happy",
+     "act": "wave"
+    },
+    {
+     "id": "marsh",
+     "x": 0.68,
+     "expr": "happy",
+     "act": "wave"
+    }
+   ]
+  },
+  {
+   "text": "Then Cope rebuilt an ancient sea reptile, and put its head on the end of its *tail*.",
+   "shot": "medium",
+   "focus": "cope",
+   "lower": "Edward Drinker Cope",
+   "actors": [
+    {
+     "id": "cope",
+     "x": 0.32,
+     "expr": "smug",
+     "act": "show",
+     "hold": {
+      "type": "skull",
+      "scale": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "text": "Marsh pointed it out. Cope was humiliated, and tried to buy up every copy of his paper. They never forgave each other.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "cope",
+     "x": 0.32,
+     "expr": "crying",
+     "hold": null
+    },
+    {
+     "id": "marsh",
+     "x": 0.68,
+     "expr": "laughing",
+     "act": "point"
+    }
+   ],
+   "lower": "Othniel Charles Marsh"
+  },
+  {
+   "text": "For the next twenty years, they raced to dig up fossils across the American West.",
+   "scene": "dig_site",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "cope",
+     "x": 0.32,
+     "expr": "determined",
+     "act": "walk"
+    },
+    {
+     "id": "marsh",
+     "x": 0.68,
+     "expr": "determined",
+     "act": "walk"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "They bribed each other's workers, stole finds, attacked each other in print. Marsh's team reportedly blew up a site, so Cope couldn't have it.",
+   "shot": "wide",
+   "flash": true,
+   "shake": true,
+   "actors": [
+    {
+     "id": "marsh",
+     "x": 0.68,
+     "expr": "evil",
+     "act": "cheer"
+    }
+   ],
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "The feud ruined them both, financially and professionally.",
+   "scene": "office_old",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "cope",
+     "x": 0.32,
+     "expr": "sad"
+    },
+    {
+     "id": "marsh",
+     "x": 0.68,
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "But along the way, they named well over a hundred new species. Including Triceratops and Stegosaurus.",
+   "scene": "museum",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "sk",
+     "type": "skull",
+     "x": 0.5,
+     "y": -80,
+     "scale": 0.9
+    }
+   ],
+   "stat": {
+    "text": "100+",
+    "sub": "new species"
+   },
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "The story goes that Cope even left his skull to science, daring Marsh to compare brain sizes. Marsh never took him up on it.",
+   "shot": "medium",
+   "focus": "marsh",
+   "actors": [
+    {
+     "id": "cope",
+     "x": 0.5,
+     "remove": true
+    },
+    {
+     "id": "marsh",
+     "x": 0.68,
+     "expr": "suspicious",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "THE AMERICAN WEST",
+    "text": "THE BONE WARS"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

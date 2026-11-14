@@ -1,0 +1,211 @@
+{
+ "id": "26_defenestration_prague",
+ "style": "history_shorts",
+ "title": "They Threw Officials Out of a Castle Window. All Three Survived #shorts",
+ "description": "On 23 May 1618, Protestant nobles threw two Catholic regents and their secretary out of a window of Prague Castle. It helped start the Thirty Years' War.\n\nSources: Britannica, Wikipedia (Defenestrations of Prague), History Revealed.",
+ "tags": [
+  "prague",
+  "defenestration",
+  "thirty years war",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Angels or a dung heap? Which story do you believe?",
+ "cast": {
+  "slavata": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#4A3526",
+   "beard": "beard",
+   "beard_color": "#4A3526",
+   "shirt": "#1E1E2A",
+   "outfit": "robe",
+   "trim": "#F2EEE6"
+  },
+  "noble": {
+   "skin": "#F2C79B",
+   "hair": "long",
+   "hair_color": "#8B5E3C",
+   "beard": "mustache",
+   "beard_color": "#8B5E3C",
+   "shirt": "#7A2E2E",
+   "outfit": "coat",
+   "trim": "#C9A227",
+   "pants": "#3D3D46"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1618, angry nobles threw three men out of a castle window. *All three* survived.",
+   "scene": "throne_room",
+   "shot": "wide",
+   "move": "push",
+   "lower": "Prague Castle, 23 May 1618",
+   "actors": [
+    {
+     "id": "noble",
+     "x": 0.32,
+     "expr": "angry",
+     "act": "attack"
+    },
+    {
+     "id": "slavata",
+     "x": 0.68,
+     "expr": "terrified",
+     "act": "cower"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Bohemia was split between Catholics and Protestants, and the Protestants felt their rights were being taken away.",
+   "scene": "map",
+   "label": "@generic:Bohemia"
+  },
+  {
+   "text": "So a group of Protestant nobles marched into Prague Castle to confront the Catholic regents.",
+   "scene": "throne_room",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "noble",
+     "x": 0.32,
+     "expr": "angry",
+     "act": "point"
+    },
+    {
+     "id": "slavata",
+     "x": 0.68,
+     "expr": "nervous"
+    }
+   ],
+   "crowd": {
+    "n": 3,
+    "act": "idle",
+    "expr": "angry"
+   }
+  },
+  {
+   "text": "After an argument, they grabbed two regents, Martinitz and Slavata, and threw them out of the window. Then their secretary too.",
+   "shot": "wide",
+   "shake": true,
+   "crowd": null,
+   "actors": [
+    {
+     "id": "slavata",
+     "x": 0.9,
+     "expr": "terrified",
+     "act": "fall",
+     "exit": "right"
+    }
+   ],
+   "sfx": [
+    "whoosh",
+    "fall"
+   ]
+  },
+  {
+   "text": "It was a drop of around twenty metres.",
+   "scene": "mountain",
+   "shot": "wide",
+   "stat": {
+    "text": "~20 m",
+    "sub": "drop"
+   }
+  },
+  {
+   "text": "And all three got up, and got away.",
+   "shot": "medium",
+   "focus": "slavata",
+   "actors": [
+    {
+     "id": "slavata",
+     "x": 0.5,
+     "expr": "dazed",
+     "act": "walk"
+    }
+   ],
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "text": "Catholics said angels, or the Virgin Mary, had caught them.",
+   "scene": "temple",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "slavata",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "pray"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Protestants said they'd landed in a big pile of manure. Historians think that version was probably propaganda.",
+   "scene": "village",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "noble",
+     "x": 0.5,
+     "expr": "laughing",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "The secretary went straight to the emperor. He was later made a noble, with a new title: von Hohenfall. Of the High Fall.",
+   "scene": "palace",
+   "shot": "medium",
+   "focus": "slavata",
+   "actors": [
+    {
+     "id": "noble",
+     "x": 0.5,
+     "remove": true
+    },
+    {
+     "id": "slavata",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "bow"
+    }
+   ],
+   "stat": {
+    "text": "VON HOHENFALL",
+    "sub": "\"of the high fall\""
+   }
+  },
+  {
+   "text": "The revolt that followed helped start the Thirty Years' War.",
+   "scene": "battlefield",
+   "shot": "wide",
+   "red": 0.2,
+   "stat": {
+    "text": "1618-1648",
+    "sub": "thirty years' war"
+   }
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "PRAGUE, 1618",
+    "text": "THE DEFENESTRATION"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

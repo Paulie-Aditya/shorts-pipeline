@@ -1,0 +1,206 @@
+{
+ "id": "21_arkhipov",
+ "style": "history_shorts",
+ "title": "The Officer Who Said No to a Nuclear Torpedo #shorts",
+ "description": "On 27 October 1962, during the Cuban Missile Crisis, a Soviet submarine armed with a nuclear torpedo was trapped by US Navy ships.\n\nSources: National Security Archive (George Washington University), History Hit, Wikipedia (Soviet submarine B-59).",
+ "tags": [
+  "vasili arkhipov",
+  "cuban missile crisis",
+  "cold war",
+  "submarine",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Did you know about Arkhipov before this?",
+ "cast": {
+  "arkhipov": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#4A3526",
+   "shirt": "#1F2A44",
+   "outfit": "uniform",
+   "pants": "#1F2A44",
+   "acc": [
+    "military_cap"
+   ],
+   "hat_color": "#1F2A44"
+  },
+  "savitsky": {
+   "skin": "#F2C79B",
+   "hair": "short",
+   "hair_color": "#14100E",
+   "shirt": "#1F2A44",
+   "outfit": "uniform",
+   "pants": "#1F2A44",
+   "beard": "mustache",
+   "beard_color": "#14100E"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1962, one man's *no* may have stopped a nuclear war.",
+   "scene": "sea",
+   "shot": "wide",
+   "move": "push",
+   "lower": "Near Cuba, 27 October 1962",
+   "stat": {
+    "text": "B-59",
+    "sub": "soviet submarine"
+   },
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "It was the worst day of the Cuban Missile Crisis. Soviet submarine B-59 was hiding underwater, near Cuba.",
+   "scene": "office_old",
+   "shot": "wide",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "savitsky",
+     "x": 0.35,
+     "expr": "nervous"
+    },
+    {
+     "id": "arkhipov",
+     "x": 0.68,
+     "expr": "neutral"
+    }
+   ]
+  },
+  {
+   "text": "On board was a torpedo with a *nuclear* warhead. The Americans didn't know.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.3,
+   "red": 0.2,
+   "stat": {
+    "text": "1",
+    "sub": "nuclear torpedo"
+   }
+  },
+  {
+   "text": "American warships found the sub and began dropping small depth charges, to force it to come up.",
+   "shot": "wide",
+   "shake": true,
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "savitsky",
+     "x": 0.35,
+     "expr": "terrified",
+     "act": "tremble"
+    },
+    {
+     "id": "arkhipov",
+     "x": 0.68,
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "By crew accounts, they'd lost contact with Moscow. It was hot, the air was running out, and they couldn't tell if the war had already started.",
+   "shot": "medium",
+   "focus": "savitsky",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "savitsky",
+     "x": 0.35,
+     "expr": "angry",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "According to crew accounts, the captain, Valentin Savitsky, wanted to fire.",
+   "shot": "close",
+   "focus": "savitsky",
+   "lower": "Captain Valentin Savitsky",
+   "red": 0.3,
+   "actors": [
+    {
+     "id": "savitsky",
+     "x": 0.35,
+     "expr": "angry",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "But on this sub, a launch needed three senior officers to agree. The third was Vasili Arkhipov.",
+   "shot": "medium",
+   "focus": "arkhipov",
+   "lower": "Vasili Arkhipov",
+   "actors": [
+    {
+     "id": "arkhipov",
+     "x": 0.68,
+     "expr": "determined"
+    }
+   ],
+   "stat": {
+    "text": "2 of 3",
+    "sub": "said yes"
+   }
+  },
+  {
+   "text": "He said no. And he talked the captain into surfacing instead.",
+   "shot": "close",
+   "focus": "arkhipov",
+   "actors": [
+    {
+     "id": "arkhipov",
+     "x": 0.68,
+     "expr": "determined",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "The sub came up surrounded by American ships. Nobody fired. It turned for home.",
+   "scene": "sea",
+   "shot": "wide",
+   "stat": {
+    "text": "0",
+    "sub": "shots fired"
+   },
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "The world only learned the full story decades later.",
+   "scene": "museum",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "arkhipov",
+     "x": 0.5,
+     "expr": "neutral"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "27 OCTOBER 1962",
+    "text": "THE MAN WHO SAID NO"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

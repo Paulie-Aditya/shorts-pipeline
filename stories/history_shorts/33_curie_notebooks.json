@@ -1,0 +1,207 @@
+{
+ "id": "33_curie_notebooks",
+ "style": "history_shorts",
+ "title": "Marie Curie's Notebooks Are Still Radioactive #shorts",
+ "description": "More than a century later, Marie Curie's papers are kept in lead-lined boxes in Paris, and readers must sign a waiver.\n\nSources: Business Insider, Christian Science Monitor, Bibliothèque nationale de France (via press reports).",
+ "tags": [
+  "marie curie",
+  "radioactivity",
+  "science history",
+  "radium",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Would you sign the waiver to read them?",
+ "cast": {
+  "curie": {
+   "skin": "#F6D7BF",
+   "hair": "bun",
+   "hair_color": "#8B8B7A",
+   "shirt": "#1E1E2A",
+   "outfit": "dress",
+   "pants": "#1E1E2A"
+  },
+  "reader": {
+   "skin": "#C68B59",
+   "hair": "short",
+   "hair_color": "#14100E",
+   "shirt": "#F2EEE6",
+   "outfit": "labcoat",
+   "pants": "#3D3D46",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Marie Curie's notebooks are still *radioactive*.",
+   "scene": "museum",
+   "shot": "wide",
+   "move": "push",
+   "props": [
+    {
+     "id": "ch",
+     "type": "chest",
+     "x": 0.5,
+     "scale": 0.8,
+     "glow": true
+    }
+   ],
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "Marie Curie discovered two new elements, polonium and radium, and won two Nobel Prizes, in two different sciences.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "curie",
+   "lower": "Marie Curie",
+   "actors": [
+    {
+     "id": "curie",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "show",
+     "hold": {
+      "type": "potion",
+      "scale": 0.45
+     }
+    }
+   ],
+   "stat": {
+    "text": "2",
+    "sub": "nobel prizes"
+   }
+  },
+  {
+   "text": "Back then, nobody understood how dangerous radiation was. She worked with radium with no protection at all.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "p1",
+     "type": "potion",
+     "x": 0.75,
+     "y": -60,
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "curie",
+     "x": 0.4,
+     "expr": "neutral",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "She reportedly kept samples in her pockets, and noted that they glowed in the dark.",
+   "shot": "close",
+   "focus": "curie",
+   "actors": [
+    {
+     "id": "curie",
+     "x": 0.4,
+     "expr": "starstruck"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Her papers, her furniture, even her cookbooks, picked up radioactive dust.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "bk",
+     "type": "book",
+     "x": 0.75,
+     "y": -60,
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "curie",
+     "x": 0.4,
+     "expr": "neutral"
+    }
+   ]
+  },
+  {
+   "text": "She died in 1934, most likely from years of radiation exposure.",
+   "scene": "temple",
+   "shot": "wide",
+   "stat": {
+    "text": "1934",
+    "sub": "marie curie dies"
+   }
+  },
+  {
+   "text": "Today her notebooks are kept at France's national library, in lead-lined boxes.",
+   "scene": "museum",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "ch",
+     "type": "chest",
+     "x": 0.5,
+     "scale": 0.8,
+     "glow": true
+    }
+   ]
+  },
+  {
+   "text": "To read them, you sign a waiver and put on protective gear.",
+   "shot": "medium",
+   "focus": "reader",
+   "lower": "France's national library, Paris",
+   "actors": [
+    {
+     "id": "reader",
+     "x": 0.35,
+     "expr": "nervous",
+     "act": "show",
+     "hold": {
+      "type": "letter",
+      "text": "WAIVER",
+      "scale": 0.35
+     }
+    }
+   ]
+  },
+  {
+   "text": "The radium in them has a half-life of about sixteen hundred years. So they'll stay radioactive for a very long time.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "reader",
+     "x": 0.35,
+     "expr": "shocked",
+     "hold": null
+    }
+   ],
+   "stat": {
+    "text": "~1,600",
+    "sub": "year half-life"
+   }
+  },
+  {
+   "text": "Wait, that happened? It really did.",
+   "card": {
+    "top": "PARIS",
+    "text": "THE GLOWING NOTEBOOKS"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}
