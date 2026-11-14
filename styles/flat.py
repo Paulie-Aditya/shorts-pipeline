@@ -47,7 +47,7 @@ class Flat(Style):
     pen = Pen("color", ink=INK, outline=4.5)
     bg = 0xFFF4EBDD
     shadow = 0xFF2B2B3A
-    voice, speed = "am_michael", 1.05
+    voice, speed = "bm_george+bm_fable", 1.05  # Wait, That Happened?'s own narrator (blend: no stock Kokoro voice)
     gap = 0.22
     lead_in = 0.3
     tail = 2.0

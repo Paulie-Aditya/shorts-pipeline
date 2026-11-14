@@ -35,8 +35,11 @@ def clean_for_speech(text):
     return t
 
 
-def synth(text, voice="am_michael", speed=1.1, lang="en-us"):
-    """Return float32 mono audio at 24 kHz, trimmed of leading/trailing silence."""
+def synth(text, voice="am_michael", speed=1.1, lang=None):
+    """Return float32 mono audio at 24 kHz, trimmed of leading/trailing silence.
+    British voices (bf_/bm_, or a blend of only British voices) are spoken with en-gb pronunciation."""
+    if lang is None:
+        lang = "en-gb" if all(p.strip().startswith("b") for p in voice.split("+")) else "en-us"
     spoken = clean_for_speech(text)
     key = hashlib.md5(f"{voice}|{speed}|{lang}|{spoken}".encode()).hexdigest()[:16]
     path = CACHE / "tts" / f"{key}.wav"

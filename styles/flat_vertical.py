@@ -30,7 +30,7 @@ class FlatVertical(Flat):
     default_move = "push"
     captions = True
     caption_words = 3
-    voice, speed = "am_michael", 1.08
+    voice, speed = "bm_george+bm_fable", 1.05  # Wait, That Happened?'s own narrator (blend: no stock Kokoro voice)
     span = 640  # world units the x 0..1 actor/prop scale covers (about one wide frame)
 
     def wx(self, x):

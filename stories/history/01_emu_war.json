@@ -1028,9 +1028,5 @@
    ],
    "hold": 1.0
   }
- ],
- "narrator": {
-  "voice": "am_michael",
-  "speed": 1.0
- }
+ ]
 }
