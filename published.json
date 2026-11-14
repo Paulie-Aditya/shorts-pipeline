@@ -215,7 +215,21 @@
       "at": "2026-11-13T15:32:07+00:00",
       "id": "17913411669307953",
       "url": "https://www.instagram.com/reel/Dfr9W9uCTYa/"
+    },
+    "74_last_slice_2b": {
+      "at": "2026-11-14T15:32:00+00:00",
+      "id": "17919686460532024",
+      "url": "https://www.instagram.com/reel/DfuiJ4CFfZu/"
     }
   },
-  "choices": {}
+  "choices": {
+    "73_last_slice_1": {
+      "winner": "B",
+      "votes": {
+        "A": 0,
+        "B": 7
+      },
+      "at": "2026-11-14T15:31:18+00:00"
+    }
+  }
 }
