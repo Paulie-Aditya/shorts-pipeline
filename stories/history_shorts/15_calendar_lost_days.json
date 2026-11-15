@@ -36,7 +36,7 @@
  },
  "lines": [
   {
-   "text": "In 1752, Britain went to bed on September second and woke up on September *fourteenth*.",
+   "text": "Britain went to bed on September second, and woke up on September *fourteenth*.",
    "scene": "village",
    "shot": "wide",
    "move": "push",
