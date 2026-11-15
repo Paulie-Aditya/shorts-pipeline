@@ -167,10 +167,11 @@
    ]
   },
   {
-   "text": "Wait, that happened? It really did.",
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
    "card": {
     "top": "SEPTEMBER 1752",
-    "text": "11 DAYS THAT NEVER HAPPENED"
+    "text": "11 DAYS THAT NEVER HAPPENED",
+    "cta": "Follow for more"
    },
    "sfx": [
     "stinger"

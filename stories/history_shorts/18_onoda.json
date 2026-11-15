@@ -214,10 +214,11 @@
    }
   },
   {
-   "text": "Wait, that happened? It really did.",
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
    "card": {
     "top": "HIROO ONODA",
-    "text": "THE WAR THAT DIDN'T END"
+    "text": "THE WAR THAT DIDN'T END",
+    "cta": "Follow for more"
    },
    "sfx": [
     "stinger"

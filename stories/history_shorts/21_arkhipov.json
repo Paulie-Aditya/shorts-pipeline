@@ -192,10 +192,11 @@
    ]
   },
   {
-   "text": "Wait, that happened? It really did.",
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
    "card": {
     "top": "27 OCTOBER 1962",
-    "text": "THE MAN WHO SAID NO"
+    "text": "THE MAN WHO SAID NO",
+    "cta": "Follow for more"
    },
    "sfx": [
     "stinger"

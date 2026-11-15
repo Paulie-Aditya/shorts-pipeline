@@ -191,10 +191,11 @@
    ]
   },
   {
-   "text": "Wait, that happened? It really did.",
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
    "card": {
     "top": "THE NETHERLANDS, 1637",
-    "text": "TULIP MANIA"
+    "text": "TULIP MANIA",
+    "cta": "Follow for more"
    },
    "sfx": [
     "stinger"

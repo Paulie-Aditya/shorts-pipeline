@@ -189,10 +189,11 @@
    ]
   },
   {
-   "text": "Wait, that happened? It really did.",
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
    "card": {
     "top": "2560 BC  >  ~2000 BC",
-    "text": "MAMMOTHS OUTLIVED THE PYRAMID"
+    "text": "MAMMOTHS OUTLIVED THE PYRAMID",
+    "cta": "Follow for more"
    },
    "sfx": [
     "stinger"

@@ -223,10 +223,11 @@
    ]
   },
   {
-   "text": "Wait, that happened? It really did.",
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
    "card": {
     "top": "LONDON, ARIZONA",
-    "text": "THE BRIDGE THAT MOVED"
+    "text": "THE BRIDGE THAT MOVED",
+    "cta": "Follow for more"
    },
    "sfx": [
     "stinger"

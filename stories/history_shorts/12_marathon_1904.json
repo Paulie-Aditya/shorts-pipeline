@@ -222,10 +222,11 @@
    }
   },
   {
-   "text": "Wait, that happened? It really did.",
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
    "card": {
     "top": "ST. LOUIS, 1904",
-    "text": "THE WORST MARATHON EVER"
+    "text": "THE WORST MARATHON EVER",
+    "cta": "Follow for more"
    },
    "sfx": [
     "stinger"

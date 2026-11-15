@@ -155,10 +155,11 @@
    ]
   },
   {
-   "text": "Wait, that happened? It really did.",
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
    "card": {
     "top": "30 OCTOBER 1938",
-    "text": "THE PANIC THAT WASN'T"
+    "text": "THE PANIC THAT WASN'T",
+    "cta": "Follow for more"
    },
    "sfx": [
     "stinger"

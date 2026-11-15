@@ -208,10 +208,11 @@
    }
   },
   {
-   "text": "Wait, that happened? It really did.",
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
    "card": {
     "top": "MISS UNSINKABLE",
-    "text": "VIOLET JESSOP"
+    "text": "VIOLET JESSOP",
+    "cta": "Follow for more"
    },
    "sfx": [
     "stinger"

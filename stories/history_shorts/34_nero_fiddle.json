@@ -184,10 +184,11 @@
    ]
   },
   {
-   "text": "Wait, that happened? It really did.",
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
    "card": {
     "top": "ROME, 64 AD",
-    "text": "NO FIDDLE"
+    "text": "NO FIDDLE",
+    "cta": "Follow for more"
    },
    "sfx": [
     "stinger"

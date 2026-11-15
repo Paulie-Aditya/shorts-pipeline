@@ -214,10 +214,11 @@
    "shot": "wide"
   },
   {
-   "text": "Wait, that happened? It really did.",
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
    "card": {
     "top": "JULIUS CAESAR",
-    "text": "HE RAISED HIS OWN RANSOM"
+    "text": "HE RAISED HIS OWN RANSOM",
+    "cta": "Follow for more"
    },
    "sfx": [
     "stinger"

@@ -161,10 +161,11 @@
    ]
   },
   {
-   "text": "Wait, that happened? It really did.",
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
    "card": {
     "top": "1096  >  1325",
-    "text": "OXFORD CAME FIRST"
+    "text": "OXFORD CAME FIRST",
+    "cta": "Follow for more"
    },
    "sfx": [
     "stinger"

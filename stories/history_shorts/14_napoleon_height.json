@@ -161,10 +161,11 @@
    ]
   },
   {
-   "text": "Wait, that happened? It really did.",
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
    "card": {
     "top": "NAPOLEON BONAPARTE",
-    "text": "AVERAGE HEIGHT, ACTUALLY"
+    "text": "AVERAGE HEIGHT, ACTUALLY",
+    "cta": "Follow for more"
    },
    "sfx": [
     "stinger"

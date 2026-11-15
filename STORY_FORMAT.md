@@ -109,6 +109,7 @@ Many are added automatically (pops, boings, whooshes on scene changes, thuds on 
   `"dark": 0..1` (lights off), `"flicker": true`, `"red": 0..1` (red tint), `"glitch": true`.
 - **history** and **history_shorts**: `"card": {"top": "Chapter 2", "text": "Declaring War"}`, `"lower": "Sir George Pearce, Minister of Defence"`,
   `"stat": {"text": "{n}", "count_from": 0, "count_to": 20000, "sub": "emus"}`.
+  history_shorts only: `"cta": "Follow for more"` on the end card adds a pulsing red button under it.
 
 ## Voices (Kokoro, free and local)
 Best quality: af_heart, af_bella, af_nicole, am_michael, am_fenrir, am_puck, bm_george, bf_emma.

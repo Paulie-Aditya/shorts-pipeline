@@ -4,6 +4,8 @@ Same scenes, props, cast and line extras as the history style (card, lower, stat
 captions (white, *starred* words yellow). The camera sees about a quarter of each 16:9 scene, so put
 actors and props near the middle (x 0.2-0.8) for wide shots, and keep any one shot to 1-2 actors.
 """
+import math
+
 import skia
 
 from core.common import clamp, draw_text_outlined, ease_out, ease_out_back, font, paint, seeded, with_alpha, wrap_text
@@ -109,6 +111,19 @@ class FlatVertical(Flat):
                 draw_text_outlined(cv, l, 0, 30 + j * 124 - (len(lines) - 1) * 62, f, with_alpha(0xFFFFFFFF, int(255 * a)),
                                    with_alpha(0xFF101525, int(255 * a)), 12, shadow=False)
             cv.restore()
+            if c.get("cta"):  # "follow for more" button under the card; pops in, then pulses gently
+                k2 = ease_out_back(clamp((lt - 0.5) / 0.4))
+                if k2 > 0:
+                    s = c["cta"].upper()
+                    fc = font("Black", 64)
+                    w, h = fc.measureText(s) + 140, 130
+                    pulse = 1 + 0.04 * math.sin(max(0.0, lt - 0.9) * 6)
+                    cv.save(); cv.translate(self.W / 2, self.H * 0.42 + 300 + max(0, len(lines) - 1) * 62)
+                    cv.scale(k2 * pulse, k2 * pulse)
+                    cv.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-w / 2, -h / 2, w, h), h / 2, h / 2),
+                                 paint(with_alpha(RED, int(255 * a))))
+                    cv.drawString(s, -fc.measureText(s) / 2, 23, fc, paint(with_alpha(0xFFFFFFFF, int(255 * a))))
+                    cv.restore()
         if L.get("lower"):
             # place/date tag, top-left under the safe area (the caption owns the lower third)
             a = clamp(lt / 0.3) * clamp((dur - lt) / 0.3)

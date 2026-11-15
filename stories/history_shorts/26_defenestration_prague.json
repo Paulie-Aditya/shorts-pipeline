@@ -197,10 +197,11 @@
    }
   },
   {
-   "text": "Wait, that happened? It really did.",
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
    "card": {
     "top": "PRAGUE, 1618",
-    "text": "THE DEFENESTRATION"
+    "text": "THE DEFENESTRATION",
+    "cta": "Follow for more"
    },
    "sfx": [
     "stinger"

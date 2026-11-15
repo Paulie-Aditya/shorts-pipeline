@@ -196,10 +196,11 @@
    ]
   },
   {
-   "text": "Wait, that happened? It really did.",
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
    "card": {
     "top": "1912-1948",
-    "text": "OLYMPIC ART MEDALS"
+    "text": "OLYMPIC ART MEDALS",
+    "cta": "Follow for more"
    },
    "sfx": [
     "stinger"

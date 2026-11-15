@@ -192,10 +192,11 @@
    ]
   },
   {
-   "text": "Wait, that happened? It really did.",
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
    "card": {
     "top": "SWEDEN, 1967",
-    "text": "DAGEN H"
+    "text": "DAGEN H",
+    "cta": "Follow for more"
    },
    "sfx": [
     "stinger"

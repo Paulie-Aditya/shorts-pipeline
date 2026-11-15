@@ -246,10 +246,11 @@
    }
   },
   {
-   "text": "Wait, that happened? It really did.",
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
    "card": {
     "top": "ZHENG YI SAO",
-    "text": "THE PIRATE WHO RETIRED"
+    "text": "THE PIRATE WHO RETIRED",
+    "cta": "Follow for more"
    },
    "sfx": [
     "stinger"

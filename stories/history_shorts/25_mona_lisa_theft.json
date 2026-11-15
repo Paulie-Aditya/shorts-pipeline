@@ -187,10 +187,11 @@
    ]
   },
   {
-   "text": "Wait, that happened? It really did.",
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
    "card": {
     "top": "PARIS, 1911",
-    "text": "THE MONA LISA HEIST"
+    "text": "THE MONA LISA HEIST",
+    "cta": "Follow for more"
    },
    "sfx": [
     "stinger"

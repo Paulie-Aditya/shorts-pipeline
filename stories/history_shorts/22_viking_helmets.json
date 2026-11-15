@@ -199,10 +199,11 @@
    }
   },
   {
-   "text": "Wait, that happened? It really did.",
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
    "card": {
     "top": "THE VIKING AGE",
-    "text": "NO HORNS. EVER."
+    "text": "NO HORNS. EVER.",
+    "cta": "Follow for more"
    },
    "sfx": [
     "stinger"

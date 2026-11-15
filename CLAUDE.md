@@ -80,7 +80,8 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   (`publish-history.yml`, `--channel history`, `history-videos` release), plus one long-form a week, Sunday 19:00 IST
   (`publish-history-long.yml`, `--channel history_long`, `longform-videos`). Category Education. Sign-in:
   `secrets/youtube_token_history.json` and the `YOUTUBE_TOKEN_HISTORY` secret. Shorts end on the card
-  "Wait, that happened? It really did." and list their sources in the description. Tease each week's long-form topic
+  "Wait, that happened? It really did. Follow for more history that sounds fake." with `"cta": "Follow for more"`
+  (user, 15 Nov: views but few subs; 08 onward have it), and list their sources in the description. Tease each week's long-form topic
   in a short. True stories only: web-search and verify every name, date and number; when sources disagree, say so
   in the script (or pick a hedged figure). Long-form: 1,300-1,800 words, chapters via `card` ("Chapter N").
   The vertical style redraws `title` and `newspaper` to fit; keep stat boxes off faces (they sit at y 400).
