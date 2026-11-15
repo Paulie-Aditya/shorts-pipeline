@@ -61,7 +61,8 @@ expression, act and sound effect the engine supports. Don't invent names that ar
 - **horror_shorts / Rules After Dark Shorts**: one rule, one test, a twist shown on screen, ending on the rule card again
   so it loops. 12-14 lines, 33-45 s. See the horror shorts rules in STORY_FORMAT.md. Posted by
   `.github/workflows/publish-horror.yml` (`python publish.py --channel horror`, videos on the `horror-videos` release),
-  5 a day, each live at its own slot: 09:30/11:00/13:00/17:00/18:00 IST (the user's active windows 9-11, 12-2, 5-6).
+  3 a day, each live at its own slot: 09:30/13:00/17:00 IST, one per active window (9-11, 12-2, 5-6). It was 5 a day
+  until 15 Nov, but every channel's 4th and 5th short of a day got under 30 views (13 of 13), whatever the hour.
   First numbers (11 Nov, ~1h after posting): 04 fifth door 204 views, 01 fourteen stairs 147, the rest under 5.
   Both winners hook on a familiar count in your own house being off by one; 11-30 use that hook for about half.
   13 Nov (23 subs, 3.1k views): 01 stairs 1,360, 08 sleepwalking sister 1,000, 04 fifth door 877, 13 extra
@@ -76,7 +77,7 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   custom thumbnail; needs a phone-verified channel) and `<id>.meta.json` (chapters). 01 Don't Answer posts 14 Nov.
   Stick to what works on the shorts: the family home, counts off by one, family acting wrong at night.
 - **history / Wait, That Happened?** (second channel, 14 Nov): same model as Rules After Dark. Shorts
-  (`stories/history_shorts`, style `history_shorts`, vertical, 45-65 s, 10-13 lines) 5 a day at 10:00/12:30/15:00/17:30/20:00 IST (user, 14 Nov: doubling down on the two YouTube channels)
+  (`stories/history_shorts`, style `history_shorts`, vertical, 45-65 s, 10-13 lines) 3 a day at 10:00/15:00/20:00 IST (5 a day 14-15 Nov; cut to 3 for the same reason as Rules After Dark)
   (`publish-history.yml`, `--channel history`, `history-videos` release), plus one long-form a week, Sunday 19:00 IST
   (`publish-history-long.yml`, `--channel history_long`, `longform-videos`). Category Education. Sign-in:
   `secrets/youtube_token_history.json` and the `YOUTUBE_TOKEN_HISTORY` secret. Shorts end on the card
@@ -91,7 +92,7 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   Scene gotchas: `desert` always has pyramids (Egypt only; use `outback` for other deserts), `ship` is a sailing ship
   (no modern navies), a `hold` stays in the hands until `"hold": null`, and long map labels get clipped.
   01-09 (14 Nov) and 10-39 (14 Nov, topics: Violet Jessop ... mammoths and pyramids) are written; at 5 a day,
-  39 shorts last until about 22 Nov, so write the next batch before then. Don't repeat a topic.
+  39 shorts last until about 25 Nov, so write the next batch before then. Don't repeat a topic.
 - Profile pictures: `assets/branding/*_profile.png` (made by `assets/branding/pfp.py`); uploaded by hand in
   YouTube Studio (the API can't set them).
 - Vary every episode (premise, scenes, structure) because YouTube demonetises near-identical

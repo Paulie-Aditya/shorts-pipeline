@@ -1,6 +1,7 @@
 name: publish-horror
-# Rules After Dark: 5 horror shorts a day, each posted live (never YouTube-scheduled) at its own time,
-# in the user's most active windows (9-11, 12-2, 5-6 IST): 09:30, 11:00, 13:00, 17:00, 18:00 IST.
+# Rules After Dark: 3 horror shorts a day, each posted live (never YouTube-scheduled) at its own time,
+# one per active window (9-11, 12-2, 5-6 IST): 09:30, 13:00, 17:00 IST. (Was 5 a day until 15 Nov:
+# the 4th and 5th of a day got under 30 views each, 13 of 13.)
 # --slots posts only while today's count is below the slots that have come round, so a late or skipped
 # run is made up by the next one, and a duplicate run does nothing. Crons sit a few minutes after each
 # slot (GitHub drops more runs on the hour), with a backup 20 minutes later; an outside timer may also
@@ -9,14 +10,10 @@ on:
   schedule:
     - cron: "4 4 * * *"    # 09:34 IST
     - cron: "24 4 * * *"   #   backup
-    - cron: "34 5 * * *"   # 11:04 IST
-    - cron: "54 5 * * *"   #   backup
     - cron: "34 7 * * *"   # 13:04 IST
     - cron: "54 7 * * *"   #   backup
     - cron: "34 11 * * *"  # 17:04 IST
     - cron: "54 11 * * *"  #   backup
-    - cron: "34 12 * * *"  # 18:04 IST
-    - cron: "54 12 * * *"  #   backup
   workflow_dispatch:
     inputs:
       count:
@@ -39,11 +36,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      # 5 a day, one per slot (user, 12 Nov: spread across the day, not one batch).
+      # 3 a day, one per slot (user, 15 Nov; was 5).
       COUNT: ${{ inputs.count || '1' }}
-      SLOTS: ${{ (github.event_name == 'schedule' || inputs.scheduled) && '09:30,11:00,13:00,17:00,18:00' || '' }}
+      SLOTS: ${{ (github.event_name == 'schedule' || inputs.scheduled) && '09:30,13:00,17:00' || '' }}
       MIN_GAP: ${{ (github.event_name == 'schedule' || inputs.scheduled) && '0.5' || '0' }}
-      MAX_PER_DAY: ${{ (github.event_name == 'schedule' || inputs.scheduled) && '5' || '0' }}
+      MAX_PER_DAY: ${{ (github.event_name == 'schedule' || inputs.scheduled) && '3' || '0' }}
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4

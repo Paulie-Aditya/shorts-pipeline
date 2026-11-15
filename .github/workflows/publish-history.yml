@@ -1,16 +1,13 @@
 name: publish-history
-# Wait, That Happened? shorts: 5 a day, each posted live at its own slot (10:00, 12:30, 15:00, 17:30, 20:00 IST). Shorts pull
+# Wait, That Happened? shorts: 3 a day, each posted live at its own slot (10:00, 15:00, 20:00 IST; 5 a day until 15 Nov,
+# when the 4th and 5th of each day got almost no views). Shorts pull
 # viewers in; the weekly long-form (publish-history-long.yml) earns. --slots makes late or duplicate runs harmless.
 on:
   schedule:
     - cron: "34 4 * * *"    # 10:04 IST
     - cron: "54 4 * * *"    #   backup
-    - cron: "4 7 * * *"     # 12:34 IST
-    - cron: "24 7 * * *"    #   backup
     - cron: "34 9 * * *"    # 15:04 IST
     - cron: "54 9 * * *"    #   backup
-    - cron: "4 12 * * *"    # 17:34 IST
-    - cron: "24 12 * * *"   #   backup
     - cron: "34 14 * * *"   # 20:04 IST
     - cron: "54 14 * * *"   #   backup
   workflow_dispatch:
@@ -38,9 +35,9 @@ jobs:
       release: history-videos
       outdir: out/history_shorts
       token_file: youtube_token_history.json
-      slots: "10:00,12:30,15:00,17:30,20:00"
+      slots: "10:00,15:00,20:00"
       min_gap: "0.5"
-      max_per_day: "5"
+      max_per_day: "3"
       scheduled: ${{ github.event_name == 'schedule' || inputs.scheduled == true }}
       count: ${{ inputs.count || '1' }}
     secrets:
