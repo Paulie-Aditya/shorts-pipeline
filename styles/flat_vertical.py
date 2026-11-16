@@ -31,7 +31,7 @@ class FlatVertical(Flat):
     default_trans = "cut"
     default_move = "push"
     captions = True
-    caption_words = 3
+    caption_words = 2  # 1-2 word captions (16 Nov test; was 3)
     voice, speed = "bm_george+bm_fable", 1.05  # Wait, That Happened?'s own narrator (blend: no stock Kokoro voice)
     span = 640  # world units the x 0..1 actor/prop scale covers (about one wide frame)
 

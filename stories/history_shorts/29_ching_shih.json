@@ -74,7 +74,7 @@
    ]
   },
   {
-   "text": "She's known as Zheng Yi Sao, or Ching Shih. Her husband led a huge pirate alliance. In 1807, he died.",
+   "text": "Her name was Zheng Yi Sao. When her pirate husband died in 1807, she took command.",
    "shot": "medium",
    "focus": "ching",
    "lower": "Zheng Yi Sao (Ching Shih)",
@@ -88,24 +88,7 @@
    ]
   },
   {
-   "text": "She didn't step aside. She took command.",
-   "shot": "close",
-   "focus": "ching",
-   "actors": [
-    {
-     "id": "ching",
-     "x": 0.5,
-     "y": -60,
-     "expr": "determined",
-     "act": "point"
-    }
-   ],
-   "sfx": [
-    "thud"
-   ]
-  },
-  {
-   "text": "Under her, the fleet grew to hundreds of ships and tens of thousands of pirates. Some estimates say over a thousand ships.",
+   "text": "Under her, the fleet grew to hundreds of ships. Some estimates say over a thousand.",
    "shot": "wide",
    "props": [
     {
@@ -126,10 +109,20 @@
     "count_from": 0,
     "count_to": 1000,
     "sub": "ships, by some estimates"
-   }
+   },
+   "focus": "ching",
+   "actors": [
+    {
+     "id": "ching",
+     "x": 0.5,
+     "y": -60,
+     "expr": "determined",
+     "act": "point"
+    }
+   ]
   },
   {
-   "text": "She ran it with strict rules. Loot was registered and shared. Disobeying orders was punished harshly.",
+   "text": "Her rules were strict. Loot was registered and shared. Disobedience was punished harshly.",
    "scene": "army_camp",
    "shot": "medium",
    "focus": "pirate",
@@ -147,7 +140,7 @@
    ]
   },
   {
-   "text": "The Chinese navy came after her, with help from Portuguese and British ships. They couldn't destroy her fleet.",
+   "text": "The Chinese navy, with Portuguese and British help, couldn't destroy her fleet.",
    "scene": "sea",
    "shot": "wide",
    "shake": true,
@@ -204,7 +197,7 @@
    ]
   },
   {
-   "text": "Most of her pirates were pardoned. And by most accounts, many kept their loot.",
+   "text": "Most of her pirates were pardoned. By most accounts, many kept their loot.",
    "shot": "medium",
    "focus": "ching",
    "actors": [
@@ -224,7 +217,7 @@
    ]
   },
   {
-   "text": "She retired, and by most accounts ran a gambling house. She died in 1844, aged about sixty nine.",
+   "text": "She retired, reportedly ran a gambling house, and died in 1844.",
    "scene": "treasury",
    "shot": "wide",
    "actors": [

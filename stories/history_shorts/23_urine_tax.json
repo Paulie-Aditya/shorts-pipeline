@@ -69,7 +69,7 @@
    ]
   },
   {
-   "text": "Romans used urine for a lot of things. It contains ammonia, so it was great for cleaning.",
+   "text": "Romans used urine for cleaning. It contains ammonia.",
    "scene": "village",
    "shot": "wide",
    "actors": [
@@ -87,7 +87,7 @@
    ]
   },
   {
-   "text": "Laundry workers called fullers soaked dirty togas in it, and stomped on them to get them clean.",
+   "text": "Laundry workers soaked dirty togas in it, and stomped them clean.",
    "shot": "medium",
    "focus": "fuller",
    "actors": [
@@ -104,7 +104,7 @@
    ]
   },
   {
-   "text": "So urine was collected from public toilets and sold. And Emperor Vespasian, who needed money badly, put a tax on it.",
+   "text": "Urine was collected from public toilets and sold. So Emperor Vespasian taxed it.",
    "scene": "treasury",
    "shot": "medium",
    "focus": "vespasian",
@@ -120,7 +120,7 @@
    ]
   },
   {
-   "text": "His son Titus thought this was disgusting. A tax on pee? Beneath an emperor.",
+   "text": "His son Titus thought it was disgusting.",
    "shot": "wide",
    "lower": "Titus, his son",
    "actors": [
@@ -138,7 +138,7 @@
    ]
   },
   {
-   "text": "According to the historian Suetonius, Vespasian held up a coin from the first payment, put it under his son's nose, and asked: does it smell?",
+   "text": "According to Suetonius, Vespasian held a coin from the first payment under his nose, and asked: does it smell?",
    "shot": "medium",
    "focus": 0.5,
    "actors": [
@@ -172,7 +172,7 @@
    ]
   },
   {
-   "text": "That gave us the Latin saying pecunia non olet. Money doesn't stink.",
+   "text": "That gave us the Latin saying: money doesn't stink.",
    "scene": "title",
    "label": "PECUNIA NON OLET",
    "shot": "wide",
@@ -181,7 +181,7 @@
    ]
   },
   {
-   "text": "And Vespasian's name stuck too. Public urinals in France were called vespasiennes. In Italy, vespasiani.",
+   "text": "In France, public urinals were even called vespasiennes.",
    "scene": "village",
    "shot": "wide",
    "actors": [

@@ -55,7 +55,7 @@
    ]
   },
   {
-   "text": "After he died, his height was recorded as five foot two. Sounds tiny.",
+   "text": "His height was recorded as five foot two. Sounds tiny.",
    "shot": "medium",
    "focus": "napoleon",
    "stat": {
@@ -64,7 +64,7 @@
    }
   },
   {
-   "text": "But that was in French feet and inches. And the French inch was longer than the English inch.",
+   "text": "But those were French inches. And a French inch was longer.",
    "scene": "office_old",
    "shot": "wide",
    "props": [
@@ -79,7 +79,7 @@
    ]
   },
   {
-   "text": "Converted, he was about five foot six or seven. Around average for a Frenchman of his time.",
+   "text": "In English units, he was about five foot six or seven. Average for his time.",
    "shot": "wide",
    "stat": {
     "text": "~5'7\"",
@@ -93,7 +93,7 @@
    "shot": "wide"
   },
   {
-   "text": "British cartoonists. Especially one named James Gillray.",
+   "text": "British cartoonists. Especially James Gillray.",
    "scene": "office_old",
    "shot": "medium",
    "focus": "cartoonist",
@@ -108,7 +108,7 @@
    ]
   },
   {
-   "text": "Britain was at war with Napoleon, and Gillray drew him again and again as a tiny, stomping, furious man. Little Boney.",
+   "text": "Britain was at war with him, and Gillray drew him as a tiny, furious man. Little Boney.",
    "shot": "wide",
    "actors": [
     {
@@ -130,25 +130,7 @@
    ]
   },
   {
-   "text": "It didn't help that he was usually surrounded by his Imperial Guard, who had to be tall.",
-   "scene": "army_camp",
-   "shot": "wide",
-   "actors": [
-    {
-     "id": "napoleon",
-     "x": 0.5,
-     "expr": "smug",
-     "size": 1
-    }
-   ],
-   "crowd": {
-    "n": 4,
-    "act": "idle",
-    "expr": "determined"
-   }
-  },
-  {
-   "text": "The cartoons stuck. Two hundred years later, it's still the first thing people think of.",
+   "text": "The cartoons stuck. Two hundred years later, we still believe them.",
    "scene": "museum",
    "shot": "wide",
    "crowd": null,
@@ -156,7 +138,8 @@
     {
      "id": "napoleon",
      "x": 0.5,
-     "expr": "sad"
+     "expr": "sad",
+     "size": 1
     }
    ]
   },

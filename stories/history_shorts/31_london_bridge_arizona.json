@@ -61,7 +61,7 @@
    ]
   },
   {
-   "text": "In the 1960s, the old London Bridge, built in the 1830s, was too weak for modern traffic, and slowly sinking into the Thames.",
+   "text": "In the 1960s, the old London Bridge was slowly sinking into the Thames.",
    "scene": "river",
    "shot": "wide",
    "lower": "London, 1960s",
@@ -77,7 +77,7 @@
    ]
   },
   {
-   "text": "So the City of London did something unusual. It put the bridge up for sale.",
+   "text": "So the City of London put it up for sale.",
    "shot": "wide",
    "props": [
     {
@@ -94,7 +94,7 @@
    ]
   },
   {
-   "text": "In 1968 the buyer was Robert McCulloch, an American businessman building a brand new town in the Arizona desert.",
+   "text": "The buyer was Robert McCulloch, an American building a new town in the Arizona desert.",
    "scene": "office_old",
    "shot": "medium",
    "focus": "mcculloch",
@@ -156,7 +156,7 @@
    ]
   },
   {
-   "text": "Then they were rebuilt, piece by piece, over a new concrete core, in the desert.",
+   "text": "Then rebuilt, piece by piece, in the desert.",
    "scene": "outback",
    "shot": "wide",
    "actors": [
@@ -177,7 +177,7 @@
    ]
   },
   {
-   "text": "It opened in 1971. A canal was dug underneath, so the bridge would have water to cross.",
+   "text": "It opened in 1971, with a canal dug underneath so it had water to cross.",
    "shot": "wide",
    "stat": {
     "text": "1971",
@@ -194,13 +194,22 @@
    ]
   },
   {
-   "text": "There's a popular story that he thought he was buying Tower Bridge. He always denied it.",
+   "text": "A popular story says he thought he was buying Tower Bridge. He always denied it.",
    "scene": "title",
    "label": "TOWER BRIDGE? NO.",
    "shot": "wide"
   },
   {
-   "text": "And it worked. The bridge became one of Arizona's big tourist attractions.",
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "LONDON, ARIZONA",
+    "text": "THE BRIDGE THAT MOVED",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4,
    "scene": "outback",
    "shot": "wide",
    "crowd": {
@@ -221,18 +230,6 @@
      "act": "cheer"
     }
    ]
-  },
-  {
-   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
-   "card": {
-    "top": "LONDON, ARIZONA",
-    "text": "THE BRIDGE THAT MOVED",
-    "cta": "Follow for more"
-   },
-   "sfx": [
-    "stinger"
-   ],
-   "pause": 0.4
   }
  ]
 }

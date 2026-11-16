@@ -67,7 +67,7 @@
    ]
   },
   {
-   "text": "Caesar was in his twenties, sailing across the Aegean Sea, when pirates captured his ship.",
+   "text": "In his twenties, Caesar was captured by pirates in the Aegean Sea.",
    "shot": "wide",
    "lower": "Aegean Sea, around 75 BC",
    "actors": [
@@ -87,7 +87,7 @@
    ]
   },
   {
-   "text": "They demanded twenty talents of silver. A fortune.",
+   "text": "They asked for twenty talents of silver.",
    "shot": "medium",
    "focus": "pirate",
    "stat": {
@@ -99,7 +99,7 @@
    ]
   },
   {
-   "text": "According to the historian Plutarch, Caesar laughed. Did they not know who he was? Ask for fifty.",
+   "text": "According to Plutarch, Caesar laughed. Did they not know who he was? Ask for fifty.",
    "scene": "army_camp",
    "shot": "medium",
    "focus": "caesar",
@@ -117,24 +117,7 @@
    }
   },
   {
-   "text": "While his friends went to raise the money, he stayed with the pirates for over a month.",
-   "shot": "wide",
-   "actors": [
-    {
-     "id": "caesar",
-     "x": 0.35,
-     "expr": "bored",
-     "act": "sit"
-    },
-    {
-     "id": "pirate",
-     "x": 0.68,
-     "expr": "confused"
-    }
-   ]
-  },
-  {
-   "text": "He bossed them around. He told them to be quiet when he wanted to sleep. He read them his poems, and called them barbarians when they didn't clap.",
+   "text": "For over a month, he bossed them around. He read them his poems, and called them barbarians when they didn't clap.",
    "shot": "medium",
    "focus": "caesar",
    "actors": [
@@ -147,11 +130,16 @@
       "type": "scroll",
       "scale": 0.5
      }
+    },
+    {
+     "id": "pirate",
+     "x": 0.68,
+     "expr": "confused"
     }
    ]
   },
   {
-   "text": "And he joked that one day, he'd come back and have them all executed. They laughed.",
+   "text": "He joked that he'd come back and have them all executed. They laughed.",
    "shot": "wide",
    "actors": [
     {
@@ -162,23 +150,7 @@
    ]
   },
   {
-   "text": "The ransom was paid. Caesar was freed.",
-   "scene": "sea",
-   "shot": "wide",
-   "props": [
-    {
-     "id": "s",
-     "type": "ship",
-     "x": 0.5,
-     "scale": 0.9
-    }
-   ],
-   "sfx": [
-    "ding"
-   ]
-  },
-  {
-   "text": "Then he raised a small fleet, sailed back, captured the pirates, and did exactly what he'd promised.",
+   "text": "Once freed, he raised a fleet, captured the pirates, and did exactly what he'd promised.",
    "shot": "wide",
    "flash": true,
    "props": [
@@ -206,10 +178,11 @@
    ],
    "sfx": [
     "thud"
-   ]
+   ],
+   "scene": "sea"
   },
   {
-   "text": "Historians note the story may be polished. But Plutarch and others tell it the same way.",
+   "text": "The story may be polished. But that's how Plutarch tells it.",
    "scene": "museum",
    "shot": "wide"
   },

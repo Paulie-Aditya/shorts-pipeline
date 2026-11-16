@@ -56,7 +56,7 @@
    ]
   },
   {
-   "text": "On a Monday in August 1911, when the Louvre was closed, a handyman named Vincenzo Peruggia took it off the wall.",
+   "text": "In August 1911, while the Louvre was closed, a handyman, Vincenzo Peruggia, took it off the wall.",
    "shot": "wide",
    "lower": "Vincenzo Peruggia",
    "actors": [
@@ -72,7 +72,7 @@
    ]
   },
   {
-   "text": "He hid it under his work smock, and walked out.",
+   "text": "He hid it under his smock and walked out.",
    "shot": "medium",
    "focus": "peruggia",
    "actors": [
@@ -91,7 +91,7 @@
    ]
   },
   {
-   "text": "Nobody noticed until the next day. Guards assumed it had been taken away to be photographed.",
+   "text": "Guards assumed it was being photographed. Nobody noticed until the next day.",
    "shot": "wide",
    "actors": [
     {
@@ -103,12 +103,12 @@
    ]
   },
   {
-   "text": "When they realised, Paris went wild. The Louvre shut for a week. The story was on front pages around the world.",
+   "text": "Then Paris went wild. It was on front pages around the world.",
    "scene": "newspaper",
    "label": "MONA LISA STOLEN!"
   },
   {
-   "text": "Police even questioned a young artist named Pablo Picasso. He was cleared.",
+   "text": "Police even questioned Pablo Picasso. He was cleared.",
    "scene": "office_old",
    "shot": "medium",
    "focus": "picasso",
@@ -123,7 +123,7 @@
    ]
   },
   {
-   "text": "And crowds came to the Louvre, just to stare at the empty space where it used to hang.",
+   "text": "Crowds came to the Louvre just to stare at the empty space.",
    "scene": "museum",
    "shot": "wide",
    "crowd": {
@@ -133,7 +133,7 @@
    }
   },
   {
-   "text": "For over two years, Peruggia kept it in his apartment in Paris.",
+   "text": "For over two years, Peruggia kept it in his Paris apartment.",
    "scene": "village",
    "shot": "wide",
    "crowd": null,
@@ -156,7 +156,7 @@
    ]
   },
   {
-   "text": "In December 1913 he took it to Florence and tried to sell it to an art dealer. The dealer called the police.",
+   "text": "In 1913 he tried to sell it to a dealer in Florence. The dealer called the police.",
    "scene": "office_old",
    "shot": "wide",
    "lower": "Florence, December 1913",
@@ -174,7 +174,7 @@
    ]
   },
   {
-   "text": "The painting came home in January 1914. And now, everyone knew its name.",
+   "text": "When it came home, everyone knew its name.",
    "scene": "museum",
    "shot": "wide",
    "crowd": {

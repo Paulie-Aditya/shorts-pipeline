@@ -50,7 +50,7 @@
    ]
   },
   {
-   "text": "On the night before Halloween, 1938, a young Orson Welles broadcast The War of the Worlds on CBS radio.",
+   "text": "In 1938, Orson Welles broadcast The War of the Worlds on CBS radio.",
    "scene": "office_old",
    "shot": "medium",
    "focus": "welles",
@@ -70,7 +70,7 @@
    }
   },
   {
-   "text": "It was a drama, done as fake news bulletins. Martians landing in New Jersey.",
+   "text": "A drama, done as fake news bulletins. Martians landing in New Jersey.",
    "shot": "wide",
    "props": [
     {
@@ -86,12 +86,12 @@
    ]
   },
   {
-   "text": "The next morning, newspapers screamed that the country had panicked. People fleeing, jamming phone lines.",
+   "text": "Next morning, newspapers said the country had panicked.",
    "scene": "newspaper",
    "label": "RADIO FAKE SCARES NATION"
   },
   {
-   "text": "But a ratings survey that night suggested only about two percent of people asked were even listening. Most were tuned to a comedy show.",
+   "text": "But a ratings survey that night suggested only about two percent of those asked were listening.",
    "scene": "village",
    "shot": "wide",
    "actors": [
@@ -108,7 +108,7 @@
    }
   },
   {
-   "text": "The show also said it was fiction, at the start and during the broadcast.",
+   "text": "And the show said it was fiction, at the start and during the broadcast.",
    "scene": "office_old",
    "shot": "medium",
    "focus": "welles",
@@ -122,7 +122,7 @@
    ]
   },
   {
-   "text": "So why the huge headlines? Historians point out that newspapers were losing advertisers to radio, and this was a chance to call radio dangerous.",
+   "text": "So why the headlines? Newspapers were losing advertisers to radio, and wanted it to look dangerous.",
    "scene": "newspaper",
    "label": "RADIO IS DANGEROUS"
   },
@@ -139,7 +139,7 @@
    ]
   },
   {
-   "text": "The real panic was about fake news. And it was spread by the news.",
+   "text": "The panic was the fake news. And newspapers spread it.",
    "shot": "medium",
    "focus": "listener",
    "actors": [

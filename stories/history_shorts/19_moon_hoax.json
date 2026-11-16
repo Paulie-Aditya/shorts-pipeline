@@ -46,7 +46,7 @@
    ]
   },
   {
-   "text": "The New York Sun ran a series of six articles, starting on August twenty fifth.",
+   "text": "In 1835, the New York Sun ran a series of articles.",
    "scene": "village",
    "shot": "wide",
    "lower": "New York, August 1835",
@@ -64,7 +64,7 @@
    ]
   },
   {
-   "text": "It claimed the famous astronomer John Herschel had built a giant new telescope in South Africa, and pointed it at the moon.",
+   "text": "It claimed astronomer John Herschel had pointed a giant new telescope at the moon.",
    "scene": "mountain",
    "shot": "wide",
    "props": [
@@ -79,7 +79,7 @@
    ]
   },
   {
-   "text": "And what did he see? Forests. Seas. Herds of tiny bison. Blue unicorns.",
+   "text": "He'd seen forests, seas, tiny bison. Blue unicorns.",
    "shot": "wide",
    "props": [
     {
@@ -96,7 +96,7 @@
    ]
   },
   {
-   "text": "And then, flying between the cliffs, *winged people*, covered in short hair, with wings like bats.",
+   "text": "And flying between the cliffs, *winged people*, with wings like bats.",
    "shot": "wide",
    "props": [
     {
@@ -113,7 +113,7 @@
    ]
   },
   {
-   "text": "None of it was true. Herschel was real, and really in South Africa. But he had no idea any of this was being written.",
+   "text": "None of it was true. Herschel was real, but had no idea any of this was being written.",
    "scene": "office_old",
    "shot": "wide",
    "stat": {
@@ -122,7 +122,7 @@
    }
   },
   {
-   "text": "The writer was most likely a Sun reporter, Richard Adams Locke. He never openly admitted it.",
+   "text": "The writer was most likely a Sun reporter, Richard Adams Locke.",
    "shot": "medium",
    "focus": "editor",
    "lower": "Richard Adams Locke (probably)",
@@ -136,7 +136,7 @@
    ]
   },
   {
-   "text": "Plenty of readers believed it. Other papers rushed to reprint the story.",
+   "text": "Plenty of readers believed it. Other papers reprinted it.",
    "scene": "village",
    "shot": "wide",
    "crowd": {
@@ -153,7 +153,7 @@
    ]
   },
   {
-   "text": "When people realised it was a hoax, most of them laughed. And the Sun stayed one of the most-read papers in the country.",
+   "text": "When the hoax came out, most people laughed. And the Sun stayed one of the most-read papers in the country.",
    "shot": "wide",
    "crowd": {
     "n": 4,

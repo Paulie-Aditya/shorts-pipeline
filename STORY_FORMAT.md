@@ -167,7 +167,7 @@ From episode 61 on, shorts are written for teens and adults (01-60 were wholesom
 **Any long-form**: `"chapter": "Name"` on a line starts a YouTube chapter there (history cards with top "Chapter N"
 count too); 3+ chapters, 10 s apart, go in the description.
 
-**History shorts (Wait, That Happened?, vertical)**, 45-65 s, 10-13 lines, 120-180 words:
+**History shorts (Wait, That Happened?, vertical)**, 35-45 s, 8-11 lines, about 100-130 words (cut from 45-65 s on 16 Nov; see CLAUDE.md):
 - Line 1 is the craziest true fact, already on screen. Then the setup, the turn, a number on a `stat`, the payoff.
 - Last line: the card "Wait, that happened? It really did." with the topic. Sources go in the description.
 - Hedge anything disputed in the script ("by some accounts", "historians argue").

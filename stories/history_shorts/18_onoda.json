@@ -77,7 +77,7 @@
    ]
   },
   {
-   "text": "In 1944, Lieutenant Hiroo Onoda was sent to Lubang Island with one order: never surrender.",
+   "text": "In 1944, Hiroo Onoda was sent to a Philippine island with one order: never surrender.",
    "shot": "medium",
    "focus": "onoda",
    "lower": "Lt. Hiroo Onoda",
@@ -91,7 +91,7 @@
    ]
   },
   {
-   "text": "In 1945 the war ended. Leaflets were dropped on the island saying so.",
+   "text": "In 1945 the war ended. Leaflets said so.",
    "shot": "wide",
    "rain": {
     "type": "letter",
@@ -99,7 +99,7 @@
    }
   },
   {
-   "text": "Onoda decided they were enemy tricks. He stayed hidden in the jungle.",
+   "text": "Onoda decided they were enemy tricks. Even letters from his family.",
    "shot": "medium",
    "focus": "onoda",
    "rain": null,
@@ -118,8 +118,17 @@
    ]
   },
   {
-   "text": "Search parties came. Letters and photos from his family were left for him. He still didn't believe it.",
+   "text": "Years passed. Then decades.",
    "shot": "wide",
+   "stat": {
+    "text": "{n} yrs",
+    "count_from": 0,
+    "count_to": 29,
+    "sub": "still hiding"
+   },
+   "sfx": [
+    "tick"
+   ],
    "actors": [
     {
      "id": "onoda",
@@ -131,20 +140,7 @@
    ]
   },
   {
-   "text": "Years passed. Then decades.",
-   "shot": "wide",
-   "stat": {
-    "text": "{n} yrs",
-    "count_from": 0,
-    "count_to": 29,
-    "sub": "still hiding"
-   },
-   "sfx": [
-    "tick"
-   ]
-  },
-  {
-   "text": "In 1974, a young Japanese traveller, Norio Suzuki, went looking for him. He'd told friends he was searching for Onoda, a panda, and the abominable snowman.",
+   "text": "In 1974, a traveller, Norio Suzuki, set out to find Onoda, a panda, and the abominable snowman. In that order.",
    "shot": "wide",
    "actors": [
     {
@@ -161,7 +157,7 @@
    ]
   },
   {
-   "text": "He found him. But Onoda said he'd only stop if his commanding officer ordered it.",
+   "text": "He found Onoda. But Onoda would only stop if his commanding officer ordered it.",
    "shot": "medium",
    "focus": "onoda",
    "actors": [
@@ -174,7 +170,7 @@
    ]
   },
   {
-   "text": "So Japan found his old commander, Major Taniguchi, by then a bookseller. He flew out to the island.",
+   "text": "So his old commander, by then a bookseller, flew out.",
    "shot": "wide",
    "lower": "Major Yoshimi Taniguchi",
    "actors": [
@@ -197,7 +193,7 @@
    ]
   },
   {
-   "text": "On the ninth of March 1974, he read Onoda his orders. Twenty nine years after the war ended, Onoda's war was over.",
+   "text": "In March 1974, he read Onoda his orders. His war was finally over.",
    "shot": "medium",
    "focus": "onoda",
    "actors": [

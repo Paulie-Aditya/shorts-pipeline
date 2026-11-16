@@ -60,7 +60,7 @@
    ]
   },
   {
-   "text": "On the third of March, Mrs. Crouch was outside her farmhouse, making soap. The sky was clear.",
+   "text": "In March 1876, Mrs. Crouch was making soap outside her farmhouse. The sky was clear.",
    "shot": "wide",
    "rain": null,
    "actors": [
@@ -78,7 +78,7 @@
    ]
   },
   {
-   "text": "Then chunks of red meat began to fall around her. For a minute or two, it just kept coming.",
+   "text": "Then chunks of red meat began to fall around her.",
    "shot": "wide",
    "rain": {
     "type": "meat",
@@ -98,7 +98,7 @@
    ]
   },
   {
-   "text": "It covered a strip of land about a hundred yards long.",
+   "text": "It covered a strip about a hundred yards long.",
    "scene": "map",
    "label": "@generic:Crouch Farm",
    "rain": null,
@@ -122,7 +122,7 @@
    ]
   },
   {
-   "text": "Newspapers went wild. Scientists studied samples. Some turned out to be lung tissue. Others, muscle and cartilage.",
+   "text": "Scientists studied samples. Some turned out to be lung tissue.",
    "scene": "newspaper",
    "label": "SHOWER OF MEAT!"
   },
@@ -133,7 +133,7 @@
    "shot": "wide"
   },
   {
-   "text": "Vultures sometimes throw up their food all at once, to lighten up and fly away fast. A flock passing over could have done it.",
+   "text": "Vultures sometimes throw up their food to lighten up and fly off fast.",
    "scene": "wheat_field",
    "shot": "wide",
    "actors": [
@@ -146,7 +146,7 @@
    ]
   },
   {
-   "text": "Nobody can prove it. But a jar of the meat is still kept at Transylvania University in Kentucky.",
+   "text": "Nobody can prove it. But a jar of the meat is still kept at Transylvania University.",
    "scene": "museum",
    "shot": "wide",
    "props": [

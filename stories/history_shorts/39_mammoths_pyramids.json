@@ -53,7 +53,7 @@
    ]
   },
   {
-   "text": "The Great Pyramid of Giza was finished around twenty five sixty B.C.",
+   "text": "The Great Pyramid was finished around twenty five sixty B.C.",
    "shot": "wide",
    "actors": [
     {
@@ -74,7 +74,7 @@
    }
   },
   {
-   "text": "Most mammoths had died out long before that. But not all of them.",
+   "text": "Most mammoths had died out long before. But not all.",
    "scene": "mountain",
    "shot": "wide",
    "actors": [
@@ -95,7 +95,7 @@
    ]
   },
   {
-   "text": "Far to the north, off the coast of Siberia, is Wrangel Island.",
+   "text": "Off the coast of Siberia is Wrangel Island.",
    "scene": "map",
    "label": "@generic:Wrangel",
    "props": [
@@ -109,7 +109,7 @@
    ]
   },
   {
-   "text": "When the sea rose after the last ice age, a small group of mammoths was cut off there.",
+   "text": "When the seas rose after the ice age, a small group of mammoths was cut off there.",
    "scene": "sea",
    "shot": "wide",
    "sfx": [
@@ -117,7 +117,7 @@
    ]
   },
   {
-   "text": "And they kept going. For thousands of years. Shrinking in number, but surviving.",
+   "text": "And they survived. For thousands of years.",
    "scene": "mountain",
    "shot": "wide",
    "stat": {
@@ -128,7 +128,7 @@
    }
   },
   {
-   "text": "Scientists date the last ones to about four thousand years ago. Around two thousand B.C.",
+   "text": "Scientists date the last ones to about four thousand years ago.",
    "scene": "dig_site",
    "shot": "medium",
    "focus": "scientist",
@@ -151,7 +151,7 @@
    }
   },
   {
-   "text": "That's roughly five hundred years after the Great Pyramid was finished.",
+   "text": "That's roughly five hundred years after the Great Pyramid.",
    "scene": "desert",
    "shot": "wide",
    "actors": [
@@ -175,7 +175,7 @@
    }
   },
   {
-   "text": "What finally killed them is still a mystery. Humans don't seem to have reached the island until after they were gone.",
+   "text": "What finally killed them is still a mystery.",
    "scene": "museum",
    "shot": "wide",
    "props": [

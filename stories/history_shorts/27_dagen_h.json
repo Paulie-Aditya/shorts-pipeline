@@ -54,12 +54,12 @@
    ]
   },
   {
-   "text": "Sweden drove on the left, like Britain. But all its neighbours drove on the right.",
+   "text": "Sweden drove on the left. All its neighbours drove on the right.",
    "scene": "map",
    "label": "@generic:Sweden"
   },
   {
-   "text": "Worse, most Swedes bought cars with the steering wheel on the left. Overtaking was a nightmare.",
+   "text": "And most Swedish cars had the wheel on the left.",
    "scene": "village",
    "shot": "medium",
    "focus": "driver",
@@ -73,7 +73,7 @@
    ]
   },
   {
-   "text": "Voters had rejected the change, by a huge margin. Parliament did it anyway.",
+   "text": "Voters had rejected the change by a huge margin. Parliament did it anyway.",
    "scene": "office_old",
    "shot": "wide",
    "stat": {
@@ -82,7 +82,7 @@
    }
   },
   {
-   "text": "The government spent years preparing. Songs, TV shows, road signs, and a logo everywhere: a big letter H.",
+   "text": "The government spent years preparing. A big letter H was everywhere.",
    "shot": "wide",
    "props": [
     {
@@ -128,7 +128,7 @@
    ]
   },
   {
-   "text": "At exactly five a.m., drivers carefully moved over to the right.",
+   "text": "At five a.m., drivers carefully moved over to the right.",
    "shot": "wide",
    "props": [
     {
@@ -159,12 +159,12 @@
    ]
   },
   {
-   "text": "Everyone expected chaos. Instead, accidents went down. On the next Monday there were fewer than usual.",
+   "text": "Everyone expected chaos. Instead, accidents went down.",
    "scene": "newspaper",
    "label": "ACCIDENTS DOWN!"
   },
   {
-   "text": "Drivers were simply being extra careful. Within a couple of years, accident rates went back to normal.",
+   "text": "Drivers were just being extra careful. Within a couple of years, it was back to normal.",
    "scene": "village",
    "shot": "medium",
    "focus": "driver",

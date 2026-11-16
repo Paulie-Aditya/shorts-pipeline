@@ -69,7 +69,7 @@
    ]
   },
   {
-   "text": "In the 1600s, tulips were new in Europe, and the Dutch were obsessed with them.",
+   "text": "In the 1600s, the Dutch were obsessed with tulips.",
    "shot": "wide",
    "actors": [
     {
@@ -85,7 +85,7 @@
    ]
   },
   {
-   "text": "The most prized were the striped ones. Nobody knew it then, but the stripes came from a virus.",
+   "text": "The prized ones were striped. The stripes, we now know, came from a virus.",
    "shot": "medium",
    "focus": "grower",
    "actors": [
@@ -107,7 +107,7 @@
    ]
   },
   {
-   "text": "Bulbs were traded in taverns, on paper, often before they'd even been dug up.",
+   "text": "Bulbs were traded in taverns, often before they'd even been dug up.",
    "scene": "office_old",
    "shot": "wide",
    "actors": [
@@ -133,7 +133,7 @@
    ]
   },
   {
-   "text": "The most famous bulb, the Semper Augustus, was said to be offered for up to ten thousand guilders. Enough, by some accounts, for a grand Amsterdam house.",
+   "text": "One rare bulb was reportedly offered for up to ten thousand guilders. By some accounts, the price of a grand house.",
    "shot": "medium",
    "focus": "trader",
    "stat": {
@@ -142,7 +142,7 @@
    }
   },
   {
-   "text": "Then, in February 1637, buyers stopped showing up. Prices crashed almost overnight.",
+   "text": "Then, in February 1637, prices crashed almost overnight.",
    "shot": "wide",
    "red": 0.2,
    "shake": true,
@@ -164,12 +164,12 @@
    ]
   },
   {
-   "text": "For centuries it was told as the first great financial bubble, that ruined the whole country.",
+   "text": "For centuries it was told as a bubble that ruined the whole country.",
    "scene": "newspaper",
    "label": "TULIP CRASH RUINS NATION?"
   },
   {
-   "text": "But historian Anne Goldgar went through the Dutch archives, and couldn't find a single bankruptcy caused by tulips.",
+   "text": "But historian Anne Goldgar couldn't find a single bankruptcy caused by tulips.",
    "scene": "museum",
    "shot": "wide",
    "stat": {
@@ -178,7 +178,7 @@
    }
   },
   {
-   "text": "It hit a fairly small group of traders. Much of the panic story came from preachy pamphlets, and a book written two hundred years later.",
+   "text": "It hit a small group of traders. The rest was mostly preachy pamphlets.",
    "shot": "medium",
    "focus": "trader",
    "actors": [

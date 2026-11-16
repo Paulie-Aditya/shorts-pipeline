@@ -56,7 +56,7 @@
    ]
   },
   {
-   "text": "Marie Curie discovered two new elements, polonium and radium, and won two Nobel Prizes, in two different sciences.",
+   "text": "Marie Curie discovered polonium and radium, and won two Nobel Prizes.",
    "scene": "office_old",
    "shot": "medium",
    "focus": "curie",
@@ -79,7 +79,7 @@
    }
   },
   {
-   "text": "Back then, nobody understood how dangerous radiation was. She worked with radium with no protection at all.",
+   "text": "Back then, nobody knew how dangerous radiation was.",
    "shot": "wide",
    "props": [
     {
@@ -115,7 +115,7 @@
    ]
   },
   {
-   "text": "Her papers, her furniture, even her cookbooks, picked up radioactive dust.",
+   "text": "Her papers, furniture, even her cookbooks picked up radioactive dust.",
    "shot": "wide",
    "props": [
     {
@@ -135,7 +135,7 @@
    ]
   },
   {
-   "text": "She died in 1934, most likely from years of radiation exposure.",
+   "text": "She died in 1934, most likely from radiation exposure.",
    "scene": "temple",
    "shot": "wide",
    "stat": {
@@ -144,7 +144,7 @@
    }
   },
   {
-   "text": "Today her notebooks are kept at France's national library, in lead-lined boxes.",
+   "text": "Today her notebooks are kept in lead-lined boxes in Paris.",
    "scene": "museum",
    "shot": "wide",
    "props": [
@@ -158,7 +158,7 @@
    ]
   },
   {
-   "text": "To read them, you sign a waiver and put on protective gear.",
+   "text": "To read them, you sign a waiver and wear protective gear.",
    "shot": "medium",
    "focus": "reader",
    "lower": "France's national library, Paris",
@@ -177,7 +177,7 @@
    ]
   },
   {
-   "text": "The radium in them has a half-life of about sixteen hundred years. So they'll stay radioactive for a very long time.",
+   "text": "Radium's half-life is about sixteen hundred years. They'll stay radioactive for a very long time.",
    "shot": "wide",
    "actors": [
     {

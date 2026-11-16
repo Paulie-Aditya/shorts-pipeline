@@ -61,7 +61,7 @@
    ]
   },
   {
-   "text": "For years, the city's sewage had flowed straight into the River Thames. The same river many people drew their water from.",
+   "text": "London's sewage flowed straight into the Thames. The same river many people drank from.",
    "shot": "wide",
    "actors": [
     {
@@ -81,7 +81,7 @@
    ]
   },
   {
-   "text": "Then came a heatwave. The river baked. The smell became known as the Great Stink.",
+   "text": "In 1858, a heatwave baked the river. They called it the Great Stink.",
    "shot": "wide",
    "red": 0.15,
    "stat": {
@@ -93,7 +93,7 @@
    ]
   },
   {
-   "text": "And Parliament sat right on the river, in its newly rebuilt Houses of Parliament.",
+   "text": "And Parliament sat right on the river.",
    "scene": "palace",
    "shot": "wide",
    "crowd": {
@@ -110,7 +110,7 @@
    ]
   },
   {
-   "text": "They soaked the curtains in chloride of lime to block the smell. It didn't work.",
+   "text": "They soaked the curtains in chloride of lime. It didn't help.",
    "shot": "medium",
    "focus": "mp",
    "crowd": null,
@@ -124,7 +124,7 @@
    ]
   },
   {
-   "text": "So, after years of delay, a new law was rushed through in about eighteen days.",
+   "text": "So a new law was rushed through in about eighteen days.",
    "scene": "office_old",
    "shot": "wide",
    "actors": [
@@ -145,7 +145,7 @@
    }
   },
   {
-   "text": "The engineer Joseph Bazalgette built a giant new sewer system to carry the waste away from the city.",
+   "text": "Joseph Bazalgette built a giant new sewer system.",
    "shot": "medium",
    "focus": "bazalgette",
    "lower": "Joseph Bazalgette, engineer",
@@ -164,7 +164,7 @@
    ]
   },
   {
-   "text": "Around eighty miles of huge main sewers, and about eleven hundred miles of street sewers. Much of it still works today.",
+   "text": "About eleven hundred miles of street sewers. Much of it still works today.",
    "scene": "map",
    "label": "@generic:London",
    "stat": {
@@ -175,7 +175,7 @@
    }
   },
   {
-   "text": "Here's the twist. Most people then thought disease spread through bad smells. That was wrong. Cholera spread through dirty water.",
+   "text": "The twist? People thought disease spread through bad smells. Cholera actually spread through dirty water.",
    "scene": "office_old",
    "shot": "medium",
    "focus": "bazalgette",
@@ -189,7 +189,7 @@
    ]
   },
   {
-   "text": "But by moving the sewage away, the sewers helped wipe out cholera in London anyway. Right result, wrong reason.",
+   "text": "But the sewers helped wipe out cholera anyway. Right result, wrong reason.",
    "scene": "river",
    "shot": "wide",
    "actors": [

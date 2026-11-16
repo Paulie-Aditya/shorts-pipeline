@@ -64,7 +64,7 @@
    ]
   },
   {
-   "text": "Long before he was president, young Lincoln was six foot four, strong from years of splitting logs, in frontier Illinois.",
+   "text": "Young Lincoln was six foot four, and strong from years of splitting logs.",
    "shot": "medium",
    "focus": "lincoln",
    "props": [
@@ -86,7 +86,7 @@
    ]
   },
   {
-   "text": "Wrestling was the big entertainment in frontier towns. And Lincoln was very, very good at it.",
+   "text": "In frontier Illinois, wrestling was the big entertainment. And Lincoln was very good.",
    "shot": "wide",
    "crowd": {
     "n": 4,
@@ -103,7 +103,7 @@
    ]
   },
   {
-   "text": "His most famous match was against Jack Armstrong, the leader of a rough local gang.",
+   "text": "His most famous match was against Jack Armstrong, leader of a rough local gang.",
    "shot": "wide",
    "crowd": {
     "n": 4,
@@ -130,7 +130,7 @@
    ]
   },
   {
-   "text": "Stories of how it ended differ. But afterwards, Armstrong and his gang became Lincoln's loyal friends.",
+   "text": "Accounts of the ending differ. But afterwards, Armstrong's gang became his loyal friends.",
    "shot": "medium",
    "focus": 0.5,
    "actors": [
@@ -149,13 +149,13 @@
    ]
   },
   {
-   "text": "Legend says Lincoln wrestled about three hundred matches and lost only one.",
+   "text": "Legend says he wrestled about three hundred matches and lost only one.",
    "scene": "title",
    "label": "300 MATCHES, 1 LOSS?",
    "shot": "wide"
   },
   {
-   "text": "Historians say that record is more legend than paperwork. Nobody was keeping score.",
+   "text": "Historians say that's more legend than record.",
    "scene": "museum",
    "shot": "wide",
    "crowd": null,
@@ -174,7 +174,7 @@
    ]
   },
   {
-   "text": "But the skill was real enough. In 1992, the National Wrestling Hall of Fame honoured him as an Outstanding American.",
+   "text": "But in 1992, the National Wrestling Hall of Fame honoured him as an Outstanding American.",
    "shot": "medium",
    "focus": "lincoln",
    "actors": [

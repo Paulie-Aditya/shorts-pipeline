@@ -67,7 +67,7 @@
    ]
   },
   {
-   "text": "Archaeologists have found only one fairly complete Viking Age helmet. It was dug up in Norway in 1943.",
+   "text": "Only one fairly complete Viking Age helmet has been found. In Norway, in 1943.",
    "scene": "dig_site",
    "shot": "wide",
    "lower": "Gjermundbu, Norway",
@@ -85,7 +85,7 @@
    }
   },
   {
-   "text": "It's a simple iron cap, with a guard around the eyes. No horns.",
+   "text": "It's a simple iron cap. No horns.",
    "scene": "museum",
    "shot": "medium",
    "focus": "viking",
@@ -102,7 +102,7 @@
    ]
   },
   {
-   "text": "Horns would be a terrible idea in a fight anyway. Something to grab, something to get stuck.",
+   "text": "Horns would be terrible in a fight. Something to grab.",
    "scene": "battlefield",
    "shot": "wide",
    "actors": [
@@ -127,7 +127,7 @@
    ]
   },
   {
-   "text": "In 1876, Richard Wagner's huge opera cycle, The Ring of the Nibelung, premiered in Germany.",
+   "text": "In 1876, Wagner's Ring cycle premiered in Germany.",
    "scene": "palace",
    "shot": "wide",
    "lower": "Bayreuth, Germany, 1876",
@@ -141,7 +141,7 @@
    ]
   },
   {
-   "text": "The costume designer, Carl Emil Doepler, gave the Norse characters dramatic horned helmets.",
+   "text": "Its costume designer, Carl Emil Doepler, gave the Norse characters horned helmets.",
    "shot": "medium",
    "focus": "designer",
    "crowd": null,
@@ -160,7 +160,7 @@
    ]
   },
   {
-   "text": "It looked amazing on stage. And it stuck. Paintings, books, cartoons, sports teams.",
+   "text": "And it stuck. Paintings, cartoons, sports teams.",
    "shot": "wide",
    "actors": [
     {
@@ -178,7 +178,7 @@
    ]
   },
   {
-   "text": "Horned helmets did exist in Scandinavia. But from the Bronze Age, around two thousand years before the Vikings.",
+   "text": "Horned helmets did exist in Scandinavia. In the Bronze Age, about two thousand years earlier.",
    "scene": "museum",
    "shot": "wide",
    "actors": [

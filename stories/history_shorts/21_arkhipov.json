@@ -55,7 +55,7 @@
    ]
   },
   {
-   "text": "It was the worst day of the Cuban Missile Crisis. Soviet submarine B-59 was hiding underwater, near Cuba.",
+   "text": "It was the Cuban Missile Crisis. Soviet submarine B-59 was hiding near Cuba.",
    "scene": "office_old",
    "shot": "wide",
    "dark": 0.3,
@@ -73,7 +73,7 @@
    ]
   },
   {
-   "text": "On board was a torpedo with a *nuclear* warhead. The Americans didn't know.",
+   "text": "On board was a *nuclear* torpedo. The Americans didn't know.",
    "shot": "medium",
    "focus": 0.5,
    "dark": 0.3,
@@ -84,7 +84,7 @@
    }
   },
   {
-   "text": "American warships found the sub and began dropping small depth charges, to force it to come up.",
+   "text": "American warships dropped small depth charges to force it up.",
    "shot": "wide",
    "shake": true,
    "dark": 0.3,
@@ -106,7 +106,7 @@
    ]
   },
   {
-   "text": "By crew accounts, they'd lost contact with Moscow. It was hot, the air was running out, and they couldn't tell if the war had already started.",
+   "text": "By crew accounts, they'd lost contact with Moscow, and couldn't tell if the war had started.",
    "shot": "medium",
    "focus": "savitsky",
    "dark": 0.35,
@@ -120,7 +120,7 @@
    ]
   },
   {
-   "text": "According to crew accounts, the captain, Valentin Savitsky, wanted to fire.",
+   "text": "The captain, Valentin Savitsky, reportedly wanted to fire.",
    "shot": "close",
    "focus": "savitsky",
    "lower": "Captain Valentin Savitsky",
@@ -138,7 +138,7 @@
    ]
   },
   {
-   "text": "But on this sub, a launch needed three senior officers to agree. The third was Vasili Arkhipov.",
+   "text": "But a launch needed three senior officers to agree. The third was Vasili Arkhipov.",
    "shot": "medium",
    "focus": "arkhipov",
    "lower": "Vasili Arkhipov",
@@ -155,7 +155,7 @@
    }
   },
   {
-   "text": "He said no. And he talked the captain into surfacing instead.",
+   "text": "He said no, and talked the captain into surfacing.",
    "shot": "close",
    "focus": "arkhipov",
    "actors": [
@@ -168,7 +168,7 @@
    ]
   },
   {
-   "text": "The sub came up surrounded by American ships. Nobody fired. It turned for home.",
+   "text": "The sub surfaced among American ships. Nobody fired.",
    "scene": "sea",
    "shot": "wide",
    "stat": {
@@ -177,18 +177,6 @@
    },
    "sfx": [
     "ding"
-   ]
-  },
-  {
-   "text": "The world only learned the full story decades later.",
-   "scene": "museum",
-   "shot": "wide",
-   "actors": [
-    {
-     "id": "arkhipov",
-     "x": 0.5,
-     "expr": "neutral"
-    }
    ]
   },
   {
@@ -201,7 +189,16 @@
    "sfx": [
     "stinger"
    ],
-   "pause": 0.4
+   "pause": 0.4,
+   "scene": "museum",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "arkhipov",
+     "x": 0.5,
+     "expr": "neutral"
+    }
+   ]
   }
  ]
 }

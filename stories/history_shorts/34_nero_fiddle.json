@@ -63,7 +63,7 @@
    ]
   },
   {
-   "text": "In July 64 AD, a fire broke out near the Circus Maximus, and spread fast through Rome's crowded streets.",
+   "text": "In 64 AD, a fire broke out in Rome and spread fast.",
    "scene": "village",
    "shot": "wide",
    "red": 0.4,
@@ -81,7 +81,7 @@
    ]
   },
   {
-   "text": "It burned for days. Of the city's fourteen districts, only four escaped damage.",
+   "text": "It burned for days. Of fourteen districts, only four escaped damage.",
    "scene": "map",
    "label": "@generic:Rome",
    "red": 0.3,
@@ -91,7 +91,7 @@
    }
   },
   {
-   "text": "And where was Nero? Most likely at his villa in Antium, more than thirty miles away.",
+   "text": "And Nero? Most likely at his villa in Antium, over thirty miles away.",
    "scene": "garden",
    "shot": "medium",
    "focus": "nero",
@@ -106,7 +106,7 @@
    ]
   },
   {
-   "text": "According to the historian Tacitus, he rushed back, opened his own gardens to the homeless, and brought in food.",
+   "text": "According to Tacitus, he rushed back, and opened his own gardens to the homeless.",
    "scene": "village",
    "shot": "wide",
    "red": 0.15,
@@ -125,7 +125,7 @@
    ]
   },
   {
-   "text": "But a rumour spread that, as the city burned, he'd sung about the fall of Troy.",
+   "text": "But a rumour spread that he'd sung about the fall of Troy as the city burned.",
    "scene": "palace",
    "shot": "medium",
    "focus": "nero",
@@ -145,7 +145,7 @@
    ]
   },
   {
-   "text": "If he played anything, it would have been a lyre, a small harp. Bowed instruments came almost a thousand years later. The violin, about fifteen hundred.",
+   "text": "If he played anything, it was a lyre. Bowed instruments came almost a thousand years later.",
    "scene": "museum",
    "shot": "wide",
    "red": 0.0,
@@ -155,7 +155,7 @@
    }
   },
   {
-   "text": "Rome still didn't trust him. Especially when he used the burned land to build himself a huge new palace, the Golden House.",
+   "text": "Then he built himself a huge new palace on the burned land.",
    "scene": "palace",
    "shot": "wide",
    "actors": [
@@ -171,7 +171,7 @@
    ]
   },
   {
-   "text": "So Nero needed someone to blame. He chose the city's small Christian community.",
+   "text": "So Nero needed someone to blame. He chose Rome's small Christian community.",
    "shot": "medium",
    "focus": "nero",
    "actors": [

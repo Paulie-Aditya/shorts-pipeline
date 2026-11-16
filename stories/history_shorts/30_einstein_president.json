@@ -56,13 +56,13 @@
    ]
   },
   {
-   "text": "In November 1952, Chaim Weizmann, Israel's first president, died.",
+   "text": "In 1952, Israel's first president died.",
    "scene": "map",
    "label": "@generic:Israel",
    "lower": "November 1952"
   },
   {
-   "text": "Prime Minister David Ben-Gurion had an idea. The most famous Jewish person on Earth. The scientist who gave us relativity.",
+   "text": "Prime Minister David Ben-Gurion had an idea. The most famous Jewish person on Earth.",
    "scene": "office_old",
    "shot": "medium",
    "focus": "einstein",
@@ -80,7 +80,7 @@
    }
   },
   {
-   "text": "Israel's ambassador, Abba Eban, wrote to Einstein at his home in Princeton, making the offer.",
+   "text": "Israel's ambassador wrote to Einstein in Princeton, making the offer.",
    "shot": "wide",
    "lower": "Abba Eban, ambassador",
    "actors": [
@@ -120,7 +120,7 @@
    }
   },
   {
-   "text": "In his letter, he wrote that he didn't have the natural ability, or the experience, to deal properly with people and official duties.",
+   "text": "He wrote that he lacked the natural ability, and the experience, to deal properly with people.",
    "shot": "close",
    "focus": "einstein",
    "actors": [
@@ -149,7 +149,7 @@
    "shot": "wide"
   },
   {
-   "text": "And Ben-Gurion? He reportedly asked an aide, privately: tell me what to do if he says yes.",
+   "text": "And Ben-Gurion reportedly asked an aide, privately: tell me what to do if he says yes.",
    "scene": "office_old",
    "shot": "medium",
    "focus": "eban",
@@ -168,8 +168,26 @@
    ]
   },
   {
-   "text": "The job went to Yitzhak Ben-Zvi instead. Einstein went back to his physics.",
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "PRINCETON, 1952",
+    "text": "PRESIDENT EINSTEIN?",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4,
    "shot": "wide",
+   "props": [
+    {
+     "id": "bk",
+     "type": "book",
+     "x": 0.78,
+     "y": -60,
+     "scale": 0.5
+    }
+   ],
    "actors": [
     {
      "id": "eban",
@@ -183,28 +201,7 @@
      "act": "think",
      "hold": null
     }
-   ],
-   "props": [
-    {
-     "id": "bk",
-     "type": "book",
-     "x": 0.78,
-     "y": -60,
-     "scale": 0.5
-    }
    ]
-  },
-  {
-   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
-   "card": {
-    "top": "PRINCETON, 1952",
-    "text": "PRESIDENT EINSTEIN?",
-    "cta": "Follow for more"
-   },
-   "sfx": [
-    "stinger"
-   ],
-   "pause": 0.4
   }
  ]
 }

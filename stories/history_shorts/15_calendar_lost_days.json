@@ -53,7 +53,7 @@
    ]
   },
   {
-   "text": "Eleven days just never happened.",
+   "text": "Eleven days never happened.",
    "scene": "title",
    "label": "SEPT 3-13: CANCELLED",
    "shot": "wide",
@@ -62,7 +62,7 @@
    ]
   },
   {
-   "text": "Here's why. Britain was still using the old Julian calendar from Roman times, which ran a little too long every year.",
+   "text": "Britain still used the old Julian calendar, which ran a little long every year.",
    "scene": "office_old",
    "shot": "medium",
    "focus": "clerk",
@@ -76,7 +76,12 @@
    ]
   },
   {
-   "text": "Over the centuries, it had drifted out of line with the sun and the seasons.",
+   "text": "Most of Europe had fixed it in 1582.",
+   "scene": "map",
+   "label": "@generic:Europe",
+   "sfx": [
+    "whoosh"
+   ],
    "shot": "wide",
    "props": [
     {
@@ -90,15 +95,7 @@
    ]
   },
   {
-   "text": "Most of Europe had already fixed it back in 1582, with the Gregorian calendar.",
-   "scene": "map",
-   "label": "@generic:Europe",
-   "sfx": [
-    "whoosh"
-   ]
-  },
-  {
-   "text": "Britain took another hundred and seventy years. By then it was eleven days behind.",
+   "text": "Britain waited until 1752. By then it was eleven days behind.",
    "scene": "office_old",
    "shot": "wide",
    "stat": {
@@ -125,7 +122,7 @@
    ]
   },
   {
-   "text": "You may have heard there were riots, with crowds chanting give us our eleven days.",
+   "text": "You may have heard of riots: give us our eleven days!",
    "scene": "village",
    "shot": "wide",
    "actors": [
@@ -138,7 +135,7 @@
    ]
   },
   {
-   "text": "Historians say that's mostly a myth. It seems to come from a painting by William Hogarth, with that slogan on a banner.",
+   "text": "Historians say that's mostly a myth, probably from a Hogarth painting.",
    "scene": "museum",
    "shot": "wide",
    "props": [
@@ -153,7 +150,16 @@
    ]
   },
   {
-   "text": "There was grumbling. Some people kept celebrating Christmas on the old date for years.",
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "SEPTEMBER 1752",
+    "text": "11 DAYS THAT NEVER HAPPENED",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4,
    "scene": "village",
    "shot": "medium",
    "focus": "farmer",
@@ -165,18 +171,6 @@
      "act": "shrug"
     }
    ]
-  },
-  {
-   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
-   "card": {
-    "top": "SEPTEMBER 1752",
-    "text": "11 DAYS THAT NEVER HAPPENED",
-    "cta": "Follow for more"
-   },
-   "sfx": [
-    "stinger"
-   ],
-   "pause": 0.4
   }
  ]
 }

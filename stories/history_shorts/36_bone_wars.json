@@ -100,7 +100,7 @@
    ]
   },
   {
-   "text": "Then Cope rebuilt an ancient sea reptile, and put its head on the end of its *tail*.",
+   "text": "Then Cope rebuilt a sea reptile, with its head on the end of its *tail*.",
    "shot": "medium",
    "focus": "cope",
    "lower": "Edward Drinker Cope",
@@ -118,7 +118,7 @@
    ]
   },
   {
-   "text": "Marsh pointed it out. Cope was humiliated, and tried to buy up every copy of his paper. They never forgave each other.",
+   "text": "Marsh pointed it out. Cope was humiliated, and they never forgave each other.",
    "shot": "wide",
    "actors": [
     {
@@ -137,7 +137,7 @@
    "lower": "Othniel Charles Marsh"
   },
   {
-   "text": "For the next twenty years, they raced to dig up fossils across the American West.",
+   "text": "For twenty years, they raced to dig up fossils across the American West.",
    "scene": "dig_site",
    "shot": "wide",
    "actors": [
@@ -159,7 +159,7 @@
    ]
   },
   {
-   "text": "They bribed each other's workers, stole finds, attacked each other in print. Marsh's team reportedly blew up a site, so Cope couldn't have it.",
+   "text": "They bribed workers and stole finds. Marsh's team reportedly blew up a site so Cope couldn't have it.",
    "shot": "wide",
    "flash": true,
    "shake": true,
@@ -176,7 +176,7 @@
    ]
   },
   {
-   "text": "The feud ruined them both, financially and professionally.",
+   "text": "The feud ruined them both.",
    "scene": "office_old",
    "shot": "wide",
    "actors": [
@@ -193,7 +193,7 @@
    ]
   },
   {
-   "text": "But along the way, they named well over a hundred new species. Including Triceratops and Stegosaurus.",
+   "text": "But they named well over a hundred new species. Including Triceratops and Stegosaurus.",
    "scene": "museum",
    "shot": "wide",
    "props": [
@@ -214,7 +214,16 @@
    ]
   },
   {
-   "text": "The story goes that Cope even left his skull to science, daring Marsh to compare brain sizes. Marsh never took him up on it.",
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "THE AMERICAN WEST",
+    "text": "THE BONE WARS",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4,
    "shot": "medium",
    "focus": "marsh",
    "actors": [
@@ -230,18 +239,6 @@
      "act": "think"
     }
    ]
-  },
-  {
-   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
-   "card": {
-    "top": "THE AMERICAN WEST",
-    "text": "THE BONE WARS",
-    "cta": "Follow for more"
-   },
-   "sfx": [
-    "stinger"
-   ],
-   "pause": 0.4
   }
  ]
 }

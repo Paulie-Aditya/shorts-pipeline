@@ -77,9 +77,15 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   custom thumbnail; needs a phone-verified channel) and `<id>.meta.json` (chapters). 01 Don't Answer posts 14 Nov.
   Stick to what works on the shorts: the family home, counts off by one, family acting wrong at night.
 - **history / Wait, That Happened?** (second channel, 14 Nov): same model as Rules After Dark. Shorts
-  (`stories/history_shorts`, style `history_shorts`, vertical, 45-65 s, 10-13 lines) 3 a day at 10:00/15:00/20:00 IST (5 a day 14-15 Nov; cut to 3 for the same reason as Rules After Dark)
+  (`stories/history_shorts`, style `history_shorts`, vertical, 35-45 s, 8-11 lines, ~100-130 words; 2-word captions)
+  **Why 35-45 s** (16 Nov, YouTube Analytics API): history shorts kept only 50-55% average view vs 72-81% for the
+  horror winners, and half the viewers left in the first ~14 s (relative retention ~0.2 there). Every short on both
+  channels stalls at ~1-1.4k views (the first test pool), so 14-39 were trimmed from 52-63 s to 33-47 s: payoff in
+  line 1, cut setup. Compare 14+ against 01-13 on average view % and subs gained before writing the next batch. 3 a day at 10:00/15:00/20:00 IST (5 a day 14-15 Nov; cut to 3 for the same reason as Rules After Dark)
   (`publish-history.yml`, `--channel history`, `history-videos` release), plus one long-form a week, Sunday 19:00 IST
-  (`publish-history-long.yml`, `--channel history_long`, `longform-videos`). Category Education. Sign-in:
+  (`publish-history-long.yml`, `--channel history_long`, `longform-videos`). 01 Emu War went up Mon 16 Nov 20:36 IST (4:56,
+  posted early by hand at the user's request; too short for mid-rolls; the user expects more from history long-form than
+  horror's). Category Education. Sign-in:
   `secrets/youtube_token_history.json` and the `YOUTUBE_TOKEN_HISTORY` secret. Shorts end on the card
   "Wait, that happened? It really did. Follow for more history that sounds fake." with `"cta": "Follow for more"`
   (user, 15 Nov: views but few subs; 08 and 10 onward have it, 09 went out without it), and list their sources in the description. Tease each week's long-form topic

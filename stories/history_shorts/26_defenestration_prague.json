@@ -63,12 +63,12 @@
    ]
   },
   {
-   "text": "Bohemia was split between Catholics and Protestants, and the Protestants felt their rights were being taken away.",
+   "text": "In 1618, Protestant nobles in Bohemia felt their rights were being taken away.",
    "scene": "map",
    "label": "@generic:Bohemia"
   },
   {
-   "text": "So a group of Protestant nobles marched into Prague Castle to confront the Catholic regents.",
+   "text": "So they marched into Prague Castle to confront the Catholic regents.",
    "scene": "throne_room",
    "shot": "wide",
    "actors": [
@@ -91,7 +91,7 @@
    }
   },
   {
-   "text": "After an argument, they grabbed two regents, Martinitz and Slavata, and threw them out of the window. Then their secretary too.",
+   "text": "They threw two regents out of the window. Then their secretary too.",
    "shot": "wide",
    "shake": true,
    "crowd": null,
@@ -119,7 +119,7 @@
    }
   },
   {
-   "text": "And all three got up, and got away.",
+   "text": "All three got up and got away.",
    "shot": "medium",
    "focus": "slavata",
    "actors": [
@@ -135,7 +135,7 @@
    ]
   },
   {
-   "text": "Catholics said angels, or the Virgin Mary, had caught them.",
+   "text": "Catholics said angels had caught them.",
    "scene": "temple",
    "shot": "wide",
    "actors": [
@@ -151,7 +151,7 @@
    ]
   },
   {
-   "text": "Protestants said they'd landed in a big pile of manure. Historians think that version was probably propaganda.",
+   "text": "Protestants said they'd landed in manure. Historians think that was probably propaganda.",
    "scene": "village",
    "shot": "wide",
    "actors": [
@@ -164,7 +164,7 @@
    ]
   },
   {
-   "text": "The secretary went straight to the emperor. He was later made a noble, with a new title: von Hohenfall. Of the High Fall.",
+   "text": "The secretary was later made a noble: von Hohenfall. Of the High Fall.",
    "scene": "palace",
    "shot": "medium",
    "focus": "slavata",
@@ -187,7 +187,7 @@
    }
   },
   {
-   "text": "The revolt that followed helped start the Thirty Years' War.",
+   "text": "And the revolt helped start the Thirty Years' War.",
    "scene": "battlefield",
    "shot": "wide",
    "red": 0.2,
