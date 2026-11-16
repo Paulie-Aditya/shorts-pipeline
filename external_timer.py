@@ -33,6 +33,7 @@ JOBS = {
     "toon: Rules After Dark (09:30)": ("publish-horror.yml", [9], [31, 51]),
     "toon: Rules After Dark long-form (Sat 19)": ("publish-horror-long.yml", [19], [1, 21], [6]),
     "toon: History shorts (10/15/20)": ("publish-history.yml", [10, 15, 20], [1, 21]),
+    "toon: History test slots (17-21 Nov)": ("publish-history.yml", [2, 5, 7, 22], [31, 51]),  # dated slots; idle otherwise
     "toon: History long-form (Sun 19)": ("publish-history-long.yml", [19], [1, 21], [0]),
 }
 

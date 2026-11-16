@@ -2,6 +2,8 @@ name: publish-history
 # Wait, That Happened? shorts: 3 a day, each posted live at its own slot (10:00, 15:00, 20:00 IST; 5 a day until 15 Nov,
 # when the 4th and 5th of each day got almost no views). Shorts pull
 # viewers in; the weekly long-form (publish-history-long.yml) earns. --slots makes late or duplicate runs harmless.
+# 17-21 Nov: time test (user). The regular three plus one dated slot a day aimed at US viewers (MM-DD@HH:MM, IST):
+# 17th 00:05 (posted by hand) + 22:30 = 5 that day; 18th 05:30, 19th 02:30, 20th 22:30, 21st 07:30 = 4 a day.
 on:
   schedule:
     - cron: "34 4 * * *"    # 10:04 IST
@@ -10,6 +12,11 @@ on:
     - cron: "54 9 * * *"    #   backup
     - cron: "34 14 * * *"   # 20:04 IST
     - cron: "54 14 * * *"   #   backup
+    - cron: "4 17 17 11 *"  # test slots (backups for cron-job.org): 17 Nov 22:34 IST
+    - cron: "4 0 18 11 *"   #   18 Nov 05:34 IST
+    - cron: "4 21 18 11 *"  #   19 Nov 02:34 IST
+    - cron: "4 17 20 11 *"  #   20 Nov 22:34 IST
+    - cron: "4 2 21 11 *"   #   21 Nov 07:34 IST
   workflow_dispatch:
     inputs:
       count:
@@ -35,9 +42,9 @@ jobs:
       release: history-videos
       outdir: out/history_shorts
       token_file: youtube_token_history.json
-      slots: "10:00,15:00,20:00"
+      slots: "10:00,15:00,20:00,11-17@00:05,11-17@22:30,11-18@05:30,11-19@02:30,11-20@22:30,11-21@07:30"
       min_gap: "0.5"
-      max_per_day: "3"
+      max_per_day: "5"
       scheduled: ${{ github.event_name == 'schedule' || inputs.scheduled == true }}
       count: ${{ inputs.count || '1' }}
     secrets:

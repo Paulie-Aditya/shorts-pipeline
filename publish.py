@@ -560,10 +560,18 @@ def posted_last_day(state, platform):
     return n
 
 
-def slots_due(spec):
-    """How many of today's posting times, India time (e.g. "09:00,10:00,21:00"), have come round."""
-    t = datetime.now(IST).strftime("%H:%M")
-    return sum(x.strip().zfill(5) <= t for x in spec.split(",") if x.strip())
+def slots_due(spec, now=None):
+    """How many of today's posting times, India time (e.g. "09:00,10:00,21:00"), have come round.
+
+    A slot written "MM-DD@HH:MM" (e.g. "11-18@05:30") counts on that IST date only: one-off test times."""
+    now = now or datetime.now(IST)
+    t, d = now.strftime("%H:%M"), now.strftime("%m-%d")
+    n = 0
+    for x in spec.split(","):
+        day, _, hm = x.strip().rpartition("@")
+        if hm and (not day or day == d):
+            n += hm.zfill(5) <= t
+    return n
 
 
 def allowance(state, platform, a):
@@ -752,7 +760,7 @@ def main():
                     help="skip a platform that already got a post in the last HOURS (for scheduled runs)")
     ap.add_argument("--max-per-day", type=int, default=0, metavar="N",
                     help="post only up to N per platform per day, India time (for scheduled runs; 0 = no cap)")
-    ap.add_argument("--slots", default="", metavar="HH:MM,...",
+    ap.add_argument("--slots", default="", metavar="HH:MM|MM-DD@HH:MM,...",
                     help="today's posting times, India time: post only while fewer than the slots passed so far")
     ap.add_argument("--needed", action="store_true",
                     help="print the episode ids the next run would post (used by CI to fetch videos)")
