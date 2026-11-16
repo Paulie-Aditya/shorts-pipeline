@@ -225,6 +225,11 @@
       "at": "2026-11-15T15:32:24+00:00",
       "id": "18082731290449577",
       "url": "https://www.instagram.com/reel/DfxG864CvrI/"
+    },
+    "74_last_slice_4b": {
+      "at": "2026-11-16T15:32:12+00:00",
+      "id": "18080047142436389",
+      "url": "https://www.instagram.com/reel/DfzrvTADIGD/"
     }
   },
   "choices": {
@@ -243,6 +248,14 @@
         "B": 0
       },
       "at": "2026-11-15T15:31:18+00:00"
+    },
+    "74_last_slice_3b": {
+      "winner": "B",
+      "votes": {
+        "A": 0,
+        "B": 2
+      },
+      "at": "2026-11-16T15:31:17+00:00"
     }
   }
 }
