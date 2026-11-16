@@ -82,7 +82,9 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   horror winners, and half the viewers left in the first ~14 s (relative retention ~0.2 there). Every short on both
   channels stalls at ~1-1.4k views (the first test pool), so 14-39 were trimmed from 52-63 s to 33-47 s: payoff in
   line 1, cut setup. Compare 14+ against 01-13 on average view % and subs gained before writing the next batch. 3 a day at 10:00/15:00/20:00 IST (5 a day 14-15 Nov; cut to 3 for the same reason as Rules After Dark)
-  (`publish-history.yml`, `--channel history`, `history-videos` release), plus one long-form a week, Sunday 19:00 IST
+  (`publish-history.yml`, `--channel history`, `history-videos` release; **17-21 Nov time test**, user: the regular three
+  plus one dated `MM-DD@HH:MM` slot a day aimed at US viewers, 5 on the 17th, 4 a day after; compare each test short with
+  that day's regulars, then drop the dated slots and the "History test slots" timer job), plus one long-form a week, Sunday 19:00 IST
   (`publish-history-long.yml`, `--channel history_long`, `longform-videos`). 01 Emu War went up Mon 16 Nov 20:36 IST (4:56,
   posted early by hand at the user's request; too short for mid-rolls; the user expects more from history long-form than
   horror's). Category Education. Sign-in:
