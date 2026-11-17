@@ -483,6 +483,9 @@ def decide_choices(eps, state):
 def eligible(ep, platform, state, eps):
     if ep["id"] in state[platform]:
         return False
+    old = state[platform].get(ep["id"] + "#1")
+    if old and not old.get("hidden"):
+        return False  # a re-post of a short YouTube never showed waits until the old copy is private
     if platform != "instagram" and is_chain(ep) and ep["id"] not in state["instagram"]:
         return False  # "you decide" reels go up on Instagram first, where the votes are
     key = ep.get("choice_of")
@@ -544,10 +547,12 @@ IST = timezone(timedelta(hours=5, minutes=30))
 
 
 def posted_last_day(state, platform):
-    """How many posts went up on this platform so far today, India time (manual marks and reposts excluded).
+    """How many posts went up on this platform so far today, UTC (manual marks and reposts excluded).
 
-    A calendar day rather than a rolling 24h, so a late-evening post doesn't block the next day's slots."""
-    today = datetime.now(IST).date()
+    YouTube shows about 3 Shorts per channel per UTC day: on both channels the 4th and later of a UTC day got
+    0-60 views while the first 3 got 600-1,400 (11-17 Nov). So "a day" here is a UTC day (05:30-05:29 IST).
+    Records kept for videos that were re-posted ("<id>#1") still count: they were uploads that day."""
+    today = datetime.now(timezone.utc).date()
     n = 0
     for rec in state[platform].values():
         if rec.get("manual") or rec.get("repost"):
@@ -556,21 +561,30 @@ def posted_last_day(state, platform):
             at = datetime.fromisoformat(rec["at"])
         except (KeyError, ValueError):
             continue
-        n += (at.replace(tzinfo=at.tzinfo or timezone.utc).astimezone(IST).date() == today)
+        n += (at.replace(tzinfo=at.tzinfo or timezone.utc).astimezone(timezone.utc).date() == today)
     return n
 
 
 def slots_due(spec, now=None):
-    """How many of today's posting times, India time (e.g. "09:00,10:00,21:00"), have come round.
+    """How many of this UTC day's posting times have come round. Times are written in India time.
 
-    A slot written "MM-DD@HH:MM" (e.g. "11-18@05:30") counts on that IST date only: one-off test times."""
-    now = now or datetime.now(IST)
-    t, d = now.strftime("%H:%M"), now.strftime("%m-%d")
+    The UTC day runs 05:30 IST to 05:29 IST the next morning, so "10:00,15:00,02:30" means 10:00 and 15:00 IST,
+    then 02:30 IST the following night. A spec can name other times for given UTC dates after a ";":
+    "10:00,15:00,20:00;11-19=10:00,15:00,02:30" (on UTC 19 Nov, the third post is at 02:30 IST on the 20th)."""
+    now = (now or datetime.now(timezone.utc)).astimezone(timezone.utc)
+    default, *special = [x.strip() for x in spec.split(";")]
+    times = default
+    for x in special:
+        day, _, t = x.partition("=")
+        if day.strip() == now.strftime("%m-%d"):
+            times = t
+    mins = now.hour * 60 + now.minute
     n = 0
-    for x in spec.split(","):
-        day, _, hm = x.strip().rpartition("@")
-        if hm and (not day or day == d):
-            n += hm.zfill(5) <= t
+    for x in times.split(","):
+        x = x.strip()
+        if x:
+            h, m = (int(v) for v in x.split(":"))
+            n += (h * 60 + m - 330) % 1440 <= mins  # IST -> minutes into the UTC day
     return n
 
 
@@ -760,8 +774,8 @@ def main():
                     help="skip a platform that already got a post in the last HOURS (for scheduled runs)")
     ap.add_argument("--max-per-day", type=int, default=0, metavar="N",
                     help="post only up to N per platform per day, India time (for scheduled runs; 0 = no cap)")
-    ap.add_argument("--slots", default="", metavar="HH:MM|MM-DD@HH:MM,...",
-                    help="today's posting times, India time: post only while fewer than the slots passed so far")
+    ap.add_argument("--slots", default="", metavar="HH:MM,...[;MM-DD=HH:MM,...]",
+                    help="posting times (India time) for each UTC day; post only while fewer than the slots passed so far")
     ap.add_argument("--needed", action="store_true",
                     help="print the episode ids the next run would post (used by CI to fetch videos)")
     a = ap.parse_args()

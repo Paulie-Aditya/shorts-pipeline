@@ -20,6 +20,10 @@ expression, act and sound effect the engine supports. Don't invent names that ar
 4. Render, then report the mp4 path and the `.txt` (title, description, tags).
 
 ## Channel rules
+- **3 Shorts per channel per UTC day, at most** (18 Nov finding): on both channels the first 3 uploads of a UTC day
+  (05:30-05:29 IST) got ~600-1,400 views and every 4th or later got 0-60, i.e. YouTube never showed them. `--slots`
+  and `--max-per-day` count UTC days. The 17 never-shown shorts were re-queued: their old records are kept as
+  `<id>#1` (`unshown`), and the re-post waits until the old copy is private and the record says `"hidden": true`.
 - **shorts / Blockton Stories**: "In this town, ..." premise in line 1, escalation, a "You see," explanation
   in the `dream` scene, then a twist that is shown on screen. 13-18 lines, 35-55 s. Original.
   Never use Roblox's name, logo or avatars; the cast is our own.
@@ -66,8 +70,9 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   First numbers (11 Nov, ~1h after posting): 04 fifth door 204 views, 01 fourteen stairs 147, the rest under 5.
   Both winners hook on a familiar count in your own house being off by one; 11-30 use that hook for about half.
   13 Nov (23 subs, 3.1k views): 01 stairs 1,360, 08 sleepwalking sister 1,000, 04 fifth door 877, 13 extra
-  toothbrush 665 in 8h (fastest), 12 reflection blinks 443, 11 extra chair 327. Flops: anything outside the family
-  home or abstract (3 AM text, wrong moon, warm closet, wifi device, dog at closet). The user: keep making the
+  toothbrush 665 in 8h (fastest), 12 reflection blinks 443, 11 extra chair 327. The shorts once listed as topic flops
+  (3 AM text, wrong moon, warm closet, wifi device, dog at closet...) were all the 4th/5th upload of a UTC day, which
+  YouTube never showed (see "3 per UTC day" below), so they say nothing about the topic. The user: keep making the
   tried and tested kind, no format experiments here. 31-45 (13 Nov) = off-by-one counts at home, family acting
   wrong at night, and sequels to 01 and 04.
 - **horror long-form / Rules After Dark** (user, 14 Nov: shorts pull people in, long-form earns): one 8-12 min video a
@@ -82,9 +87,9 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   horror winners, and half the viewers left in the first ~14 s (relative retention ~0.2 there). Every short on both
   channels stalls at ~1-1.4k views (the first test pool), so 14-39 were trimmed from 52-63 s to 33-47 s: payoff in
   line 1, cut setup. Compare 14+ against 01-13 on average view % and subs gained before writing the next batch. 3 a day at 10:00/15:00/20:00 IST (5 a day 14-15 Nov; cut to 3 for the same reason as Rules After Dark)
-  (`publish-history.yml`, `--channel history`, `history-videos` release; **17-21 Nov time test**, user: the regular three
-  plus one dated `MM-DD@HH:MM` slot a day aimed at US viewers, 5 on the 17th, 4 a day after; compare each test short with
-  that day's regulars, then drop the dated slots and the "History test slots" timer job), plus one long-form a week, Sunday 19:00 IST
+  (`publish-history.yml`, `--channel history`, `history-videos` release; **18-21 Nov time test**, user: still 3 per UTC
+  day, one of them moved to a US time each day via `;MM-DD=...` in the slots; compare each test short with that day's
+  others, then drop the dated slots, their crons and the "History test slots" timer job), plus one long-form a week, Sunday 19:00 IST
   (`publish-history-long.yml`, `--channel history_long`, `longform-videos`). 01 Emu War went up Mon 16 Nov 20:36 IST (4:56,
   posted early by hand at the user's request; too short for mid-rolls; the user expects more from history long-form than
   horror's). Category Education. Sign-in:
