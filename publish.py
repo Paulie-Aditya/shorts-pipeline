@@ -193,7 +193,7 @@ def instagram_caption(ep, footer=""):
 
 # ---------------------------------------------------------------- YouTube
 
-def youtube_client(interactive=False, scopes=None):
+def youtube_client(interactive=False, scopes=None, fresh=False):
     try:
         from google.auth.transport.requests import Request
         from google.oauth2.credentials import Credentials
@@ -204,7 +204,7 @@ def youtube_client(interactive=False, scopes=None):
     secret = SECRETS / "youtube_client_secret.json"
     token = SECRETS / YT_TOKEN
     scopes = scopes or YT_SCOPES
-    creds = Credentials.from_authorized_user_file(str(token)) if token.exists() else None
+    creds = Credentials.from_authorized_user_file(str(token)) if token.exists() and not fresh else None
     if creds and not set(scopes) <= set(creds.scopes or []):
         if not interactive:
             raise RuntimeError(f"YouTube sign-in lacks a needed permission; run: python publish.py --login youtube{CH_FLAG}")
@@ -792,7 +792,8 @@ def main():
         instagram_login(a.ig_id)
         return
     if a.login:
-        yt = youtube_client(interactive=True, scopes=YT_SCOPES + [YT_READ])
+        # always a new sign-in: re-running --login is how an expiring sign-in gets replaced
+        yt = youtube_client(interactive=True, scopes=YT_SCOPES + [YT_READ], fresh=True)
         ch = yt.channels().list(part="snippet", mine=True).execute().get("items", [])
         print(f"YouTube sign-in saved to secrets/{YT_TOKEN}"
               + (f" for the channel \"{ch[0]['snippet']['title']}\"" if ch else ""))
