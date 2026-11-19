@@ -1,10 +1,8 @@
 name: publish-horror-long
 # Rules After Dark long-form: one 8-12 min video a week, Saturday 19:00 IST, posted live (never YouTube-scheduled).
 # --min-gap 144 (6 days) keeps it to one a week even if the timer fires on another day. Shorts are publish-horror.yml.
+# PAUSED 20 Nov 2026 (user): long-forms got 4-39 views; no schedule until a Short breaks out. Runs by hand only.
 on:
-  schedule:
-    - cron: "34 13 * * 6"   # Sat 19:04 IST
-    - cron: "54 13 * * 6"   #   backup
   workflow_dispatch:
     inputs:
       count:

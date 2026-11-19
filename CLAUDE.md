@@ -75,7 +75,8 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   YouTube never showed (see "3 per UTC day" below), so they say nothing about the topic. The user: keep making the
   tried and tested kind, no format experiments here. 31-45 (13 Nov) = off-by-one counts at home, family acting
   wrong at night, and sequels to 01 and 04.
-- **horror long-form / Rules After Dark** (user, 14 Nov: shorts pull people in, long-form earns): one 8-12 min video a
+- **horror long-form / Rules After Dark** (user, 14 Nov: shorts pull people in, long-form earns). **PAUSED 20 Nov** (user):
+  the long-forms got 4-39 views, so no schedule or timer job until a Short breaks out; the workflows run by hand only. Was: one 8-12 min video a
   week, Saturday 19:00 IST (`publish-horror-long.yml`, `--channel horror_long`, same sign-in as the shorts). Must run
   8:00+ (mid-roll ads); check with `Story(...).duration`. Mark chapters with `"chapter": "Night One"` on lines; they go
   in the description. Long-form videos live on the `longform-videos` release with `<id>_thumb.png` (set as the
@@ -89,7 +90,7 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   line 1, cut setup. Compare 14+ against 01-13 on average view % and subs gained before writing the next batch. 3 a day at 10:00/15:00/20:00 IST (5 a day 14-15 Nov; cut to 3 for the same reason as Rules After Dark)
   (`publish-history.yml`, `--channel history`, `history-videos` release; **18-21 Nov time test**, user: still 3 per UTC
   day, one of them moved to a US time each day via `;MM-DD=...` in the slots; compare each test short with that day's
-  others, then drop the dated slots, their crons and the "History test slots" timer job), plus one long-form a week, Sunday 19:00 IST
+  others, then drop the dated slots, their crons and the "History test slots" timer job), plus one long-form a week (**paused 20 Nov**, see horror long-form), Sunday 19:00 IST
   (`publish-history-long.yml`, `--channel history_long`, `longform-videos`). 01 Emu War went up Mon 16 Nov 20:36 IST (4:56,
   posted early by hand at the user's request; too short for mid-rolls; the user expects more from history long-form than
   horror's). Category Education. Sign-in:

@@ -1,10 +1,8 @@
 name: publish-history-long
 # Wait, That Happened? long-form: one 8-12 min video a week, Sunday 19:00 IST, posted live (never YouTube-scheduled).
 # --min-gap 144 (6 days) keeps it to one a week. The history shorts are publish-history.yml.
+# PAUSED 20 Nov 2026 (user): long-forms got 4-39 views; no schedule until a Short breaks out. Runs by hand only.
 on:
-  schedule:
-    - cron: "34 13 * * 0"   # Sun 19:04 IST
-    - cron: "54 13 * * 0"   #   backup
   workflow_dispatch:
     inputs:
       count:
