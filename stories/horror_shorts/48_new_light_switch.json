@@ -1,0 +1,233 @@
+{
+ "id": "48_new_light_switch",
+ "style": "horror_shorts",
+ "title": "If a New Light Switch Appears in Your Hallway... DON'T FLIP IT #shorts",
+ "description": "Our hallway has two light switches. This morning there was a third, and nobody knew what it turned on.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If a new light switch appears in your hallway... don't flip it.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "card": {
+    "top": "IF A NEW LIGHT SWITCH APPEARS",
+    "text": "DON'T FLIP IT",
+    "red": "FLIP IT",
+    "pos": "top"
+   },
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [],
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Our hallway has two switches. Hall light. Stair light.",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.4,
+   "props": [
+    {
+     "type": "screen",
+     "id": "n",
+     "x": 0.6,
+     "y": -330,
+     "text": "{n}",
+     "count_from": 1,
+     "count_to": 2,
+     "scale": 0.5
+    }
+   ]
+  },
+  {
+   "text": "This morning there was a third. Nobody knew what it did.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.4,
+   "props": [
+    {
+     "id": "n",
+     "text": "3"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Leave it. Old house, old wires.",
+   "who": "mom",
+   "shot": "medium",
+   "focus": "mom",
+   "dark": 0.4,
+   "props": [
+    {
+     "id": "n",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.78,
+     "expr": "nervous",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "text": "At midnight, I flipped it.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "mom",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "act": "reach",
+     "expr": "determined"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "Nothing turned on. Then I saw light under a door at the end of the hall.",
+   "shot": "wide",
+   "dark": 0.7,
+   "props": [
+    {
+     "type": "door",
+     "id": "d",
+     "x": 0.7,
+     "open": 0,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "We don't have a door at the end of the hall.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.7,
+   "red": 0.2,
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Something behind it knocked. Three times.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.75,
+   "red": 0.25,
+   "sfx": [
+    "knock",
+    {
+     "name": "knock",
+     "at": 0.4
+    },
+    {
+     "name": "knock",
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "text": "I flipped the switch off. The light under the door went out.",
+   "shot": "medium",
+   "focus": "you",
+   "dark": 0.8,
+   "actors": [
+    {
+     "id": "you",
+     "act": "reach",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "Then the switch flipped back on. By itself. And the door opened.",
+   "shot": "wide",
+   "focus": 0.5,
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "d",
+     "open": 1
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.66,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if a new light switch appears...",
+   "scene": "hallway",
+   "clear": true,
+   "shot": "wide",
+   "dark": 0.45,
+   "card": {
+    "top": "IF A NEW LIGHT SWITCH APPEARS",
+    "text": "DON'T FLIP IT",
+    "red": "FLIP IT",
+    "pos": "top"
+   },
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": []
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "id": "51_new_lock",
+ "style": "horror_shorts",
+ "title": "If Your Front Door Has One More Lock Than Yesterday... DON'T UNLOCK IT #shorts",
+ "description": "Three locks on our front door. Dad's rule. This morning there were four, and the new one was on the inside.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "card",
+ "lines": [
+  {
+   "text": "If your front door has one more lock than it did yesterday... don't unlock it.",
+   "scene": "void",
+   "card": {
+    "top": "IF YOUR DOOR HAS A NEW LOCK",
+    "text": "DON'T UNLOCK IT",
+    "red": "UNLOCK IT"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Three locks on our front door. Dad's rule. Lock all three.",
+   "scene": "front_door",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.4,
+     "act": "reach",
+     "expr": "determined"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "n",
+     "x": 0.62,
+     "y": -330,
+     "text": "{n}",
+     "count_from": 1,
+     "count_to": 3,
+     "scale": 0.5
+    }
+   ]
+  },
+  {
+   "text": "This morning there were four.",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.4,
+   "props": [
+    {
+     "id": "n",
+     "text": "4"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "The new one was old. Rusty. And it was on the *inside*.",
+   "shot": "medium",
+   "focus": "dad",
+   "dark": 0.45,
+   "props": [
+    {
+     "id": "n",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "I didn't put that there.",
+   "who": "dad",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.45
+  },
+  {
+   "text": "No key fit it. And it was already locked.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.5,
+   "red": 0.1,
+   "pause": 0.3
+  },
+  {
+   "text": "That night, I heard a key turning in it. Slow. From outside.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": "you",
+   "dark": 0.7,
+   "red": 0.2,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "rattle"
+   ]
+  },
+  {
+   "text": "Dad ran down and locked the other three again.",
+   "scene": "front_door",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.5,
+     "act": "run",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "The turning stopped. Something sighed against the door.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.65,
+   "red": 0.25,
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "This morning the new lock was on my bedroom door. Locked. From inside. With me.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "focus": 0.5,
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.65,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if your door has a new lock...",
+   "scene": "void",
+   "card": {
+    "top": "IF YOUR DOOR HAS A NEW LOCK",
+    "text": "DON'T UNLOCK IT",
+    "red": "UNLOCK IT"
+   },
+   "clear": true
+  }
+ ]
+}

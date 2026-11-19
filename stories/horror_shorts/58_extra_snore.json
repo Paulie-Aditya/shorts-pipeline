@@ -1,0 +1,210 @@
+{
+ "id": "58_extra_snore",
+ "style": "horror_shorts",
+ "title": "If You Hear One More Person Snoring Than People Asleep... DON'T GO LOOKING #shorts",
+ "description": "Dad's away. Mom snores. Lily snores. I'm awake. That's two. Tonight I counted three.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If you count one more person snoring than people asleep... don't go looking.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.6,
+   "card": {
+    "top": "IF YOU HEAR ONE EXTRA SNORE",
+    "text": "DON'T GO LOOKING",
+    "red": "GO LOOKING",
+    "pos": "top"
+   },
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "act": "sneak",
+     "expr": "scared"
+    }
+   ],
+   "props": [],
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Dad's away. Mom snores. Lily snores. I'm awake. That's two.",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "screen",
+     "id": "n",
+     "x": 0.6,
+     "y": -420,
+     "text": "{n}",
+     "count_from": 1,
+     "count_to": 2,
+     "scale": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Tonight I counted three.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "n",
+     "text": "3"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "I held my breath to be sure. Still three.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "red": 0.15,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "The third one was coming from the hall closet. Long. Slow.",
+   "scene": "closet",
+   "shot": "wide",
+   "dark": 0.7,
+   "red": 0.15,
+   "props": [
+    {
+     "id": "n",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "I went to wake Mom. Her bed was empty.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.6,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "I counted again. Lily. The closet. That's still three... with Mom gone.",
+   "scene": "hallway",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "red": 0.25,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "Then the closet stopped snoring.",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.75,
+   "pause": 0.5
+  },
+  {
+   "text": "And whispered: You're awake too.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.75,
+   "red": 0.35,
+   "flicker": true,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "The door creaked open. It had been pretending to sleep. Just like me.",
+   "scene": "closet",
+   "shot": "wide",
+   "focus": 0.5,
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.6,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if you hear one extra snore...",
+   "scene": "hallway",
+   "clear": true,
+   "shot": "wide",
+   "dark": 0.6,
+   "card": {
+    "top": "IF YOU HEAR ONE EXTRA SNORE",
+    "text": "DON'T GO LOOKING",
+    "red": "GO LOOKING",
+    "pos": "top"
+   },
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "act": "sneak",
+     "expr": "scared",
+     "silent_enter": true
+    }
+   ],
+   "props": []
+  }
+ ]
+}

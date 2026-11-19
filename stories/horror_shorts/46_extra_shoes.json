@@ -1,0 +1,204 @@
+{
+ "id": "46_extra_shoes",
+ "style": "horror_shorts",
+ "title": "If There's One More Pair of Shoes by Your Door Than People... DON'T MOVE THEM #shorts",
+ "description": "Four of us live here. Four pairs of shoes by the door. Tonight there were five, small and still wet.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If there's one more pair of shoes by your door than people in your house... don't move them.",
+   "scene": "front_door",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "card": {
+    "top": "IF THERE'S ONE EXTRA PAIR OF SHOES",
+    "text": "DON'T MOVE THEM",
+    "red": "MOVE THEM",
+    "pos": "top"
+   },
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.32,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [],
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Four of us live here. Four pairs of shoes. Always.",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.4,
+   "props": [
+    {
+     "type": "screen",
+     "id": "n",
+     "x": 0.6,
+     "y": -330,
+     "text": "{n}",
+     "count_from": 1,
+     "count_to": 4,
+     "scale": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Tonight there were five. Small ones. Still wet.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.45,
+   "props": [
+    {
+     "id": "n",
+     "text": "5"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Wet footprints went into the house. None came back out.",
+   "shot": "wide",
+   "dark": 0.5,
+   "red": 0.1,
+   "props": [
+    {
+     "id": "n",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Leave them. Whoever owns them will want them back.",
+   "who": "dad",
+   "shot": "medium",
+   "focus": "dad",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.78,
+     "expr": "nervous",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "text": "My little sister didn't listen. She threw them out on the porch.",
+   "shot": "medium",
+   "focus": "sis",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.5,
+     "act": "attack",
+     "expr": "angry"
+    }
+   ],
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "At three A.M., small feet walked around the house. Checking every window.",
+   "scene": "hallway",
+   "shot": "wide",
+   "dark": 0.7,
+   "red": 0.2,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Then a knock. Low on the door. At the height of a child.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "red": 0.25,
+   "sfx": [
+    "knock"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "In the morning there were six pairs. The new ones were *my size*.",
+   "scene": "front_door",
+   "shot": "wide",
+   "focus": 0.5,
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.65,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if there's one extra pair of shoes...",
+   "scene": "front_door",
+   "clear": true,
+   "shot": "wide",
+   "dark": 0.45,
+   "card": {
+    "top": "IF THERE'S ONE EXTRA PAIR OF SHOES",
+    "text": "DON'T MOVE THEM",
+    "red": "MOVE THEM",
+    "pos": "top"
+   },
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.32,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": []
+  }
+ ]
+}

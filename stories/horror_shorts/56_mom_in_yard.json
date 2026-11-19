@@ -1,0 +1,244 @@
+{
+ "id": "56_mom_in_yard",
+ "style": "horror_shorts",
+ "title": "If You See Mom Standing in the Yard at Night... DON'T WAVE BACK #shorts",
+ "description": "Midnight. Mom was standing on the lawn, looking up at my window. Then she waved. Then I heard her snoring.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "yardmom": {
+   "skin": "#FFFFFF",
+   "hair": "bob",
+   "hair_color": "#BDBDBD",
+   "shirt": "#EEEEEE",
+   "outfit": "dress",
+   "pants": "#E0E0E0",
+   "voice": "af_nicole"
+  }
+ },
+ "lines": [
+  {
+   "text": "If you see Mom standing in the yard at night... don't wave back.",
+   "scene": "outside",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.65,
+   "card": {
+    "top": "IF MOM IS IN THE YARD AT NIGHT",
+    "text": "DON'T WAVE BACK",
+    "red": "WAVE BACK",
+    "pos": "top"
+   },
+   "actors": [
+    {
+     "id": "yardmom",
+     "x": 0.5,
+     "act": "still",
+     "expr": "blank",
+     "look": "camera"
+    }
+   ],
+   "props": [],
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Midnight. Mom was on the lawn, looking up at my window.",
+   "shot": "medium",
+   "focus": "yardmom",
+   "dark": 0.65
+  },
+  {
+   "text": "Not moving. Just looking.",
+   "shot": "close",
+   "focus": "yardmom",
+   "dark": 0.65,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Then she waved.",
+   "shot": "close",
+   "focus": "yardmom",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "yardmom",
+     "act": "wave"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Slowly. Like she'd been waiting all night for me to look.",
+   "shot": "close",
+   "focus": "yardmom",
+   "dark": 0.7,
+   "red": 0.15
+  },
+  {
+   "text": "I almost waved back. Then I heard snoring. Mom's snoring.",
+   "scene": "hallway",
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "confused"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "d",
+     "x": 0.72,
+     "open": 0,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "I opened her door. Mom was in bed. Fast asleep.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.6,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.6,
+     "act": "lie",
+     "expr": "sleepy"
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "I ran back to my window.",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "yardmom",
+     "x": 0.5,
+     "act": "still",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "text": "The lawn was empty.",
+   "shot": "wide",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "yardmom",
+     "remove": true
+    }
+   ],
+   "pause": 0.5
+  },
+  {
+   "text": "Then the stairs creaked. One step at a time. Coming up.",
+   "scene": "hallway",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.75,
+   "red": 0.25,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "creak",
+    {
+     "name": "creak",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Then a whisper behind me: Why didn't you wave?",
+   "who": "yardmom",
+   "scene": "bedroom",
+   "shot": "wide",
+   "focus": 0.5,
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "yardmom",
+     "x": 0.65,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if Mom is in the yard at night...",
+   "scene": "outside",
+   "clear": true,
+   "shot": "wide",
+   "dark": 0.65,
+   "card": {
+    "top": "IF MOM IS IN THE YARD AT NIGHT",
+    "text": "DON'T WAVE BACK",
+    "red": "WAVE BACK",
+    "pos": "top"
+   },
+   "actors": [
+    {
+     "id": "yardmom",
+     "x": 0.5,
+     "act": "still",
+     "expr": "blank",
+     "look": "camera",
+     "silent_enter": true
+    }
+   ],
+   "props": []
+  }
+ ]
+}

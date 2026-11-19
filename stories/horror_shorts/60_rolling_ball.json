@@ -1,0 +1,250 @@
+{
+ "id": "60_rolling_ball",
+ "style": "horror_shorts",
+ "title": "If a Ball Rolls Out of Your Sister's Room at Night... DON'T ROLL IT BACK #shorts",
+ "description": "Two A.M. A little red ball rolled out of my sister's room and stopped at my feet. She was at Grandma's all week.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If a ball rolls out of your sister's room at night... don't roll it back.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "card": {
+    "top": "IF A BALL ROLLS OUT AT NIGHT",
+    "text": "DON'T ROLL IT BACK",
+    "red": "ROLL IT BACK",
+    "pos": "top"
+   },
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "d",
+     "x": 0.75,
+     "open": 0.2,
+     "silent": true
+    },
+    {
+     "type": "ball",
+     "id": "ball",
+     "x": 0.45,
+     "scale": 0.6,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Two A.M. It rolled out of Lily's room and stopped at my feet.",
+   "shot": "medium",
+   "focus": 0.45,
+   "dark": 0.55
+  },
+  {
+   "text": "Lily was at Grandma's all week.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "red": 0.1,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "And the ball was warm. Like someone had just been holding it.",
+   "shot": "close",
+   "focus": 0.45,
+   "dark": 0.6,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Her room was dark. Something inside giggled.",
+   "shot": "close",
+   "focus": 0.75,
+   "dark": 0.65,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "I rolled it back. I don't know why.",
+   "shot": "medium",
+   "focus": "you",
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "ball",
+     "x": 0.75
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "act": "reach",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "It rolled out again. Faster.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "red": 0.2,
+   "props": [
+    {
+     "id": "ball",
+     "x": 0.45
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Back and forth. Twelve times. Thirteen.",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "screen",
+     "id": "n",
+     "x": 0.6,
+     "y": -420,
+     "text": "{n}",
+     "count_from": 1,
+     "count_to": 13,
+     "scale": 0.5
+    },
+    {
+     "id": "ball",
+     "x": 0.75
+    }
+   ]
+  },
+  {
+   "text": "On the fourteenth, it didn't come back.",
+   "shot": "close",
+   "focus": 0.75,
+   "dark": 0.7,
+   "props": [
+    {
+     "id": "n",
+     "remove": true
+    }
+   ],
+   "pause": 0.5
+  },
+  {
+   "text": "Something inside whispered: My turn.",
+   "shot": "close",
+   "focus": 0.75,
+   "dark": 0.75,
+   "red": 0.35,
+   "flicker": true,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "The door swung open. And it came crawling out after the ball.",
+   "shot": "wide",
+   "focus": 0.5,
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "d",
+     "open": 1
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.63,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "act": "idle",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if a ball rolls out at night...",
+   "scene": "hallway",
+   "clear": true,
+   "shot": "wide",
+   "dark": 0.55,
+   "card": {
+    "top": "IF A BALL ROLLS OUT AT NIGHT",
+    "text": "DON'T ROLL IT BACK",
+    "red": "ROLL IT BACK",
+    "pos": "top"
+   },
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "d",
+     "x": 0.75,
+     "open": 0.2,
+     "silent": true
+    },
+    {
+     "type": "ball",
+     "id": "ball",
+     "x": 0.45,
+     "scale": 0.6,
+     "silent": true
+    }
+   ]
+  }
+ ]
+}

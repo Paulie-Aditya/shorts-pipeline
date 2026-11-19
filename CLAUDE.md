@@ -74,7 +74,10 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   (3 AM text, wrong moon, warm closet, wifi device, dog at closet...) were all the 4th/5th upload of a UTC day, which
   YouTube never showed (see "3 per UTC day" below), so they say nothing about the topic. The user: keep making the
   tried and tested kind, no format experiments here. 31-45 (13 Nov) = off-by-one counts at home, family acting
-  wrong at night, and sequels to 01 and 04.
+  wrong at night, and sequels to 01 and 04. **20 Nov:** reach halved from 16 Nov; the Analytics API's `engagedViews`/`views` (share of plays not
+  swiped straight past) fell from 45-55% to 19-39% while history held 55-60%. 46-60 test the opening: half open on
+  the room with the rule in a top band (`"hook": "scene"`), half on the usual black card (`"hook": "card"`), all
+  32-35 s. Compare the two groups on engaged/views before writing 61+.
 - **horror long-form / Rules After Dark** (user, 14 Nov: shorts pull people in, long-form earns). **PAUSED 20 Nov** (user):
   the long-forms got 4-39 views, so no schedule or timer job until a Short breaks out; the workflows run by hand only. Was: one 8-12 min video a
   week, Saturday 19:00 IST (`publish-horror-long.yml`, `--channel horror_long`, same sign-in as the shorts). Must run

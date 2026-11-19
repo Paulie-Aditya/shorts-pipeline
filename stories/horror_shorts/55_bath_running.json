@@ -1,0 +1,169 @@
+{
+ "id": "55_bath_running",
+ "style": "horror_shorts",
+ "title": "If You Hear the Bath Running at 3 AM... DON'T PULL THE PLUG #shorts",
+ "description": "Three A.M. Water running in the bathroom. Everyone was asleep. The tub was full, and nobody was in it.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "card",
+ "lines": [
+  {
+   "text": "If you hear the bath running at three in the morning... don't pull the plug.",
+   "scene": "void",
+   "card": {
+    "top": "IF THE BATH RUNS AT 3 AM",
+    "text": "DON'T PULL THE PLUG",
+    "red": "PULL THE PLUG"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Three A.M. Water running. Everyone else was asleep.",
+   "scene": "hallway",
+   "shot": "wide",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "sleepy"
+    }
+   ]
+  },
+  {
+   "text": "The tub was full to the top. Nobody in it.",
+   "scene": "bathroom",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "And it was warm. Someone had run it just right.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "I reached in to pull the plug.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "act": "reach",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Something under the water took my wrist. Gently. Like holding hands.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "red": 0.3,
+   "shake": true,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Don't pull it. Let it finish its bath.",
+   "who": "dad",
+   "shot": "medium",
+   "focus": "dad",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.82,
+     "expr": "blank",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "text": "Dad said it like this was normal. Like it happened every night.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.6
+  },
+  {
+   "text": "I let go. The hand let go too.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "In the morning, the tub was empty. And wet footprints led to my bed.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "focus": 0.5,
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.65,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the bath runs at 3 AM...",
+   "scene": "void",
+   "card": {
+    "top": "IF THE BATH RUNS AT 3 AM",
+    "text": "DON'T PULL THE PLUG",
+    "red": "PULL THE PLUG"
+   },
+   "clear": true
+  }
+ ]
+}

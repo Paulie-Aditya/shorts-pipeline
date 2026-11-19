@@ -57,6 +57,10 @@ class DoodleVertical(Doodle):
         lt = t - ls.start
         dur = ls.end - ls.start
         a = clamp(lt / 0.25) * clamp((dur - lt) / 0.3)
+        if c.get("pos") == "top":
+            # scene-first opening (20 Nov test): the room stays visible, the rule sits in a dark band up top
+            self._top_card(cv, c, a, lt, dur)
+            return
         if c.get("full", True):
             cv.drawRect(skia.Rect.MakeWH(self.W, self.H), paint(with_alpha(0xFF000000, int(235 * a))))
         top, text, red = c.get("top", ""), c.get("text", ""), c.get("red", "")
@@ -71,6 +75,27 @@ class DoodleVertical(Doodle):
             f = font("ExtraBold", size)
             cv.drawString(top, -f.measureText(top) / 2, -230, f, paint(with_alpha(0xFFBBBBBB, int(255 * a))))
         self._two_tone(cv, text, red, 0, 0, font("Black", 128), a, self.W * 0.88)
+        cv.restore()
+
+    def _top_card(self, cv, c, a, lt, dur):
+        band = self.H * 0.34
+        shader = skia.GradientShader.MakeLinear([skia.Point(0, 0), skia.Point(0, band)],
+                                                [with_alpha(0xFF000000, int(235 * a)), with_alpha(0xFF000000, 0)],
+                                                [0.6, 1.0])
+        p = skia.Paint(Shader=shader)
+        cv.drawRect(skia.Rect.MakeWH(self.W, band), p)
+        top, text, red = c.get("top", ""), c.get("text", ""), c.get("red", "")
+        cv.save()
+        cv.translate(self.W / 2, 330)
+        sc = 1 + 0.04 * clamp(lt / max(1, dur))
+        cv.scale(sc, sc)
+        if top:
+            size = 52
+            while size > 32 and font("ExtraBold", size).measureText(top) > self.W * 0.9:
+                size -= 2
+            f = font("ExtraBold", size)
+            cv.drawString(top, -f.measureText(top) / 2, -130, f, paint(with_alpha(0xFFDDDDDD, int(255 * a))))
+        self._two_tone(cv, text, red, 0, 0, font("Black", 104), a, self.W * 0.88)
         cv.restore()
 
 

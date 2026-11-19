@@ -1,0 +1,175 @@
+{
+ "id": "47_dad_whistling",
+ "style": "horror_shorts",
+ "title": "If You Hear Dad Whistling While He's Away... DON'T WHISTLE BACK #shorts",
+ "description": "Dad whistles the same four notes every night. This week he was away for work. On Tuesday, I heard them anyway.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "card",
+ "lines": [
+  {
+   "text": "If you hear Dad whistling in the kitchen while he's away... don't whistle back.",
+   "scene": "void",
+   "card": {
+    "top": "IF DAD WHISTLES WHILE HE'S AWAY",
+    "text": "DON'T WHISTLE BACK",
+    "red": "WHISTLE BACK"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Dad whistles the same tune every night. Four notes. Always four.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.5,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "This week, Dad was away for work.",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dad",
+     "exit": "right"
+    }
+   ]
+  },
+  {
+   "text": "Tuesday at midnight, I heard it. Four notes. From the kitchen.",
+   "scene": "hallway",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Without thinking, I whistled the next part back.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "It stopped.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.5
+  },
+  {
+   "text": "Then it whistled *my* part. Perfectly. Closer.",
+   "shot": "medium",
+   "focus": "you",
+   "dark": 0.65,
+   "red": 0.2,
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "My phone buzzed. Dad: Hotel's nice. Miss you guys.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "screen",
+     "id": "ph",
+     "x": 0.4,
+     "y": -420,
+     "text": "DAD: HOTEL'S NICE",
+     "scale": 0.45
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "Then the whistling started again. Four notes. Then a fifth.",
+   "scene": "bedroom",
+   "shot": "medium",
+   "focus": 0.4,
+   "dark": 0.7,
+   "red": 0.3,
+   "flicker": true,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "scared"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Dad never whistles a fifth note. And this one came from right behind me.",
+   "shot": "wide",
+   "focus": 0.5,
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.65,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if Dad whistles while he's away...",
+   "scene": "void",
+   "card": {
+    "top": "IF DAD WHISTLES WHILE HE'S AWAY",
+    "text": "DON'T WHISTLE BACK",
+    "red": "WHISTLE BACK"
+   },
+   "clear": true
+  }
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "id": "52_extra_lunch",
+ "style": "horror_shorts",
+ "title": "If Mom Packs One More Lunch Than Kids... DON'T TAKE THE EXTRA ONE #shorts",
+ "description": "Two kids. Two lunches. Every morning. Today Mom packed three, and the third one had no name.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If Mom packs one more lunch than she has kids... don't take the extra one.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.25,
+   "card": {
+    "top": "IF MOM PACKS ONE EXTRA LUNCH",
+    "text": "DON'T TAKE IT",
+    "red": "TAKE IT",
+    "pos": "top"
+   },
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "id": "b1",
+     "x": 0.45,
+     "y": -60,
+     "scale": 0.6,
+     "silent": true
+    },
+    {
+     "type": "box",
+     "id": "b2",
+     "x": 0.6,
+     "y": -60,
+     "scale": 0.6,
+     "silent": true
+    },
+    {
+     "type": "box",
+     "id": "b3",
+     "x": 0.75,
+     "y": -60,
+     "scale": 0.6,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Two kids. Me and Lily. Two lunches. Every morning.",
+   "shot": "medium",
+   "focus": 0.55,
+   "dark": 0.25
+  },
+  {
+   "text": "Today there were three. The third bag had no name.",
+   "shot": "close",
+   "focus": 0.65,
+   "dark": 0.25,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Huh. I must have made one extra.",
+   "who": "mom",
+   "shot": "medium",
+   "focus": "mom",
+   "dark": 0.25,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.85,
+     "expr": "confused",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "text": "Lily took it anyway. Free cookies.",
+   "shot": "medium",
+   "focus": "sis",
+   "dark": 0.25,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.5,
+     "act": "hold",
+     "expr": "happy",
+     "hold": {
+      "type": "box"
+     }
+    }
+   ],
+   "props": [
+    {
+     "id": "b3",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "At lunch she opened it. Inside was a note.",
+   "scene": "outside",
+   "shot": "medium",
+   "focus": "sis",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.45,
+     "act": "hold",
+     "expr": "confused",
+     "hold": {
+      "type": "box"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Thank you for letting me in.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.35,
+   "red": 0.2,
+   "props": [
+    {
+     "type": "sign",
+     "id": "note",
+     "x": 0.5,
+     "y": -300,
+     "text": "THANK YOU FOR LETTING ME IN",
+     "scale": 0.55
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "That night, Mom set the table for four.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "table",
+     "id": "t",
+     "x": 0.5,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.8,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Come sit, everyone. Your new brother's hungry.",
+   "who": "mom",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "blank"
+    }
+   ]
+  },
+  {
+   "text": "And something tall pulled out the fourth chair, and sat down like it always had.",
+   "shot": "wide",
+   "focus": 0.5,
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.18,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if Mom packs one extra lunch...",
+   "scene": "kitchen",
+   "clear": true,
+   "shot": "wide",
+   "dark": 0.25,
+   "card": {
+    "top": "IF MOM PACKS ONE EXTRA LUNCH",
+    "text": "DON'T TAKE IT",
+    "red": "TAKE IT",
+    "pos": "top"
+   },
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "id": "b1",
+     "x": 0.45,
+     "y": -60,
+     "scale": 0.6,
+     "silent": true
+    },
+    {
+     "type": "box",
+     "id": "b2",
+     "x": 0.6,
+     "y": -60,
+     "scale": 0.6,
+     "silent": true
+    },
+    {
+     "type": "box",
+     "id": "b3",
+     "x": 0.75,
+     "y": -60,
+     "scale": 0.6,
+     "silent": true
+    }
+   ]
+  }
+ ]
+}

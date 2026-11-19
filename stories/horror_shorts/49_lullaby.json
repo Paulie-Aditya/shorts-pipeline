@@ -1,0 +1,159 @@
+{
+ "id": "49_lullaby",
+ "style": "horror_shorts",
+ "title": "If Mom Sings a Lullaby and There's No Baby in Your House... DON'T OPEN THE DOOR #shorts",
+ "description": "I'm twelve. My sister's ten. There's no baby in our house. So who was Mom singing to at two in the morning?",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "card",
+ "lines": [
+  {
+   "text": "If you hear Mom singing a lullaby, and there's no baby in your house... don't open the door.",
+   "scene": "void",
+   "card": {
+    "top": "IF MOM SINGS A LULLABY",
+    "text": "DON'T OPEN THE DOOR",
+    "red": "OPEN THE DOOR"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Two A.M. Mom was singing in the spare room.",
+   "scene": "hallway",
+   "shot": "wide",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "door",
+     "id": "d",
+     "x": 0.72,
+     "open": 0,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Soft and slow. The one she used to sing to us.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "And between the verses, something cooed back.",
+   "shot": "close",
+   "focus": 0.72,
+   "dark": 0.65,
+   "red": 0.2,
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then Mom whispered behind me. From her own bedroom door.",
+   "shot": "medium",
+   "focus": "mom",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.12,
+     "expr": "terrified",
+     "enter": "left"
+    }
+   ]
+  },
+  {
+   "text": "Don't. That's not me in there. It never was.",
+   "who": "mom",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.65
+  },
+  {
+   "text": "The singing stopped.",
+   "shot": "wide",
+   "dark": 0.7,
+   "pause": 0.5
+  },
+  {
+   "text": "Then a sweet voice from the spare room: Come in, sweetie. Mommy's in here.",
+   "shot": "close",
+   "focus": 0.72,
+   "dark": 0.7,
+   "red": 0.3,
+   "flicker": true,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "The door opened on its own. Something tall stood inside. Still rocking. Still humming.",
+   "shot": "wide",
+   "focus": 0.5,
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "d",
+     "open": 1
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.65,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if Mom sings a lullaby...",
+   "scene": "void",
+   "card": {
+    "top": "IF MOM SINGS A LULLABY",
+    "text": "DON'T OPEN THE DOOR",
+    "red": "OPEN THE DOOR"
+   },
+   "clear": true
+  }
+ ]
+}

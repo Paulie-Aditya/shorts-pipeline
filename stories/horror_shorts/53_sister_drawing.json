@@ -1,0 +1,206 @@
+{
+ "id": "53_sister_drawing",
+ "style": "horror_shorts",
+ "title": "If Your Little Sister Draws One Extra Person in Your Family... DON'T TELL HER IT'S WRONG #shorts",
+ "description": "Lily drew our family for school. Mom, Dad, me, her. And one more, tall and gray, standing right behind me.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "card",
+ "lines": [
+  {
+   "text": "If your little sister draws one more person in your family... don't tell her it's wrong.",
+   "scene": "void",
+   "card": {
+    "top": "IF SHE DRAWS ONE EXTRA PERSON",
+    "text": "DON'T TELL HER IT'S WRONG",
+    "red": "IT'S WRONG"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Lily drew our family for school. Mom. Dad. Me. Her.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.2,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.6,
+     "act": "sit",
+     "expr": "happy"
+    },
+    {
+     "id": "you",
+     "x": 0.3
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "n",
+     "x": 0.45,
+     "y": -420,
+     "text": "{n}",
+     "count_from": 1,
+     "count_to": 4,
+     "scale": 0.5
+    }
+   ]
+  },
+  {
+   "text": "And one more. Tall. Gray. Standing behind me.",
+   "shot": "close",
+   "focus": 0.45,
+   "dark": 0.25,
+   "props": [
+    {
+     "id": "n",
+     "text": "5"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "I told her she drew one too many.",
+   "shot": "medium",
+   "focus": "you",
+   "dark": 0.25,
+   "props": [
+    {
+     "id": "n",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "No I didn't. He's always there. You just don't look.",
+   "who": "sis",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "blank"
+    }
+   ]
+  },
+  {
+   "text": "She just kept coloring him in. Gray. Very carefully.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "That night I kept feeling someone standing behind my bed.",
+   "shot": "medium",
+   "focus": "you",
+   "dark": 0.65,
+   "red": 0.15,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "sis",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "x": 0.35,
+     "act": "lie",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "At three, Lily came in with a new drawing.",
+   "shot": "medium",
+   "focus": "sis",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.75,
+     "expr": "blank",
+     "enter": "right",
+     "hold": {
+      "type": "letter"
+     }
+    }
+   ]
+  },
+  {
+   "text": "I fixed it. Now it's right.",
+   "who": "sis",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.65,
+   "pause": 0.3
+  },
+  {
+   "text": "In the new one, he wasn't behind me anymore. He was *holding my hand*.",
+   "shot": "wide",
+   "focus": 0.5,
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.6,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if she draws one extra person...",
+   "scene": "void",
+   "card": {
+    "top": "IF SHE DRAWS ONE EXTRA PERSON",
+    "text": "DON'T TELL HER IT'S WRONG",
+    "red": "IT'S WRONG"
+   },
+   "clear": true
+  }
+ ]
+}

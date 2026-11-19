@@ -1,0 +1,207 @@
+{
+ "id": "54_named_book",
+ "style": "horror_shorts",
+ "title": "If a Book Shows Up With Your Name on It... DON'T READ THE LAST PAGE #shorts",
+ "description": "Nobody in my family reads. This morning there was a book on my shelf with my name on the cover, handwritten.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If a book shows up on your shelf with your name on it... don't read the last page.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "card": {
+    "top": "IF A BOOK HAS YOUR NAME ON IT",
+    "text": "DON'T READ THE LAST PAGE",
+    "red": "LAST PAGE",
+    "pos": "top"
+   },
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "act": "hold",
+     "expr": "confused",
+     "hold": {
+      "type": "book"
+     }
+    }
+   ],
+   "props": [],
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "My name was on the cover. Handwritten.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.4,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Page one: I woke up and found a book with my name on it.",
+   "shot": "medium",
+   "focus": "you",
+   "dark": 0.4
+  },
+  {
+   "text": "Every page after that was what I did next. Right as I did it.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.45,
+   "red": 0.15,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Page forty: I tried to throw the book away. I hadn't yet.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.45,
+   "red": 0.2,
+   "pause": 0.3
+  },
+  {
+   "text": "I skipped to the end. One page left.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "pause": 0.3
+  },
+  {
+   "text": "Lights out, kiddo!",
+   "who": "mom",
+   "shot": "medium",
+   "focus": "mom",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.82,
+     "expr": "happy",
+     "enter": "right"
+    }
+   ],
+   "sfx": [
+    "knock"
+   ]
+  },
+  {
+   "text": "I shut the book and turned off the light.",
+   "shot": "wide",
+   "dark": 0.8,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.4,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "exit": "right"
+    },
+    {
+     "id": "you",
+     "x": 0.4,
+     "act": "lie",
+     "expr": "scared",
+     "hold": null
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "In the dark, the pages started turning. By themselves.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.8,
+   "red": 0.3,
+   "flicker": true,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Then something read the last page out loud. In *my voice*.",
+   "shot": "wide",
+   "focus": 0.5,
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.62,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true,
+     "hold": {
+      "type": "book"
+     }
+    },
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if a book has your name on it...",
+   "scene": "bedroom",
+   "clear": true,
+   "shot": "wide",
+   "dark": 0.4,
+   "card": {
+    "top": "IF A BOOK HAS YOUR NAME ON IT",
+    "text": "DON'T READ THE LAST PAGE",
+    "red": "LAST PAGE",
+    "pos": "top"
+   },
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "act": "hold",
+     "expr": "confused",
+     "hold": {
+      "type": "book"
+     },
+     "silent_enter": true
+    }
+   ],
+   "props": []
+  }
+ ]
+}

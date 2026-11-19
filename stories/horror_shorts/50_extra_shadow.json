@@ -1,0 +1,229 @@
+{
+ "id": "50_extra_shadow",
+ "style": "horror_shorts",
+ "title": "If There Are Five Shadows on the Wall and Four of You... DON'T TURN AROUND #shorts",
+ "description": "Movie night. Four of us on the couch. I counted the shadows on the wall behind us. Five.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If you count five shadows on the wall, and there are only four of you... don't turn around.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "card": {
+    "top": "IF THERE'S ONE EXTRA SHADOW",
+    "text": "DON'T TURN AROUND",
+    "red": "TURN AROUND",
+    "pos": "top"
+   },
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.15,
+     "act": "sit",
+     "expr": "scared"
+    },
+    {
+     "id": "sis",
+     "x": 0.38,
+     "act": "sit",
+     "expr": "neutral"
+    },
+    {
+     "id": "mom",
+     "x": 0.62,
+     "act": "sit",
+     "expr": "neutral"
+    },
+    {
+     "id": "dad",
+     "x": 0.85,
+     "act": "sit",
+     "expr": "neutral"
+    }
+   ],
+   "props": [],
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Movie night. Lights off. Just the TV.",
+   "shot": "wide",
+   "dark": 0.55
+  },
+  {
+   "text": "I counted the shadows on the wall behind us.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "n",
+     "x": 0.5,
+     "y": -420,
+     "text": "{n}",
+     "count_from": 1,
+     "count_to": 5,
+     "scale": 0.5
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Four of us on the couch. Five shadows.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "red": 0.15,
+   "pause": 0.3
+  },
+  {
+   "text": "The fifth was the tallest. Right behind me. Leaning in to watch.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "n",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "When I moved my head, it moved its head. A second too late.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "red": 0.2,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Dad reached for the lamp.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "act": "reach",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Don't. Just keep watching.",
+   "who": "mom",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So we sat there. Two hours. Nobody turned around.",
+   "shot": "wide",
+   "dark": 0.65
+  },
+  {
+   "text": "When the credits rolled, the fifth shadow stood up. And it wasn't a shadow.",
+   "shot": "wide",
+   "focus": 0.5,
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "expr": "terrified"
+    },
+    {
+     "id": "sis",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if there's one extra shadow...",
+   "scene": "living_room",
+   "clear": true,
+   "shot": "wide",
+   "dark": 0.55,
+   "card": {
+    "top": "IF THERE'S ONE EXTRA SHADOW",
+    "text": "DON'T TURN AROUND",
+    "red": "TURN AROUND",
+    "pos": "top"
+   },
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.15,
+     "act": "sit",
+     "expr": "scared",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.38,
+     "act": "sit",
+     "expr": "neutral",
+     "silent_enter": true
+    },
+    {
+     "id": "mom",
+     "x": 0.62,
+     "act": "sit",
+     "expr": "neutral",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.85,
+     "act": "sit",
+     "expr": "neutral",
+     "silent_enter": true
+    }
+   ],
+   "props": []
+  }
+ ]
+}

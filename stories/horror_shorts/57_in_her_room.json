@@ -1,0 +1,219 @@
+{
+ "id": "57_in_her_room",
+ "style": "horror_shorts",
+ "title": "If Your Sister Says You Were Just in Her Room... DON'T GO CHECK #shorts",
+ "description": "Lily knocked on my door at one in the morning and asked why I'd been standing in her room. I hadn't left my bed.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "card",
+ "cast": {
+  "you2": {
+   "skin": "#FFFFFF",
+   "hair": null,
+   "shirt": "#FFFFFF",
+   "pants": "#E0E0E0",
+   "shoes": "#CCCCCC"
+  }
+ },
+ "lines": [
+  {
+   "text": "If your little sister says you were just in her room... don't go check.",
+   "scene": "void",
+   "card": {
+    "top": "IF SHE SAYS YOU WERE IN HER ROOM",
+    "text": "DON'T GO CHECK",
+    "red": "GO CHECK"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "One A.M. Lily knocked on my door.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "act": "lie",
+     "expr": "sleepy"
+    },
+    {
+     "id": "sis",
+     "x": 0.75,
+     "expr": "scared",
+     "enter": "right"
+    }
+   ],
+   "sfx": [
+    "knock"
+   ]
+  },
+  {
+   "text": "Why were you standing in my room?",
+   "who": "sis",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.6
+  },
+  {
+   "text": "I hadn't left my bed all night.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "You were. You just stood there. Smiling.",
+   "who": "sis",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "I told her it was a dream. She shook her head.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6
+  },
+  {
+   "text": "Then who's in my room right now?",
+   "who": "sis",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.65,
+   "red": 0.2,
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Her door was open a crack. Someone inside was humming my favorite song.",
+   "scene": "hallway",
+   "shot": "wide",
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "door",
+     "id": "d",
+     "x": 0.75,
+     "open": 0.15,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared"
+    },
+    {
+     "id": "sis",
+     "x": 0.45,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "We locked my door and listened. The humming never stopped.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.75,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared"
+    },
+    {
+     "id": "sis",
+     "x": 0.55,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "At dawn, her door opened. And *I* walked out. Smiling.",
+   "scene": "hallway",
+   "shot": "wide",
+   "focus": 0.5,
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "door",
+     "id": "d",
+     "x": 0.75,
+     "open": 1,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you2",
+     "x": 0.65,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if she says you were in her room...",
+   "scene": "void",
+   "card": {
+    "top": "IF SHE SAYS YOU WERE IN HER ROOM",
+    "text": "DON'T GO CHECK",
+    "red": "GO CHECK"
+   },
+   "clear": true
+  }
+ ]
+}

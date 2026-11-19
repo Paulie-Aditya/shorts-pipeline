@@ -106,6 +106,8 @@ Many are added automatically (pops, boings, whooshes on scene changes, thuds on 
 
 ### Style-only line extras
 - **horror** and **horror_shorts**: `"card": {"top": "RULE #1", "text": "DON'T ANSWER", "red": "ANSWER"}` (full-screen rule card),
+  horror_shorts only: `"pos": "top"` in the card keeps the room visible and puts the rule in a dark band at the top
+  (the scene-first opening; give that line a `scene`, actors and `dark` like any other line),
   `"dark": 0..1` (lights off), `"flicker": true`, `"red": 0..1` (red tint), `"glitch": true`.
 - **history** and **history_shorts**: `"card": {"top": "Chapter 2", "text": "Declaring War"}`, `"lower": "Sir George Pearce, Minister of Defence"`,
   `"stat": {"text": "{n}", "count_from": 0, "count_to": 20000, "sub": "emus"}`.
@@ -159,6 +161,9 @@ From episode 61 on, shorts are written for teens and adults (01-60 were wholesom
 
 **Horror shorts (Rules After Dark, vertical)**, 33-45 s, 12-14 lines, about 120 words:
 - Line 1 is the rule card ("If your X... DON'T Y"); the last line repeats it as a loop ("So if your X...").
+- Opening test (from 46, 20 Nov): even-numbered shorts open on the scene with `"pos": "top"` and set `"hook": "scene"`;
+  the others keep the black card (`"hook": "card"`). The loop line repeats whichever opening the short used.
+  Aim for 32-38 s (~100-110 words, 11-12 lines). A twist line needs `"focus": 0.5` or it can crop the creature.
 - One rule, tested once, with a twist that is **shown** (the creature, a message, a door) near the end.
 - Set `dark` on every line in bright rooms (front_door, outside). Use `"silent_enter": true` for anything
   that appears mid-scene (otherwise it pops in with a cartoon sound) and `"remove": true` on an actor to take it out.

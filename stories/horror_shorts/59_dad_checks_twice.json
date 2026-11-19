@@ -1,0 +1,173 @@
+{
+ "id": "59_dad_checks_twice",
+ "style": "horror_shorts",
+ "title": "If Dad Checks on You Twice in One Night... DON'T OPEN YOUR EYES #shorts",
+ "description": "Every night at midnight, Dad checks on me. Once. Tonight the door opened again at two.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "card",
+ "lines": [
+  {
+   "text": "If Dad checks on you twice in one night... don't open your eyes the second time.",
+   "scene": "void",
+   "card": {
+    "top": "IF DAD CHECKS ON YOU TWICE",
+    "text": "DON'T OPEN YOUR EYES",
+    "red": "OPEN YOUR EYES"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every night at midnight, Dad checks on me. Once.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "act": "lie",
+     "expr": "sleepy"
+    },
+    {
+     "id": "dad",
+     "x": 0.8,
+     "enter": "right",
+     "expr": "happy"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "Night, kiddo.",
+   "who": "dad",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.6
+  },
+  {
+   "text": "At two, the door opened again.",
+   "shot": "wide",
+   "dark": 0.7,
+   "red": 0.1,
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "creak"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Dad walks heavy. These steps were light. Like bare feet.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "sfx": [
+    "step",
+    {
+     "name": "step",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "text": "It came closer. It leaned over my bed. I could feel it watching my face.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.75,
+   "red": 0.25,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "I kept my eyes shut. I didn't breathe.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.8,
+   "red": 0.3,
+   "pause": 0.4
+  },
+  {
+   "text": "Then Dad's voice, from down the hall:",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.75,
+   "pause": 0.2
+  },
+  {
+   "text": "Hey, kiddo? You still awake?",
+   "who": "dad",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.75
+  },
+  {
+   "text": "And the thing over my bed answered. In my voice: No, Dad. I'm asleep.",
+   "shot": "wide",
+   "focus": 0.5,
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.55,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if Dad checks on you twice...",
+   "scene": "void",
+   "card": {
+    "top": "IF DAD CHECKS ON YOU TWICE",
+    "text": "DON'T OPEN YOUR EYES",
+    "red": "OPEN YOUR EYES"
+   },
+   "clear": true
+  }
+ ]
+}
