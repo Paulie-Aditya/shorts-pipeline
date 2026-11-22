@@ -1,7 +1,7 @@
 # Toon Factory: notes for Claude Code
 
-This repo turns story JSON files into finished animated videos for the YouTube channels (Blockton, Rules After Dark,
-Wait, That Happened?) and the Blockton Instagram.
+This repo turns story JSON files into finished animated videos for the YouTube channels Rules After Dark and
+Wait, That Happened? (Blockton, on YouTube and Instagram, is stopped; see below).
 Read `STORY_FORMAT.md` before writing or editing any story; it lists every scene, prop,
 expression, act and sound effect the engine supports. Don't invent names that aren't listed.
 
@@ -11,6 +11,8 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   `out/<style>/<id>_stills/*.png` (one frame per line, plus the thumbnail for long-form)
 - Render: `python make_video.py stories/<style>/<file>.json` (or a folder, with `--jobs N --skip-existing`)
 - Shorts compilation: `python compile.py out/shorts/*.mp4 -o out/compilation_NN.mp4`
+- Stats dashboard: `python dashboard.py` writes out/dashboard/*.json (read-only), then upload them to the
+  "Toon Factory Channels" artifact (https://claude.ai/artifact/BFr9irqd41XQ2Hc8eBZQFu) and repoint its datasets.
 
 ## Making a new episode (the usual request)
 1. Look at the existing files in `stories/<style>/` and don't repeat a premise.
@@ -24,7 +26,12 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   (05:30-05:29 IST) got ~600-1,400 views and every 4th or later got 0-60, i.e. YouTube never showed them. `--slots`
   and `--max-per-day` count UTC days. The 17 never-shown shorts were re-queued: their old records are kept as
   `<id>#1` (`unshown`), and the re-post waits until the old copy is private and the record says `"hidden": true`.
-- **shorts / Blockton Stories**: "In this town, ..." premise in line 1, escalation, a "You see," explanation
+- **shorts / Blockton Stories: STOPPED 22 Nov 2026.** The Instagram account was removed and the user sees no ROI
+  there; with YouTube Blockton already dropped (14 Nov), Blockton has no outlet. `publish-instagram.yml` has no
+  schedule and is disabled on GitHub, and its cron-job.org job is gone (the vote chain had silently stalled since
+  17 Nov on Graph API error 100/33). Don't write Blockton episodes or Instagram work unless the user restarts it;
+  the notes below are history.
+  "In this town, ..." premise in line 1, escalation, a "You see," explanation
   in the `dream` scene, then a twist that is shown on screen. 13-18 lines, 35-55 s. Original.
   Never use Roblox's name, logo or avatars; the cast is our own.
   Posted as Instagram reels once a day at 21:00 IST (`publish-instagram.yml`, `--slots`, `videos` release).
@@ -110,6 +117,12 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   (no modern navies), a `hold` stays in the hands until `"hold": null`, and long map labels get clipped.
   01-09 (14 Nov) and 10-39 (14 Nov, topics: Violet Jessop ... mammoths and pyramids) are written; at 5 a day,
   39 shorts last until about 25 Nov, so write the next batch before then. Don't repeat a topic.
+  **Prehistory test (22 Nov, user)**: 40-44 (`"format": "prehistory"`; stone-age surgery, birch-pitch gum,
+  Ice Age dentists, the Hohle Fels flute, Göbekli Tepe) try the "ancient humans" niche that grew fastest among
+  2D faceless channels in 2026 (Axen, Mack: ~60-95k subs within months). They use the new `cave` scene and the
+  `flute` and `pillar` props. Compare them with 31-39 on views, average view % and subs gained before writing more;
+  if they win, give the niche more slots (or its own channel). Vary the titles: copycat "How did ancient
+  humans..." titles are already wearing thin.
 - Profile pictures: `assets/branding/*_profile.png` (made by `assets/branding/pfp.py`); uploaded by hand in
   YouTube Studio (the API can't set them).
 - Vary every episode (premise, scenes, structure) because YouTube demonetises near-identical

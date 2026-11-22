@@ -1,0 +1,208 @@
+{
+ "id": "43_ice_age_flute",
+ "style": "history_shorts",
+ "format": "prehistory",
+ "title": "Ice Age Humans Made Flutes Out of Vulture Bones #shorts",
+ "description": "In 2008, archaeologists found a flute carved from a griffon vulture's wing bone in Hohle Fels cave in southern Germany. It is more than 35,000 years old, has five finger holes and a V-shaped notch, and is among the oldest musical instruments ever found. Nearby caves held flutes of mammoth ivory. Some researchers argue for older candidates, such as the disputed Divje Babe bone.\n\nSources: Conard et al., Nature (2009); National Geographic; Scientific American; NPR.",
+ "tags": [
+  "ice age",
+  "bone flute",
+  "oldest instrument",
+  "germany",
+  "ancient music",
+  "prehistory",
+  "ancient humans",
+  "stone age",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What song should the first flute player have played? Wrong answers only.",
+ "cast": {
+  "player": {
+   "skin": "#E2B48E",
+   "hair": "curly",
+   "hair_color": "#3A2414",
+   "outfit": "tunic",
+   "shirt": "#8A6A4A",
+   "pants": "#6E5440",
+   "beard": "mustache"
+  },
+  "listener": {
+   "skin": "#C99470",
+   "hair": "long",
+   "hair_color": "#2A1A10",
+   "outfit": "tunic",
+   "shirt": "#8A6A4A",
+   "pants": "#6E5440"
+  },
+  "scientist": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#F2EEE6",
+   "outfit": "labcoat",
+   "pants": "#3D3D46",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "More than thirty-five thousand years ago, someone made a flute from a *vulture's* wing bone.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "player",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "show",
+     "hold": {
+      "type": "flute",
+      "scale": 0.45
+     }
+    }
+   ],
+   "stat": {
+    "text": "35,000+",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Archaeologists dug it up in 2008, in Hohle Fels, a cave in southern Germany.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": "scientist",
+   "lower": "Hohle Fels cave, Germany",
+   "actors": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "expr": "starstruck"
+    }
+   ]
+  },
+  {
+   "text": "It came out in twelve pieces.",
+   "scene": "museum",
+   "shot": "wide",
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 12,
+    "sub": "pieces"
+   }
+  },
+  {
+   "text": "Put back together, it's about twenty-two centimetres long, with five finger holes.",
+   "shot": "medium",
+   "focus": "scientist",
+   "actors": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "show",
+     "hold": {
+      "type": "flute",
+      "scale": 0.45
+     }
+    }
+   ],
+   "stat": {
+    "text": "~22 cm",
+    "sub": "5 finger holes"
+   }
+  },
+  {
+   "text": "And a V-shaped notch at one end, to blow into.",
+   "shot": "close",
+   "focus": "scientist",
+   "actors": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "expr": "starstruck"
+    }
+   ]
+  },
+  {
+   "text": "Caves nearby turned up flutes carved from *mammoth ivory*, too.",
+   "scene": "museum",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "f1",
+     "type": "flute",
+     "x": 0.4,
+     "y": -120,
+     "scale": 1.0,
+     "color": "#F4EAD2"
+    },
+    {
+     "id": "f2",
+     "type": "flute",
+     "x": 0.6,
+     "y": -120,
+     "scale": 1.0,
+     "color": "#E9DDBE"
+    }
+   ]
+  },
+  {
+   "text": "They're among the oldest musical instruments ever found.",
+   "scene": "cave",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "player",
+     "x": 0.3,
+     "expr": "happy",
+     "act": "show",
+     "hold": {
+      "type": "flute",
+      "scale": 0.45
+     }
+    },
+    {
+     "id": "listener",
+     "x": 0.7,
+     "expr": "love",
+     "act": "dance"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "So people were making music more than twenty thousand years before anyone farmed.",
+   "shot": "wide",
+   "move": "punch",
+   "stat": {
+    "text": "20,000+",
+    "sub": "before farming"
+   }
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "GERMANY, 35,000+ YEARS AGO",
+    "text": "THE ICE AGE FLUTE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

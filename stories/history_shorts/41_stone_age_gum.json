@@ -1,0 +1,192 @@
+{
+ "id": "41_stone_age_gum",
+ "style": "history_shorts",
+ "format": "prehistory",
+ "title": "A Stone Age Woman Chewed Gum. Scientists Read Her Whole DNA From It. #shorts",
+ "description": "A 5,700-year-old lump of chewed birch pitch from Syltholm on Lolland, Denmark, held a complete human genome: the first ever recovered from something other than human bone. Researchers nicknamed the woman Lola, and found traces of her last meal, hazelnuts and duck.\n\nSources: Jensen et al., Nature Communications (2019), \"A 5700 year-old human genome and oral microbiome from chewed birch pitch\"; University of Copenhagen; National Geographic; Scientific American.",
+ "tags": [
+  "ancient chewing gum",
+  "ancient dna",
+  "denmark",
+  "lola",
+  "prehistory",
+  "ancient humans",
+  "stone age",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What would scientists find on the last thing YOU chewed?",
+ "cast": {
+  "lola": {
+   "skin": "#8A5A3A",
+   "hair": "long",
+   "hair_color": "#2A1A12",
+   "outfit": "tunic",
+   "shirt": "#8A6A4A",
+   "pants": "#6E5440"
+  },
+  "scientist": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#F2EEE6",
+   "outfit": "labcoat",
+   "pants": "#3D3D46",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Five thousand seven hundred years ago, a woman spat out her gum. Scientists read her *entire DNA* from it.",
+   "scene": "river",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "lola",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "eat"
+    }
+   ],
+   "stat": {
+    "text": "5,700",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "The gum was birch pitch, a sticky tar made by heating birch bark.",
+   "scene": "cave",
+   "shot": "medium",
+   "focus": "lola",
+   "actors": [
+    {
+     "id": "lola",
+     "x": 0.6,
+     "expr": "determined",
+     "act": "kneel"
+    }
+   ]
+  },
+  {
+   "text": "Stone Age people used it to glue their tools together. And they chewed it.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "lola",
+     "x": 0.38,
+     "expr": "grin",
+     "act": "eat"
+    }
+   ],
+   "props": [
+    {
+     "id": "sp",
+     "type": "spear",
+     "x": 0.7,
+     "scale": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Archaeologists found her chewed lump at Syltholm, a dig site in Denmark.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": "scientist",
+   "lower": "Syltholm, Lolland, Denmark",
+   "actors": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "Her teeth marks were still in it. So was her DNA.",
+   "scene": "museum",
+   "shot": "close",
+   "focus": "scientist",
+   "actors": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "expr": "shocked",
+     "hold": null
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "It was the first complete ancient human genome taken from anything other than bone.",
+   "shot": "wide",
+   "stat": {
+    "text": "1st GENOME",
+    "sub": "not from bone"
+   }
+  },
+  {
+   "text": "They nicknamed her Lola. Dark skin, dark hair and blue eyes.",
+   "scene": "river",
+   "shot": "medium",
+   "focus": "lola",
+   "lower": "\"Lola\", Denmark, ~3700 BC",
+   "actors": [
+    {
+     "id": "lola",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "idle",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "It even held DNA from her last meal: hazelnuts and *duck*.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "lola",
+     "x": 0.4,
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "id": "m",
+     "type": "meat",
+     "x": 0.68,
+     "y": -40,
+     "scale": 0.5
+    }
+   ],
+   "stat": {
+    "text": "HAZELNUTS + DUCK",
+    "sub": "her last meal"
+   }
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "DENMARK, 5,700 YEARS AGO",
+    "text": "THE GUM THAT KEPT HER DNA",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

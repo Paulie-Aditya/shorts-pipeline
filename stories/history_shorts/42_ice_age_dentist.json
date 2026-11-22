@@ -1,0 +1,204 @@
+{
+ "id": "42_ice_age_dentist",
+ "style": "history_shorts",
+ "format": "prehistory",
+ "title": "Ice Age Humans Went to the Dentist #shorts",
+ "description": "A 14,000-year-old molar from Riparo Villabruna in the Italian Dolomites has a cavity that was scraped out with pointed flint tools: the oldest known treatment of tooth decay. About a thousand years later, near Lucca, two front teeth had their cavities widened and lined with bitumen, the oldest known filling.\n\nSources: Oxilia et al., Scientific Reports (2015); Oxilia et al., American Journal of Physical Anthropology (2017); Live Science.",
+ "tags": [
+  "ice age",
+  "dentist",
+  "ancient dentistry",
+  "italy",
+  "prehistory",
+  "ancient humans",
+  "stone age",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Ice Age dentist or no dentist at all? Pick one.",
+ "cast": {
+  "patient": {
+   "skin": "#E8BE9A",
+   "hair": "short",
+   "hair_color": "#3A2A1E",
+   "outfit": "tunic",
+   "shirt": "#8A6A4A",
+   "pants": "#6E5440",
+   "beard": "mustache"
+  },
+  "dentist": {
+   "skin": "#D9A47E",
+   "hair": "bun",
+   "hair_color": "#2A1E16",
+   "outfit": "tunic",
+   "shirt": "#8A6A4A",
+   "pants": "#6E5440"
+  },
+  "scientist": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#F2EEE6",
+   "outfit": "labcoat",
+   "pants": "#3D3D46",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Fourteen thousand years ago, someone in Italy went to the *dentist*.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "patient",
+     "x": 0.7,
+     "expr": "scared"
+    },
+    {
+     "id": "dentist",
+     "x": 0.3,
+     "expr": "determined",
+     "act": "reach"
+    }
+   ],
+   "stat": {
+    "text": "14,000",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "A man buried in a rock shelter in the Dolomites had a molar with a big cavity.",
+   "scene": "mountain",
+   "shot": "wide",
+   "lower": "Riparo Villabruna, Italy",
+   "actors": [
+    {
+     "id": "patient",
+     "x": 0.5,
+     "expr": "sad",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "Under a microscope, the inside of that cavity was covered in tiny *scratches*.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": "scientist",
+   "actors": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "show",
+     "hold": {
+      "type": "skull",
+      "scale": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "text": "Someone had scraped out the rotten part with pointed flint tools.",
+   "scene": "cave",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "patient",
+     "x": 0.7,
+     "expr": "terrified",
+     "act": "tremble"
+    },
+    {
+     "id": "dentist",
+     "x": 0.3,
+     "expr": "determined",
+     "act": "reach"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "It's the oldest known treatment of tooth decay.",
+   "shot": "wide",
+   "stat": {
+    "text": "OLDEST",
+    "sub": "cavity treatment"
+   }
+  },
+  {
+   "text": "A thousand years later, near Lucca, it went one step further.",
+   "scene": "village",
+   "shot": "wide",
+   "lower": "Riparo Fredian, near Lucca, Italy",
+   "actors": [
+    {
+     "id": "dentist",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Two front teeth had their holes widened and packed with *bitumen*, a natural tar.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": "scientist",
+   "actors": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "expr": "shocked",
+     "hold": null
+    }
+   ],
+   "stat": {
+    "text": "13,000",
+    "sub": "years ago"
+   }
+  },
+  {
+   "text": "That's the oldest dental filling ever found.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "punch",
+   "actors": [
+    {
+     "id": "patient",
+     "x": 0.5,
+     "expr": "grin",
+     "act": "idle"
+    }
+   ],
+   "stat": {
+    "text": "1st",
+    "sub": "known filling"
+   }
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ITALY, 14,000 YEARS AGO",
+    "text": "ICE AGE DENTISTS",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

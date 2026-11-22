@@ -27,9 +27,8 @@ TZ = "Asia/Kolkata"
 
 # title -> (workflow, hours, minutes[, weekdays]) in IST; weekdays 0=Sun..6=Sat, all days if left out.
 # Each slot is hit a minute after it starts and again 20 minutes later. Keep these in step with each workflow's slots.
-# Long-form jobs removed 20 Nov 2026 (paused by the user).
+# Long-form jobs removed 20 Nov 2026 (paused by the user). Instagram job removed 22 Nov 2026 (account removed).
 JOBS = {
-    "toon: Instagram reels (21)": ("publish-instagram.yml", [21], [1, 21]),
     "toon: Rules After Dark (13/17)": ("publish-horror.yml", [13, 17], [1, 21]),
     "toon: Rules After Dark (09:30)": ("publish-horror.yml", [9], [31, 51]),
     "toon: History shorts (10/15/20)": ("publish-history.yml", [10, 15, 20], [1, 21]),

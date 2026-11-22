@@ -4,10 +4,9 @@ name: publish-instagram
 # GitHub sometimes starts scheduled runs late or skips them (cron-job.org is the real timer), so the slot
 # has a backup run 30 minutes later. --slots lets a run post only while today's posts are behind the
 # slots that have come round, so a backup does nothing when its slot already posted.
+# STOPPED 22 Nov 2026: the Instagram account was removed and the user sees no ROI there.
+# No schedule and no cron-job.org job; the workflow is also disabled on GitHub.
 on:
-  schedule:
-    - cron: "30 15 * * *"  # 21:00 IST
-    - cron: "0 16 * * *"   #   backup
   workflow_dispatch:
     inputs:
       count:

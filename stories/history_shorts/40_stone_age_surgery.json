@@ -1,0 +1,222 @@
+{
+ "id": "40_stone_age_surgery",
+ "style": "history_shorts",
+ "format": "prehistory",
+ "title": "Ancient Humans Did Surgery 31,000 Years Ago. The Patient Lived. #shorts",
+ "description": "About 31,000 years ago in Borneo, someone surgically removed a child's lower left leg, and the child lived for years afterwards. It is the oldest known amputation, about 24,000 years older than the previous record from France.\n\nSources: Maloney et al., Nature (2022), \"Surgical amputation of a limb 31,000 years ago in Borneo\"; Smithsonian Magazine; Scientific American; University of Sydney.",
+ "tags": [
+  "stone age surgery",
+  "amputation",
+  "borneo",
+  "prehistory",
+  "ancient humans",
+  "stone age",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Would you have trusted a Stone Age surgeon? Yes or no?",
+ "cast": {
+  "healer": {
+   "skin": "#8D5A3B",
+   "hair": "long",
+   "hair_color": "#1A1410",
+   "outfit": "tunic",
+   "shirt": "#8A6A4A",
+   "pants": "#6E5440"
+  },
+  "kid": {
+   "skin": "#9A6342",
+   "hair": "curly",
+   "hair_color": "#1A1410",
+   "outfit": "tunic",
+   "shirt": "#8A6A4A",
+   "pants": "#6E5440"
+  },
+  "scientist": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#F2EEE6",
+   "outfit": "labcoat",
+   "pants": "#3D3D46",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Thirty-one thousand years ago, someone cut off a child's leg. And the child *survived*.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "healer",
+     "x": 0.3,
+     "expr": "determined"
+    },
+    {
+     "id": "kid",
+     "x": 0.7,
+     "expr": "nervous",
+     "size": 0.72
+    }
+   ],
+   "stat": {
+    "text": "31,000",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 2020, archaeologists found a skeleton in Liang Tebo, a limestone cave in Borneo.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": "scientist",
+   "lower": "Liang Tebo, East Kalimantan, Borneo",
+   "actors": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "show",
+     "hold": {
+      "type": "skull",
+      "scale": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "text": "Its lower left leg was missing. Not broken, not bitten off.",
+   "scene": "museum",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "sk",
+     "type": "skull",
+     "x": 0.5,
+     "y": -100,
+     "scale": 0.8
+    }
+   ],
+   "stat": {
+    "text": "LEFT LEG",
+    "sub": "missing"
+   }
+  },
+  {
+   "text": "It had been cut *clean* through, most likely with a sharp stone tool.",
+   "scene": "cave",
+   "shot": "medium",
+   "focus": "healer",
+   "actors": [
+    {
+     "id": "healer",
+     "x": 0.45,
+     "expr": "determined",
+     "act": "reach"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "But the bone had healed over, and it stayed child-sized.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": "scientist",
+   "actors": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "expr": "shocked",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "So the patient lived on for another six to nine years.",
+   "scene": "river",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "kid",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "idle",
+     "size": 0.72
+    }
+   ],
+   "stat": {
+    "text": "6-9 yrs",
+    "sub": "lived after surgery"
+   }
+  },
+  {
+   "text": "In steep jungle, on one leg. Their group must have looked after them for years.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "kid",
+     "x": 0.7,
+     "expr": "happy",
+     "size": 0.72
+    },
+    {
+     "id": "healer",
+     "x": 0.3,
+     "expr": "happy",
+     "act": "wave"
+    }
+   ]
+  },
+  {
+   "text": "The oldest amputation known before this was a farmer in France, about seven thousand years ago.",
+   "scene": "village",
+   "shot": "wide",
+   "stat": {
+    "text": "7,000",
+    "sub": "years ago, France"
+   }
+  },
+  {
+   "text": "Borneo's is about twenty-four thousand years *older*.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "punch",
+   "actors": [
+    {
+     "id": "healer",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "stat": {
+    "text": "+{n}",
+    "count_from": 0,
+    "count_to": 24000,
+    "sub": "years older"
+   }
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "BORNEO, 31,000 YEARS AGO",
+    "text": "STONE AGE SURGERY",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

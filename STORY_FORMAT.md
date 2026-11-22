@@ -81,8 +81,8 @@ and rolls the number up while the line is spoken.
 
 apple, ball, banner, bed, billboard, book, box, burger, button, cake (`candles`), cannon/gun
 (`firing`), car (`moving`, `color`), cash (`stacks`), chair, chest (`glow`), clock (`time`,
-`spin`), coin, counter (`pole`), door (`open` 0..1), flag, gift, hammer, house, lamp, laptop,
-letter, meat, mirror, moneybag, phone, pin (map pin), pizza, plant, potion, ring, screen, scroll,
+`spin`), coin, counter (`pole`), door (`open` 0..1), flag, flute (bone flute), gift, hammer, house, lamp, laptop,
+letter, meat, mirror, moneybag, phone, pillar (Göbekli Tepe T-pillar, 590 tall), pin (map pin), pizza, plant, potion, ring, screen, scroll,
 shield, ship, sign, skull, spear, sword, table, torch, trash, tree, trophy, tv.
 `"remove": true` takes a prop away; `"silent": true` places it without the pop.
 
@@ -99,9 +99,10 @@ Many are added automatically (pops, boings, whooshes on scene changes, thuds on 
 | shorts (1080x1920, 30fps) | street, street_night, park, bedroom, kitchen, classroom, shop, office, town_hall, dream, downtown, hospital, void |
 | horror (1920x1080, 24fps) | bedroom, hallway, living_room, kitchen, bathroom, front_door, outside, staircase, basement, closet, car, void |
 | horror_shorts (1080x1920, 30fps) | same scenes as horror, cropped vertical: the camera sees the middle quarter of each room, so place actors and props at x 0.1-0.9 |
-| history (1920x1080, 24fps) | title, map, wheat_field, outback, office_old, newspaper, army_camp, palace, treasury, garden, river, mountain, dig_site, temple, sea, village, battlefield, olympus, throne_room, museum, desert |
+| history (1920x1080, 24fps) | title, map, wheat_field, outback, office_old, newspaper, army_camp, palace, treasury, garden, river, mountain, dig_site, temple, sea, village, battlefield, olympus, throne_room, museum, desert, cave |
 | history_shorts (1080x1920, 30fps) | same scenes as history, cropped vertical (camera sees the middle quarter; x 0.2-0.8), word captions, `lower` top-left, `stat` near the top |
 
+`cave` is a Stone Age cave (ochre paintings above head height, campfire at x ~0.9); use it for prehistory.
 `map` labels can start with a shape: `"@australia:Western Australia"`, `@anatolia:`, `@greece:`, `@generic:`.
 
 ### Style-only line extras

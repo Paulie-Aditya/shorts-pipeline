@@ -1,0 +1,211 @@
+{
+ "id": "44_gobekli_tepe",
+ "style": "history_shorts",
+ "format": "prehistory",
+ "title": "Hunter-Gatherers Built This 6,000 Years Before Stonehenge #shorts",
+ "description": "Göbekli Tepe in south-eastern Turkey was begun around 9500 BC, more than 6,000 years before Stonehenge and before writing, the wheel or pottery. Its T-shaped limestone pillars stand up to about 5.5 m and are carved with foxes, boars, snakes and birds. Researchers still debate how its builders lived; most describe them as hunter-gatherers living as farming began nearby.\n\nSources: German Archaeological Institute (DAI); National Geographic; Archaeology magazine; Antiquity.",
+ "tags": [
+  "gobekli tepe",
+  "turkey",
+  "stonehenge",
+  "oldest temple",
+  "ancient mystery",
+  "prehistory",
+  "ancient humans",
+  "stone age",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Why do you think they built it? Temple, feast hall, or something else?",
+ "cast": {
+  "builder": {
+   "skin": "#C98E66",
+   "hair": "long",
+   "hair_color": "#2A1A10",
+   "outfit": "tunic",
+   "shirt": "#8A6A4A",
+   "pants": "#6E5440",
+   "beard": "mustache"
+  },
+  "scientist": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#F2EEE6",
+   "outfit": "labcoat",
+   "pants": "#3D3D46",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Over eleven thousand years ago, people in Turkey raised stone pillars three times *taller* than themselves.",
+   "scene": "mountain",
+   "shot": "wide",
+   "move": "push",
+   "props": [
+    {
+     "id": "p1",
+     "type": "pillar",
+     "x": 0.66,
+     "scale": 1.3
+    }
+   ],
+   "actors": [
+    {
+     "id": "builder",
+     "x": 0.3,
+     "expr": "shocked",
+     "size": 0.5
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "It's called Göbekli Tepe, and it was begun around ninety-five hundred B.C.",
+   "scene": "map",
+   "label": "@anatolia:Göbekli Tepe",
+   "props": [
+    {
+     "id": "pn",
+     "type": "pin",
+     "x": 0.5,
+     "y": -300,
+     "scale": 0.8
+    }
+   ],
+   "stat": {
+    "text": "~9500 BC",
+    "sub": "work begins"
+   }
+  },
+  {
+   "text": "That's more than six thousand years before Stonehenge.",
+   "scene": "mountain",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "p1",
+     "type": "pillar",
+     "x": 0.5,
+     "scale": 0.85
+    }
+   ],
+   "stat": {
+    "text": "{n}+",
+    "count_from": 0,
+    "count_to": 6000,
+    "sub": "before stonehenge"
+   }
+  },
+  {
+   "text": "Before writing. Before the wheel. Before pottery, even.",
+   "shot": "wide",
+   "move": "drift",
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "The tallest pillars stand about five and a half metres, carved with foxes, boars, snakes and birds.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "p1",
+     "type": "pillar",
+     "x": 0.5,
+     "scale": 0.85
+    }
+   ],
+   "stat": {
+    "text": "~5.5 m",
+    "sub": "tallest pillars"
+   }
+  },
+  {
+   "text": "And most researchers think the builders were *hunter-gatherers*, right as farming was beginning nearby.",
+   "scene": "wheat_field",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "builder",
+     "x": 0.35,
+     "expr": "determined",
+     "size": 1.0
+    }
+   ],
+   "props": [
+    {
+     "id": "sp",
+     "type": "spear",
+     "x": 0.68,
+     "scale": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Around eight thousand B.C., it was abandoned and slowly disappeared under a hill.",
+   "scene": "mountain",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "builder",
+     "x": 0.5,
+     "remove": true
+    }
+   ],
+   "props": [
+    {
+     "id": "p1",
+     "remove": true
+    }
+   ],
+   "stat": {
+    "text": "~8000 BC",
+    "sub": "abandoned"
+   }
+  },
+  {
+   "text": "Archaeologists only started digging it up in 1995.",
+   "scene": "dig_site",
+   "shot": "wide",
+   "lower": "Göbekli Tepe, south-eastern Turkey",
+   "actors": [
+    {
+     "id": "scientist",
+     "x": 0.3,
+     "expr": "starstruck",
+     "act": "point"
+    }
+   ],
+   "props": [
+    {
+     "id": "p2",
+     "type": "pillar",
+     "x": 0.72,
+     "scale": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "TURKEY, ~9500 BC",
+    "text": "OLDER THAN STONEHENGE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -491,6 +491,29 @@ def prop_skull(cv, pen, p, t, k):
     return 200
 
 
+def prop_flute(cv, pen, p, t, k):  # Stone Age bone flute: a thin bone tube, five finger holes, a notch to blow into
+    shape(cv, pen, rrect_path(-20, -330, 40, 330, 16), p.get("color", "#EDE3CC"), shade_side=1)
+    shape(cv, pen, oval_path(0, -14, 30, 18), p.get("color", "#EDE3CC"))  # the knobbly joint end
+    for i in range(5):
+        cv.drawCircle(0, -90 - i * 42, 7.5, paint(pen.ink))
+    cv.drawPath(poly_path([(-12, -330), (0, -300), (12, -330)]), paint(pen.ink))  # V notch
+    return 340
+
+
+def prop_pillar(cv, pen, p, t, k):  # Göbekli Tepe T-pillar: limestone shaft and cap, carved arms, a belt, a fox
+    stone, relief = p.get("color", "#D8CBB0"), pen.col("#8E7F62") if pen.mode == "color" else pen.ink
+    shape(cv, pen, rrect_path(-70, -500, 140, 500, 6), stone, shade_side=1)
+    shape(cv, pen, rrect_path(-150, -590, 300, 100, 8), stone, shade_side=1)
+    for side in (-1, 1):  # arms run down the sides and the hands meet above the belt
+        path = skia.Path()
+        path.moveTo(side * 58, -470); path.lineTo(side * 58, -230); path.quadTo(side * 50, -190, side * 8, -190)
+        cv.drawPath(path, paint(relief, stroke=9))
+    cv.drawLine(-62, -160, 62, -160, paint(relief, stroke=12))  # belt
+    fox = poly_path([(-36, -380), (-20, -420), (-8, -395), (22, -395), (34, -420), (40, -380), (30, -345), (-26, -345)])
+    cv.drawPath(fox, paint(relief, stroke=6))
+    return 590
+
+
 def prop_gun_cannon(cv, pen, p, t, k):  # mounted machine gun / cannon for history scenes
     shape(cv, pen, rrect_path(-30, -150, 60, 150, 6), "#4A4A4A")
     for side in (-1, 1):

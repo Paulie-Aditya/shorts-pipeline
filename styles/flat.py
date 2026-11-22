@@ -3,7 +3,7 @@
 Clean flat-vector people with period costume, maps, date cards and stat
 call-outs. Locations: title, map, wheat_field, outback, office_old, newspaper,
 army_camp, palace, treasury, garden, river, mountain, dig_site, temple, sea,
-village, battlefield, olympus, throne_room, museum, desert.
+village, battlefield, olympus, throne_room, museum, desert, cave.
 Line extras: "card" {top,text} chapter card, "lower" lower-third text,
 "stat" {text,sub} big number call-out.
 """
@@ -437,6 +437,50 @@ class Flat(Style):
         if label:
             shape(cv, self.pen, rrect_path(950, 40, 500, 90, 8), "#FFFFFF")
             _text_block(cv, self.pen, label, 1200, 85, 460, 60, "#2A1D17")
+
+    def scene_cave(self, cv, label):
+        """Inside a Stone Age cave: rock walls, ochre paintings and hand stencils, a campfire on the right.
+        The paintings sit above head height around the middle (world x 1000-1400) so vertical shots see them."""
+        grad(cv, 0, 0, 2400, GROUND, "#3A2C24", "#5A4334")
+        rng = seeded("cave")
+        for _ in range(26):  # rock lumps on the back wall
+            x, y, r = rng.uniform(0, 2400), rng.uniform(80, 820), rng.uniform(60, 170)
+            cv.drawCircle(x, y, r, paint(with_alpha(0xFF7A6150, rng.randint(25, 60))))
+        glow = skia.Paint(AntiAlias=True, Color=0x66FF9A3C)
+        glow.setMaskFilter(skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 160))
+        cv.drawCircle(1450, 760, 420, glow)
+        ochre, dark = with_alpha(0xFFC4532E, 215), with_alpha(0xFF2A1A12, 200)
+        # an aurochs-like animal in red ochre
+        a = skia.Path()
+        a.moveTo(1010, 250); a.cubicTo(1050, 190, 1190, 180, 1250, 225); a.cubicTo(1275, 205, 1300, 205, 1312, 222)
+        a.lineTo(1296, 252); a.cubicTo(1290, 282, 1262, 290, 1244, 280); a.lineTo(1236, 330); a.lineTo(1220, 330)
+        a.lineTo(1214, 290); a.cubicTo(1150, 300, 1090, 298, 1050, 288); a.lineTo(1044, 335); a.lineTo(1028, 335)
+        a.lineTo(1022, 285); a.cubicTo(998, 278, 994, 262, 1010, 250); a.close()
+        cv.drawPath(a, paint(ochre))
+        cv.drawLine(1300, 214, 1322, 186, paint(ochre, stroke=7))  # horn
+        for x, y, s in ((1060, 420, 1.0), (1150, 455, 0.85), (1330, 410, 0.95)):  # hand stencils
+            cv.drawCircle(x, y, 70 * s, paint(with_alpha(0xFFC4532E, 70)))
+            cv.drawOval(skia.Rect.MakeXYWH(x - 22 * s, y - 14 * s, 44 * s, 50 * s), paint(dark))
+            for i, (dx, ln) in enumerate(((-20, 34), (-8, 46), (5, 48), (17, 40))):
+                cv.drawLine(x + dx * s, y - 8 * s, x + dx * s * 1.2, y - (8 + ln) * s, paint(dark, stroke=10 * s))
+            cv.drawLine(x + 22 * s, y + 10 * s, x + 44 * s, y - 6 * s, paint(dark, stroke=10 * s))
+        for i in range(7):  # rows of dots
+            cv.drawCircle(1180 + i * 22, 380, 7, paint(ochre))
+        for x in range(0, 2400, 150):  # stalactites
+            h = rng.uniform(40, 130)
+            shape(cv, self.pen, poly_path([(x, -10), (x + 70, -10), (x + 35 + rng.uniform(-10, 10), h)]), "#4A382C")
+        self._ground(cv, "#6B5444", "#4E3C30")
+        cv.save(); cv.translate(1450, GROUND + 10)  # campfire
+        for dx, ang in ((-50, 18), (50, -18)):
+            cv.save(); cv.translate(dx * 0.4, 0); cv.rotate(ang)
+            shape(cv, self.pen, rrect_path(-70, -14, 140, 28, 10), "#7A4A2A")
+            cv.restore()
+        shape(cv, self.pen, poly_path([(-55, -10), (-30, -120), (-8, -60), (5, -170), (28, -70), (48, -115), (60, -10)]), "#FF8A2A")
+        shape(cv, self.pen, poly_path([(-28, -10), (-10, -80), (5, -110), (18, -70), (30, -10)]), "#FFD45A", 0.4)
+        cv.restore()
+        if label:
+            f = font("Black", 50)
+            cv.drawString(label.upper(), 1200 - f.measureText(label.upper()) / 2, 560, f, paint(ochre))
 
     def scene_desert(self, cv, label):
         self._sky(cv, "#8FCBF0", "#FFE9BF")
