@@ -1,0 +1,226 @@
+{
+ "id": "46_einstein_maths",
+ "style": "history_shorts",
+ "format": "myth",
+ "title": "Einstein Never Failed Maths. He Said So Himself. #shorts",
+ "description": "Einstein never failed maths. In 1935 a rabbi in Princeton showed him a Ripley's Believe It or Not clipping headlined \"Greatest living mathematician failed in mathematics\". He replied that he had never failed in mathematics and had mastered calculus before he was fifteen. The myth likely comes from the 1895 entrance exam for the Zurich Polytechnic (ETH), which he sat at 16, two years under the usual age: he wasn't admitted, but his maths and physics impressed the director. A year later his school-leaving certificate in Aarau had 6 out of 6, the top mark, in algebra and geometry.\n\nSources: Walter Isaacson, Einstein: His Life and Universe (2007); TIME, \"Did Einstein flunk math?\"; The Collected Papers of Albert Einstein, vol. 1 (Princeton University Press); AIP, Einstein exhibit; Britannica.",
+ "tags": [
+  "einstein",
+  "einstein failed math",
+  "albert einstein",
+  "maths",
+  "history myths",
+  "myth busting",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Who told you Einstein failed maths? Tag them.",
+ "cast": {
+  "young": {
+   "skin": "#F2D3B8",
+   "hair": "curly",
+   "hair_color": "#2A1D17",
+   "shirt": "#3A3A4A",
+   "outfit": "suit",
+   "pants": "#2A2A33"
+  },
+  "old": {
+   "skin": "#F0CCB0",
+   "hair": "spiky",
+   "hair_color": "#EDEDED",
+   "beard": "mustache",
+   "beard_color": "#DADADA",
+   "shirt": "#5A5A66",
+   "outfit": "suit",
+   "pants": "#3A3A44"
+  },
+  "rabbi": {
+   "skin": "#EBC6A3",
+   "hair": "short",
+   "hair_color": "#3A2E28",
+   "beard": "mustache",
+   "beard_color": "#3A2E28",
+   "shirt": "#22222A",
+   "outfit": "suit",
+   "acc": [
+    "glasses"
+   ]
+  },
+  "director": {
+   "skin": "#F0CFB0",
+   "hair": "balding",
+   "hair_color": "#9A9A9A",
+   "beard": "mustache",
+   "beard_color": "#9A9A9A",
+   "shirt": "#3A2E28",
+   "outfit": "suit",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Einstein never failed maths. Before he was fifteen, he had *mastered calculus*.",
+   "scene": "office_old",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "young",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "show",
+     "hold": {
+      "type": "book",
+      "scale": 0.5
+     }
+    }
+   ],
+   "stat": {
+    "text": "AGE 15",
+    "sub": "calculus: done"
+   },
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "In 1935, a rabbi showed him a newspaper clipping.",
+   "scene": "office_old",
+   "shot": "wide",
+   "lower": "Princeton, 1935",
+   "actors": [
+    {
+     "id": "young",
+     "x": 0.5,
+     "remove": true
+    },
+    {
+     "id": "rabbi",
+     "x": 0.3,
+     "expr": "grin",
+     "act": "show",
+     "hold": {
+      "type": "letter",
+      "text": "RIPLEY'S",
+      "scale": 0.35
+     }
+    },
+    {
+     "id": "old",
+     "x": 0.7,
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "Greatest living mathematician failed in mathematics.",
+   "scene": "newspaper",
+   "label": "GENIUS FAILED MATHS"
+  },
+  {
+   "text": "Einstein's reply: I never failed in mathematics.",
+   "scene": "office_old",
+   "shot": "close",
+   "focus": "old",
+   "actors": [
+    {
+     "id": "old",
+     "x": 0.5,
+     "expr": "angry",
+     "act": "talk"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "So where did it come from? At sixteen, he sat the entrance exam for a top Zurich college.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": "young",
+   "lower": "Zurich Polytechnic, 1895",
+   "actors": [
+    {
+     "id": "young",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "think",
+     "hold": null
+    }
+   ],
+   "stat": {
+    "text": "AGE 16",
+    "sub": "2 years too young"
+   }
+  },
+  {
+   "text": "He didn't get in. But his maths and physics impressed the director.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "young",
+     "x": 0.3,
+     "expr": "sad"
+    },
+    {
+     "id": "director",
+     "x": 0.7,
+     "expr": "starstruck",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "A year later, his school certificate showed the top mark in algebra and geometry.",
+   "scene": "office_old",
+   "shot": "wide",
+   "lower": "Aarau, Switzerland, 1896",
+   "actors": [
+    {
+     "id": "young",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "cheer"
+    }
+   ],
+   "stat": {
+    "text": "6 OUT OF 6",
+    "sub": "algebra and geometry"
+   },
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Send this to anyone who still says Einstein failed maths.",
+   "shot": "medium",
+   "focus": "young",
+   "actors": [
+    {
+     "id": "young",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ZURICH, 1895",
+    "text": "HE NEVER FAILED MATHS",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

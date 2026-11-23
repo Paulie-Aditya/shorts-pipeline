@@ -1,0 +1,217 @@
+{
+ "id": "47_let_them_eat_cake",
+ "style": "history_shorts",
+ "format": "myth",
+ "title": "Marie Antoinette Never Said \"Let Them Eat Cake\" #shorts",
+ "description": "There is no evidence Marie Antoinette ever said it. The line comes from Book 6 of Jean-Jacques Rousseau's Confessions, written in the mid-1760s (sources give 1765-67), about an unnamed \"great princess\"; Marie Antoinette was then about ten and living in Austria. She came to France in 1770. Rousseau's word was brioche, not cake: \"Qu'ils mangent de la brioche.\" Historians suspect the line was pinned on her later by her enemies.\n\nSources: Britannica, \"Did Marie-Antoinette Really Say 'Let Them Eat Cake'?\"; History.com; Antonia Fraser, Marie Antoinette: The Journey (2001); Wikipedia, \"Let them eat cake\".",
+ "tags": [
+  "marie antoinette",
+  "let them eat cake",
+  "french revolution",
+  "rousseau",
+  "history myths",
+  "myth busting",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Which history quote do you think is fake next?",
+ "cast": {
+  "queen": {
+   "skin": "#F7DCCB",
+   "hair": "bun",
+   "hair_color": "#E6DCC8",
+   "shirt": "#8FB3D9",
+   "outfit": "dress",
+   "trim": "#F2EEE6"
+  },
+  "girl": {
+   "skin": "#F7DCCB",
+   "hair": "ponytail",
+   "hair_color": "#D9B46A",
+   "shirt": "#D98FB0",
+   "outfit": "dress",
+   "trim": "#F2EEE6"
+  },
+  "rousseau": {
+   "skin": "#EBC6A3",
+   "hair": "short",
+   "hair_color": "#C8C8C8",
+   "shirt": "#5A3A2A",
+   "outfit": "coat",
+   "trim": "#C9A227",
+   "pants": "#3A2E28"
+  },
+  "rebel": {
+   "skin": "#E0A878",
+   "hair": "cap",
+   "hair_color": "#3A2A1A",
+   "shirt": "#3A5A8A",
+   "outfit": "vest",
+   "pants": "#5A4A3A"
+  }
+ },
+ "lines": [
+  {
+   "text": "Marie Antoinette never said, let them eat cake. When the line was written, she was about *ten*.",
+   "scene": "palace",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "queen",
+     "x": 0.5,
+     "expr": "shocked",
+     "act": "shrug"
+    }
+   ],
+   "stat": {
+    "text": "AGE ~10",
+    "sub": "when it was written"
+   },
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "It comes from the Confessions, the autobiography of philosopher Jean-Jacques Rousseau.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "rousseau",
+   "lower": "Jean-Jacques Rousseau",
+   "actors": [
+    {
+     "id": "rousseau",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "show",
+     "hold": {
+      "type": "book",
+      "scale": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "text": "He wrote it in the mid-1760s, about a great princess he never named.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "rousseau",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "think",
+     "hold": null
+    }
+   ],
+   "stat": {
+    "text": "~1765",
+    "sub": "princess: unnamed"
+   }
+  },
+  {
+   "text": "Marie Antoinette was a little girl in Austria. She didn't reach France until 1770.",
+   "scene": "garden",
+   "shot": "wide",
+   "lower": "Vienna, Austria",
+   "actors": [
+    {
+     "id": "girl",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "dance",
+     "size": 0.72
+    }
+   ],
+   "stat": {
+    "text": "1770",
+    "sub": "arrives in France"
+   }
+  },
+  {
+   "text": "And Rousseau's word wasn't even cake. It was brioche, a rich bread.",
+   "scene": "palace",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "queen",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "show",
+     "hold": {
+      "type": "cake",
+      "scale": 0.4
+     }
+    }
+   ],
+   "stat": {
+    "text": "BRIOCHE",
+    "sub": "not cake"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "text": "No one has ever found her saying it.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": "queen",
+   "actors": [
+    {
+     "id": "queen",
+     "x": 0.5,
+     "expr": "sad",
+     "act": "idle",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "Historians suspect her enemies pinned it on her, and it was too good not to stick.",
+   "scene": "village",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "rebel",
+     "x": 0.5,
+     "expr": "angry",
+     "act": "point"
+    }
+   ],
+   "crowd": {
+    "n": 4,
+    "expr": "angry",
+    "act": "cheer"
+   }
+  },
+  {
+   "text": "Send this to anyone who's quoted it.",
+   "scene": "palace",
+   "shot": "medium",
+   "focus": "queen",
+   "actors": [
+    {
+     "id": "queen",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ROUSSEAU, ~1765",
+    "text": "SHE NEVER SAID IT",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

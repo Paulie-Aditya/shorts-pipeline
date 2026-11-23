@@ -1,0 +1,231 @@
+{
+ "id": "45_columbus_flat_earth",
+ "style": "history_shorts",
+ "format": "myth",
+ "title": "Columbus Didn't Prove the Earth Was Round. Everyone Already Knew. #shorts",
+ "description": "Educated Europeans had known the Earth was round since ancient Greece: Eratosthenes estimated its size around 240 BC, and medieval universities taught a spherical Earth. The real argument over Columbus's plan was the Earth's size. He put Asia about 2,400 nautical miles west of the Canaries; the experts said that was far too short, and they were right (it is over 10,000). The flat-Earth version was popularised by Washington Irving's 1828 Columbus biography.\n\nSources: Jeffrey Burton Russell, Inventing the Flat Earth (1991); History.com, \"Christopher Columbus Never Set Out to Prove the Earth Was Round\"; World History Encyclopedia; Wikipedia, \"Myth of the flat Earth\" and \"Voyages of Christopher Columbus\".",
+ "tags": [
+  "columbus",
+  "flat earth",
+  "eratosthenes",
+  "1492",
+  "history myths",
+  "myth busting",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Who taught you the flat Earth version? Be honest.",
+ "cast": {
+  "columbus": {
+   "skin": "#F0CFB0",
+   "hair": "long",
+   "hair_color": "#B8B2A8",
+   "shirt": "#2E3A5A",
+   "outfit": "coat",
+   "trim": "#C9A227",
+   "pants": "#3A2E28"
+  },
+  "erato": {
+   "skin": "#D9A878",
+   "hair": "balding",
+   "hair_color": "#C8C8C8",
+   "shirt": "#EDE6D6",
+   "outfit": "toga",
+   "trim": "#3A6EA5"
+  },
+  "scholar": {
+   "skin": "#E8C4A0",
+   "hair": "balding",
+   "hair_color": "#6A5A4A",
+   "shirt": "#3A2A4A",
+   "outfit": "robe",
+   "trim": "#C9A227",
+   "acc": [
+    "glasses"
+   ]
+  },
+  "irving": {
+   "skin": "#F2D3B8",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#2A2A33",
+   "outfit": "suit",
+   "pants": "#2A2A33"
+  }
+ },
+ "lines": [
+  {
+   "text": "Columbus did not prove the Earth was round. People knew that for over *seventeen hundred years*.",
+   "scene": "sea",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "columbus",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "point"
+    }
+   ],
+   "stat": {
+    "text": "1,700+",
+    "sub": "years already known"
+   },
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "Around 240 BC, a Greek scholar, Eratosthenes, worked out its size from shadows.",
+   "scene": "desert",
+   "shot": "medium",
+   "focus": "erato",
+   "lower": "Eratosthenes, Egypt, ~240 BC",
+   "actors": [
+    {
+     "id": "erato",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "His answer was close. Medieval universities taught it too.",
+   "scene": "museum",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "scholar",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "show",
+     "hold": {
+      "type": "book",
+      "scale": 0.5
+     }
+    }
+   ],
+   "stat": {
+    "text": "ROUND",
+    "sub": "taught for centuries"
+   }
+  },
+  {
+   "text": "The real fight was over how *big* it was.",
+   "scene": "throne_room",
+   "shot": "wide",
+   "lower": "Spain, 1490s",
+   "actors": [
+    {
+     "id": "columbus",
+     "x": 0.3,
+     "expr": "determined",
+     "act": "talk"
+    },
+    {
+     "id": "scholar",
+     "x": 0.7,
+     "expr": "suspicious",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "He said Asia was about two thousand four hundred nautical miles west.",
+   "scene": "map",
+   "label": "@generic:Atlantic",
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 2400,
+    "sub": "nautical miles (his guess)"
+   }
+  },
+  {
+   "text": "The experts said that was far too short. And they were *right*.",
+   "scene": "throne_room",
+   "shot": "medium",
+   "focus": "scholar",
+   "actors": [
+    {
+     "id": "scholar",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "It's over ten thousand. He only survived because two continents were in the way.",
+   "scene": "sea",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "sh",
+     "type": "ship",
+     "x": 0.5,
+     "y": 40,
+     "scale": 0.8
+    }
+   ],
+   "stat": {
+    "text": "10,000+",
+    "sub": "nautical miles, really"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "The flat Earth version spread from an 1828 Columbus biography by Washington Irving.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "irving",
+   "lower": "Washington Irving, 1828",
+   "actors": [
+    {
+     "id": "irving",
+     "x": 0.5,
+     "expr": "grin",
+     "act": "show",
+     "hold": {
+      "type": "book",
+      "scale": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "text": "Send this to whoever told you otherwise.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "irving",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "shrug",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "1492",
+    "text": "ROUND ALL ALONG",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

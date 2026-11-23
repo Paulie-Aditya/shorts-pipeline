@@ -123,6 +123,11 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   `flute` and `pillar` props. Compare them with 31-39 on views, average view % and subs gained before writing more;
   if they win, give the niche more slots (or its own channel). Vary the titles: copycat "How did ancient
   humans..." titles are already wearing thin.
+  **Share test (23 Nov, user)**: 45-47 (`"format": "myth"`; Columbus and the flat Earth, Einstein failing maths,
+  "let them eat cake") are myths people repeat, written to be sent on: the second-last line is "Send this to ...".
+  The idea comes from Instagram "X vs Y" reels whose hits ran on shares (2.4 lakh shares on a 5.5 crore-view reel).
+  Compare their shares (Analytics API `shares`) and subs gained with 14, 22, 34 and 38, the earlier myth shorts.
+  Already-used myths: Napoleon's height, Viking helmets, Nero's fiddle, War of the Worlds, plus these three.
 - Profile pictures: `assets/branding/*_profile.png` (made by `assets/branding/pfp.py`); uploaded by hand in
   YouTube Studio (the API can't set them).
 - Vary every episode (premise, scenes, structure) because YouTube demonetises near-identical
