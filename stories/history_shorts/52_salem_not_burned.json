@@ -1,0 +1,173 @@
+{
+ "id": "52_salem_not_burned",
+ "style": "history_shorts",
+ "format": "myth",
+ "title": "Nobody Was Burned at the Salem Witch Trials #shorts",
+ "description": "No one was burned at Salem. In 1692, 19 people convicted of witchcraft were hanged, and Giles Corey was pressed to death under heavy stones in September 1692 (by most accounts for refusing to be tried; his recorded last words were \"More weight\"). At least five more people died in jail. Burning witches happened in parts of continental Europe and Scotland; under English law, as in Massachusetts, witchcraft was punished by hanging.\n\nSources: Britannica, \"Salem witch trials\"; Massachusetts Historical Society; Library of Congress, In Custodia Legis; University of Virginia Salem Witch Trials Documentary Archive.",
+ "tags": [
+  "salem witch trials",
+  "salem",
+  "1692",
+  "giles corey",
+  "history myths",
+  "myth busting",
+  "witches",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Who told you they burned witches at Salem?",
+ "cast": {
+  "judge": {
+   "skin": "#F0CFB0",
+   "hair": "long",
+   "hair_color": "#E6E6E6",
+   "shirt": "#1E1E24",
+   "outfit": "robe",
+   "trim": "#F2EEE6",
+   "pants": "#1E1E24"
+  },
+  "giles": {
+   "skin": "#E8C4A0",
+   "hair": "balding",
+   "hair_color": "#DADADA",
+   "shirt": "#5A4A3A",
+   "outfit": "vest",
+   "pants": "#4A3A2E",
+   "beard": "beard"
+  },
+  "kid": {
+   "skin": "#F6D7BF",
+   "hair": "cap",
+   "hair_color": "#5A3A22",
+   "shirt": "#3A7BD5",
+   "pants": "#3D3D46"
+  }
+ },
+ "lines": [
+  {
+   "text": "Nobody was burned at the Salem witch trials. Not one person.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "judge",
+     "x": 0.5,
+     "expr": "angry",
+     "act": "point"
+    }
+   ],
+   "stat": {
+    "text": "0 BURNED",
+    "sub": "Salem, 1692"
+   },
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "In 1692, nineteen people were convicted of witchcraft. And hanged.",
+   "shot": "wide",
+   "lower": "Salem, Massachusetts",
+   "crowd": {
+    "n": 5,
+    "expr": "scared",
+    "act": "idle"
+   },
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 19,
+    "sub": "hanged"
+   }
+  },
+  {
+   "text": "One more, an old farmer named Giles Corey, was crushed under heavy stones.",
+   "shot": "medium",
+   "focus": "giles",
+   "crowd": null,
+   "lower": "Giles Corey",
+   "actors": [
+    {
+     "id": "giles",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "idle"
+    },
+    {
+     "id": "judge",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "By most accounts, he refused to stand trial. His last words were said to be: More weight.",
+   "shot": "close",
+   "focus": "giles",
+   "actors": [
+    {
+     "id": "giles",
+     "expr": "angry"
+    }
+   ],
+   "stat": {
+    "text": "\"MORE WEIGHT\"",
+    "sub": "Giles Corey"
+   }
+  },
+  {
+   "text": "At least five more died in jail.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "giles",
+     "expr": "sad",
+     "act": "kneel"
+    }
+   ],
+   "stat": {
+    "text": "5+",
+    "sub": "died in jail"
+   },
+   "pause": 0.3
+  },
+  {
+   "text": "Burning witches happened in parts of Europe. English law, and its colonies, hanged them.",
+   "scene": "map",
+   "label": "@generic:Europe",
+   "stat": {
+    "text": "HANGED",
+    "sub": "English law"
+   }
+  },
+  {
+   "text": "Send this to anyone who says they burned the witches of Salem.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": "kid",
+   "actors": [
+    {
+     "id": "kid",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "SALEM, 1692",
+    "text": "HANGED, NOT BURNED",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

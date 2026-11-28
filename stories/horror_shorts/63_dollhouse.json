@@ -1,0 +1,297 @@
+{
+ "id": "63_dollhouse",
+ "style": "horror_shorts",
+ "title": "If Your Sister's Dollhouse Has One More Doll Than Your Family... DON'T TAKE IT OUT #shorts",
+ "description": "Lily's dollhouse has one doll for each of us. Tonight there were five. A gray one with no face, standing in my room.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If your sister's dollhouse has one more doll than your family... don't take it out.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "id": "t",
+     "x": 0.66,
+     "scale": 0.8,
+     "color": "#BBBBBB",
+     "silent": true
+    },
+    {
+     "type": "house",
+     "id": "dh",
+     "x": 0.66,
+     "y": -150,
+     "scale": 0.45,
+     "color": "#DDDDDD",
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THERE'S AN EXTRA DOLL",
+    "text": "DON'T TAKE IT OUT",
+    "red": "TAKE IT OUT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Lily's dollhouse has a doll for each of us. Mom, Dad, Lily, me.",
+   "shot": "medium",
+   "focus": 0.66,
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "screen",
+     "id": "n",
+     "x": 0.66,
+     "y": -560,
+     "text": "DOLLS: {n}",
+     "count_from": 1,
+     "count_to": 4,
+     "scale": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Tonight, there were five.",
+   "shot": "medium",
+   "focus": 0.66,
+   "dark": 0.5,
+   "props": [
+    {
+     "id": "n",
+     "text": "DOLLS: 5"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "A gray one. No face. Standing in the little copy of my room.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "props": [
+    {
+     "id": "n",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "Rule: the dollhouse shows where everyone is. Take a doll out, and that person is gone.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "So I took the gray one out. And threw it in the trash.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.42,
+     "act": "reach",
+     "expr": "determined"
+    }
+   ],
+   "props": [
+    {
+     "type": "trash",
+     "id": "bin",
+     "x": 0.2,
+     "scale": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "Lily? Where's your brother?",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "confused",
+     "act": "talk",
+     "look": "left"
+    },
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "I was standing right in front of her. She looked straight through me.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "blank"
+    },
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "In the dollhouse, my doll was gone.",
+   "scene": "bedroom",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "table",
+     "id": "t",
+     "x": 0.66,
+     "scale": 0.8,
+     "color": "#BBBBBB",
+     "silent": true
+    },
+    {
+     "type": "house",
+     "id": "dh",
+     "x": 0.66,
+     "y": -150,
+     "scale": 0.45,
+     "color": "#DDDDDD",
+     "silent": true
+    }
+   ]
+  },
+  {
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "text": "And beside my bed, something gray stood up to face me.",
+   "shot": "wide",
+   "dark": 0.55,
+   "clear": true,
+   "props": [
+    {
+     "type": "bed",
+     "id": "bed",
+     "x": 0.6,
+     "scale": 0.9,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.6,
+     "y": -40,
+     "act": "lie",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "terrified",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "So if the dollhouse has an extra doll...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "id": "t",
+     "x": 0.66,
+     "scale": 0.8,
+     "color": "#BBBBBB",
+     "silent": true
+    },
+    {
+     "type": "house",
+     "id": "dh",
+     "x": 0.66,
+     "y": -150,
+     "scale": 0.45,
+     "color": "#DDDDDD",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE'S AN EXTRA DOLL",
+    "text": "DON'T TAKE IT OUT",
+    "red": "TAKE IT OUT",
+    "pos": "top"
+   }
+  }
+ ]
+}

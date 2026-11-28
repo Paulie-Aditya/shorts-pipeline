@@ -1,0 +1,172 @@
+{
+ "id": "48_oldest_drawing",
+ "style": "history_shorts",
+ "format": "prehistory",
+ "title": "The Oldest Drawing Ever Found Looks Like a Hashtag #shorts",
+ "description": "In 2018, archaeologists described a red cross-hatched pattern, six lines crossed by three, drawn with an ochre crayon on a small silcrete flake from Blombos Cave, South Africa, in layers about 73,000 years old. It is the oldest known drawing, older than any other known abstract or figurative drawing by at least 30,000 years. What it meant is unknown; the team calls it a symbol, and not every archaeologist accepts calling it a drawing.\n\nSources: Henshilwood et al., \"An abstract drawing from the 73,000-year-old levels at Blombos Cave, South Africa\", Nature (2018); NPR; National Geographic; University of Bergen.",
+ "tags": [
+  "blombos cave",
+  "oldest drawing",
+  "ochre",
+  "south africa",
+  "prehistory",
+  "ancient humans",
+  "stone age",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What do you think the 73,000-year-old hashtag meant?",
+ "cast": {
+  "artist": {
+   "skin": "#6B4430",
+   "hair": "curly",
+   "hair_color": "#1E1410",
+   "outfit": "tunic",
+   "shirt": "#9A6A42",
+   "pants": "#7A5438"
+  },
+  "scientist": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#F2EEE6",
+   "outfit": "labcoat",
+   "pants": "#3D3D46",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "The oldest drawing ever found is seventy-three thousand years old. And it looks like a *hashtag*.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "artist",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "show"
+    }
+   ],
+   "stat": {
+    "text": "73,000",
+    "sub": "years old"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "It was found in Blombos Cave, on the coast of South Africa.",
+   "scene": "map",
+   "label": "@generic:Africa",
+   "props": [
+    {
+     "type": "pin",
+     "id": "p",
+     "x": 0.5,
+     "y": -420
+    }
+   ],
+   "lower": "Blombos Cave, South Africa"
+  },
+  {
+   "text": "Someone took a lump of red ochre, a natural crayon, and drew on a little flat stone.",
+   "scene": "cave",
+   "shot": "medium",
+   "focus": "artist",
+   "actors": [
+    {
+     "id": "artist",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "kneel"
+    }
+   ]
+  },
+  {
+   "text": "Six lines, crossed by three more. Drawn on purpose.",
+   "shot": "wide",
+   "stat": {
+    "text": "6 + 3",
+    "sub": "crossed lines"
+   },
+   "actors": [
+    {
+     "id": "artist",
+     "expr": "happy",
+     "act": "show"
+    }
+   ]
+  },
+  {
+   "text": "Under the microscope, the red was clearly drawn on, not a stain.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": "scientist",
+   "actors": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "It's older than every other known drawing by at least thirty thousand years.",
+   "shot": "wide",
+   "stat": {
+    "text": "30,000+",
+    "sub": "years older"
+   }
+  },
+  {
+   "text": "What does it mean? No one knows. Even the team says it may not be art. But it's a *symbol*.",
+   "shot": "close",
+   "focus": "scientist",
+   "actors": [
+    {
+     "id": "scientist",
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "Seventy-three thousand years later, we're still drawing hashtags.",
+   "scene": "cave",
+   "shot": "medium",
+   "focus": "artist",
+   "actors": [
+    {
+     "id": "artist",
+     "x": 0.5,
+     "expr": "grin",
+     "act": "wave"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "BLOMBOS CAVE, 73,000 YEARS AGO",
+    "text": "THE FIRST HASHTAG",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

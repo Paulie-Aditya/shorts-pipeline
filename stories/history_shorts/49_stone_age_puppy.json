@@ -1,0 +1,194 @@
+{
+ "id": "49_stone_age_puppy",
+ "style": "history_shorts",
+ "format": "prehistory",
+ "title": "14,000 Years Ago, Someone Nursed a Sick Puppy for Weeks #shorts",
+ "description": "The Bonn-Oberkassel dog, found in 1914 in a grave near Bonn with two adult humans, is about 14,200 years old. A 2018 study of its teeth found it had canine distemper as a young pup (the team's releases say around 3-5 months), with signs of two or even three bouts of serious illness. Without care, a dog with severe distemper dies in under three weeks, so the researchers conclude someone nursed it for weeks, at a time when a sick puppy was of no practical use.\n\nSources: Janssens et al., \"A new look at an old dog: Bonn-Oberkassel reconsidered\", Journal of Archaeological Science (2018); Leiden University; UCL; Archaeology magazine; Live Science.",
+ "tags": [
+  "bonn-oberkassel",
+  "ancient dog",
+  "dog history",
+  "germany",
+  "prehistory",
+  "ancient humans",
+  "stone age",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Tag someone who'd nurse a sick puppy for weeks.",
+ "cast": {
+  "hunter": {
+   "skin": "#A8744E",
+   "hair": "long",
+   "hair_color": "#2A1A12",
+   "outfit": "tunic",
+   "shirt": "#7A5A3A",
+   "pants": "#5E4430",
+   "beard": "beard"
+  },
+  "pup": {
+   "type": "dog",
+   "skin": "#C9A57A",
+   "size": 0.55
+  },
+  "scientist": {
+   "skin": "#F6D7BF",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#F2EEE6",
+   "outfit": "labcoat",
+   "pants": "#3D3D46",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Fourteen thousand years ago, someone nursed a sick puppy for *weeks*.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "hunter",
+     "x": 0.4,
+     "expr": "sad",
+     "act": "kneel"
+    },
+    {
+     "id": "pup",
+     "x": 0.62,
+     "act": "sit"
+    }
+   ],
+   "stat": {
+    "text": "14,000",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Its bones were dug up in 1914, near Bonn, in Germany. In a grave with two people.",
+   "scene": "dig_site",
+   "shot": "wide",
+   "lower": "Bonn-Oberkassel, Germany",
+   "actors": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "expr": "shocked",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "A century later, scientists looked closely at its teeth.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": "scientist",
+   "actors": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "The puppy had caught canine distemper, when it was only a few months old.",
+   "shot": "wide",
+   "stat": {
+    "text": "DISTEMPER",
+    "sub": "a few months old"
+   }
+  },
+  {
+   "text": "Without care, a dog that sick dies in under three weeks.",
+   "shot": "close",
+   "focus": "scientist",
+   "actors": [
+    {
+     "id": "scientist",
+     "expr": "sad",
+     "act": "idle"
+    }
+   ],
+   "stat": {
+    "text": "< 3 WEEKS",
+    "sub": "without care"
+   }
+  },
+  {
+   "text": "This one got sick, and got better, and maybe got sick again. Someone kept it warm, and fed, for weeks.",
+   "scene": "cave",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "hunter",
+     "x": 0.4,
+     "expr": "determined",
+     "act": "kneel"
+    },
+    {
+     "id": "pup",
+     "x": 0.6,
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "A sick puppy was no use for hunting. They looked after it anyway.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "hunter",
+     "expr": "happy"
+    },
+    {
+     "id": "pup",
+     "act": "wag"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "And when it died, they buried it with their own people.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "hunter",
+     "expr": "sad",
+     "act": "idle"
+    },
+    {
+     "id": "pup",
+     "remove": true
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "GERMANY, 14,000 YEARS AGO",
+    "text": "THEY NURSED THE PUPPY",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

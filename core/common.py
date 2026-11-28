@@ -140,6 +140,8 @@ def draw_text_outlined(canvas, s, x, y, f, fill, outline=0xFF000000, stroke=12, 
 
 
 def wrap_text(f, text, max_w):
+    if "\n" in text:  # an explicit line break always starts a new line (lists on signs, calendars...)
+        return [l for part in text.split("\n") for l in wrap_text(f, part, max_w)]
     words, lines, cur = text.split(), [], ""
     for w in words:
         t = (cur + " " + w).strip()

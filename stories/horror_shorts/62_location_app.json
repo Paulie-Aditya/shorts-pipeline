@@ -1,0 +1,279 @@
+{
+ "id": "62_location_app",
+ "style": "horror_shorts",
+ "title": "If the Family Location App Says Someone's Home While You're All in the Car... DON'T GO INSIDE #shorts",
+ "description": "All four of us were in the car. The family app said Lily was at home, in her room. Then her dot started walking down the stairs.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "mom2": {
+   "skin": "#FFFFFF",
+   "hair": "bob",
+   "hair_color": "#BDBDBD",
+   "shirt": "#EEEEEE",
+   "outfit": "dress",
+   "pants": "#E0E0E0"
+  },
+  "dad2": {
+   "skin": "#FFFFFF",
+   "hair": "short",
+   "hair_color": "#9E9E9E",
+   "shirt": "#E6E6E6",
+   "pants": "#D0D0D0"
+  },
+  "sis2": {
+   "skin": "#FFFFFF",
+   "hair": "ponytail",
+   "hair_color": "#C8C8C8",
+   "shirt": "#F0F0F0",
+   "pants": "#DADADA",
+   "size": 0.8
+  },
+  "you2": {
+   "skin": "#FFFFFF",
+   "hair": null,
+   "shirt": "#FFFFFF",
+   "pants": "#E0E0E0",
+   "shoes": "#CCCCCC"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the family location app says someone's home while you're all in the car... don't go inside.",
+   "scene": "car",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "act": "sit",
+     "expr": "confused"
+    },
+    {
+     "id": "sis",
+     "x": 0.48,
+     "act": "sit",
+     "expr": "sleepy"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "app",
+     "x": 0.75,
+     "y": -330,
+     "scale": 0.7,
+     "screen": "#111111",
+     "text": "AT HOME: 1",
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE APP SAYS SOMEONE'S HOME",
+    "text": "DON'T GO INSIDE",
+    "red": "GO INSIDE",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Mom, Dad, Lily and me. All four of us, driving home.",
+   "shot": "medium",
+   "focus": 0.4
+  },
+  {
+   "text": "The app said Lily was already there. In her room.",
+   "shot": "close",
+   "focus": 0.75,
+   "props": [
+    {
+     "id": "app",
+     "text": "LILY: HER ROOM"
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "Lily was asleep on my shoulder.",
+   "shot": "close",
+   "focus": "sis",
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.42
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then her dot moved. Down the stairs. To the front door.",
+   "shot": "close",
+   "focus": 0.72,
+   "props": [
+    {
+     "id": "app",
+     "text": "LILY: FRONT DOOR"
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: whatever gets home first gets to be the family.",
+   "shot": "medium",
+   "focus": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I begged Dad not to go in. So we slept in the car, in the driveway.",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "car",
+     "id": "car",
+     "x": 0.5,
+     "scale": 0.7,
+     "color": "#666666",
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "At sunrise, the app had updated.",
+   "shot": "wide",
+   "dark": 0.4,
+   "props": [
+    {
+     "type": "screen",
+     "id": "app",
+     "x": 0.5,
+     "y": -560,
+     "scale": 0.7,
+     "screen": "#111111",
+     "text": "AT HOME: {n}",
+     "count_from": 1,
+     "count_to": 4
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "text": "Then the front door opened. Mom, Dad, Lily... and me. Waving at the car.",
+   "scene": "front_door",
+   "shot": "wide",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "mom2",
+     "x": 0.3,
+     "size": 0.8,
+     "act": "wave",
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "dad2",
+     "x": 0.43,
+     "size": 0.8,
+     "act": "wave",
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "sis2",
+     "x": 0.57,
+     "size": 0.65,
+     "act": "wave",
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you2",
+     "x": 0.7,
+     "size": 0.8,
+     "act": "wave",
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "So if the app says someone's home...",
+   "scene": "car",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "act": "sit",
+     "expr": "confused",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.48,
+     "act": "sit",
+     "expr": "sleepy",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "app",
+     "x": 0.75,
+     "y": -330,
+     "scale": 0.7,
+     "screen": "#111111",
+     "text": "AT HOME: 1",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE APP SAYS SOMEONE'S HOME",
+    "text": "DON'T GO INSIDE",
+    "red": "GO INSIDE",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "id": "70_sister_counts",
+ "style": "horror_shorts",
+ "title": "If Your Sister Counts in Her Sleep... DON'T CORRECT HER #shorts",
+ "description": "Lily talks in her sleep. Tonight she was counting. One. Two. Three. There are only two of us in our room.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If your sister counts in her sleep... don't correct her.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b1",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "bed",
+     "id": "b2",
+     "x": 0.7,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "act": "sit",
+     "expr": "sleepy"
+    },
+    {
+     "id": "sis",
+     "x": 0.7,
+     "act": "sit",
+     "expr": "sleepy"
+    }
+   ],
+   "card": {
+    "top": "IF YOUR SISTER COUNTS IN HER SLEEP",
+    "text": "DON'T CORRECT HER",
+    "red": "CORRECT HER",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Lily talks in her sleep. Tonight she sat up, eyes shut, and started counting.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6
+  },
+  {
+   "who": "sis",
+   "speed": 0.8,
+   "text": "One... two...",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.6
+  },
+  {
+   "text": "Two. Me and her. That's everyone in our room.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "who": "sis",
+   "speed": 0.8,
+   "text": "...three.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.65,
+   "flicker": true,
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Her eyes were shut. But her finger was pointing. At the closet.",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "sis",
+     "act": "point",
+     "facing": "right",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "cl",
+     "x": 0.9,
+     "open": 0.15,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "Rule: she isn't dreaming. She's counting what's in the room.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I whispered: Lily, it's just two. Just us.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "who": "sis",
+   "speed": 0.8,
+   "text": "Okay. Two.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.7,
+   "red": 0.2,
+   "actors": [
+    {
+     "id": "sis",
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "The closet door closed. Softly. Like something had gone back in. Or come out.",
+   "shot": "close",
+   "focus": 0.85,
+   "dark": 0.7,
+   "props": [
+    {
+     "id": "cl",
+     "open": 0
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "text": "In the morning, there were still two of us. But Lily's bed wasn't empty, and it wasn't Lily.",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "sis",
+     "remove": true
+    },
+    {
+     "id": "it",
+     "x": 0.7,
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "act": "sit",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if your sister counts in her sleep...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b1",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "bed",
+     "id": "b2",
+     "x": 0.7,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "act": "sit",
+     "expr": "sleepy",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.7,
+     "act": "sit",
+     "expr": "sleepy",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF YOUR SISTER COUNTS IN HER SLEEP",
+    "text": "DON'T CORRECT HER",
+    "red": "CORRECT HER",
+    "pos": "top"
+   }
+  }
+ ]
+}

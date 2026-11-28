@@ -1,0 +1,250 @@
+{
+ "id": "71_blank_book",
+ "style": "horror_shorts",
+ "title": "If Dad Reads You a Bedtime Story From a Book With Blank Pages... DON'T ASK HOW IT ENDS #shorts",
+ "description": "Dad hadn't read me a story in years. Tonight he brought a book with blank pages, and read anyway. It was about my room.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If Dad reads you a bedtime story from a book with blank pages... don't ask how it ends.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "act": "sit",
+     "expr": "confused"
+    },
+    {
+     "id": "dad",
+     "x": 0.58,
+     "act": "sit",
+     "expr": "neutral",
+     "hold": {
+      "type": "book",
+      "scale": 0.5
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "cl",
+     "x": 0.86,
+     "open": 0.05,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE STORYBOOK IS BLANK",
+    "text": "DON'T ASK HOW IT ENDS",
+    "red": "HOW IT ENDS",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Dad hadn't read me a bedtime story in years. Tonight he brought a book.",
+   "shot": "medium",
+   "focus": 0.45,
+   "dark": 0.55
+  },
+  {
+   "text": "The pages were blank. He read anyway.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "blank",
+     "act": "talk"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "who": "dad",
+   "speed": 0.9,
+   "text": "Once there was a kid, in a room just like this one.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.6
+  },
+  {
+   "text": "He knew my room. My posters. The crack in my closet door.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "who": "dad",
+   "speed": 0.85,
+   "text": "And the closet door opened. Just a little.",
+   "shot": "close",
+   "focus": 0.86,
+   "dark": 0.65,
+   "props": [
+    {
+     "id": "cl",
+     "open": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "text": "It did. While he said it.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: never ask how it ends. Then it has to end.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I asked. I couldn't help it.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65
+  },
+  {
+   "who": "dad",
+   "speed": 0.8,
+   "text": "It ends tonight.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.7,
+   "red": 0.3,
+   "glitch": true,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "evil",
+     "look": "camera"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "text": "Dad closed the book. Behind him, the closet door swung all the way open.",
+   "shot": "wide",
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "cl",
+     "open": 1
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.86,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "hold": null,
+     "expr": "grin"
+    }
+   ]
+  },
+  {
+   "text": "So if Dad's storybook is blank...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "act": "sit",
+     "expr": "confused",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.58,
+     "act": "sit",
+     "expr": "neutral",
+     "hold": {
+      "type": "book",
+      "scale": 0.5
+     },
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "cl",
+     "x": 0.86,
+     "open": 0.05,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE STORYBOOK IS BLANK",
+    "text": "DON'T ASK HOW IT ENDS",
+    "red": "HOW IT ENDS",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "id": "72_home_early",
+ "style": "horror_shorts",
+ "title": "If Your Sister Comes Home From Grandma's a Day Early... CALL GRANDMA FIRST #shorts",
+ "description": "Lily was on the porch with her backpack, a day early. She said Grandma dropped her off. There was no car.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "sis2": {
+   "skin": "#FFFFFF",
+   "hair": "ponytail",
+   "hair_color": "#C8C8C8",
+   "shirt": "#F0F0F0",
+   "pants": "#DADADA",
+   "size": 0.8,
+   "voice": "af_sky"
+  },
+  "gran": {
+   "skin": "#FFFFFF",
+   "hair": "bun",
+   "hair_color": "#E0E0E0",
+   "voice": "bf_emma"
+  }
+ },
+ "lines": [
+  {
+   "text": "If your sister comes home from Grandma's a day early... call Grandma first.",
+   "scene": "front_door",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "card": {
+    "top": "IF SHE COMES HOME A DAY EARLY",
+    "text": "CALL GRANDMA FIRST",
+    "red": "CALL GRANDMA",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Lily was at Grandma's all week. Then, Friday night, the doorbell.",
+   "shot": "medium",
+   "focus": 0.4,
+   "dark": 0.5,
+   "sfx": [
+    "doorbell"
+   ]
+  },
+  {
+   "who": "sis2",
+   "text": "Hi! Grandma dropped me off early.",
+   "scene": "outside",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis2",
+     "x": 0.5,
+     "expr": "grin",
+     "look": "camera",
+     "act": "wave"
+    }
+   ]
+  },
+  {
+   "text": "Through the window, I could see the driveway. There was no car.",
+   "shot": "wide",
+   "dark": 0.6,
+   "pause": 0.3
+  },
+  {
+   "text": "Rule: call Grandma first. Always.",
+   "scene": "front_door",
+   "shot": "medium",
+   "focus": 0.4,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3,
+   "actors": [
+    {
+     "id": "you",
+     "hold": {
+      "type": "phone"
+     },
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "who": "gran",
+   "text": "Lily? She's right here, honey. Fast asleep.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "who": "sis2",
+   "speed": 0.9,
+   "text": "Why aren't you letting me in?",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.55,
+   "glitch": true,
+   "sfx": [
+    "knock"
+   ]
+  },
+  {
+   "text": "The knocking got louder. Then it stopped.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "who": "gran",
+   "speed": 0.9,
+   "text": "Wait. Where did she go? Her bed's empty.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "text": "Behind me, wet footsteps came down the stairs. And Lily said: I'm home.",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "sis2",
+     "x": 0.66,
+     "expr": "grin",
+     "look": "camera",
+     "act": "still",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "look": "right",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "So if your sister comes home early...",
+   "scene": "front_door",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF SHE COMES HOME A DAY EARLY",
+    "text": "CALL GRANDMA FIRST",
+    "red": "CALL GRANDMA",
+    "pos": "top"
+   }
+  }
+ ]
+}

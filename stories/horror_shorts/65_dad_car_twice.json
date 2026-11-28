@@ -1,0 +1,262 @@
+{
+ "id": "65_dad_car_twice",
+ "style": "horror_shorts",
+ "title": "If Dad's Car Pulls Into the Driveway Twice... DON'T OPEN THE DOOR #shorts",
+ "description": "Six o'clock, Dad's car pulled in. Five minutes later it pulled in again. Same car, same plates. Two Dads walked up the path.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "dad2": {
+   "skin": "#FFFFFF",
+   "hair": "short",
+   "hair_color": "#9E9E9E",
+   "shirt": "#E6E6E6",
+   "pants": "#D0D0D0"
+  }
+ },
+ "lines": [
+  {
+   "text": "If Dad's car pulls into the driveway twice... don't open the door.",
+   "scene": "outside",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "car",
+     "id": "c1",
+     "x": 0.32,
+     "scale": 0.6,
+     "color": "#777777",
+     "silent": true
+    },
+    {
+     "type": "car",
+     "id": "c2",
+     "x": 0.7,
+     "scale": 0.6,
+     "color": "#777777",
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF DAD'S CAR PULLS IN TWICE",
+    "text": "DON'T OPEN THE DOOR",
+    "red": "OPEN THE DOOR",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Six P.M. Dad's car pulled into the driveway. Like always.",
+   "shot": "wide",
+   "dark": 0.55,
+   "clear": true,
+   "props": [
+    {
+     "type": "car",
+     "id": "c1",
+     "x": 0.32,
+     "scale": 0.6,
+     "color": "#777777",
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "At six-oh-five, it pulled in again. Same car. Same plates.",
+   "shot": "wide",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "car",
+     "id": "c2",
+     "x": 0.7,
+     "scale": 0.6,
+     "color": "#777777"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Two Dads got out. Same coat. Same smile.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.38,
+     "expr": "happy",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "dad2",
+     "x": 0.62,
+     "expr": "happy",
+     "look": "camera",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "They knocked at the same time.",
+   "scene": "front_door",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "scared",
+     "look": "right"
+    }
+   ],
+   "sfx": [
+    "knock"
+   ]
+  },
+  {
+   "who": "dad",
+   "text": "Kiddo, open up. It's Dad.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.5,
+   "glitch": true
+  },
+  {
+   "text": "Rule: the real one never asks. He has keys.",
+   "shot": "medium",
+   "focus": 0.4,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Neither of them used a key.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "who": "dad",
+   "text": "Kiddo? Who's at the door?",
+   "scene": "staircase",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.62,
+     "expr": "sleepy",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Dad was upstairs. He'd been home sick all day.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "look": "right"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "text": "Then the lock clicked. And the front door swung open.",
+   "scene": "front_door",
+   "shot": "wide",
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.5,
+     "scale": 1.65,
+     "open": 1,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.18,
+     "expr": "terrified",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "So if Dad's car pulls in twice...",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "car",
+     "id": "c1",
+     "x": 0.32,
+     "scale": 0.6,
+     "color": "#777777",
+     "silent": true
+    },
+    {
+     "type": "car",
+     "id": "c2",
+     "x": 0.7,
+     "scale": 0.6,
+     "color": "#777777",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF DAD'S CAR PULLS IN TWICE",
+    "text": "DON'T OPEN THE DOOR",
+    "red": "OPEN THE DOOR",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "id": "53_franklin_turkey",
+ "style": "history_shorts",
+ "format": "myth",
+ "title": "Ben Franklin Never Tried to Make the Turkey America's Bird #shorts",
+ "description": "Benjamin Franklin never proposed the turkey as a national symbol. The idea comes from a letter he wrote to his daughter, Sarah Bache, on 26 January 1784, after Congress had adopted the Great Seal with its bald eagle (1782). In it he called the eagle \"a Bird of bad moral Character\" and the turkey \"a much more respectable Bird\". He was mainly mocking the eagle on the badge of the new Society of the Cincinnati, and he may never have sent the letter; he shared it with friends in France instead.\n\nSources: National Archives; Franklin Institute (via Live Science); Snopes; History.com; Smithsonian Magazine.",
+ "tags": [
+  "benjamin franklin",
+  "turkey",
+  "bald eagle",
+  "thanksgiving",
+  "great seal",
+  "history myths",
+  "myth busting",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Eagle or turkey? Pick one.",
+ "cast": {
+  "ben": {
+   "skin": "#F2D3B8",
+   "hair": "balding",
+   "hair_color": "#DADADA",
+   "shirt": "#6A5A3A",
+   "outfit": "coat",
+   "trim": "#C9A227",
+   "pants": "#4A3A2E",
+   "acc": [
+    "glasses"
+   ]
+  },
+  "kid": {
+   "skin": "#E0A878",
+   "hair": "curly",
+   "hair_color": "#2A1A12",
+   "shirt": "#D98FB0",
+   "pants": "#3D3D46"
+  }
+ },
+ "lines": [
+  {
+   "text": "Ben Franklin never tried to make the turkey America's national bird.",
+   "scene": "garden",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "ben",
+     "x": 0.4,
+     "expr": "smug",
+     "act": "shrug"
+    }
+   ],
+   "stat": {
+    "text": "MYTH",
+    "sub": "the turkey plan"
+   },
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "The story comes from a letter he wrote to his daughter in 1784.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "ben",
+   "actors": [
+    {
+     "id": "ben",
+     "x": 0.5,
+     "expr": "grin",
+     "act": "show",
+     "hold": {
+      "type": "letter",
+      "scale": 0.3
+     }
+    }
+   ],
+   "stat": {
+    "text": "1784",
+    "sub": "a letter home"
+   }
+  },
+  {
+   "text": "In it, he called the bald eagle a bird of bad moral character.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "ben",
+     "expr": "angry",
+     "act": "point",
+     "hold": null
+    }
+   ],
+   "stat": {
+    "text": "\"BAD MORAL CHARACTER\"",
+    "sub": "the eagle"
+   }
+  },
+  {
+   "text": "And the turkey, a much more respectable bird.",
+   "scene": "garden",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "ben",
+     "x": 0.4,
+     "expr": "happy",
+     "act": "show"
+    }
+   ],
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "text": "But the eagle had already been picked. Congress adopted it for the Great Seal in 1782.",
+   "scene": "palace",
+   "shot": "wide",
+   "stat": {
+    "text": "1782",
+    "sub": "eagle already chosen"
+   }
+  },
+  {
+   "text": "He was really mocking an eagle badge worn by a new club of war veterans.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "ben",
+   "actors": [
+    {
+     "id": "ben",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "And he may never have sent the letter at all.",
+   "shot": "close",
+   "focus": "ben",
+   "actors": [
+    {
+     "id": "ben",
+     "expr": "nervous",
+     "act": "shrug"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Send this to whoever brings it up at Thanksgiving.",
+   "scene": "garden",
+   "shot": "medium",
+   "focus": "kid",
+   "actors": [
+    {
+     "id": "kid",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "1784",
+    "text": "NO TURKEY PLAN",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

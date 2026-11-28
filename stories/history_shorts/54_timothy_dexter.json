@@ -1,0 +1,215 @@
+{
+ "id": "54_timothy_dexter",
+ "style": "history_shorts",
+ "title": "He Sold Bed Warmers in the Caribbean and Got Rich #shorts",
+ "description": "Timothy Dexter (1747-1806) of Newburyport, Massachusetts, self-styled \"Lord\", got rich from ventures his neighbours meant as jokes. By his own account and local legend, warming pans shipped to the West Indies were sold as ladles for molasses plantations, and coal shipped to Newcastle sold well because the miners there were on strike; details vary between tellings. His 1802 book, A Pickle for the Knowing Ones, has almost no punctuation; the second edition added a page of punctuation marks for readers to \"peper and solt it as they plese\".\n\nSources: Wikipedia, \"Timothy Dexter\" and \"A Pickle for the Knowing Ones\"; Britannica; New England Historical Society; The Public Domain Review; Project Gutenberg (A Pickle for the Knowing Ones).",
+ "tags": [
+  "timothy dexter",
+  "newburyport",
+  "coals to newcastle",
+  "luckiest man",
+  "weird history",
+  "18th century",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What would you tell Timothy Dexter to sell next?",
+ "cast": {
+  "dexter": {
+   "skin": "#F2D3B8",
+   "hair": "long",
+   "hair_color": "#E6E6E6",
+   "shirt": "#7A2A3A",
+   "outfit": "coat",
+   "trim": "#C9A227",
+   "pants": "#3A2E28",
+   "acc": [
+    "tophat"
+   ]
+  },
+  "rival": {
+   "skin": "#EBC6A3",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#2E3A5A",
+   "outfit": "vest",
+   "pants": "#3A2E28"
+  }
+ },
+ "lines": [
+  {
+   "text": "In the 1790s, Timothy Dexter shipped bed warmers to the tropics. And made a *fortune*.",
+   "scene": "sea",
+   "shot": "wide",
+   "move": "push",
+   "props": [
+    {
+     "type": "ship",
+     "id": "sh",
+     "x": 0.5,
+     "y": 40,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "stat": {
+    "text": "BED WARMERS",
+    "sub": "to the Caribbean"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "He was a merchant in Newburyport, Massachusetts. The town thought he was a fool.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": "dexter",
+   "lower": "\"Lord\" Timothy Dexter",
+   "actors": [
+    {
+     "id": "dexter",
+     "x": 0.4,
+     "expr": "smug",
+     "act": "idle"
+    },
+    {
+     "id": "rival",
+     "x": 0.68,
+     "expr": "laughing",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "As a joke, they told him to sell warming pans in the West Indies. Where it's hot.",
+   "shot": "close",
+   "focus": "rival",
+   "actors": [
+    {
+     "id": "rival",
+     "expr": "grin",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "By his own account, the pans were sold as ladles. For the molasses plantations.",
+   "scene": "treasury",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "dexter",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "moneybag",
+     "id": "m",
+     "x": 0.75,
+     "scale": 0.6
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "So they told him to ship coal to Newcastle, England's coal city.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": "rival",
+   "actors": [
+    {
+     "id": "rival",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "The story goes the miners there were on strike. He sold the lot.",
+   "scene": "treasury",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "dexter",
+     "x": 0.5,
+     "expr": "laughing",
+     "act": "dance"
+    }
+   ],
+   "props": [
+    {
+     "type": "cash",
+     "id": "c",
+     "x": 0.78,
+     "scale": 0.6,
+     "stacks": 3
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "Then he wrote a book with almost no punctuation.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "dexter",
+   "actors": [
+    {
+     "id": "dexter",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "show",
+     "hold": {
+      "type": "book",
+      "scale": 0.5
+     }
+    }
+   ],
+   "stat": {
+    "text": "1802",
+    "sub": "no full stops"
+   }
+  },
+  {
+   "text": "People complained. So the next edition added a whole page of punctuation, to pepper and salt as they pleased.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "dexter",
+     "expr": "grin",
+     "act": "point",
+     "hold": null
+    }
+   ],
+   "stat": {
+    "text": ".,;:!?",
+    "sub": "help yourself"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "NEWBURYPORT, 1790s",
+    "text": "THE LUCKIEST FOOL",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

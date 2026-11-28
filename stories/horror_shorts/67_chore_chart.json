@@ -1,0 +1,240 @@
+{
+ "id": "67_chore_chart",
+ "style": "horror_shorts",
+ "title": "If Your Name Is on the Chore Chart Twice... DON'T SKIP THE SECOND CHORE #shorts",
+ "description": "Dishes: Lily. Trash: Dad. Laundry: me. On Monday there was a new line on the chore chart, in my handwriting: Feed the basement.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If your name is on the chore chart twice... don't skip the second chore.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "id": "chart",
+     "x": 0.66,
+     "y": -300,
+     "scale": 0.85,
+     "text": "DISHES: LILY\nTRASH: DAD\nLAUNDRY: SAM",
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF YOUR NAME IS THERE TWICE",
+    "text": "DON'T SKIP IT",
+    "red": "SKIP IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Mom's chore chart. Dishes, Lily. Trash, Dad. Laundry, me.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.3
+  },
+  {
+   "text": "On Monday there was a new line. In my handwriting.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.35,
+   "props": [
+    {
+     "id": "chart",
+     "text": "DISHES: LILY\nTRASH: DAD\nLAUNDRY: SAM\nFEED THE BASEMENT: SAM"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Feed the basement. We don't keep anything down there. We don't go down there.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "If your name's on it, you do it.",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.8,
+     "expr": "blank",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "text": "Rule: the second chore isn't for the house. It's for what's under it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I skipped it. That night, the basement door was open.",
+   "scene": "hallway",
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "bd",
+     "x": 0.75,
+     "open": 0.4,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "voice": "am_onyx",
+   "speed": 0.75,
+   "text": "Sam. You forgot.",
+   "shot": "close",
+   "focus": 0.75,
+   "dark": 0.7,
+   "red": 0.25,
+   "glitch": true,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "In the morning, the chart had changed.",
+   "scene": "kitchen",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.3,
+   "props": [
+    {
+     "type": "letter",
+     "id": "chart",
+     "x": 0.66,
+     "y": -300,
+     "scale": 0.85,
+     "text": "DISHES: LILY\nTRASH: DAD\nLAUNDRY: SAM\nFEED THE BASEMENT: LILY",
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "text": "Lily was already at the bottom of the basement stairs. Holding a plate. Smiling.",
+   "scene": "basement",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.4,
+     "expr": "grin",
+     "look": "camera",
+     "act": "show",
+     "hold": {
+      "type": "meat",
+      "scale": 0.5
+     },
+     "silent_enter": true
+    },
+    {
+     "id": "it",
+     "x": 0.72,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "So if your name is on the chart twice...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "id": "chart",
+     "x": 0.66,
+     "y": -300,
+     "scale": 0.85,
+     "text": "DISHES: LILY\nTRASH: DAD\nLAUNDRY: SAM",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF YOUR NAME IS THERE TWICE",
+    "text": "DON'T SKIP IT",
+    "red": "SKIP IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

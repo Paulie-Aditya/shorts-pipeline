@@ -77,7 +77,8 @@ helmet_viking, helmet, military_cap, wizard, laurel, hood, turban, bandana, head
 ### Props
 `type`, `id` (so later lines can update/remove it), `x`, `y`, `scale`, `text`, plus per-type
 options. Numbers belong on objects: any text prop accepts `{n}` with `count_from`/`count_to`
-and rolls the number up while the line is spoken.
+and rolls the number up while the line is spoken. A `\n` in a prop's text starts a new line (lists on a
+sign, calendar or chart).
 
 apple, ball, banner, bed, billboard, book, box, burger, button, cake (`candles`), cannon/gun
 (`firing`), car (`moving`, `color`), cash (`stacks`), chair, chest (`glow`), clock (`time`,

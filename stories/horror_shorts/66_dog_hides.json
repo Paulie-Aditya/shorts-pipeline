@@ -1,0 +1,250 @@
+{
+ "id": "66_dog_hides",
+ "style": "horror_shorts",
+ "title": "If the Dog Hides From Dad... DON'T LET DAD IN YOUR ROOM #shorts",
+ "description": "Our dog follows Dad everywhere. Tonight, when Dad came home, the dog backed under the table, shaking, and wouldn't even look at him.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "dog": {
+   "size": 0.7
+  }
+ },
+ "lines": [
+  {
+   "text": "If the dog hides from Dad... don't let Dad into your room.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "props": [
+    {
+     "type": "table",
+     "id": "t",
+     "x": 0.3,
+     "scale": 0.8,
+     "color": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "dog",
+     "x": 0.3,
+     "act": "sit"
+    },
+    {
+     "id": "dad",
+     "x": 0.72,
+     "expr": "happy",
+     "look": "left"
+    }
+   ],
+   "card": {
+    "top": "IF THE DOG HIDES FROM DAD",
+    "text": "DON'T LET HIM IN",
+    "red": "LET HIM IN",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Our dog loves Dad. Follows him everywhere.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4
+  },
+  {
+   "text": "Tonight, when Dad got home, he backed under the table. Shaking.",
+   "shot": "close",
+   "focus": 0.3,
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dog",
+     "act": "stare"
+    }
+   ]
+  },
+  {
+   "who": "dad",
+   "text": "Hey, buddy. Come here.",
+   "shot": "medium",
+   "focus": "dad",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dad",
+     "act": "reach",
+     "expr": "grin"
+    }
+   ]
+  },
+  {
+   "text": "The dog wouldn't even look at him.",
+   "shot": "close",
+   "focus": 0.3,
+   "dark": 0.5,
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Rule: dogs know. If the dog won't go near someone, neither should you.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "At bedtime, Dad knocked on my door.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "act": "sit",
+     "expr": "nervous"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "d",
+     "x": 0.78,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "knock"
+   ]
+  },
+  {
+   "who": "dad",
+   "speed": 0.85,
+   "text": "Can I come tuck you in?",
+   "shot": "close",
+   "focus": 0.78,
+   "dark": 0.6
+  },
+  {
+   "text": "Dad hasn't tucked me in since I was six.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "I didn't answer. Under my bed, the dog started to whine.",
+   "shot": "medium",
+   "focus": 0.45,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dog",
+     "x": 0.48,
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "text": "The door opened anyway. Dad smiled. And kept smiling. Wider. And wider.",
+   "shot": "wide",
+   "dark": 0.55,
+   "props": [
+    {
+     "id": "d",
+     "open": 1
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.74,
+     "expr": "grin",
+     "look": "camera",
+     "head": 1.7,
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "cower"
+    }
+   ]
+  },
+  {
+   "text": "So if the dog hides from Dad...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.4,
+   "props": [
+    {
+     "type": "table",
+     "id": "t",
+     "x": 0.3,
+     "scale": 0.8,
+     "color": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "dog",
+     "x": 0.3,
+     "act": "sit",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.72,
+     "expr": "happy",
+     "look": "left",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE DOG HIDES FROM DAD",
+    "text": "DON'T LET HIM IN",
+    "red": "LET HIM IN",
+    "pos": "top"
+   }
+  }
+ ]
+}

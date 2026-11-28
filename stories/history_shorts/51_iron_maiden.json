@@ -1,0 +1,197 @@
+{
+ "id": "51_iron_maiden",
+ "style": "history_shorts",
+ "format": "myth",
+ "title": "The Iron Maiden Probably Never Tortured Anyone #shorts",
+ "description": "There is no medieval record of an iron maiden. The story traces to the late 18th century: Johann Philipp Siebenkees wrote in 1793 that one was used in Nuremberg in 1515 to execute a coin forger, nearly 300 years after the supposed event, with no other record (one source finds a mention in a 1784 Nuremberg guide). Some historians think the story was invented. The iron maidens in museums were put together in the 19th century, often from older parts; the famous Nuremberg one was destroyed in an air raid in 1944.\n\nSources: Wikipedia, \"Iron maiden\" and \"Johann Philipp Siebenkees\"; Live Science, \"Are Iron Maidens Really Torture Devices?\"; History.com; Medievalists.net.",
+ "tags": [
+  "iron maiden",
+  "medieval torture",
+  "nuremberg",
+  "history myths",
+  "myth busting",
+  "middle ages",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Which \"medieval\" fact do you think is fake next?",
+ "cast": {
+  "guide": {
+   "skin": "#F2D3B8",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#2A2A33",
+   "outfit": "suit",
+   "pants": "#2A2A33"
+  },
+  "writer": {
+   "skin": "#EBC6A3",
+   "hair": "short",
+   "hair_color": "#DADADA",
+   "shirt": "#4A3A5A",
+   "outfit": "coat",
+   "trim": "#C9A227",
+   "pants": "#3A2E28"
+  },
+  "visitor": {
+   "skin": "#C99A70",
+   "hair": "ponytail",
+   "hair_color": "#2A1A12",
+   "shirt": "#3A7BD5",
+   "pants": "#3D3D46"
+  }
+ },
+ "lines": [
+  {
+   "text": "The iron maiden, the spiked coffin in torture museums? There's no medieval record of one.",
+   "scene": "museum",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "guide",
+     "x": 0.4,
+     "expr": "smug",
+     "act": "point"
+    },
+    {
+     "id": "visitor",
+     "x": 0.62,
+     "expr": "shocked"
+    }
+   ],
+   "stat": {
+    "text": "0",
+    "sub": "medieval records"
+   },
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "The story starts with a German writer, Johann Philipp Siebenkees.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "writer",
+   "lower": "Johann Philipp Siebenkees",
+   "actors": [
+    {
+     "id": "writer",
+     "x": 0.5,
+     "expr": "grin",
+     "act": "show",
+     "hold": {
+      "type": "book",
+      "scale": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "text": "He said one was used in Nuremberg in 1515, to execute a coin forger.",
+   "shot": "wide",
+   "stat": {
+    "text": "1515",
+    "sub": "Nuremberg, he claimed"
+   }
+  },
+  {
+   "text": "He wrote that in 1793. Almost three hundred years later. With no other record of it.",
+   "shot": "close",
+   "focus": "writer",
+   "actors": [
+    {
+     "id": "writer",
+     "expr": "nervous",
+     "act": "shrug",
+     "hold": null
+    }
+   ],
+   "stat": {
+    "text": "1793",
+    "sub": "first written down"
+   }
+  },
+  {
+   "text": "Some historians think he simply made it up.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "writer",
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "text": "In the eighteen hundreds, iron maidens were built for museums. Often from older bits.",
+   "scene": "museum",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "guide",
+     "x": 0.45,
+     "expr": "happy",
+     "act": "show"
+    }
+   ],
+   "stat": {
+    "text": "1800s",
+    "sub": "built for display"
+   }
+  },
+  {
+   "text": "The most famous one, in Nuremberg, was destroyed in a bombing raid in 1944.",
+   "shot": "medium",
+   "focus": "guide",
+   "actors": [
+    {
+     "id": "guide",
+     "expr": "sad",
+     "act": "shrug"
+    }
+   ],
+   "stat": {
+    "text": "1944",
+    "sub": "destroyed"
+   },
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "Send this to the friend who loves torture museums.",
+   "shot": "medium",
+   "focus": "visitor",
+   "actors": [
+    {
+     "id": "visitor",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "point"
+    },
+    {
+     "id": "guide",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "NUREMBERG, 1793",
+    "text": "A \"MEDIEVAL\" FAKE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

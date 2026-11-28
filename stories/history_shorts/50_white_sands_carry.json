@@ -1,0 +1,182 @@
+{
+ "id": "50_white_sands_carry",
+ "style": "history_shorts",
+ "format": "prehistory",
+ "title": "Ice Age Footprints Show Someone Carrying a Toddler for Almost a Mile #shorts",
+ "description": "At White Sands National Park, New Mexico, a 2020 study described more than 1.5 km of out-and-back human footprints, the longest known Late Pleistocene double trackway, at least 10,000 years old (sources put it at roughly 10,000-13,000 years). Small child prints appear now and then beside the adult's on the way out, as if the child was carried and set down; on the way back there are none. Between the two trips, a mammoth and a giant ground sloth crossed the trail; the sloth seems to have reared up, perhaps to catch the human's scent. The adult was probably a woman or a teenage boy.\n\nSources: Bennett et al., Quaternary Science Reviews (2020); National Park Service; National Geographic; Smithsonian Magazine; Live Science.",
+ "tags": [
+  "white sands",
+  "footprints",
+  "ice age",
+  "new mexico",
+  "mammoth",
+  "prehistory",
+  "ancient humans",
+  "history",
+  "history facts",
+  "weird history",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Where do you think they were going in such a hurry?",
+ "cast": {
+  "walker": {
+   "skin": "#B07A50",
+   "hair": "long",
+   "hair_color": "#1E1410",
+   "outfit": "tunic",
+   "shirt": "#8A6440",
+   "pants": "#6E5034"
+  },
+  "kid": {
+   "skin": "#B07A50",
+   "hair": "short",
+   "hair_color": "#1E1410",
+   "outfit": "tunic",
+   "shirt": "#A07850",
+   "size": 0.5
+  }
+ },
+ "lines": [
+  {
+   "text": "Over ten thousand years ago, someone carried a toddler across New Mexico. Their footprints are *still there*.",
+   "scene": "outback",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "walker",
+     "x": 0.45,
+     "expr": "determined",
+     "act": "walk"
+    },
+    {
+     "id": "kid",
+     "x": 0.62,
+     "size": 0.5,
+     "expr": "happy"
+    }
+   ],
+   "stat": {
+    "text": "10,000+",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "At White Sands, one set of tracks runs for about one and a half kilometres. Out, and back.",
+   "scene": "map",
+   "label": "@generic:New Mexico",
+   "props": [
+    {
+     "type": "pin",
+     "id": "p",
+     "x": 0.5,
+     "y": -420
+    }
+   ],
+   "lower": "White Sands, New Mexico",
+   "stat": {
+    "text": "1.5 KM",
+    "sub": "of footprints"
+   }
+  },
+  {
+   "text": "Every so often, tiny footprints appear beside them. The child, set down for a moment.",
+   "scene": "outback",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "walker",
+     "x": 0.42,
+     "expr": "happy",
+     "act": "idle"
+    },
+    {
+     "id": "kid",
+     "x": 0.6,
+     "size": 0.5,
+     "expr": "happy",
+     "act": "walk"
+    }
+   ]
+  },
+  {
+   "text": "Then only the big prints again. Back on the hip.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "walker",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "walk"
+    },
+    {
+     "id": "kid",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "The steps were fast, and slipping in the mud. Like someone in a hurry.",
+   "shot": "close",
+   "focus": "walker",
+   "actors": [
+    {
+     "id": "walker",
+     "expr": "nervous",
+     "act": "run"
+    }
+   ]
+  },
+  {
+   "text": "On the way back, there were no small prints at all.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "walker",
+     "x": 0.5,
+     "expr": "sad",
+     "act": "walk"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "And between the two trips, a mammoth and a giant sloth walked right across the trail.",
+   "scene": "mountain",
+   "shot": "wide",
+   "stat": {
+    "text": "MAMMOTH + SLOTH",
+    "sub": "crossed the trail"
+   },
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "The sloth seems to have reared up, sniffing for the human.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "SNIFF",
+    "sub": "giant sloth, reared up"
+   }
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "NEW MEXICO, 10,000+ YEARS AGO",
+    "text": "THE LONGEST CARRY",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

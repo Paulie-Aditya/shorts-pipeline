@@ -1,0 +1,256 @@
+{
+ "id": "55_pig_war",
+ "style": "history_shorts",
+ "title": "America and Britain Nearly Went to War Over a Pig #shorts",
+ "description": "On 15 June 1859, on San Juan Island (claimed by both the US and Britain), American settler Lyman Cutlar shot a pig belonging to the Hudson's Bay Company that was rooting in his potatoes. When British authorities threatened to arrest him, the US Army landed troops. By the end of August, 461 Americans with 14 cannons faced British warships carrying 2,140 men (sources differ on the number of ships and guns). No shots were fired. The two sides jointly occupied the island until Kaiser Wilhelm I of Germany arbitrated the dispute in 1872, in America's favour. The only casualty was the pig.\n\nSources: National Park Service, San Juan Island National Historical Park, \"The Pig War\"; HistoryLink.org; The Canadian Encyclopedia; Smithsonian Magazine.",
+ "tags": [
+  "pig war",
+  "san juan island",
+  "1859",
+  "us history",
+  "british empire",
+  "weird history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Team Cutlar or team pig?",
+ "cast": {
+  "cutlar": {
+   "skin": "#F0CFB0",
+   "hair": "cap",
+   "hair_color": "#5A3A22",
+   "shirt": "#8A6A4A",
+   "outfit": "vest",
+   "pants": "#4A5A7A",
+   "beard": "beard"
+  },
+  "griffin": {
+   "skin": "#F2D3B8",
+   "hair": "short",
+   "hair_color": "#8A6A4A",
+   "shirt": "#2E5A3A",
+   "outfit": "coat",
+   "trim": "#C9A227",
+   "pants": "#3A2E28"
+  },
+  "redcoat": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#B22A2A",
+   "outfit": "uniform",
+   "trim": "#F2EEE6",
+   "pants": "#F2EEE6",
+   "acc": [
+    "military_cap"
+   ]
+  },
+  "bluecoat": {
+   "skin": "#E8C4A0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#2E3A6A",
+   "outfit": "uniform",
+   "trim": "#C9A227",
+   "pants": "#4A5A7A",
+   "acc": [
+    "military_cap"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1859, America and Britain nearly went to war. Over a *pig*.",
+   "scene": "army_camp",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "bluecoat",
+     "x": 0.32,
+     "expr": "angry",
+     "act": "point"
+    },
+    {
+     "id": "redcoat",
+     "x": 0.68,
+     "expr": "angry",
+     "act": "point"
+    }
+   ],
+   "stat": {
+    "text": "1859",
+    "sub": "the Pig War"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Both countries claimed San Juan Island, between Washington and Vancouver Island.",
+   "scene": "map",
+   "label": "@generic:San Juan",
+   "props": [
+    {
+     "type": "pin",
+     "id": "p",
+     "x": 0.5,
+     "y": -420
+    }
+   ]
+  },
+  {
+   "text": "An American farmer, Lyman Cutlar, found a pig eating his potatoes. So he shot it.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": "cutlar",
+   "lower": "Lyman Cutlar, settler",
+   "actors": [
+    {
+     "id": "cutlar",
+     "x": 0.5,
+     "expr": "angry",
+     "act": "attack"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 0.85
+    }
+   ]
+  },
+  {
+   "text": "The pig belonged to Britain's Hudson's Bay Company. They threatened to arrest him.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "cutlar",
+     "x": 0.35,
+     "expr": "nervous",
+     "act": "idle"
+    },
+    {
+     "id": "griffin",
+     "x": 0.68,
+     "expr": "angry",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "So the US Army sent soldiers. Four hundred sixty-one, with fourteen cannons.",
+   "scene": "army_camp",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "bluecoat",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "cannon",
+     "id": "cn",
+     "x": 0.25,
+     "scale": 0.7
+    }
+   ],
+   "crowd": {
+    "n": 4,
+    "expr": "determined",
+    "act": "idle"
+   },
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 461,
+    "sub": "US soldiers"
+   }
+  },
+  {
+   "text": "Britain sent warships, carrying two thousand one hundred forty men.",
+   "scene": "sea",
+   "shot": "wide",
+   "crowd": null,
+   "props": [
+    {
+     "type": "ship",
+     "id": "sh",
+     "x": 0.5,
+     "y": 40,
+     "scale": 0.8
+    }
+   ],
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 2140,
+    "sub": "British troops"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Nobody fired. They shared the island for twelve years, until Germany's Kaiser settled it in 1872.",
+   "scene": "army_camp",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "bluecoat",
+     "x": 0.38,
+     "expr": "bored",
+     "act": "idle"
+    },
+    {
+     "id": "redcoat",
+     "x": 0.62,
+     "expr": "bored",
+     "act": "idle"
+    }
+   ],
+   "stat": {
+    "text": "12 YEARS",
+    "sub": "shared island"
+   }
+  },
+  {
+   "text": "The only casualty of the whole war was the pig.",
+   "shot": "close",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "bluecoat",
+     "expr": "sad"
+    },
+    {
+     "id": "redcoat",
+     "expr": "sad"
+    }
+   ],
+   "stat": {
+    "text": "1",
+    "sub": "casualty: the pig"
+   },
+   "pause": 0.3
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "SAN JUAN ISLAND, 1859",
+    "text": "THE PIG WAR",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "id": "64_goodnight_twice",
+ "style": "horror_shorts",
+ "title": "If Mom Says Goodnight Twice... DON'T SAY IT BACK #shorts",
+ "description": "Mom said goodnight. I said it back. Ten minutes later the door opened again: same words, same voice. And downstairs, Mom was on the phone.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If Mom says goodnight twice... don't say it back the second time.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "act": "sit",
+     "expr": "sleepy"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "d",
+     "x": 0.78,
+     "open": 0.3,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF MOM SAYS GOODNIGHT TWICE",
+    "text": "DON'T SAY IT BACK",
+    "red": "SAY IT BACK",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "who": "mom",
+   "text": "Goodnight, sweetie.",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.75,
+     "expr": "happy",
+     "act": "talk",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "text": "I said it back. Like always. She closed the door.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "mom",
+     "remove": true
+    }
+   ],
+   "props": [
+    {
+     "id": "d",
+     "open": 0
+    }
+   ],
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Ten minutes later, it opened again.",
+   "shot": "close",
+   "focus": 0.78,
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "d",
+     "open": 0.4
+    }
+   ],
+   "sfx": [
+    "creak"
+   ],
+   "pause": 0.3
+  },
+  {
+   "who": "mom",
+   "speed": 0.85,
+   "text": "Goodnight, sweetie.",
+   "shot": "close",
+   "focus": 0.75,
+   "dark": 0.6,
+   "flicker": true,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.75,
+     "expr": "blank",
+     "act": "still",
+     "look": "camera",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "Same words. Same voice. But downstairs, I could hear Mom on the phone with Grandma.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: the second goodnight isn't for you. It's listening for who answers.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I didn't answer. I didn't breathe.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "cower"
+    }
+   ]
+  },
+  {
+   "text": "Then, from Lily's room, a sleepy voice said: Goodnight, Mom.",
+   "shot": "close",
+   "focus": 0.75,
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "mom",
+     "act": "idle",
+     "look": "right",
+     "expr": "grin"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "text": "It smiled at me. Then it went to say goodnight to her.",
+   "scene": "hallway",
+   "shot": "wide",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "door",
+     "id": "ld",
+     "x": 0.8,
+     "open": 0.6,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.66,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "terrified",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "So if Mom says goodnight twice...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "act": "sit",
+     "expr": "sleepy",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "d",
+     "x": 0.78,
+     "open": 0.3,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF MOM SAYS GOODNIGHT TWICE",
+    "text": "DON'T SAY IT BACK",
+    "red": "SAY IT BACK",
+    "pos": "top"
+   }
+  }
+ ]
+}

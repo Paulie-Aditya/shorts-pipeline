@@ -1,0 +1,256 @@
+{
+ "id": "61_rowans_birthday",
+ "style": "horror_shorts",
+ "title": "If the Family Calendar Has a Birthday for Someone Who Doesn't Exist... DON'T CROSS IT OUT #shorts",
+ "description": "Saturday: Rowan's birthday. In Mom's handwriting. There is no Rowan. So I crossed it out. In the morning there was a new line under it, with my name.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the family calendar has a birthday for someone who doesn't exist... don't cross it out.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "id": "cal",
+     "x": 0.66,
+     "y": -330,
+     "scale": 0.8,
+     "text": "SAT: ROWAN'S BIRTHDAY",
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THERE'S AN EXTRA BIRTHDAY",
+    "text": "DON'T CROSS IT OUT",
+    "red": "CROSS IT OUT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Saturday. Rowan's birthday. In Mom's handwriting.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.35
+  },
+  {
+   "text": "There is no Rowan. Mom keeps calling that name, and there is no Rowan.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "So that night, I crossed it out.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "act": "reach",
+     "expr": "determined"
+    }
+   ],
+   "props": [
+    {
+     "id": "cal",
+     "text": "SAT: XXXXX'S BIRTHDAY"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "In the morning, the calendar was clean again.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "act": "idle",
+     "expr": "shocked"
+    }
+   ],
+   "props": [
+    {
+     "id": "cal",
+     "text": "SAT: ROWAN'S BIRTHDAY"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "With a new line under it.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.35,
+   "props": [
+    {
+     "id": "cal",
+     "text": "SAT: ROWAN'S BIRTHDAY\nSUN: BYE, SAM"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Sam. That's me.",
+   "shot": "close",
+   "focus": "you",
+   "move": "push",
+   "dark": 0.45,
+   "red": 0.15,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "Rule: cross out its name, and it crosses out yours.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Sunday, Mom set four plates. Mom, Dad, Lily... and Rowan.",
+   "shot": "wide",
+   "dark": 0.4,
+   "red": 0.2,
+   "clear": true,
+   "props": [
+    {
+     "type": "table",
+     "id": "t",
+     "x": 0.5,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "n",
+     "x": 0.42,
+     "y": -470,
+     "text": "PLATES: {n}",
+     "count_from": 3,
+     "count_to": 4,
+     "scale": 0.45
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.75,
+     "expr": "happy",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "text": "Rowan sat in my chair. And nobody looked at me at all.",
+   "shot": "wide",
+   "dark": 0.4,
+   "props": [
+    {
+     "id": "n",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.47,
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "terrified",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "So if there's an extra birthday on the calendar...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "id": "cal",
+     "x": 0.66,
+     "y": -330,
+     "scale": 0.8,
+     "text": "SAT: ROWAN'S BIRTHDAY",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE'S AN EXTRA BIRTHDAY",
+    "text": "DON'T CROSS IT OUT",
+    "red": "CROSS IT OUT",
+    "pos": "top"
+   }
+  }
+ ]
+}

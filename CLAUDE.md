@@ -85,6 +85,10 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   swiped straight past) fell from 45-55% to 19-39% while history held 55-60%. 46-60 test the opening: half open on
   the room with the rule in a top band (`"hook": "scene"`), half on the usual black card (`"hook": "card"`), all
   32-35 s. Compare the two groups on engaged/views before writing 61+.
+  **28 Nov:** by public views (the Analytics API needs a sign-in the tokens don't have), scene-first won narrowly:
+  mean ~860 vs ~740, median ~980 vs ~830, likes/view 2.2% vs 2.0%. So 61-72 all open on the scene. 45 third name
+  (3,350 views) is the channel's best; 61 is its sequel. 61-72 = family acting wrong at night plus counts off by one
+  (calendar, dollhouse, chore chart, family chat, location app, doorbell camera). 53/54/57 dipped to ~200-300.
 - **horror long-form / Rules After Dark** (user, 14 Nov: shorts pull people in, long-form earns). **PAUSED 20 Nov** (user):
   the long-forms got 4-39 views, so no schedule or timer job until a Short breaks out; the workflows run by hand only. Was: one 8-12 min video a
   week, Saturday 19:00 IST (`publish-horror-long.yml`, `--channel horror_long`, same sign-in as the shorts). Must run
@@ -128,6 +132,12 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   The idea comes from Instagram "X vs Y" reels whose hits ran on shares (2.4 lakh shares on a 5.5 crore-view reel).
   Compare their shares (Analytics API `shares`) and subs gained with 14, 22, 34 and 38, the earlier myth shorts.
   Already-used myths: Napoleon's height, Viking helmets, Nero's fiddle, War of the Worlds, plus these three.
+  **48-56 (28 Nov)**: prehistory 40-44 averaged ~940 views vs ~740 for 31-39 (~990 leaving out 37-39, which YouTube
+  barely showed), and myths 45-47 hit ~750-1,100 in their first 30 h, so neither format clearly won (every short still
+  stalls at ~1k). 48-56 split them three ways: prehistory (Blombos hashtag, Bonn-Oberkassel puppy, White Sands
+  footprints), myth (iron maiden, Salem burnings, Franklin's turkey) and classic (Timothy Dexter, Pig War,
+  Tambora/Frankenstein). Cher Ami was dropped: the Lost Battalion link is disputed. Myths used now also include
+  the iron maiden, Salem burnings and Franklin's turkey.
 - Profile pictures: `assets/branding/*_profile.png` (made by `assets/branding/pfp.py`); uploaded by hand in
   YouTube Studio (the API can't set them).
 - Vary every episode (premise, scenes, structure) because YouTube demonetises near-identical

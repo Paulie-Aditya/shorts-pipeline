@@ -1,0 +1,187 @@
+{
+ "id": "56_frankenstein_volcano",
+ "style": "history_shorts",
+ "title": "A Volcano Helped Create Frankenstein #shorts",
+ "description": "Mount Tambora in Indonesia erupted in April 1815, the most powerful eruption in recorded history. Its ash and aerosols cooled the globe, and 1816 became the \"Year Without a Summer\": frost and snow in New England in June, almost constant rain in Europe. That June, at the Villa Diodati by Lake Geneva, Lord Byron, Percy Shelley, Mary Godwin (soon Mary Shelley, then 18), Claire Clairmont and Byron's doctor John Polidori were kept indoors by storms, and Byron proposed they each write a ghost story. Mary began Frankenstein (published 1818); Polidori wrote The Vampyre (1819). Historians debate how much the weather shaped the book; Mary didn't know a volcano caused it.\n\nSources: Oxford University Press blog; Environment & Society Portal (Rachel Carson Center); Nautilus; Maclean's; Mary Shelley's 1831 introduction to Frankenstein.",
+ "tags": [
+  "frankenstein",
+  "mary shelley",
+  "tambora",
+  "year without a summer",
+  "1816",
+  "lord byron",
+  "weird history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Would you have written a better ghost story than Byron's crew?",
+ "cast": {
+  "mary": {
+   "skin": "#F7DCCB",
+   "hair": "bun",
+   "hair_color": "#8A5A3A",
+   "shirt": "#3A3A5A",
+   "outfit": "dress",
+   "trim": "#F2EEE6"
+  },
+  "byron": {
+   "skin": "#F2D3B8",
+   "hair": "curly",
+   "hair_color": "#3A2A1A",
+   "shirt": "#1E1E24",
+   "outfit": "coat",
+   "trim": "#F2EEE6",
+   "pants": "#2A2A33"
+  },
+  "polidori": {
+   "skin": "#E8C4A0",
+   "hair": "short",
+   "hair_color": "#1E1410",
+   "shirt": "#5A3A2A",
+   "outfit": "coat",
+   "trim": "#C9A227",
+   "pants": "#3A2E28"
+  },
+  "farmer": {
+   "skin": "#E8C4A0",
+   "hair": "cap",
+   "hair_color": "#5A3A22",
+   "shirt": "#8A6A4A",
+   "outfit": "vest",
+   "pants": "#4A5A7A"
+  }
+ },
+ "lines": [
+  {
+   "text": "A volcano in Indonesia helped create *Frankenstein*. Probably.",
+   "scene": "mountain",
+   "shot": "wide",
+   "move": "push",
+   "stat": {
+    "text": "1815",
+    "sub": "Mount Tambora"
+   },
+   "sfx": [
+    "bass_drop"
+   ],
+   "shake": true
+  },
+  {
+   "text": "In 1815, Mount Tambora erupted. The most powerful eruption in recorded history.",
+   "shot": "wide",
+   "lower": "Mount Tambora, Indonesia",
+   "flash": true,
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "Its ash spread around the world and dimmed the sun.",
+   "scene": "wheat_field",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "1816 became the Year Without a Summer. Snow in June in New England. Endless rain in Europe.",
+   "shot": "medium",
+   "focus": "farmer",
+   "actors": [
+    {
+     "id": "farmer",
+     "expr": "sad",
+     "act": "tremble"
+    }
+   ],
+   "stat": {
+    "text": "1816",
+    "sub": "no summer"
+   }
+  },
+  {
+   "text": "By Lake Geneva, a group of young writers was stuck indoors by the storms.",
+   "scene": "palace",
+   "shot": "wide",
+   "lower": "Villa Diodati, Lake Geneva",
+   "actors": [
+    {
+     "id": "mary",
+     "x": 0.25,
+     "expr": "bored",
+     "act": "sit"
+    },
+    {
+     "id": "byron",
+     "x": 0.5,
+     "expr": "bored",
+     "act": "idle"
+    },
+    {
+     "id": "polidori",
+     "x": 0.75,
+     "expr": "bored",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "Lord Byron dared them all to write a ghost story.",
+   "shot": "medium",
+   "focus": "byron",
+   "lower": "Lord Byron",
+   "actors": [
+    {
+     "id": "byron",
+     "expr": "grin",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "Eighteen-year-old Mary, soon to be Mary Shelley, came up with Frankenstein.",
+   "shot": "medium",
+   "focus": "mary",
+   "lower": "Mary Shelley, 18",
+   "actors": [
+    {
+     "id": "mary",
+     "expr": "evil",
+     "act": "think"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Historians still argue how much the weather mattered. But it kept them inside.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "mary",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "LAKE GENEVA, 1816",
+    "text": "THE MONSTER'S SUMMER",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

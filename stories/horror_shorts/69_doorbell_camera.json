@@ -1,0 +1,300 @@
+{
+ "id": "69_doorbell_camera",
+ "style": "horror_shorts",
+ "title": "If the Doorbell Camera Shows YOU at the Front Door... DON'T LET YOU IN #shorts",
+ "description": "11 P.M. The doorbell camera pinged. On the screen was a kid in my pajamas, with my face, waving up at the camera. I was on the couch.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "you2": {
+   "skin": "#FFFFFF",
+   "hair": null,
+   "shirt": "#FFFFFF",
+   "pants": "#E0E0E0",
+   "shoes": "#CCCCCC"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the doorbell camera shows you at the front door... don't let you in.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "act": "sit",
+     "expr": "confused",
+     "hold": {
+      "type": "phone"
+     }
+    },
+    {
+     "id": "sis",
+     "x": 0.48,
+     "act": "sit",
+     "expr": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "cam",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.55,
+     "screen": "#111111",
+     "text": "MOTION: FRONT DOOR",
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE CAMERA SHOWS YOU OUTSIDE",
+    "text": "DON'T LET YOU IN",
+    "red": "LET YOU IN",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Eleven P.M. The doorbell camera pinged.",
+   "shot": "close",
+   "focus": 0.72,
+   "dark": 0.5,
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "On the porch was a kid in my pajamas. My hair. My face.",
+   "scene": "front_door",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "flicker": true,
+   "actors": [
+    {
+     "id": "you2",
+     "x": 0.5,
+     "expr": "blank",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "text": "It looked straight up at the camera. And waved.",
+   "shot": "close",
+   "focus": "you2",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you2",
+     "act": "wave",
+     "expr": "grin"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "who": "sis",
+   "text": "Why are you outside?",
+   "scene": "living_room",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "act": "sit",
+     "expr": "scared",
+     "hold": {
+      "type": "phone"
+     }
+    },
+    {
+     "id": "sis",
+     "x": 0.48,
+     "act": "sit",
+     "expr": "confused",
+     "look": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "cam",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.55,
+     "screen": "#111111",
+     "text": "FRONT DOOR: 1 PERSON",
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "Rule: if it looks like you, it wants to be you. And a house only has room for one.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "It rang the bell. Mom got up to answer.",
+   "shot": "wide",
+   "dark": 0.5,
+   "sfx": [
+    "doorbell"
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.12,
+     "expr": "neutral",
+     "look": "left",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "I screamed at her to stop. She opened it anyway.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    },
+    {
+     "id": "mom",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "text": "The porch was empty. The camera showed nobody.",
+   "shot": "close",
+   "focus": 0.72,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "cam",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.55,
+     "screen": "#111111",
+     "text": "FRONT DOOR: CLEAR"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "text": "Then Lily grabbed my arm and whispered: Then who's behind the couch?",
+   "shot": "wide",
+   "dark": 0.55,
+   "props": [
+    {
+     "id": "cam",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you2",
+     "x": 0.74,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the doorbell camera shows you outside...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "act": "sit",
+     "expr": "confused",
+     "hold": {
+      "type": "phone"
+     },
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.48,
+     "act": "sit",
+     "expr": "neutral",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "cam",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.55,
+     "screen": "#111111",
+     "text": "MOTION: FRONT DOOR",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE CAMERA SHOWS YOU OUTSIDE",
+    "text": "DON'T LET YOU IN",
+    "red": "LET YOU IN",
+    "pos": "top"
+   }
+  }
+ ]
+}

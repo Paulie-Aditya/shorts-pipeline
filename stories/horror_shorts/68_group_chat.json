@@ -1,0 +1,259 @@
+{
+ "id": "68_group_chat",
+ "style": "horror_shorts",
+ "title": "If Your Family Group Chat Has One More Member... DON'T TELL IT WHERE YOU SLEEP #shorts",
+ "description": "Our family chat says five members. There are four of us. At 2 A.M. the new one, no name, no photo, asked: is everyone home?",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If your family group chat has one more member... don't tell it where you sleep.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "act": "sit",
+     "expr": "confused",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "chat",
+     "x": 0.64,
+     "y": -300,
+     "scale": 0.8,
+     "screen": "#111111",
+     "text": "FAMILY (5)",
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE CHAT HAS AN EXTRA MEMBER",
+    "text": "DON'T SAY YOUR ROOM",
+    "red": "YOUR ROOM",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Our family chat says five members. There are four of us.",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.35,
+   "props": [
+    {
+     "id": "chat",
+     "text": "FAMILY ({n})",
+     "count_from": 4,
+     "count_to": 5
+    }
+   ]
+  },
+  {
+   "text": "The new one had no name. Just a gray circle.",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.35,
+   "props": [
+    {
+     "id": "chat",
+     "text": "? joined"
+    }
+   ]
+  },
+  {
+   "text": "At two A.M., it sent a message.",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.35,
+   "props": [
+    {
+     "id": "chat",
+     "text": "?: is everyone home?"
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "Mom answered, half asleep. Then it asked: Which rooms?",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.35,
+   "props": [
+    {
+     "id": "chat",
+     "text": "?: which rooms?"
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "Rule: never tell it where you sleep.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily answered first. Top of the stairs, first door.",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.35,
+   "props": [
+    {
+     "id": "chat",
+     "text": "LILY: top of stairs, 1st door"
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "Down the hall, Lily's door creaked open.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then it messaged only me.",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.35,
+   "props": [
+    {
+     "id": "chat",
+     "text": "?: and you?"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "I didn't answer. The typing dots came back.",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.35,
+   "props": [
+    {
+     "id": "chat",
+     "text": "?: typing..."
+    }
+   ]
+  },
+  {
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "text": "Never mind. Found you.",
+   "shot": "wide",
+   "dark": 0.65,
+   "props": [
+    {
+     "id": "chat",
+     "text": "?: nvm. found you."
+    },
+    {
+     "type": "door",
+     "id": "d",
+     "x": 0.82,
+     "open": 1,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.8,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "cower"
+    }
+   ]
+  },
+  {
+   "text": "So if the family chat has an extra member...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "act": "sit",
+     "expr": "confused",
+     "hold": {
+      "type": "phone"
+     },
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "chat",
+     "x": 0.64,
+     "y": -300,
+     "scale": 0.8,
+     "screen": "#111111",
+     "text": "FAMILY (5)",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE CHAT HAS AN EXTRA MEMBER",
+    "text": "DON'T SAY YOUR ROOM",
+    "red": "YOUR ROOM",
+    "pos": "top"
+   }
+  }
+ ]
+}
