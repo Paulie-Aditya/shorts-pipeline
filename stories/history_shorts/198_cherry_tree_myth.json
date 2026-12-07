@@ -1,0 +1,233 @@
+{
+ "id": "198_cherry_tree_myth",
+ "style": "history_shorts",
+ "title": "George Washington Never Chopped Down a Cherry Tree #shorts",
+ "description": "The story of young George Washington chopping his father's cherry tree and confessing \"I cannot tell a lie\" first appeared in 1806, in the fifth edition of Mason Locke Weems's popular biography of Washington, seven years after Washington died. Earlier editions (from 1800) didn't include it. Weems, a parson and travelling bookseller, said he heard it from an elderly relative of the family, but no other source confirms it, and Mount Vernon and most historians treat it as an invented moral tale. A few historians (such as Joseph Gustaitis in 1988) argue it's at least possible Weems heard some real family story. It spread hugely through McGuffey Readers, school books used for generations.\n\nSources: George Washington's Mount Vernon, \"The Cherry Tree Myth\"; National Park Service, \"George Washington and the Cherry Tree\"; Britannica, \"Mason Locke Weems\" and \"Did George Washington Really Say 'I Can't Tell a Lie'?\".",
+ "tags": [
+  "george washington",
+  "cherry tree",
+  "american history",
+  "history myths",
+  "presidents",
+  "founding fathers",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "What story did you learn as a kid that wasn't true? 👇",
+ "cast": {
+  "george": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#C88A5A",
+   "shirt": "#3A5A8A",
+   "pants": "#E8E0D0",
+   "outfit": "coat"
+  },
+  "father": {
+   "skin": "#F0CFB0",
+   "hair": "curly",
+   "hair_color": "#F2F2F2",
+   "shirt": "#5A3A2A",
+   "pants": "#3A2A1A",
+   "outfit": "coat"
+  },
+  "weems": {
+   "skin": "#F0CFB0",
+   "hair": "balding",
+   "hair_color": "#6A4A2A",
+   "shirt": "#2A2A2A",
+   "pants": "#2A2A2A",
+   "outfit": "collar"
+  },
+  "curator": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Young George Washington never chopped down a cherry tree.",
+   "scene": "garden",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "george",
+     "x": 0.4,
+     "expr": "smug",
+     "act": "hold",
+     "hold": {
+      "type": "hammer"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "t",
+     "x": 0.72,
+     "scale": 0.9,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "You know the story. Little George cuts his father's tree, then confesses: I cannot tell a lie.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "george",
+     "expr": "nervous"
+    },
+    {
+     "id": "father",
+     "x": 0.75,
+     "expr": "angry",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "It first appeared in 1806. Seven years after Washington died.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "t",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "george",
+     "remove": true
+    },
+    {
+     "id": "father",
+     "remove": true
+    },
+    {
+     "id": "curator",
+     "x": 0.5,
+     "expr": "neutral",
+     "act": "point"
+    }
+   ],
+   "stat": {
+    "text": "1806",
+    "sub": "first appears"
+   }
+  },
+  {
+   "text": "In a best-selling biography by a preacher and book salesman, Parson Mason Weems.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "curator",
+     "remove": true
+    },
+    {
+     "id": "weems",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "hold",
+     "hold": {
+      "type": "book"
+     }
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "He said an old family friend told him. Nobody else ever backed it up.",
+   "shot": "close",
+   "focus": "weems",
+   "actors": [
+    {
+     "id": "weems",
+     "expr": "grin"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Even Washington's home, Mount Vernon, calls it a myth. Though a few historians say it's not impossible.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "weems",
+     "remove": true
+    },
+    {
+     "id": "curator",
+     "x": 0.5,
+     "expr": "suspicious"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "So the most famous story about honesty was probably made up.",
+   "shot": "close",
+   "focus": "curator",
+   "actors": [
+    {
+     "id": "curator",
+     "expr": "laughing"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "Send this to the friend who learned it in school, and still believes it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "curator",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "1806",
+    "text": "I CANNOT TELL A LIE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

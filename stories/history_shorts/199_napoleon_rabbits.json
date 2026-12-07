@@ -1,0 +1,184 @@
+{
+ "id": "199_napoleon_rabbits",
+ "style": "history_shorts",
+ "title": "Napoleon Was Once Chased Off by Rabbits #shorts",
+ "description": "According to the memoirs of General Paul Thiébault, in July 1807, after the Treaties of Tilsit, Napoleon's chief of staff Louis-Alexandre Berthier organised a rabbit hunt to celebrate. Hundreds, perhaps up to 3,000, rabbits were gathered. When they were released, instead of fleeing, they ran straight at Napoleon and his party, swarming his legs, and he was forced to retreat to his carriage. Thiébault's explanation: Berthier's men had bought tame, hungry rabbits from farmers rather than catching wild ones, so they took the hunters for their feeders. Historians treat the story with some caution: it comes mainly from Thiébault, whose memoirs were published long after his death and who disliked Berthier, and accounts differ on the place and numbers.\n\nSources: Mémoires du général baron Thiébault (published 1893-95); Mental Floss, \"The Time Napoleon Was Attacked by Rabbits\"; Deseret News (2023); The Star, \"Quickcheck: Did a hunt cause Napoleon Bonaparte to retreat due to rabbits?\" (2024).",
+ "tags": [
+  "napoleon",
+  "rabbits",
+  "funny history",
+  "french history",
+  "napoleonic wars",
+  "weird history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "Which animal could defeat you? 👇",
+ "cast": {
+  "napoleon": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#2A1A10",
+   "shirt": "#2A3A6A",
+   "pants": "#F2F2F2",
+   "outfit": "uniform",
+   "acc": [
+    "military_cap"
+   ]
+  },
+  "berthier": {
+   "skin": "#F0CFB0",
+   "hair": "curly",
+   "hair_color": "#3A2A1A",
+   "shirt": "#2A3A6A",
+   "pants": "#F2F2F2",
+   "outfit": "uniform"
+  }
+ },
+ "lines": [
+  {
+   "text": "Napoleon conquered half of Europe. Then he was chased off by *rabbits*.",
+   "scene": "garden",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "napoleon",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1807, after a big peace treaty, his chief of staff planned a celebration. A rabbit hunt.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "napoleon",
+     "x": 0.35,
+     "expr": "happy"
+    },
+    {
+     "id": "berthier",
+     "x": 0.7,
+     "expr": "happy",
+     "act": "point"
+    }
+   ],
+   "stat": {
+    "text": "1807",
+    "sub": "France"
+   }
+  },
+  {
+   "text": "Hundreds of rabbits were gathered. Some say up to three thousand.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "3,000?",
+    "sub": "rabbits"
+   },
+   "sfx": [
+    "drumroll"
+   ]
+  },
+  {
+   "text": "The cages opened. And the rabbits didn't run away. They ran straight at Napoleon.",
+   "shot": "wide",
+   "stat": null,
+   "actors": [
+    {
+     "id": "berthier",
+     "remove": true
+    },
+    {
+     "id": "napoleon",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "footsteps",
+    "gasp"
+   ]
+  },
+  {
+   "text": "Up his legs. Around his boots. He retreated to his carriage.",
+   "shot": "medium",
+   "focus": "napoleon",
+   "actors": [
+    {
+     "id": "napoleon",
+     "expr": "terrified",
+     "act": "run"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "The story goes they were tame rabbits, bought from farmers. They thought he had food.",
+   "shot": "close",
+   "focus": "napoleon",
+   "actors": [
+    {
+     "id": "napoleon",
+     "expr": "confused",
+     "act": "idle"
+    }
+   ],
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "text": "It comes mostly from one general's memoirs. And he didn't like the man who planned the hunt.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "napoleon",
+     "remove": true
+    },
+    {
+     "id": "berthier",
+     "x": 0.5,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "So it might be exaggerated. But it's too good not to tell.",
+   "shot": "close",
+   "focus": "berthier",
+   "actors": [
+    {
+     "id": "berthier",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "FRANCE, 1807",
+    "text": "NAPOLEON vs RABBITS",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

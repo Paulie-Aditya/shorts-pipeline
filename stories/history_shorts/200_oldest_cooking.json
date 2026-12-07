@@ -1,0 +1,193 @@
+{
+ "id": "200_oldest_cooking",
+ "style": "history_shorts",
+ "title": "People Were Cooking Fish 780,000 Years Ago #shorts",
+ "description": "At Gesher Benot Ya'aqov, a site on the shore of an ancient lake in the Jordan Valley, Israel, researchers led by Irit Zohar (Tel Aviv University and Steinhardt Museum) studied thousands of fish remains about 780,000 years old. In a 2022 paper in Nature Ecology & Evolution, they reported that the teeth of large carp-like fish (some up to two metres long) were concentrated near ancient hearths and that the crystal structure of the tooth enamel showed they had been heated to roughly 200-500°C: cooking temperatures, not burning. Bones were almost absent, which fits cooking, since cooked fish bones soften and fall apart. That would make it the earliest known evidence of cooking, about 600,000 years earlier than previous evidence. The fish were probably not cooked directly in the flames. Some researchers say the teeth could have been heated when scraps were thrown on the fire.\n\nSources: Zohar et al., \"Evidence for the cooking of fish 780,000 years ago at Gesher Benot Ya'aqov, Israel\", Nature Ecology & Evolution (2022); Tel Aviv University (2022); ScienceDaily (2022); Archaeology Magazine (2022).",
+ "tags": [
+  "oldest cooking",
+  "homo erectus",
+  "israel",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "How do you like your fish? 👇",
+ "cast": {
+  "cook": {
+   "skin": "#8A6040",
+   "hair": "long",
+   "hair_color": "#5A3A22",
+   "shirt": "#6A4A30",
+   "pants": "#5A4028",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "kid": {
+   "skin": "#8A6040",
+   "hair": "long",
+   "hair_color": "#3A2010",
+   "shirt": "#6A4A30",
+   "pants": "#5A4028",
+   "outfit": "tunic",
+   "height": 0.8
+  },
+  "sci": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "The oldest known cooked meal might be fish. About seven hundred and eighty thousand years ago.",
+   "scene": "river",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "cook",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "hold",
+     "hold": {
+      "type": "meat"
+     }
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "On the shore of an ancient lake in Israel, archaeologists found thousands of fish remains.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "cook",
+     "remove": true
+    },
+    {
+     "id": "sci",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "kneel"
+    }
+   ],
+   "lower": "Jordan Valley, Israel"
+  },
+  {
+   "text": "Mostly teeth, from huge carp. Some fish were up to two metres long.",
+   "shot": "close",
+   "focus": "sci",
+   "actors": [
+    {
+     "id": "sci",
+     "expr": "shocked",
+     "act": "idle"
+    }
+   ],
+   "stat": {
+    "text": "2 m",
+    "sub": "giant carp"
+   },
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "The teeth had been heated. Not burnt. Cooked, at around two to five hundred degrees.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "200-500°C",
+    "sub": "cooked, not burnt"
+   }
+  },
+  {
+   "text": "And almost no bones. Cooked fish bones go soft and crumble away.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "That's six hundred thousand years earlier than the previous evidence for cooking.",
+   "shot": "close",
+   "focus": "sci",
+   "stat": {
+    "text": "+600,000",
+    "sub": "years earlier"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Some researchers think the teeth were just scraps thrown in the fire. But the debate is about dinner.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "pause": 0.2
+  },
+  {
+   "text": "Long before farms or cities, someone was grilling fish by a lake.",
+   "scene": "river",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "torch",
+     "id": "fi",
+     "x": 0.5,
+     "scale": 0.6,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "sci",
+     "remove": true
+    },
+    {
+     "id": "cook",
+     "x": 0.3,
+     "expr": "happy"
+    },
+    {
+     "id": "kid",
+     "x": 0.72,
+     "expr": "starstruck"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "780,000 YEARS AGO",
+    "text": "THE FIRST FISH FRY",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

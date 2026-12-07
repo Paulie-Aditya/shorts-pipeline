@@ -1,0 +1,201 @@
+{
+ "id": "193_lincoln_patent",
+ "style": "history_shorts",
+ "title": "Abraham Lincoln Is the Only President With a Patent #shorts",
+ "description": "On 22 May 1849, Abraham Lincoln, then a congressman from Illinois, was granted U.S. Patent No. 6,469 for \"Buoying Vessels Over Shoals\": inflatable chambers on the sides of a boat that could be filled with air to lift it over sandbars and other shallow obstructions. He had been on boats that ran aground, including one on the way home in 1848. The device was never manufactured, and historians doubt it would have worked well. Lincoln is the only U.S. president to hold a patent. His wooden model is in the Smithsonian's National Museum of American History. He later called the patent system something that \"added the fuel of interest to the fire of genius\".\n\nSources: USPTO, \"Journeys of Innovation: Abraham Lincoln\"; Lemelson Center (Smithsonian), \"Abraham Lincoln\"; Google Patents, US6469A; Linda Hall Library, \"Scientist of the Day: Abraham Lincoln\".",
+ "tags": [
+  "abraham lincoln",
+  "patent",
+  "inventions",
+  "presidents",
+  "american history",
+  "history facts",
+  "history",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "What would you invent? 👇",
+ "cast": {
+  "lincoln": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#2A2A2A",
+   "pants": "#2A2A2A",
+   "outfit": "suit",
+   "beard": "beard",
+   "acc": [
+    "tophat"
+   ],
+   "height": 1.12
+  },
+  "clerk": {
+   "skin": "#F0CFB0",
+   "hair": "balding",
+   "hair_color": "#8A6A4A",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A3A",
+   "outfit": "vest",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Abraham Lincoln is the only US president who ever got a *patent*.",
+   "scene": "office_old",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "lincoln",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Before he was president, Lincoln travelled by riverboat. And his boats kept getting stuck on sandbars.",
+   "scene": "river",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "lincoln",
+     "x": 0.3,
+     "expr": "angry"
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "id": "sh",
+     "x": 0.65,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "So he invented a fix. Air bags on the sides of the boat.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "lincoln",
+     "expr": "determined",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Pump them up, and the boat floats higher, right over the shallow bit.",
+   "shot": "medium",
+   "focus": 0.65,
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "text": "In 1849, he got Patent number six thousand, four hundred and sixty-nine.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "sh",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "lincoln",
+     "x": 0.35,
+     "expr": "happy"
+    },
+    {
+     "id": "clerk",
+     "x": 0.7,
+     "expr": "neutral",
+     "act": "show"
+    }
+   ],
+   "stat": {
+    "text": "No. 6,469",
+    "sub": "1849"
+   },
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "It was never built. Historians doubt it would have worked.",
+   "shot": "close",
+   "focus": "lincoln",
+   "stat": null,
+   "actors": [
+    {
+     "id": "lincoln",
+     "expr": "sad"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "But he whittled a wooden model himself. It's in the Smithsonian today.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "clerk",
+     "remove": true
+    },
+    {
+     "id": "lincoln",
+     "x": 0.35,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Lawyer, president, and the only one who was officially an inventor.",
+   "shot": "close",
+   "focus": "lincoln",
+   "actors": [
+    {
+     "id": "lincoln",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "PATENT No. 6,469",
+    "text": "LINCOLN'S BOAT",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

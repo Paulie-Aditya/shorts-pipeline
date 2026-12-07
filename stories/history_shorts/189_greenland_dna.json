@@ -1,0 +1,213 @@
+{
+ "id": "189_greenland_dna",
+ "style": "history_shorts",
+ "title": "Greenland Was Once a Forest Full of Mastodons #shorts",
+ "description": "In 2022, a team led by Kurt Kjær and Eske Willerslev (University of Copenhagen and Cambridge) published environmental DNA recovered from sediments of the Kap København Formation in far north Greenland, today a polar desert. The DNA, in tiny fragments bound to minerals, is about two million years old (the paper's dating gives around 1.9-2.1 million years), a million years older than the previous record from a Siberian mammoth tooth. It reveals an open boreal forest of poplar, birch and thuja, with hares, geese, lemmings, reindeer, ants and, surprisingly, mastodons, a relative of elephants never before found that far north. Some outside scientists are cautious about the mastodon identification, since the DNA fragments are very short.\n\nSources: Kjær et al., \"A 2-million-year-old ecosystem in Greenland uncovered by environmental DNA\", Nature 612 (2022); PBS NOVA (2022); NBC News (2022); Scientific American (2022).",
+ "tags": [
+  "greenland",
+  "ancient dna",
+  "mastodon",
+  "ice age",
+  "prehistory",
+  "science history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Which ancient animal would you bring back? 👇",
+ "cast": {
+  "sci": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  },
+  "kurt": {
+   "skin": "#C8946A",
+   "hair": "short",
+   "hair_color": "#1A1A1A",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat"
+  }
+ },
+ "lines": [
+  {
+   "text": "The top of Greenland used to be a *forest*. With mastodons in it.",
+   "scene": "mountain",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "sci",
+     "x": 0.5,
+     "expr": "starstruck"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Today it's a frozen desert. Almost nothing grows there.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "sci",
+     "expr": "neutral"
+    }
+   ],
+   "lower": "North Greenland",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "But scientists dug up mud there, and found tiny scraps of DNA, stuck to the grains.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "sci",
+     "x": 0.35,
+     "expr": "suspicious",
+     "act": "kneel"
+    },
+    {
+     "id": "kurt",
+     "x": 0.7,
+     "expr": "neutral",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "It was about two million years old. The oldest DNA ever found.",
+   "shot": "close",
+   "focus": "kurt",
+   "actors": [
+    {
+     "id": "kurt",
+     "expr": "shocked"
+    }
+   ],
+   "stat": {
+    "text": "2 MILLION",
+    "sub": "years old"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "The DNA showed poplar and birch trees. Hares, geese, reindeer, ants.",
+   "scene": "garden",
+   "shot": "wide",
+   "stat": null,
+   "actors": [
+    {
+     "id": "sci",
+     "remove": true
+    },
+    {
+     "id": "kurt",
+     "remove": true
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "t1",
+     "x": 0.25,
+     "scale": 0.9,
+     "silent": true
+    },
+    {
+     "type": "tree",
+     "id": "t2",
+     "x": 0.75,
+     "scale": 0.9,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "And mastodons. Elephant relatives, much further north than anyone had ever found them.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "sci",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "Some experts say those scraps are too short to be sure. But the forest is clear.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "t1",
+     "remove": true
+    },
+    {
+     "id": "t2",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "sci",
+     "expr": "suspicious"
+    },
+    {
+     "id": "kurt",
+     "x": 0.75,
+     "expr": "neutral"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Two million years ago, the most northern land on Earth was green.",
+   "shot": "close",
+   "focus": "sci",
+   "actors": [
+    {
+     "id": "sci",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "GREENLAND, 2 MILLION YEARS AGO",
+    "text": "THE LOST FOREST",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

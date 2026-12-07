@@ -1,0 +1,211 @@
+{
+ "id": "197_pilgrim_buckles_myth",
+ "style": "history_shorts",
+ "title": "The Pilgrims Didn't Wear Buckles #shorts",
+ "description": "The familiar image of the Plymouth Pilgrims in all-black clothes with big buckles on their hats and shoes is largely a 19th-century invention. Shoe and hat buckles only became fashionable later in the 1600s, decades after the Mayflower sailed in 1620, and were expensive. Wills and probate inventories from Plymouth Colony list colourful clothing: William Bradford's 1657 inventory includes a red waistcoat, a violet cloak and coloured suits, and Mary Ring's 1633 inventory includes violet petticoats. Everyday clothes came in browns, greens, reds, blues and violets from natural dyes; black was formal, Sunday wear and costly to dye well. Victorian illustrators added buckles as a sign of old-fashioned quaintness, the same reason Santa got them. Their tall hats, capotains, were real, but without buckles.\n\nSources: Plimoth Patuxet Museums historians, quoted in Christian Science Monitor (2011); Mental Floss, \"Pilgrims Didn't Just Wear Black and White\"; History of Massachusetts, \"What Did the Pilgrims Wear?\"; Ripley's, \"Did the Pilgrims Really Wear Black, White, and Buckles?\".",
+ "tags": [
+  "pilgrims",
+  "mayflower",
+  "thanksgiving",
+  "history myths",
+  "american history",
+  "colonial history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "What did your school get wrong about history? 👇",
+ "cast": {
+  "pilgrim": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#2A2A2A",
+   "pants": "#2A2A2A",
+   "outfit": "collar",
+   "acc": [
+    "tophat"
+   ]
+  },
+  "real": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#8A2A2A",
+   "pants": "#5A4A2A",
+   "outfit": "vest",
+   "acc": [
+    "tophat"
+   ]
+  },
+  "wife": {
+   "skin": "#F2D3B8",
+   "hair": "bun",
+   "hair_color": "#6A4A2A",
+   "shirt": "#6A4A8A",
+   "pants": "#4A6A3A",
+   "outfit": "dress"
+  },
+  "curator": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "The Pilgrims didn't wear buckles. Not on their hats, not on their shoes.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "pilgrim",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "And they didn't dress all in black either.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "pilgrim",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "Buckles only came into fashion decades after the Mayflower landed in 1620. And they were expensive.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "pilgrim",
+     "remove": true
+    },
+    {
+     "id": "curator",
+     "x": 0.5,
+     "expr": "neutral",
+     "act": "point"
+    }
+   ],
+   "stat": {
+    "text": "1620",
+    "sub": "Mayflower"
+   }
+  },
+  {
+   "text": "Their wills list the real clothes. Red waistcoats. Violet cloaks. Green and blue.",
+   "shot": "close",
+   "focus": "curator",
+   "stat": null,
+   "actors": [
+    {
+     "id": "curator",
+     "act": "hold",
+     "hold": {
+      "type": "scroll"
+     }
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Governor William Bradford left behind a red waistcoat and a violet cloak.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "curator",
+     "remove": true
+    },
+    {
+     "id": "real",
+     "x": 0.35,
+     "expr": "happy"
+    },
+    {
+     "id": "wife",
+     "x": 0.68,
+     "expr": "happy"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Black was for Sundays and special days. Good black dye cost money.",
+   "shot": "medium",
+   "focus": 0.5,
+   "pause": 0.2
+  },
+  {
+   "text": "The buckles came from artists in the 1800s, who added them to make the Pilgrims look quaint. Same as Santa.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "real",
+     "remove": true
+    },
+    {
+     "id": "wife",
+     "remove": true
+    },
+    {
+     "id": "curator",
+     "x": 0.5,
+     "expr": "laughing",
+     "hold": null
+    }
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "Send this to the friend who still draws Pilgrims with buckles every November.",
+   "shot": "close",
+   "focus": "curator",
+   "actors": [
+    {
+     "id": "curator",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "PLYMOUTH, 1620s",
+    "text": "NO BUCKLES",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

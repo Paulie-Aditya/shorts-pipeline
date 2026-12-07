@@ -1,0 +1,181 @@
+{
+ "id": "192_oldest_jewellery",
+ "style": "history_shorts",
+ "title": "The Oldest Jewellery Is 142,000 Years Old #shorts",
+ "description": "In Bizmoune Cave near Essaouira, Morocco, archaeologists found 33 pierced shells of the sea snail Tritia gibbosula. In 2021 a team led by El Mehdi Sehasseh and Steven Kuhn (University of Arizona) published uranium-series dates for the layer they came from: at least 142,000 years old, and possibly up to about 150,000. That makes them the oldest known shell beads, pushing this kind of personal ornament back by more than 10,000 years. The shells were brought from the coast, about 12 km away today, pierced, and show wear suggesting they were strung or attached to clothing. Researchers think beads like these may have signalled identity or group membership.\n\nSources: Sehasseh et al., \"Early Middle Stone Age personal ornaments from Bizmoune Cave, Essaouira, Morocco\", Science Advances 7 (2021); Smithsonian Magazine (2021); Guinness World Records, \"Oldest jewellery\".",
+ "tags": [
+  "oldest jewellery",
+  "morocco",
+  "shell beads",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "What do you always wear? 👇",
+ "cast": {
+  "maker": {
+   "skin": "#8A6040",
+   "hair": "long",
+   "hair_color": "#1A1A1A",
+   "shirt": "#6A4A30",
+   "pants": "#5A4028",
+   "outfit": "tunic"
+  },
+  "friend": {
+   "skin": "#8A6040",
+   "hair": "long",
+   "hair_color": "#1A1A1A",
+   "shirt": "#6A4A30",
+   "pants": "#5A4028",
+   "outfit": "tunic"
+  },
+  "sci": {
+   "skin": "#C8946A",
+   "hair": "short",
+   "hair_color": "#1A1A1A",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat"
+  }
+ },
+ "lines": [
+  {
+   "text": "The oldest jewellery ever found is at least a hundred and forty-two thousand years old.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "maker",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "In a cave in Morocco, archaeologists found thirty-three tiny sea snail shells.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "maker",
+     "remove": true
+    },
+    {
+     "id": "sci",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "kneel"
+    }
+   ],
+   "lower": "Bizmoune Cave, Morocco"
+  },
+  {
+   "text": "Every one had a hole in it. On purpose.",
+   "shot": "close",
+   "focus": "sci",
+   "actors": [
+    {
+     "id": "sci",
+     "expr": "shocked",
+     "act": "idle"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "And they'd been carried from the coast, kilometres away.",
+   "scene": "sea",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "sci",
+     "remove": true
+    },
+    {
+     "id": "maker",
+     "x": 0.4,
+     "expr": "happy",
+     "act": "walk"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "The wear marks suggest they were strung on cords, or sewn onto clothes.",
+   "scene": "cave",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "maker",
+     "x": 0.35,
+     "expr": "happy",
+     "act": "show"
+    },
+    {
+     "id": "friend",
+     "x": 0.68,
+     "expr": "starstruck"
+    }
+   ],
+   "stat": {
+    "text": "142,000",
+    "sub": "years, at least"
+   }
+  },
+  {
+   "text": "Researchers think beads like these said something. Who you were. Which group you belonged to.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "pause": 0.2
+  },
+  {
+   "text": "So before writing, before farming, before cities, people already wanted to look good.",
+   "shot": "close",
+   "focus": "friend",
+   "actors": [
+    {
+     "id": "friend",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Your necklace has a very, very long family history.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "maker",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "MOROCCO, 142,000 YEARS AGO",
+    "text": "THE FIRST NECKLACE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

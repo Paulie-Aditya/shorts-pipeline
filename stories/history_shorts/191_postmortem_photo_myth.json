@@ -1,0 +1,214 @@
+{
+ "id": "191_postmortem_photo_myth",
+ "style": "history_shorts",
+ "title": "Victorians Didn't Prop Up the Dead for Photos #shorts",
+ "description": "A popular internet story says Victorians used metal posing stands to hold dead relatives upright for photographs, and that many old portraits with a stand visible behind the sitter show corpses. Photo historians and collectors such as Mike Zohn and Jack Mord of the Thanatos Archive say this is a myth. The stands, built like a modern microphone stand, couldn't hold a body's weight; they were used to keep living sitters still during exposures of several seconds, which is why the stand is visible. Real post-mortem photographs did exist and were common, especially of children, but the dead were usually shown lying down or in a parent's arms, looking dead or asleep, not posed to look alive. Most viral 'standing corpse' photos show living people.\n\nSources: Rare Historical Photos, \"Debunking postmortem photographs\"; Atlas Obscura, \"Victorian post-mortem photographs\"; Mental Floss, \"Mirrors, Memories: Why Did Victorians Take Pictures of Dead People?\"; interviews with Mike Zohn and Jack Mord (Thanatos Archive).",
+ "tags": [
+  "victorian",
+  "photography",
+  "history myths",
+  "victorian era",
+  "old photos",
+  "weird history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "What's the creepiest history 'fact' you've heard? 👇",
+ "cast": {
+  "sitter": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#2A2A2A",
+   "pants": "#2A2A2A",
+   "outfit": "suit",
+   "beard": "beard"
+  },
+  "photog": {
+   "skin": "#F0CFB0",
+   "hair": "balding",
+   "hair_color": "#8A6A4A",
+   "shirt": "#5A4A3A",
+   "pants": "#3A3A3A",
+   "outfit": "vest"
+  },
+  "lady": {
+   "skin": "#F2D3B8",
+   "hair": "bun",
+   "hair_color": "#5A3A22",
+   "shirt": "#4A2A4A",
+   "pants": "#3A2A3A",
+   "outfit": "dress"
+  },
+  "curator": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "You've probably seen it online. Victorians propping up dead relatives for one last photo.",
+   "scene": "office_old",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "sitter",
+     "x": 0.5,
+     "expr": "neutral"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Look for the metal stand behind them, people say. That's what's holding the body up.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "lamp",
+     "id": "st",
+     "x": 0.75,
+     "scale": 0.9,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Photo historians say that's a myth.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "sitter",
+     "remove": true
+    },
+    {
+     "id": "curator",
+     "x": 0.4,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "Those stands were about as strong as a microphone stand. They couldn't hold a body.",
+   "shot": "close",
+   "focus": "curator",
+   "actors": [
+    {
+     "id": "curator",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "They were for the living. Photos took several seconds, and the stand helped you keep still.",
+   "scene": "palace",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "st",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "curator",
+     "remove": true
+    },
+    {
+     "id": "photog",
+     "x": 0.3,
+     "expr": "happy",
+     "act": "point"
+    },
+    {
+     "id": "lady",
+     "x": 0.68,
+     "expr": "nervous"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "Victorians did photograph their dead. But usually lying down, as if asleep. Not pretending to be alive.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "photog",
+     "remove": true
+    },
+    {
+     "id": "lady",
+     "remove": true
+    },
+    {
+     "id": "curator",
+     "x": 0.5,
+     "expr": "sad"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Most of those creepy viral photos? Just living people, trying very hard not to blink.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "curator",
+     "expr": "laughing"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "Send this to the friend who sent you that creepy Victorian photo thread.",
+   "shot": "close",
+   "focus": "curator",
+   "actors": [
+    {
+     "id": "curator",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "THE 1800s",
+    "text": "STILL ALIVE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "id": "195_altar_stone_scotland",
+ "style": "history_shorts",
+ "title": "Stonehenge's Altar Stone Came From Scotland #shorts",
+ "description": "The Altar Stone, a six-tonne slab of sandstone lying at the centre of Stonehenge, was long thought to have come from south-west Wales, like the smaller bluestones. In August 2024, a study in Nature led by Anthony Clarke (Curtin University) dated tiny mineral grains in it (zircon and rutile) and found they match the Old Red Sandstone of the Orcadian Basin in north-east Scotland, not Wales. That's at least 750 km from Stonehenge, possibly more than 1,000 km if it was moved by sea. A follow-up study ruled out Mainland Orkney, so the exact quarry is still being searched for. The stone was probably set up around 2620-2480 BC. How it was moved, overland or by boat, is unknown.\n\nSources: Clarke et al., \"A Scottish provenance for the Altar Stone of Stonehenge\", Nature 632 (2024); UCL News (2024); Aberystwyth University (2024); National Geographic (2024); NPR (2024).",
+ "tags": [
+  "stonehenge",
+  "altar stone",
+  "scotland",
+  "neolithic",
+  "prehistory",
+  "archaeology",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "How do you think they moved it? 👇",
+ "cast": {
+  "builder": {
+   "skin": "#E8C098",
+   "hair": "long",
+   "hair_color": "#5A3A22",
+   "shirt": "#8A7A5A",
+   "pants": "#5A4A30",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "helper": {
+   "skin": "#E8C098",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#6A5A3A",
+   "pants": "#4A3A28",
+   "outfit": "tunic"
+  },
+  "sci": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "The big stone at the centre of Stonehenge came from *Scotland*.",
+   "scene": "wheat_field",
+   "shot": "wide",
+   "move": "push",
+   "props": [
+    {
+     "type": "pillar",
+     "id": "p1",
+     "x": 0.25,
+     "scale": 1.0,
+     "silent": true
+    },
+    {
+     "type": "pillar",
+     "id": "p2",
+     "x": 0.75,
+     "scale": 1.0,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "builder",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "It's called the Altar Stone. Six tonnes of sandstone.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "6 TONNES",
+    "sub": "sandstone"
+   }
+  },
+  {
+   "text": "For about a hundred years, everyone thought it came from Wales.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "builder",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "In 2024, scientists dated tiny crystals inside it.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "p1",
+     "remove": true
+    },
+    {
+     "id": "p2",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "builder",
+     "remove": true
+    },
+    {
+     "id": "sci",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "They matched rocks in the far north-east of Scotland. Not Wales at all.",
+   "scene": "map",
+   "label": "@generic:Scotland",
+   "shot": "wide",
+   "props": [
+    {
+     "type": "pin",
+     "id": "p",
+     "x": 0.5,
+     "y": -420
+    }
+   ],
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "That's at least seven hundred and fifty kilometres. More, if it went by sea.",
+   "shot": "wide",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Nobody knows how they moved it. On rollers, or on a boat, around the coast.",
+   "scene": "sea",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "p",
+     "remove": true
+    }
+   ],
+   "stat": null,
+   "actors": [
+    {
+     "id": "builder",
+     "x": 0.35,
+     "expr": "determined",
+     "act": "walk"
+    },
+    {
+     "id": "helper",
+     "x": 0.65,
+     "expr": "nervous",
+     "act": "walk"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Five thousand years ago, someone dragged six tonnes across Britain. On purpose.",
+   "shot": "close",
+   "focus": "builder",
+   "actors": [
+    {
+     "id": "builder",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "STONEHENGE, c. 2500 BC",
+    "text": "FROM SCOTLAND",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

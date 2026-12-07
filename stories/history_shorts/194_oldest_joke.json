@@ -1,0 +1,197 @@
+{
+ "id": "194_oldest_joke",
+ "style": "history_shorts",
+ "title": "The Oldest Joke Ever Recorded Is a Fart Joke #shorts",
+ "description": "In 2008, a study led by Paul McDonald at the University of Wolverhampton (commissioned by the TV channel Dave) ranked the oldest recorded jokes. Top of the list was a Sumerian proverb from about 1900 BC, from what is now southern Iraq, which runs roughly: \"Something which has never occurred since time immemorial: a young woman did not fart in her husband's lap.\" Sumerian proverb collections like this survive on clay tablets from the Old Babylonian period; the saying may be older still. Second on the list was an Egyptian joke from around 1600 BC about how to entertain a bored Pharaoh Sneferu: sail a boat full of young women dressed only in fishing nets down the Nile. The meaning of very old humour is hard to judge, but the fart joke clearly worked on someone.\n\nSources: University of Wolverhampton, \"The world's ten oldest jokes revealed\" (2008); Guinness World Records, \"Oldest joke\"; Chortle (2008); The Register (2008).",
+ "tags": [
+  "oldest joke",
+  "sumerians",
+  "mesopotamia",
+  "ancient history",
+  "funny history",
+  "history facts",
+  "history",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "What's the oldest joke you know? 👇",
+ "cast": {
+  "teller": {
+   "skin": "#C8946A",
+   "hair": "bald",
+   "hair_color": null,
+   "shirt": "#E8D8B0",
+   "pants": "#C8B890",
+   "outfit": "toga",
+   "beard": "long_beard"
+  },
+  "crowd": {
+   "skin": "#C8946A",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#8A6A40",
+   "pants": "#6A5030",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "prof": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#6A4A2A",
+   "shirt": "#5A7AAA",
+   "pants": "#3A3A4A",
+   "outfit": "suit",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "The oldest joke ever written down is about four thousand years old. And it's a fart joke.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "teller",
+     "x": 0.5,
+     "expr": "grin"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "It comes from the Sumerians, in what's now Iraq. Around nineteen hundred BC.",
+   "shot": "medium",
+   "focus": 0.5,
+   "lower": "Sumer (Iraq)",
+   "stat": {
+    "text": "c. 1900 BC",
+    "sub": "Sumer"
+   }
+  },
+  {
+   "text": "Roughly translated, it goes: something that has never happened, ever.",
+   "shot": "close",
+   "focus": "teller",
+   "stat": null,
+   "actors": [
+    {
+     "id": "teller",
+     "expr": "smug",
+     "act": "talk"
+    },
+    {
+     "id": "crowd",
+     "x": 0.78,
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "A young woman did not fart in her husband's lap.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "crowd",
+     "expr": "laughing"
+    }
+   ],
+   "sfx": [
+    "boing"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "In 2008, researchers at the University of Wolverhampton ranked it the oldest joke on record.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "teller",
+     "remove": true
+    },
+    {
+     "id": "crowd",
+     "remove": true
+    },
+    {
+     "id": "prof",
+     "x": 0.5,
+     "expr": "laughing",
+     "act": "hold",
+     "hold": {
+      "type": "scroll"
+     }
+    }
+   ],
+   "stat": {
+    "text": "#1",
+    "sub": "oldest joke"
+   }
+  },
+  {
+   "text": "Number two? An Egyptian joke about cheering up a bored pharaoh.",
+   "shot": "close",
+   "focus": "prof",
+   "stat": null,
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "Kings, pyramids, the first writing. And somebody used it to write down a fart joke.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "prof",
+     "remove": true
+    },
+    {
+     "id": "teller",
+     "x": 0.4,
+     "expr": "laughing"
+    },
+    {
+     "id": "crowd",
+     "x": 0.7,
+     "expr": "laughing"
+    }
+   ],
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "Humans have not changed.",
+   "shot": "close",
+   "focus": "teller",
+   "actors": [
+    {
+     "id": "teller",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "SUMER, 1900 BC",
+    "text": "THE FIRST JOKE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

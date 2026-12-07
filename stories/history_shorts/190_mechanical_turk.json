@@ -1,0 +1,238 @@
+{
+ "id": "190_mechanical_turk",
+ "style": "history_shorts",
+ "title": "The Chess Robot That Fooled Napoleon Had a Man Inside #shorts",
+ "description": "In 1770, Wolfgang von Kempelen unveiled a chess-playing 'automaton' at the court of Empress Maria Theresa in Vienna: a carved figure in Ottoman robes seated at a cabinet. For over 80 years it toured Europe and America and beat many challengers; accounts say it played Benjamin Franklin in Paris and, in 1809, Napoleon, who reportedly made illegal moves to test it. It was a trick: a strong human chess player hid inside the cabinet, moving the arm with levers and following the game with magnets under the board. After Kempelen's death it was owned by Johann Maelzel. It ended up in the Chinese Museum in Philadelphia, where it was destroyed by fire on 5 July 1854. Amazon later named its crowd-work service Mechanical Turk after it.\n\nSources: Britannica, \"The Mechanical Turk: AI Marvel or Parlor Trick?\"; History.com (Evan Andrews); Linda Hall Library, \"Wolfgang von Kempelen\"; Tom Standage, \"The Turk\" (2002).",
+ "tags": [
+  "mechanical turk",
+  "chess",
+  "napoleon",
+  "automaton",
+  "weird history",
+  "history facts",
+  "history",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "Would you have spotted the trick? 👇",
+ "cast": {
+  "turk": {
+   "skin": "#E0B890",
+   "hair": "short",
+   "hair_color": "#7A5A3A",
+   "shirt": "#3A6A4A",
+   "pants": "#2A3A2A",
+   "outfit": "robe",
+   "beard": "beard",
+   "acc": [
+    "turban"
+   ]
+  },
+  "kempelen": {
+   "skin": "#F0CFB0",
+   "hair": "curly",
+   "hair_color": "#F2F2F2",
+   "shirt": "#6A2A3A",
+   "pants": "#2A2A2A",
+   "outfit": "coat"
+  },
+  "napoleon": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#2A1A10",
+   "shirt": "#2A3A6A",
+   "pants": "#F2F2F2",
+   "outfit": "uniform",
+   "acc": [
+    "military_cap"
+   ]
+  },
+  "hidden": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#6A4A2A",
+   "shirt": "#5A5A5A",
+   "pants": "#3A3A3A"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1770, a robot played chess against kings. It even played Napoleon.",
+   "scene": "palace",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "turk",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "id": "cab",
+     "x": 0.5,
+     "scale": 0.9,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Wolfgang von Kempelen built it. A wooden man in robes, sitting at a cabinet.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "turk",
+     "x": 0.65
+    },
+    {
+     "id": "kempelen",
+     "x": 0.28,
+     "expr": "happy",
+     "act": "point"
+    }
+   ],
+   "stat": {
+    "text": "1770",
+    "sub": "Vienna"
+   }
+  },
+  {
+   "text": "Before each game, he opened the doors. Just gears inside.",
+   "shot": "close",
+   "focus": 0.5,
+   "stat": null,
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "It beat almost everyone, for over eighty years.",
+   "shot": "medium",
+   "focus": "turk",
+   "actors": [
+    {
+     "id": "kempelen",
+     "remove": true
+    },
+    {
+     "id": "turk",
+     "expr": "smug",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "Napoleon played it in 1809. He reportedly cheated on purpose, to test it.",
+   "scene": "throne_room",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "napoleon",
+     "x": 0.3,
+     "expr": "suspicious",
+     "act": "point"
+    },
+    {
+     "id": "turk",
+     "x": 0.68,
+     "expr": "angry"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "The trick: a chess master hid inside, sliding around as the doors opened.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "napoleon",
+     "remove": true
+    },
+    {
+     "id": "turk",
+     "remove": true
+    },
+    {
+     "id": "hidden",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "crawl"
+    }
+   ],
+   "props": [
+    {
+     "id": "cab",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "He moved the arm with levers, and followed the game with magnets under the board.",
+   "shot": "close",
+   "focus": "hidden",
+   "actors": [
+    {
+     "id": "hidden",
+     "expr": "determined"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "The Turk burned in a museum fire in 1854. Its secret had already got out.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "hidden",
+     "remove": true
+    },
+    {
+     "id": "turk",
+     "x": 0.5,
+     "expr": "sad",
+     "act": "sit"
+    }
+   ],
+   "stat": {
+    "text": "1854",
+    "sub": "Philadelphia"
+   }
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "VIENNA, 1770",
+    "text": "THE TURK",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

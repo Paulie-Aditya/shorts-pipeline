@@ -1,0 +1,224 @@
+{
+ "id": "196_chastity_belt_myth",
+ "style": "history_shorts",
+ "title": "Medieval Chastity Belts Are Probably a Myth #shorts",
+ "description": "The popular picture of crusader knights locking their wives into iron chastity belts before leaving for war has little evidence behind it. Historian Albrecht Classen (University of Arizona), in \"The Medieval Chastity Belt: A Myth-Making Process\" (2007), found almost no historical records of real use. The earliest known drawing is in Konrad Kyeser's 1405 military engineering book Bellifortis, among other fanciful devices, and may have been a joke. Later references are mostly satire and allegory. Museums, including the British Museum and Germany's Germanisches Nationalmuseum, have re-examined their 'medieval' chastity belts and concluded most were made in the 18th or 19th centuries. Some were made later as curiosities or for other uses, but the medieval story is mostly a later invention.\n\nSources: Albrecht Classen, \"The Medieval Chastity Belt: A Myth-Making Process\" (2007); Smithsonian Magazine (2015), \"Medieval Chastity Belts Are a Myth\"; Atlas Obscura, \"Everything you've heard about chastity belts is a lie\"; Live Science.",
+ "tags": [
+  "chastity belt",
+  "middle ages",
+  "medieval",
+  "history myths",
+  "crusades",
+  "weird history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Which medieval 'fact' do you not trust anymore? 👇",
+ "cast": {
+  "knight": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#B8B8C8",
+   "pants": "#9A9AAA",
+   "outfit": "armor"
+  },
+  "lady": {
+   "skin": "#F2D3B8",
+   "hair": "long",
+   "hair_color": "#8A5A2A",
+   "shirt": "#6A2A4A",
+   "pants": "#4A1A3A",
+   "outfit": "dress"
+  },
+  "classen": {
+   "skin": "#F0CFB0",
+   "hair": "balding",
+   "hair_color": "#C8C8C8",
+   "shirt": "#5A4A3A",
+   "pants": "#2A2A2A",
+   "outfit": "suit",
+   "acc": [
+    "glasses"
+   ]
+  },
+  "curator": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Medieval knights probably never locked their wives in chastity belts.",
+   "scene": "palace",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "knight",
+     "x": 0.35,
+     "expr": "smug"
+    },
+    {
+     "id": "lady",
+     "x": 0.68,
+     "expr": "angry"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "The story: a knight leaves for war, locks up his wife, and takes the key.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "knight",
+     "act": "walk"
+    }
+   ],
+   "props": [
+    {
+     "type": "ring",
+     "id": "k",
+     "x": 0.5,
+     "scale": 0.5
+    }
+   ],
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "Historian Albrecht Classen went looking for real cases. He found almost none.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "k",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "knight",
+     "remove": true
+    },
+    {
+     "id": "lady",
+     "remove": true
+    },
+    {
+     "id": "classen",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "hold",
+     "hold": {
+      "type": "book"
+     }
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "The first known drawing is from 1405, in a book of war machines. Possibly as a joke.",
+   "shot": "close",
+   "focus": "classen",
+   "stat": {
+    "text": "1405",
+    "sub": "first drawing"
+   },
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "After that, it's mostly satire. Cartoons mocking jealous husbands.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "classen",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "And the belts in museums? Most turned out to be made centuries later.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "classen",
+     "remove": true
+    },
+    {
+     "id": "curator",
+     "x": 0.5,
+     "expr": "shocked",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Many from the 1700s and 1800s. Fakes, made for collectors.",
+   "shot": "close",
+   "focus": "curator",
+   "actors": [
+    {
+     "id": "curator",
+     "expr": "smug"
+    }
+   ],
+   "stat": {
+    "text": "1800s",
+    "sub": "most 'medieval' belts"
+   }
+  },
+  {
+   "text": "Send this to the friend who still thinks the Middle Ages were one big torture museum.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "curator",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "THE MIDDLE AGES",
+    "text": "NO LOCK, NO KEY",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}
