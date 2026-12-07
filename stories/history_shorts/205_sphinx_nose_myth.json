@@ -1,0 +1,183 @@
+{
+ "id": "205_sphinx_nose_myth",
+ "style": "history_shorts",
+ "title": "Napoleon's Soldiers Didn't Shoot Off the Sphinx's Nose #shorts",
+ "description": "A popular story says the Great Sphinx of Giza lost its nose when Napoleon's soldiers used it for target practice during the French invasion of Egypt in 1798. It can't be true: the Danish explorer Frederic Louis Norden sketched the Sphinx in 1737-38, decades before Napoleon was born, and his drawing (published in 1755) already shows it without a nose. The 15th-century Egyptian historian al-Maqrizi wrote that a Sufi named Muhammad Sa'im al-Dahr damaged the face in 1378 in protest at people making offerings to it. Archaeologist Mark Lehner and others note chisel marks showing that rods or wedges were hammered into the nose to pry it off on purpose. Who did it, and exactly when, is still debated, but it was centuries before Napoleon.\n\nSources: Frederic Louis Norden, \"Voyage d'Égypte et de Nubie\" (1755); Smithsonian Journeys (2022), \"What happened to the Sphinx's nose?\"; Britannica video, \"Why is the Great Sphinx's nose missing?\"; History Hit, \"Who Broke the Giant Sphinx's Nose?\".",
+ "tags": [
+  "sphinx",
+  "egypt",
+  "napoleon",
+  "history myths",
+  "ancient egypt",
+  "giza",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Which history myth fooled you the longest? 👇",
+ "cast": {
+  "napoleon": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#2A1A10",
+   "shirt": "#2A3A6A",
+   "pants": "#F2F2F2",
+   "outfit": "uniform",
+   "acc": [
+    "military_cap"
+   ]
+  },
+  "norden": {
+   "skin": "#F0CFB0",
+   "hair": "curly",
+   "hair_color": "#E8E0D0",
+   "shirt": "#3A5A4A",
+   "pants": "#2A2A2A",
+   "outfit": "coat"
+  },
+  "curator": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Napoleon's soldiers did *not* shoot the nose off the Sphinx.",
+   "scene": "desert",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "napoleon",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "Supposedly, they used it for target practice in 1798.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "1798",
+    "sub": "Napoleon in Egypt"
+   },
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "But in 1737, a Danish explorer, Frederic Norden, sketched the Sphinx.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "napoleon",
+     "remove": true
+    },
+    {
+     "id": "norden",
+     "x": 0.5,
+     "expr": "neutral",
+     "act": "hold",
+     "hold": {
+      "type": "scroll"
+     }
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "His drawing already shows it with no nose. Napoleon wasn't even born yet.",
+   "shot": "close",
+   "focus": "norden",
+   "stat": {
+    "text": "1737",
+    "sub": "already noseless"
+   },
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "An Egyptian historian wrote that a Sufi preacher damaged the face in 1378, in protest.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "norden",
+     "remove": true
+    },
+    {
+     "id": "curator",
+     "x": 0.5,
+     "expr": "neutral",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "And there are chisel marks. Someone pried the nose off. On purpose.",
+   "shot": "close",
+   "focus": "curator",
+   "actors": [
+    {
+     "id": "curator",
+     "expr": "suspicious"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Who did it is still argued about. But it was centuries before Napoleon.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "curator",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Send this to the friend who still blames Napoleon.",
+   "shot": "close",
+   "focus": "curator",
+   "actors": [
+    {
+     "id": "curator",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "GIZA",
+    "text": "NOT NAPOLEON",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

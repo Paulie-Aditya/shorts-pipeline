@@ -1,0 +1,192 @@
+{
+ "id": "212_thumbs_down_myth",
+ "style": "history_shorts",
+ "title": "Thumbs Down Probably Didn't Mean Death in the Arena #shorts",
+ "description": "In films, the crowd and the emperor give a thumbs down to have a defeated gladiator killed, and a thumbs up to spare him. The idea owes a lot to Jean-Léon Gérôme's 1872 painting 'Pollice Verso' (Latin for 'with a turned thumb'), which shows spectators pointing thumbs down. Roman writers such as Juvenal do mention a 'turned thumb' (pollice verso) signalling death, but they never say which way it turned. Historians and classicists such as Anthony Corbeill have argued the death sign may have been a thumb pointed up or out, like a drawn sword, and that mercy may have been shown with the thumb pressed or hidden inside the fist (pollice compresso), or by waving cloths. Nobody knows for certain, but 'thumbs down equals death' is a modern guess, not a recorded fact.\n\nSources: Anthony Corbeill, \"Nature Embodied: Gesture in Ancient Rome\" (2004); Juvenal, Satire 3; Jean-Léon Gérôme, \"Pollice Verso\" (1872), Phoenix Art Museum; Smithsonian / Live Science explainers on the gladiator thumb gesture.",
+ "tags": [
+  "gladiators",
+  "ancient rome",
+  "colosseum",
+  "history myths",
+  "roman history",
+  "thumbs up",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Thumbs up or thumbs down? 👇",
+ "cast": {
+  "glad": {
+   "skin": "#E0B890",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#8A2A2A",
+   "pants": "#6A5A4A",
+   "outfit": "armor",
+   "acc": [
+    "helmet_roman"
+   ]
+  },
+  "emperor": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#C8C8C8",
+   "shirt": "#7A2A6A",
+   "pants": "#E8E0D0",
+   "outfit": "toga",
+   "acc": [
+    "laurel"
+   ]
+  },
+  "curator": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "In the Colosseum, thumbs down probably didn't mean death.",
+   "scene": "throne_room",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "emperor",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "You've seen it in movies. The gladiator falls. The emperor turns his thumb down. Finished.",
+   "scene": "battlefield",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "emperor",
+     "remove": true
+    },
+    {
+     "id": "glad",
+     "x": 0.5,
+     "expr": "terrified",
+     "act": "kneel"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "That picture comes mostly from a famous painting from 1872. Not from Rome.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "glad",
+     "remove": true
+    },
+    {
+     "id": "curator",
+     "x": 0.5,
+     "expr": "neutral",
+     "act": "point"
+    }
+   ],
+   "stat": {
+    "text": "1872",
+    "sub": "the painting"
+   }
+  },
+  {
+   "text": "Roman writers do mention a turned thumb, meaning kill. But they never say which way it turned.",
+   "shot": "close",
+   "focus": "curator",
+   "stat": null,
+   "actors": [
+    {
+     "id": "curator",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "Some historians think death was a thumb pointing up or out. Like a sword.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "curator",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "And mercy may have been the thumb tucked inside the fist. Sword back in its sheath.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "curator",
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Nobody knows for sure. But thumbs down for death is a modern guess.",
+   "shot": "close",
+   "focus": "curator",
+   "actors": [
+    {
+     "id": "curator",
+     "expr": "neutral"
+    }
+   ]
+  },
+  {
+   "text": "Send this to the friend who gives you a thumbs down for everything.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "curator",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ANCIENT ROME",
+    "text": "WHICH WAY?",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

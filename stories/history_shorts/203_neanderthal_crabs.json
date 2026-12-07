@@ -1,0 +1,226 @@
+{
+ "id": "203_neanderthal_crabs",
+ "style": "history_shorts",
+ "title": "Neanderthals Roasted Crabs on the Beach #shorts",
+ "description": "At Gruta da Figueira Brava, a cave on the coast near Setúbal in Portugal, archaeologists found hundreds of fragments of brown crab shells (Cancer pagurus) in layers about 90,000 years old, left by Neanderthals. In a 2023 study in Frontiers in Environmental Archaeology, Mariana Nabais, Catherine Dupont and João Zilhão showed that the crabs were mostly large adults with around 200 g of meat each, probably caught in tidal pools, carried whole to the cave, and roasted on coals: some shells are blackened by heat at around 300-500°C, and there are no gnawing marks or signs of birds dropping them. Many pincer fragments were broken in ways that suggest people cracked them to get at the meat. It adds to growing evidence that Neanderthals had a broad diet, including seafood, not just big game.\n\nSources: Nabais, Dupont & Zilhão, \"The exploitation of crabs by Last Interglacial Iberian Neanderthals\", Frontiers in Environmental Archaeology (2023); Smithsonian Magazine (2023); Archaeology Magazine (2023).",
+ "tags": [
+  "neanderthals",
+  "seafood",
+  "portugal",
+  "crab",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Crab: worth the effort or not? 👇",
+ "cast": {
+  "neander": {
+   "skin": "#C8A080",
+   "hair": "long",
+   "hair_color": "#8A5A2A",
+   "shirt": "#7A5A3A",
+   "pants": "#5A4028",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "kid": {
+   "skin": "#C8A080",
+   "hair": "long",
+   "hair_color": "#8A5A2A",
+   "shirt": "#7A5A3A",
+   "pants": "#5A4028",
+   "outfit": "tunic",
+   "height": 0.8
+  },
+  "mariana": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Ninety thousand years ago, Neanderthals in Portugal were roasting *crabs*.",
+   "scene": "sea",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "neander",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "hold",
+     "hold": {
+      "type": "meat"
+     }
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In a seaside cave, archaeologists found hundreds of bits of crab shell.",
+   "scene": "cave",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "neander",
+     "remove": true
+    },
+    {
+     "id": "mariana",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "kneel"
+    }
+   ],
+   "lower": "Figueira Brava, Portugal"
+  },
+  {
+   "text": "Big ones. Brown crabs, about two hundred grams of meat each.",
+   "shot": "close",
+   "focus": "mariana",
+   "actors": [
+    {
+     "id": "mariana",
+     "expr": "shocked",
+     "act": "idle"
+    }
+   ],
+   "stat": {
+    "text": "200 g",
+    "sub": "of meat each"
+   }
+  },
+  {
+   "text": "They were caught in rock pools, and carried back whole.",
+   "scene": "sea",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "mariana",
+     "remove": true
+    },
+    {
+     "id": "neander",
+     "x": 0.4,
+     "expr": "determined",
+     "act": "walk",
+     "hold": null
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Some shells were blackened. Roasted on hot coals.",
+   "scene": "cave",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "torch",
+     "id": "fi",
+     "x": 0.5,
+     "scale": 0.6,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "neander",
+     "x": 0.3,
+     "expr": "happy"
+    },
+    {
+     "id": "kid",
+     "x": 0.72,
+     "expr": "starstruck"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "And the claws were cracked open. To get every bit of meat out.",
+   "shot": "close",
+   "focus": "kid",
+   "actors": [
+    {
+     "id": "kid",
+     "expr": "laughing"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "For a long time, Neanderthals were pictured as cavemen who only ate big game.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "fi",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "kid",
+     "remove": true
+    },
+    {
+     "id": "neander",
+     "remove": true
+    },
+    {
+     "id": "mariana",
+     "x": 0.5,
+     "expr": "neutral"
+    }
+   ]
+  },
+  {
+   "text": "Turns out, they also knew how to throw a seafood barbecue.",
+   "shot": "close",
+   "focus": "mariana",
+   "actors": [
+    {
+     "id": "mariana",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "PORTUGAL, 90,000 YEARS AGO",
+    "text": "CRAB NIGHT",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

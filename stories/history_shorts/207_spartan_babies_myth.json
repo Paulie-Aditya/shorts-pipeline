@@ -1,0 +1,188 @@
+{
+ "id": "207_spartan_babies_myth",
+ "style": "history_shorts",
+ "title": "Spartans Probably Didn't Throw Babies Off a Cliff #shorts",
+ "description": "A well-known story, from the Greek writer Plutarch (who lived around AD 46-120, centuries after Sparta's peak), says Spartan elders inspected newborns and had weak or deformed babies taken to a chasm at the foot of Mount Taygetus called the Apothetae. A pit there, the Keadas (Kaiadas) cave, was later identified as the place. When anthropologist Theodoros Pitsios (University of Athens) and his team studied bones recovered from the pit, reported in 2007, they found the remains of adolescents and adults, around 46 men aged roughly 18-35, from the 6th-5th centuries BC, likely prisoners, traitors or criminals, which ancient sources also say were thrown in. They found no bones of infants. That doesn't prove no Spartan baby was ever abandoned (infant exposure happened in many ancient societies), but the famous cliff story looks like a later legend.\n\nSources: AFP report via History News Network (2007), \"Spartans did not throw deformed babies away: researchers\"; Plutarch, Life of Lycurgus 16; Greek Reporter, \"Did the Spartans Throw Their Babies Off the Cliff?\".",
+ "tags": [
+  "sparta",
+  "spartans",
+  "ancient greece",
+  "history myths",
+  "300",
+  "greek history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Which ancient civilisation is the most overrated? 👇",
+ "cast": {
+  "spartan": {
+   "skin": "#E0B890",
+   "hair": "long",
+   "hair_color": "#5A3A22",
+   "shirt": "#8A2A2A",
+   "pants": "#6A5A4A",
+   "outfit": "armor",
+   "beard": "beard",
+   "acc": [
+    "helmet"
+   ]
+  },
+  "elder": {
+   "skin": "#E0B890",
+   "hair": "bald",
+   "hair_color": "#6A4A2A",
+   "shirt": "#E8D8B0",
+   "pants": "#C8B890",
+   "outfit": "toga",
+   "beard": "long_beard"
+  },
+  "pitsios": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#6A4A2A",
+   "shirt": "#5A7AAA",
+   "pants": "#3A3A4A",
+   "outfit": "suit",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Spartans probably didn't throw weak babies off a cliff.",
+   "scene": "mountain",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "spartan",
+     "x": 0.5,
+     "expr": "angry"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "The story comes from Plutarch, a writer who lived centuries after Sparta's glory days.",
+   "scene": "temple",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "spartan",
+     "remove": true
+    },
+    {
+     "id": "elder",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "hold",
+     "hold": {
+      "type": "scroll"
+     }
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "He wrote that babies who failed an inspection were taken to a chasm on a mountain.",
+   "shot": "close",
+   "focus": "elder",
+   "actors": [
+    {
+     "id": "elder",
+     "expr": "neutral"
+    }
+   ]
+  },
+  {
+   "text": "In the 2000s, scientists studied the bones from the pit people believed it was.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "elder",
+     "remove": true
+    },
+    {
+     "id": "pitsios",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "kneel"
+    }
+   ],
+   "sfx": [
+    "rattle"
+   ]
+  },
+  {
+   "text": "They found adults. Men, mostly eighteen to thirty-five. Likely prisoners or criminals.",
+   "shot": "close",
+   "focus": "pitsios",
+   "actors": [
+    {
+     "id": "pitsios",
+     "expr": "shocked",
+     "act": "idle"
+    }
+   ],
+   "stat": {
+    "text": "46",
+    "sub": "adults, roughly"
+   }
+  },
+  {
+   "text": "Not a single baby.",
+   "shot": "close",
+   "focus": "pitsios",
+   "stat": null,
+   "sfx": [
+    "bass_drop"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Babies were abandoned in many ancient places, so it's not that simple. But the cliff looks like legend.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "pitsios",
+     "expr": "neutral"
+    }
+   ]
+  },
+  {
+   "text": "Send this to the friend who's watched 300 one too many times.",
+   "shot": "close",
+   "focus": "pitsios",
+   "actors": [
+    {
+     "id": "pitsios",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "SPARTA",
+    "text": "NOT OFF A CLIFF",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

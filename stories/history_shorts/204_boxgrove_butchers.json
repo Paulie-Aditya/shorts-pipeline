@@ -1,0 +1,228 @@
+{
+ "id": "204_boxgrove_butchers",
+ "style": "history_shorts",
+ "title": "Half a Million Years Ago, Someone Butchered a Horse in England #shorts",
+ "description": "At Boxgrove in West Sussex, a quarry excavated in the 1980s and 1990s by a team from University College London led by Mark Roberts, archaeologists found a 'horse butchery site' about 480,000-500,000 years old. A single large horse had been cut up on an ancient shoreline. Around it lay hundreds of flint flakes from at least eight handaxes made on the spot (the flakes can be refitted like a 3D puzzle, showing where each knapper sat) and some of the oldest bone and antler hammers known in Europe. Nearby, the team found a shin bone and two teeth from early humans, usually attributed to Homo heidelbergensis, among the oldest human remains in Britain. The 2020 monograph, edited by Matt Pope, Simon Parfitt and Mark Roberts, argues the group shared the work and the meat.\n\nSources: Pope, Parfitt & Roberts (eds.), \"The Horse Butchery Site: A high resolution record of Lower Palaeolithic hominin behaviour at Boxgrove, UK\" (2020); UCL News (2020); Archaeology Magazine (2020); Natural History Museum (2020).",
+ "tags": [
+  "boxgrove",
+  "england",
+  "homo heidelbergensis",
+  "stone tools",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Would you have survived half a million years ago? 👇",
+ "cast": {
+  "a": {
+   "skin": "#8A6040",
+   "hair": "long",
+   "hair_color": "#5A3A22",
+   "shirt": "#6A4A30",
+   "pants": "#5A4028",
+   "outfit": "tunic"
+  },
+  "b": {
+   "skin": "#8A6040",
+   "hair": "long",
+   "hair_color": "#7A5A3A",
+   "shirt": "#6A4A30",
+   "pants": "#5A4028",
+   "outfit": "tunic"
+  },
+  "c": {
+   "skin": "#8A6040",
+   "hair": "long",
+   "hair_color": "#5A3A22",
+   "shirt": "#6A4A30",
+   "pants": "#5A4028",
+   "outfit": "tunic"
+  },
+  "roberts": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#6A4A2A",
+   "shirt": "#5A7AAA",
+   "pants": "#3A3A4A",
+   "outfit": "suit",
+   "acc": [
+    "glasses"
+   ],
+   "beard": "beard"
+  }
+ },
+ "lines": [
+  {
+   "text": "Half a million years ago, a group of early humans sat on an English beach and made tools.",
+   "scene": "sea",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "a",
+     "x": 0.25,
+     "expr": "determined",
+     "act": "sit"
+    },
+    {
+     "id": "b",
+     "x": 0.5,
+     "expr": "neutral",
+     "act": "sit"
+    },
+    {
+     "id": "c",
+     "x": 0.75,
+     "expr": "happy",
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "We know because, at Boxgrove in Sussex, they left behind a perfect mess.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "a",
+     "remove": true
+    },
+    {
+     "id": "b",
+     "remove": true
+    },
+    {
+     "id": "c",
+     "remove": true
+    },
+    {
+     "id": "roberts",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "kneel"
+    }
+   ],
+   "lower": "Boxgrove, England"
+  },
+  {
+   "text": "The bones of one big animal. Cut up with stone handaxes.",
+   "shot": "close",
+   "focus": "roberts",
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "And hundreds of flint chips, from at least eight handaxes made right there.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "8+",
+    "sub": "handaxes, made on the spot"
+   },
+   "actors": [
+    {
+     "id": "roberts",
+     "expr": "shocked",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "The chips fit back together like a 3D puzzle. You can see where each toolmaker sat.",
+   "scene": "sea",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "roberts",
+     "remove": true
+    },
+    {
+     "id": "a",
+     "x": 0.3,
+     "expr": "determined",
+     "act": "sit"
+    },
+    {
+     "id": "c",
+     "x": 0.7,
+     "expr": "neutral",
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "Nearby: a shin bone and two teeth. Among the oldest human remains in Britain.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "a",
+     "remove": true
+    },
+    {
+     "id": "c",
+     "remove": true
+    },
+    {
+     "id": "roberts",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "point"
+    }
+   ],
+   "stat": {
+    "text": "500,000",
+    "sub": "years, roughly"
+   },
+   "sfx": [
+    "bass_drop"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "It looks like a team effort. Someone sharpening, someone cutting, everyone eating.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null
+  },
+  {
+   "text": "Half a million years ago, dinner was already a group project.",
+   "shot": "close",
+   "focus": "roberts",
+   "actors": [
+    {
+     "id": "roberts",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ENGLAND, 500,000 YEARS AGO",
+    "text": "THE BOXGROVE CREW",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

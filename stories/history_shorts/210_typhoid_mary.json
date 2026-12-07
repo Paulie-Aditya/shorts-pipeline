@@ -1,0 +1,197 @@
+{
+ "id": "210_typhoid_mary",
+ "style": "history_shorts",
+ "title": "Typhoid Mary Never Felt Sick #shorts",
+ "description": "Mary Mallon (1869-1938), an Irish-born cook in New York, was the first person in the United States identified as a healthy carrier of typhoid fever: she had no symptoms but carried Salmonella Typhi and passed it on through the food she cooked. In 1906, sanitary engineer George Soper investigated an outbreak at a rented house in Oyster Bay, Long Island, and traced a string of outbreaks to the households where she had worked. Mallon refused to believe it and resisted testing; in 1907 she was taken to North Brother Island in New York's East River and isolated. She was released in 1910 on condition she stopped cooking, but in 1915 she was found working, under a false name, as a cook at Sloane Hospital for Women, where an outbreak had struck. She spent her last 23 years isolated on the island. She's linked to at least 51 cases and three confirmed deaths, though estimates of the real toll are higher.\n\nSources: National Geographic (2020), \"Typhoid Mary's tragic tale exposed the health impacts of 'super-spreaders'\"; History.com, \"10 Things You May Not Know About Typhoid Mary\"; Origins (Ohio State University), \"Who Was Typhoid Mary?\"; National Museum of Health and Medicine (2020).",
+ "tags": [
+  "typhoid mary",
+  "mary mallon",
+  "new york history",
+  "medical history",
+  "superspreader",
+  "history facts",
+  "history",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "Was the quarantine fair? 👇",
+ "cast": {
+  "mary": {
+   "skin": "#F2D3B8",
+   "hair": "bun",
+   "hair_color": "#6A4A2A",
+   "shirt": "#E8E0D0",
+   "pants": "#3A3A4A",
+   "outfit": "apron"
+  },
+  "soper": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#2A2A2A",
+   "pants": "#2A2A2A",
+   "outfit": "suit",
+   "acc": [
+    "tophat"
+   ]
+  },
+  "kid": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#C8A060",
+   "shirt": "#5A7AAA",
+   "pants": "#3A3A4A",
+   "outfit": "collar",
+   "height": 0.8
+  }
+ },
+ "lines": [
+  {
+   "text": "Mary Mallon never felt sick. But everywhere she cooked, people got typhoid.",
+   "scene": "palace",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "mary",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "hold",
+     "hold": {
+      "type": "cake"
+     }
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "She was a cook for rich families in New York, in the early 1900s.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "1900s",
+    "sub": "New York"
+   }
+  },
+  {
+   "text": "In 1906, investigator George Soper traced outbreaks through house after house. Same cook every time.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "mary",
+     "x": 0.3
+    },
+    {
+     "id": "soper",
+     "x": 0.7,
+     "expr": "suspicious",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "She carried the germ with no symptoms. A first, in America.",
+   "shot": "close",
+   "focus": "soper",
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "Mary didn't believe it. In 1907, she was taken to an island in New York's East River, and isolated.",
+   "scene": "sea",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "soper",
+     "remove": true
+    },
+    {
+     "id": "mary",
+     "x": 0.5,
+     "expr": "angry",
+     "hold": null
+    }
+   ],
+   "stat": {
+    "text": "1907",
+    "sub": "North Brother Island"
+   },
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "Released, she promised to stop cooking. Then she was caught cooking at a hospital, under a fake name.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "mary",
+     "x": 0.4,
+     "expr": "nervous"
+    },
+    {
+     "id": "soper",
+     "x": 0.72,
+     "expr": "angry"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "She spent her last twenty-three years on that island.",
+   "scene": "sea",
+   "shot": "close",
+   "focus": "mary",
+   "actors": [
+    {
+     "id": "soper",
+     "remove": true
+    },
+    {
+     "id": "mary",
+     "expr": "sad"
+    }
+   ],
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "text": "Linked to at least fifty-one cases. And she never felt sick a day.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "51+",
+    "sub": "cases linked"
+   }
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "NEW YORK, 1907",
+    "text": "TYPHOID MARY",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

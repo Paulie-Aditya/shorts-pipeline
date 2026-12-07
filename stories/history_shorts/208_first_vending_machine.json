@@ -1,0 +1,212 @@
+{
+ "id": "208_first_vending_machine",
+ "style": "history_shorts",
+ "title": "The First Vending Machine Sold Holy Water #shorts",
+ "description": "Around the 1st century AD, the Greek engineer Hero (Heron) of Alexandria, in Roman Egypt, described a coin-operated machine in his book Pneumatica. A worshipper dropped a coin (Hero mentions a five-drachma piece) into a slot at the top of a temple vessel. The coin fell onto a small pan on a lever; its weight tipped the lever, which opened a valve and let out a measured amount of holy water for washing before entering the temple. When the coin slid off the pan, a counterweight closed the valve. It's the oldest known description of a vending machine. Historians think the point was to stop people taking more holy water than they'd paid for. Coin-operated machines didn't appear again until the 1600s-1800s.\n\nSources: Hero of Alexandria, Pneumatica (1st century AD); Mental Floss, \"The World's First Vending Machine Dispensed Holy Water\"; Atlas Obscura, \"The History of Vending Machines Goes Back to the 1st Century\"; 99% Invisible, \"Insert Coins for Lumps of Coal\".",
+ "tags": [
+  "vending machine",
+  "hero of alexandria",
+  "ancient inventions",
+  "ancient egypt",
+  "roman history",
+  "history facts",
+  "history",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "What should a temple vending machine sell today? 👇",
+ "cast": {
+  "hero": {
+   "skin": "#E0B890",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#E8E0D0",
+   "pants": "#C8B890",
+   "outfit": "toga",
+   "beard": "beard"
+  },
+  "visitor": {
+   "skin": "#C8946A",
+   "hair": "long",
+   "hair_color": "#2A1A10",
+   "shirt": "#3A6A8A",
+   "pants": "#2A4A6A",
+   "outfit": "dress"
+  },
+  "cheat": {
+   "skin": "#C8946A",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#8A6A40",
+   "pants": "#6A5030",
+   "outfit": "tunic"
+  }
+ },
+ "lines": [
+  {
+   "text": "The first vending machine is about two thousand years old. And it sold holy water.",
+   "scene": "temple",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "id": "vm",
+     "x": 0.75,
+     "scale": 0.7,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "It was described by Hero of Alexandria, an engineer in Roman Egypt.",
+   "shot": "medium",
+   "focus": 0.5,
+   "lower": "Alexandria, Egypt",
+   "stat": {
+    "text": "1st CENTURY",
+    "sub": "AD"
+   }
+  },
+  {
+   "text": "At temples, people took holy water to wash before going in. Some took a lot more than they paid for.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "hero",
+     "remove": true
+    },
+    {
+     "id": "cheat",
+     "x": 0.45,
+     "expr": "grin",
+     "act": "reach"
+    }
+   ],
+   "sfx": [
+    "splat"
+   ]
+  },
+  {
+   "text": "So Hero's machine had a slot. Drop in a coin, and it lands on a tiny tray.",
+   "shot": "close",
+   "focus": 0.75,
+   "actors": [
+    {
+     "id": "cheat",
+     "remove": true
+    },
+    {
+     "id": "visitor",
+     "x": 0.45,
+     "expr": "happy",
+     "act": "reach"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "id": "vm",
+     "x": 0.75,
+     "scale": 0.7,
+     "silent": true
+    },
+    {
+     "type": "coin",
+     "id": "c",
+     "x": 0.75,
+     "y": -380,
+     "scale": 0.4
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "The weight tips a lever, opens a valve, and out comes a little water.",
+   "shot": "medium",
+   "focus": 0.6,
+   "sfx": [
+    "splat"
+   ]
+  },
+  {
+   "text": "The coin slides off, the lever springs back, and the water stops.",
+   "shot": "medium",
+   "focus": 0.6,
+   "props": [
+    {
+     "id": "c",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "tick"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "No coin, no water. Exactly one portion each.",
+   "shot": "close",
+   "focus": "visitor",
+   "actors": [
+    {
+     "id": "visitor",
+     "expr": "laughing"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "Two thousand years later, we're still feeding coins into machines. And still getting ripped off.",
+   "scene": "temple",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "vm",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "visitor",
+     "remove": true
+    },
+    {
+     "id": "hero",
+     "x": 0.5,
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ALEXANDRIA, 1st CENTURY",
+    "text": "INSERT COIN",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

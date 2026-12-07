@@ -1,0 +1,192 @@
+{
+ "id": "202_oldest_arrows_europe",
+ "style": "history_shorts",
+ "title": "People Were Shooting Arrows in Europe 54,000 Years Ago #shorts",
+ "description": "At Grotte Mandrin, a rock shelter in the Rhône valley of southern France, archaeologists Laure Metz, Jason Lewis and Ludovic Slimak studied stone points from a layer dated to about 54,000 years ago, left by some of the earliest Homo sapiens in Europe. Published in Science Advances in 2023, their study found impact damage on many of the points, and some were so small and light (under 10 mm wide) that experiments showed they only work as weapons when shot from a bow. That's the earliest evidence of archery in Europe, roughly 40,000 years earlier than previous evidence. No bow itself survives: wood rots, and the oldest bows found in Europe are about 11,000 years old. Neanderthals living in the same area seem not to have used bows.\n\nSources: Metz, Lewis & Slimak, \"Bow-and-arrow, technology of the first modern humans in Europe 54,000 years ago at Mandrin, France\", Science Advances 9 (2023); UConn Today (2023); Science News (2023); Smithsonian Magazine (2023).",
+ "tags": [
+  "bow and arrow",
+  "archery",
+  "grotte mandrin",
+  "france",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Bow or spear? 👇",
+ "cast": {
+  "archer": {
+   "skin": "#8A6040",
+   "hair": "long",
+   "hair_color": "#6A4A2A",
+   "shirt": "#6A4A30",
+   "pants": "#5A4028",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "neander": {
+   "skin": "#C8A080",
+   "hair": "long",
+   "hair_color": "#8A5A2A",
+   "shirt": "#7A5A3A",
+   "pants": "#5A4028",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "laure": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Fifty-four thousand years ago, someone in France was shooting *arrows*.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "archer",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In a rock shelter called Grotte Mandrin, archaeologists studied hundreds of tiny stone points.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "archer",
+     "remove": true
+    },
+    {
+     "id": "laure",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "kneel"
+    }
+   ],
+   "lower": "Grotte Mandrin, France"
+  },
+  {
+   "text": "Many had impact damage. They'd hit something, hard.",
+   "shot": "close",
+   "focus": "laure",
+   "actors": [
+    {
+     "id": "laure",
+     "expr": "shocked",
+     "act": "idle"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "Some were less than a centimetre wide. Too small and light to throw by hand.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "< 1 cm",
+    "sub": "wide"
+   }
+  },
+  {
+   "text": "In experiments, points that tiny only worked when shot from a bow.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "laure",
+     "remove": true
+    },
+    {
+     "id": "archer",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "whoosh",
+    "thud"
+   ]
+  },
+  {
+   "text": "That's about forty thousand years earlier than the oldest archery evidence before.",
+   "shot": "close",
+   "focus": "archer",
+   "stat": {
+    "text": "54,000",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "bass_drop"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "The bow itself rotted away long ago. Wood doesn't last.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "archer",
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "And the Neanderthals living nearby? No sign they ever picked one up.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "archer",
+     "x": 0.3,
+     "expr": "smug"
+    },
+    {
+     "id": "neander",
+     "x": 0.7,
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "FRANCE, 54,000 YEARS AGO",
+    "text": "THE FIRST ARCHERS",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

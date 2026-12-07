@@ -1,0 +1,220 @@
+{
+ "id": "209_nelson_brandy",
+ "style": "history_shorts",
+ "title": "Admiral Nelson Went Home Pickled in Brandy #shorts",
+ "description": "Vice-Admiral Horatio Nelson was shot and killed aboard HMS Victory at the Battle of Trafalgar on 21 October 1805, at the moment of Britain's greatest naval victory. Instead of burying him at sea, the ship's surgeon, William Beatty, preserved the body so it could be brought home for a state funeral: he placed it in a large cask (a 'leaguer') filled with brandy, later topped up with spirits of wine, to stop it decaying on the long voyage. Beatty's own account says the cask was guarded day and night. A legend says sailors secretly drilled into the cask and drank the brandy, giving rise to the phrase 'tapping the admiral', but there's no evidence for that, and the phrase seems to be older. Nelson was buried in St Paul's Cathedral on 9 January 1806.\n\nSources: William Beatty, \"The Authentic Narrative of the Death of Lord Nelson\" (1807); Royal Museums Greenwich; Naval Historical Society of Australia, \"The preservation of Horatio Lord Nelson's body\"; Wikipedia, \"Sucking the monkey\" (on the phrase 'tapping the admiral').",
+ "tags": [
+  "admiral nelson",
+  "trafalgar",
+  "royal navy",
+  "british history",
+  "weird history",
+  "napoleonic wars",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "Would you have tapped the admiral? 👇",
+ "cast": {
+  "nelson": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#C8C8C8",
+   "shirt": "#2A3A6A",
+   "pants": "#F2F2F2",
+   "outfit": "uniform",
+   "acc": [
+    "military_cap"
+   ]
+  },
+  "beatty": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#2A2A2A",
+   "pants": "#2A2A2A",
+   "outfit": "coat"
+  },
+  "sailor": {
+   "skin": "#E0B890",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#F2F2F2",
+   "pants": "#2A3A6A",
+   "outfit": "stripe",
+   "acc": [
+    "bandana"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Britain's greatest admiral sailed home in a barrel of *brandy*.",
+   "scene": "sea",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "nelson",
+     "x": 0.5,
+     "expr": "determined"
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "id": "sh",
+     "x": 0.78,
+     "scale": 0.7,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1805, Admiral Nelson won the Battle of Trafalgar. But he was shot, and died on his ship.",
+   "shot": "medium",
+   "focus": "nelson",
+   "actors": [
+    {
+     "id": "nelson",
+     "expr": "sad"
+    }
+   ],
+   "stat": {
+    "text": "1805",
+    "sub": "Trafalgar"
+   },
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "Normally, sailors were buried at sea. But Britain wanted its hero home, for a state funeral.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "nelson",
+     "remove": true
+    },
+    {
+     "id": "beatty",
+     "x": 0.45,
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "So the ship's surgeon put his body in a big wooden cask. Filled with brandy.",
+   "shot": "close",
+   "focus": "beatty",
+   "props": [
+    {
+     "type": "box",
+     "id": "cask",
+     "x": 0.72,
+     "scale": 0.75,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "splat"
+   ]
+  },
+  {
+   "text": "The alcohol stopped it decaying on the long voyage. And the cask was guarded day and night.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "sailor",
+     "x": 0.75,
+     "expr": "neutral",
+     "act": "idle"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "There's a legend that sailors secretly drilled into the cask, and drank it.",
+   "shot": "medium",
+   "focus": "sailor",
+   "actors": [
+    {
+     "id": "sailor",
+     "expr": "grin",
+     "act": "reach"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "They called it tapping the admiral. But there's no proof. And the phrase is probably older.",
+   "shot": "close",
+   "focus": "beatty",
+   "actors": [
+    {
+     "id": "sailor",
+     "remove": true
+    },
+    {
+     "id": "beatty",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "Nelson got his state funeral. Well preserved, and very well dressed for it.",
+   "scene": "temple",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "cask",
+     "remove": true
+    },
+    {
+     "id": "sh",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "beatty",
+     "remove": true
+    },
+    {
+     "id": "nelson",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "TRAFALGAR, 1805",
+    "text": "PICKLED HERO",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "id": "211_roman_concrete",
+ "style": "history_shorts",
+ "title": "Roman Concrete Can Heal Its Own Cracks #shorts",
+ "description": "Roman concrete structures such as the Pantheon (finished around AD 128, with the world's largest unreinforced concrete dome) and harbour walls have lasted about 2,000 years, while much modern concrete starts failing within decades. In a 2023 study in Science Advances, MIT's Admir Masic, Linda Seymour and colleagues examined small white lumps of lime ('lime clasts') found throughout Roman concrete, long dismissed as poor mixing. They concluded the Romans used 'hot mixing' with quicklime, which reaches high temperatures and leaves these brittle, calcium-rich clasts. When a crack forms and water gets in, the crack runs through a clast, the calcium dissolves and recrystallises as calcium carbonate, sealing the gap. In lab tests, cracked hot-mixed samples sealed themselves within about two weeks, while samples made without quicklime didn't. Volcanic ash (pozzolana) is also a key ingredient in Roman concrete's strength.\n\nSources: Seymour, Maragh, Sabatini, Di Tommaso, Weaver & Masic, \"Hot mixing: Mechanistic insights into the durability of ancient Roman concrete\", Science Advances 9 (2023); MIT News (6 Jan 2023); EurekAlert (2023).",
+ "tags": [
+  "roman concrete",
+  "ancient rome",
+  "pantheon",
+  "engineering",
+  "ancient technology",
+  "history facts",
+  "history",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "Should we build with Roman concrete again? 👇",
+ "cast": {
+  "builder": {
+   "skin": "#E0B890",
+   "hair": "short",
+   "hair_color": "#6A4A2A",
+   "shirt": "#8A6A40",
+   "pants": "#6A5030",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "masic": {
+   "skin": "#C8946A",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  },
+  "sci": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Some Roman concrete can *heal its own cracks*.",
+   "scene": "temple",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "builder",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "The Pantheon's concrete dome has stood for nearly two thousand years. Some modern concrete cracks in decades.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "~1,900",
+    "sub": "years standing"
+   }
+  },
+  {
+   "text": "In 2023, scientists at MIT looked at the little white lumps all through Roman concrete.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "builder",
+     "remove": true
+    },
+    {
+     "id": "masic",
+     "x": 0.35,
+     "expr": "suspicious",
+     "act": "point"
+    },
+    {
+     "id": "sci",
+     "x": 0.7,
+     "expr": "neutral"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "People thought they were sloppy mixing. They weren't.",
+   "shot": "close",
+   "focus": "masic",
+   "actors": [
+    {
+     "id": "masic",
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "The Romans mixed in quicklime, which gets very hot, and leaves lumps packed with calcium.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "masic",
+     "remove": true
+    },
+    {
+     "id": "sci",
+     "remove": true
+    },
+    {
+     "id": "builder",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "reach"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "When a crack forms and rain gets in, a lump dissolves, and new crystal fills the gap.",
+   "scene": "museum",
+   "shot": "close",
+   "focus": "sci",
+   "actors": [
+    {
+     "id": "builder",
+     "remove": true
+    },
+    {
+     "id": "sci",
+     "x": 0.5,
+     "expr": "starstruck"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "In tests, cracked samples sealed themselves in about two weeks.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "2 WEEKS",
+    "sub": "to self-seal"
+   },
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Two thousand years ago, the Romans built walls that fix themselves.",
+   "shot": "close",
+   "focus": "sci",
+   "stat": null,
+   "actors": [
+    {
+     "id": "sci",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ROME, 2,000 YEARS AGO",
+    "text": "SELF-HEALING",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "id": "206_franklin_kite_myth",
+ "style": "history_shorts",
+ "title": "Lightning Never Hit Ben Franklin's Kite #shorts",
+ "description": "In the popular version, Benjamin Franklin flew a kite in a thunderstorm in June 1752, lightning struck it, and he 'discovered electricity'. Electricity was already known and studied. Franklin's aim was to show that lightning is electrical. According to his own account and Joseph Priestley's, the kite was never struck: it collected electric charge from the storm clouds, and when the wet string conducted it, the loose fibres stood up and he drew sparks from a key. A direct strike would very likely have killed him. In 1753, Georg Wilhelm Richmann was killed in St Petersburg while measuring a storm's electricity with an insulated rod. Some historians even doubt Franklin did the kite experiment as described, since the only accounts are his letter and Priestley's, written later.\n\nSources: The Franklin Institute, \"Benjamin Franklin and the Kite Experiment\"; History.com (Becky Little); APS News, \"This Month in Physics History: June 1752\"; Founders Online, \"Account of the Death of Georg Richmann\".",
+ "tags": [
+  "benjamin franklin",
+  "kite experiment",
+  "electricity",
+  "lightning",
+  "history myths",
+  "founding fathers",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "What did they teach you wrong in school? 👇",
+ "cast": {
+  "franklin": {
+   "skin": "#F0CFB0",
+   "hair": "balding",
+   "hair_color": "#B8B8B8",
+   "shirt": "#6A5A3A",
+   "pants": "#3A2A1A",
+   "outfit": "coat",
+   "acc": [
+    "glasses"
+   ]
+  },
+  "son": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#6A4A2A",
+   "shirt": "#3A5A6A",
+   "pants": "#2A2A2A",
+   "outfit": "coat"
+  },
+  "curator": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Lightning never struck Ben Franklin's kite.",
+   "scene": "garden",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "franklin",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "zap",
+    "buzzer"
+   ]
+  },
+  {
+   "text": "In the cartoon version, a bolt hits the kite, zaps the key, and Franklin discovers electricity.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "franklin",
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "text": "But electricity was already known. Franklin wanted to show lightning was electricity.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "franklin",
+     "remove": true
+    },
+    {
+     "id": "curator",
+     "x": 0.5,
+     "expr": "neutral",
+     "act": "point"
+    }
+   ],
+   "stat": {
+    "text": "1752",
+    "sub": "Philadelphia"
+   }
+  },
+  {
+   "text": "According to his own account, the kite just picked up charge from the storm clouds.",
+   "scene": "garden",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "curator",
+     "remove": true
+    },
+    {
+     "id": "franklin",
+     "x": 0.35,
+     "expr": "happy"
+    },
+    {
+     "id": "son",
+     "x": 0.7,
+     "expr": "nervous"
+    }
+   ],
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "The fibres on the wet string stood up. He touched the key, and got a little spark.",
+   "shot": "close",
+   "focus": "franklin",
+   "sfx": [
+    "zap",
+    "pop"
+   ]
+  },
+  {
+   "text": "A direct hit would probably have killed him. A year later, a scientist in Russia died measuring a storm.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "franklin",
+     "remove": true
+    },
+    {
+     "id": "son",
+     "remove": true
+    },
+    {
+     "id": "curator",
+     "x": 0.5,
+     "expr": "sad"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Some historians even doubt the kite flight happened the way he told it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "curator",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "Send this to the friend who thinks Franklin invented electricity.",
+   "shot": "close",
+   "focus": "curator",
+   "actors": [
+    {
+     "id": "curator",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "PHILADELPHIA, 1752",
+    "text": "NO DIRECT HIT",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

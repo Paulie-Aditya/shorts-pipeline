@@ -1,0 +1,191 @@
+{
+ "id": "201_laetoli_footprints",
+ "style": "history_shorts",
+ "title": "These Footprints Are 3.66 Million Years Old #shorts",
+ "description": "At Laetoli in northern Tanzania, a volcano (probably Sadiman) covered the ground in fine ash about 3.66 million years ago. Rain turned it to something like wet cement, animals walked across it, and more ash buried and preserved their tracks. In 1976 Mary Leakey's team found animal prints there; in 1978, at Site G, they found a trail of footprints made by upright-walking hominins, almost certainly Australopithecus afarensis, the species of the famous 'Lucy' skeleton. The prints show a humanlike walk with a heel strike and big toe in line with the foot, long before stone tools or big brains. In 2016 more prints were found nearby (Site S), including one individual estimated to be unusually tall for the species. A separate set at Site A may belong to a different hominin, though that's debated.\n\nSources: Smithsonian National Museum of Natural History, \"Laetoli Footprint Trails\"; Masao et al., \"New footprints from Laetoli\", eLife 5 (2016); National Geographic (2021); Archaeology Magazine (2016).",
+ "tags": [
+  "laetoli",
+  "footprints",
+  "australopithecus",
+  "lucy",
+  "human evolution",
+  "prehistory",
+  "ancient humans",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "What footprints would you want to leave behind? 👇",
+ "cast": {
+  "big": {
+   "skin": "#8A6040",
+   "hair": "long",
+   "hair_color": "#5A3A22",
+   "shirt": "#6A4A30",
+   "pants": "#5A4028",
+   "outfit": "tunic",
+   "height": 1.05
+  },
+  "small": {
+   "skin": "#8A6040",
+   "hair": "long",
+   "hair_color": "#3A2010",
+   "shirt": "#6A4A30",
+   "pants": "#5A4028",
+   "outfit": "tunic",
+   "height": 0.85
+  },
+  "leakey": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#C8C8C8",
+   "shirt": "#C8B890",
+   "pants": "#8A7A5A",
+   "outfit": "vest"
+  }
+ },
+ "lines": [
+  {
+   "text": "These footprints are three point six six million years old.",
+   "scene": "outback",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "big",
+     "x": 0.4,
+     "expr": "neutral",
+     "act": "walk"
+    },
+    {
+     "id": "small",
+     "x": 0.65,
+     "expr": "neutral",
+     "act": "walk"
+    }
+   ],
+   "sfx": [
+    "step",
+    "step"
+   ]
+  },
+  {
+   "text": "In Tanzania, a volcano covered the ground in fine ash. Then rain turned it to wet cement.",
+   "shot": "medium",
+   "focus": 0.5,
+   "lower": "Laetoli, Tanzania",
+   "sfx": [
+    "rattle"
+   ]
+  },
+  {
+   "text": "Animals walked across it. And so did two or three early humans.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "big",
+     "expr": "happy"
+    },
+    {
+     "id": "small",
+     "expr": "happy"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Then more ash buried the tracks. And they waited.",
+   "shot": "wide",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "big",
+     "remove": true
+    },
+    {
+     "id": "small",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "In 1978, Mary Leakey's team found the trail.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "leakey",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "kneel"
+    }
+   ],
+   "stat": {
+    "text": "1978",
+    "sub": "Laetoli"
+   },
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "They walked on two legs. Heel first, big toe in line. Like us.",
+   "shot": "close",
+   "focus": "leakey",
+   "stat": null,
+   "actors": [
+    {
+     "id": "leakey",
+     "expr": "shocked",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "They were probably the same species as Lucy. Tiny brains, no stone tools. But walking upright.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "3.66 MILLION",
+    "sub": "years old"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "The oldest steps we can still see. Pressed in mud, on an ordinary day.",
+   "shot": "close",
+   "focus": "leakey",
+   "stat": null,
+   "actors": [
+    {
+     "id": "leakey",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "TANZANIA, 3.66 MILLION YEARS AGO",
+    "text": "THE FIRST STEPS",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}
