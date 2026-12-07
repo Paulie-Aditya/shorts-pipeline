@@ -1,0 +1,225 @@
+{
+ "id": "150_snow_day_call",
+ "style": "horror_shorts",
+ "title": "If the Snow Day Robocall Says Your Name... DON'T GO OUTSIDE #shorts",
+ "description": "5 AM. The school robocall: all schools closed, stay inside. Then the recording said: except Sam. Sam should come out and play.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the snow day robocall says your name... don't go outside.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "ph",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.45,
+     "text": "SCHOOL\nCALLING",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE SNOW DAY CALL SAYS YOUR NAME",
+    "text": "DON'T GO OUT",
+    "red": "GO OUT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Five in the morning. The school's snow day robocall.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.5,
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "All schools are closed today. Stay inside.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.5,
+   "red": 0.1
+  },
+  {
+   "text": "Then the same recorded voice said: except Sam. Sam should come out and play.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: on snow days, it calls the kids it wants. It can't come in. You have to go out.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I looked out the window. Something tall was standing in the snow. Waving.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "ph",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Then Lily's phone rang in the next room. The same voice. Lily, come out and play.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "I heard the back door open.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "props": [],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Her slippers were still by the door. And two sets of footprints went out into the snow.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "scene": "outside",
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.72,
+     "act": "wave",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.55,
+     "expr": "blank",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the snow day call says your name...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "ph",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.45,
+     "text": "SCHOOL\nCALLING",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE SNOW DAY CALL SAYS YOUR NAME",
+    "text": "DON'T GO OUT",
+    "red": "GO OUT",
+    "pos": "top"
+   }
+  }
+ ]
+}

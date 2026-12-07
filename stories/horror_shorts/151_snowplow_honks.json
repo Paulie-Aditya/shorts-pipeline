@@ -1,0 +1,232 @@
+{
+ "id": "151_snowplow_honks",
+ "style": "horror_shorts",
+ "title": "If the Snowplow Honks Once for Each of You at 3 AM... DON'T OPEN THE DOOR #shorts",
+ "description": "3 AM. A snowplow stopped outside our house, engine running, orange lights in every window. Then it honked four times. Once for each of us.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the snowplow honks once for each of you at 3 AM... don't open the door.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared",
+     "look": "right"
+    }
+   ],
+   "red": 0.15,
+   "card": {
+    "top": "IF THE PLOW HONKS FOR EACH OF YOU",
+    "text": "DON'T OPEN THE DOOR",
+    "red": "OPEN THE DOOR",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Three in the morning. A snowplow stopped outside our house. Engine running.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "sfx": [
+    "rattle"
+   ]
+  },
+  {
+   "text": "Orange lights in every window. Then it honked. Four times.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "red": 0.25,
+   "sfx": [
+    "honk"
+   ]
+  },
+  {
+   "text": "Once for each of us.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it only stops where someone extra is living. It honks to count you.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Then it honked again. Five times.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.6,
+     "expr": "scared",
+     "silent_enter": true
+    },
+    {
+     "id": "mom",
+     "x": 0.8,
+     "expr": "scared",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "hn",
+     "x": 0.42,
+     "y": -575,
+     "scale": 0.35,
+     "text": "HONKS: {n}",
+     "count_from": 1,
+     "count_to": 5,
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "honk"
+   ]
+  },
+  {
+   "text": "Behind us, on the stairs, someone was putting on boots.",
+   "scene": "staircase",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.7,
+   "props": [],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    },
+    {
+     "id": "dad",
+     "x": 0.5,
+     "expr": "terrified"
+    },
+    {
+     "id": "mom",
+     "x": 0.7,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "Don't turn around. Let it leave.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.7,
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.3,
+   "who": "dad"
+  },
+  {
+   "text": "The door shut. The plow drove away. And Mom was gone, but her boots were still by the door.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "front_door",
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.75,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    },
+    {
+     "id": "dad",
+     "x": 0.5,
+     "expr": "terrified"
+    },
+    {
+     "id": "it",
+     "x": 0.72,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "So if the snowplow honks once for each of you...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE PLOW HONKS FOR EACH OF YOU",
+    "text": "DON'T OPEN THE DOOR",
+    "red": "OPEN THE DOOR",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "id": "147_new_calendar",
+ "style": "horror_shorts",
+ "title": "If the New Calendar Fills In Tomorrow by Itself... DON'T READ AHEAD #shorts",
+ "description": "Mom hung the new calendar on January first. Every square was blank. The next morning, tomorrow's square had writing on it. It was always right.",
+ "tags": [
+  "new year horror",
+  "new years",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the new calendar fills in tomorrow by itself... don't read ahead.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "cal",
+     "x": 0.66,
+     "y": -420,
+     "scale": 0.45,
+     "text": "JANUARY",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE CALENDAR WRITES ITSELF",
+    "text": "DON'T READ AHEAD",
+    "red": "READ AHEAD",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "On January first, Mom hung up the new calendar. Every square was blank.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4
+  },
+  {
+   "text": "Next morning, tomorrow's square had writing on it. Dad burns the toast.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "screen",
+     "id": "cal",
+     "x": 0.66,
+     "y": -420,
+     "scale": 0.45,
+     "text": "JAN 3:\nTOAST BURNS",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "He did. And every day after, the next square was always right.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "Rule: it only writes one day ahead. Look further, and you see what it's planning.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily flipped ahead to February. Every square was blank. Except one.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.55,
+     "expr": "confused",
+     "act": "reach",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "February second: it moves in.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.6,
+   "red": 0.2,
+   "props": [
+    {
+     "type": "screen",
+     "id": "cal",
+     "x": 0.66,
+     "y": -420,
+     "scale": 0.45,
+     "text": "FEB 2:\nIT MOVES IN",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Mom tore the calendar off the wall and threw it in the trash.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.75,
+     "expr": "angry",
+     "act": "shake",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.5,
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "This morning, it was back on the wall. Open to February. And today's square is circled.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.85,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "mom",
+     "x": 0.65,
+     "expr": "terrified"
+    },
+    {
+     "id": "sis",
+     "x": 0.45,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the new calendar fills in tomorrow...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "cal",
+     "x": 0.66,
+     "y": -420,
+     "scale": 0.45,
+     "text": "JANUARY",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE CALENDAR WRITES ITSELF",
+    "text": "DON'T READ AHEAD",
+    "red": "READ AHEAD",
+    "pos": "top"
+   }
+  }
+ ]
+}

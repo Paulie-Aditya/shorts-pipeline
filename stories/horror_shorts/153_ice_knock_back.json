@@ -1,0 +1,215 @@
+{
+ "id": "153_ice_knock_back",
+ "style": "horror_shorts",
+ "title": "If Something Knocks Under the Frozen Pond... DON'T KNOCK BACK #shorts",
+ "description": "We went skating on the frozen pond behind Grandma's house. Under my skates, something knocked. Twice. Right where I was standing.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If something knocks under the frozen pond... don't knock back.",
+   "scene": "outside",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "card": {
+    "top": "IF THE ICE KNOCKS FROM BELOW",
+    "text": "DON'T KNOCK BACK",
+    "red": "KNOCK BACK",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "We went skating on the frozen pond behind Grandma's house.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.62,
+     "expr": "happy",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Under my skates, something knocked. Twice.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "knock",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Right where I was standing. From under the ice.",
+   "shot": "close",
+   "focus": 0.45,
+   "dark": 0.55,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: it knocks to find out who's listening. If you knock back, it knows where to come up.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily laughed, got down on her knees, and knocked back. Twice.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.6,
+     "expr": "smug",
+     "act": "kneel"
+    }
+   ],
+   "sfx": [
+    "knock"
+   ]
+  },
+  {
+   "text": "Then a long crack ran across the ice. Straight towards her.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "I grabbed her and pulled. We didn't stop running until we reached the house.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified",
+     "act": "run"
+    },
+    {
+     "id": "sis",
+     "x": 0.6,
+     "expr": "terrified",
+     "act": "run"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "That night, from under the floor, something knocked twice.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "bedroom",
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.45,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.75,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.45,
+     "expr": "terrified",
+     "act": "sit"
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if something knocks under the ice...",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE ICE KNOCKS FROM BELOW",
+    "text": "DON'T KNOCK BACK",
+    "red": "KNOCK BACK",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "id": "148_pipes_knock_count",
+ "style": "horror_shorts",
+ "title": "If the Frozen Pipes Knock Once for Everyone in the House... DON'T COUNT THEM #shorts",
+ "description": "Since the pipes froze, they knock every night. Always three times. Mom, Dad, me. Lily was at Grandma's last night. The pipes knocked four times.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "sis2": {
+   "skin": "#FFFFFF",
+   "hair": "ponytail",
+   "hair_color": "#C8C8C8",
+   "shirt": "#F0F0F0",
+   "pants": "#DADADA",
+   "size": 0.8,
+   "voice": "af_sky"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the frozen pipes knock once for everyone in the house... don't count them.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "confused",
+     "act": "sit",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE PIPES KNOCK FOR EACH OF YOU",
+    "text": "DON'T COUNT THEM",
+    "red": "COUNT THEM",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Since the pipes froze, they knock every night. Always three times.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "sfx": [
+    "knock"
+   ]
+  },
+  {
+   "text": "Mom. Dad. Me. Lily was at Grandma's.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "Rule: it knocks once for everyone in the house. If the count goes up, something got in.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Last night, it knocked four times.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "screen",
+     "id": "kn",
+     "x": 0.65,
+     "y": -460,
+     "scale": 0.4,
+     "text": "KNOCKS: {n}",
+     "count_from": 1,
+     "count_to": 4,
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "knock",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Dad went down to the basement with a flashlight. He said there was nothing there.",
+   "scene": "basement",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "props": [],
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.5,
+     "expr": "scared",
+     "act": "hold",
+     "hold": {
+      "type": "torch"
+     }
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Then the pipes knocked again. One. Two. Three. Four. Five.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.7,
+   "props": [
+    {
+     "type": "screen",
+     "id": "kn",
+     "x": 0.7,
+     "y": -560,
+     "scale": 0.4,
+     "text": "KNOCKS: 5",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "knock",
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Dad came running up the stairs, white as the snow.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "props": [],
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.55,
+     "expr": "terrified",
+     "hold": null
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Because Lily was standing right behind him.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis2",
+     "x": 0.78,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.55,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the frozen pipes knock once for each of you...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "confused",
+     "act": "sit",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE PIPES KNOCK FOR EACH OF YOU",
+    "text": "DON'T COUNT THEM",
+    "red": "COUNT THEM",
+    "pos": "top"
+   }
+  }
+ ]
+}

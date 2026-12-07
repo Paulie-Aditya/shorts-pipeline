@@ -1,0 +1,246 @@
+{
+ "id": "145_coat_too_many",
+ "style": "horror_shorts",
+ "title": "If There's One More Coat Than Guests After the Party... DON'T ASK WHOSE IT IS #shorts",
+ "description": "Mom counted twelve guests in at her New Year's party. At one in the morning, all twelve went home. There was still one coat on the bed.",
+ "tags": [
+  "new year horror",
+  "new years",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If there's one more coat than guests after the party... don't ask whose it is.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.62,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "ct",
+     "x": 0.62,
+     "y": -430,
+     "scale": 0.45,
+     "text": "GUESTS: 12\nCOATS: 13",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THERE'S ONE COAT TOO MANY",
+    "text": "DON'T ASK WHOSE",
+    "red": "ASK WHOSE",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Mom's New Year's party. Twelve guests. She counted every one of them in.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "At one in the morning, all twelve went home. There was still one coat on the bed.",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "screen",
+     "id": "ct",
+     "x": 0.62,
+     "y": -430,
+     "scale": 0.45,
+     "text": "COATS LEFT: 1",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Long. Black. And cold, like it had never been inside.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "Rule: it comes in with the crowd. It only leaves with whoever asks about its coat.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Whose coat is this?",
+   "shot": "medium",
+   "focus": "dad",
+   "dark": 0.5,
+   "props": [
+    {
+     "id": "ct",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.62,
+     "expr": "confused",
+     "act": "point",
+     "silent_enter": true
+    }
+   ],
+   "who": "dad"
+  },
+  {
+   "text": "Nobody answered. Then, from upstairs, someone said: mine.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "red": 0.2,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Slow footsteps came down the stairs. Dad couldn't let go of the coat.",
+   "scene": "staircase",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.6,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "It put the coat around his shoulders, and walked him out into the snow.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.78,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.58,
+     "expr": "blank"
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if there's one coat too many after the party...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.62,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "ct",
+     "x": 0.62,
+     "y": -430,
+     "scale": 0.45,
+     "text": "GUESTS: 12\nCOATS: 13",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE'S ONE COAT TOO MANY",
+    "text": "DON'T ASK WHOSE",
+    "red": "ASK WHOSE",
+    "pos": "top"
+   }
+  }
+ ]
+}

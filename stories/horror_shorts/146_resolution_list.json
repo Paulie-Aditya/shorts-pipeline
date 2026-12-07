@@ -1,0 +1,226 @@
+{
+ "id": "146_resolution_list",
+ "style": "horror_shorts",
+ "title": "If Your Resolution List Has One You Didn't Write... DON'T CROSS IT OUT #shorts",
+ "description": "We all stuck our New Year's resolutions on the fridge. Mine had a third one I didn't write, in handwriting nobody in the house has: let it in.",
+ "tags": [
+  "new year horror",
+  "new years",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "sis2": {
+   "skin": "#FFFFFF",
+   "hair": "ponytail",
+   "hair_color": "#C8C8C8",
+   "shirt": "#F0F0F0",
+   "pants": "#DADADA",
+   "size": 0.8,
+   "voice": "af_sky"
+  }
+ },
+ "lines": [
+  {
+   "text": "If your resolution list has one you didn't write... don't cross it out.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "rl",
+     "x": 0.66,
+     "y": -420,
+     "scale": 0.45,
+     "text": "1. READ MORE\n2. BE NICE\n3. LET IT IN",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF YOUR LIST HAS AN EXTRA LINE",
+    "text": "DON'T CROSS IT OUT",
+    "red": "CROSS IT OUT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "We all stuck our New Year's resolutions on the fridge.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4
+  },
+  {
+   "text": "Mine said: read more. Be nicer to Lily.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.45
+  },
+  {
+   "text": "And a third one, in handwriting nobody in our house has. Let it in.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.5,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: whatever writes on your list wants it kept. Cross it out, and it keeps you instead.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily laughed, grabbed a marker, and crossed it out.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "reach",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "In the morning, Lily's list had changed. Just one line now, in that same handwriting.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "rl",
+     "x": 0.66,
+     "y": -420,
+     "scale": 0.45,
+     "text": "LILY:\n1. STAY",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Stay.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Lily doesn't leave her room now. She just sits there, smiling. Keeping her resolution.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "scene": "bedroom",
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.6,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "sis",
+     "remove": true
+    },
+    {
+     "id": "sis2",
+     "x": 0.6,
+     "expr": "grin",
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if your resolutions have one you didn't write...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "rl",
+     "x": 0.66,
+     "y": -420,
+     "scale": 0.45,
+     "text": "1. READ MORE\n2. BE NICE\n3. LET IT IN",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF YOUR LIST HAS AN EXTRA LINE",
+    "text": "DON'T CROSS IT OUT",
+    "red": "CROSS IT OUT",
+    "pos": "top"
+   }
+  }
+ ]
+}

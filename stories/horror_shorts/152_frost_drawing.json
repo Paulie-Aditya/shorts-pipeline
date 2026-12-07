@@ -1,0 +1,216 @@
+{
+ "id": "152_frost_drawing",
+ "style": "horror_shorts",
+ "title": "If the Frost on Your Window Draws Your Family... DON'T COUNT THE FIGURES #shorts",
+ "description": "This morning there was a drawing in the frost on my window. On the inside. Four stick figures, holding hands. Our family. The next morning, there were five.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the frost on your window draws your family... don't count the figures.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "fr",
+     "x": 0.68,
+     "y": -430,
+     "scale": 0.45,
+     "text": "FROST:\n4 FIGURES",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE FROST DRAWS YOUR FAMILY",
+    "text": "DON'T COUNT THEM",
+    "red": "COUNT THEM",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "This morning, there was a drawing in the frost on my window. On the inside.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.45,
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Four stick figures, holding hands. Mom. Dad. Lily. Me.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.5
+  },
+  {
+   "text": "Lily swore she didn't draw it. She can't even reach my window.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.55,
+     "expr": "confused",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "Rule: it draws who lives in the house. Count the figures, and it knows you've noticed it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Next morning, I counted. Five figures.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "fr",
+     "x": 0.68,
+     "y": -430,
+     "scale": 0.45,
+     "text": "FROST:\n5 FIGURES",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "The fifth was taller than Dad. And it wasn't holding hands. It was standing behind me.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then my breath fogged up. In a warm room.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "I didn't turn around. I just watched the fifth figure in the frost raise its hand.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.55,
+     "act": "reach",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the frost draws your family...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "fr",
+     "x": 0.68,
+     "y": -430,
+     "scale": 0.45,
+     "text": "FROST:\n4 FIGURES",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE FROST DRAWS YOUR FAMILY",
+    "text": "DON'T COUNT THEM",
+    "red": "COUNT THEM",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "id": "149_tree_came_back",
+ "style": "horror_shorts",
+ "title": "If the Christmas Tree You Threw Out Is Back Inside... DON'T PLUG IN THE LIGHTS #shorts",
+ "description": "Dad dragged the Christmas tree out to the curb on January second. The next morning it was standing in the living room again. Wet needles all the way from the front door.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the Christmas tree you threw out is back inside... don't plug in the lights.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.7,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star",
+     "lights": false
+    }
+   ],
+   "card": {
+    "top": "IF THE OLD TREE COMES BACK",
+    "text": "DON'T PLUG IT IN",
+    "red": "PLUG IT IN",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "On January second, Dad dragged the Christmas tree out to the curb.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Next morning, it was back in the living room. In its old spot.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.5,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Wet needles, all the way from the front door. Like it had walked.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule: it won't leave alone. Light it up, and it picks who goes with it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily plugged the lights in. Just to see.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.7,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star",
+     "lights": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.45,
+     "expr": "smug",
+     "act": "reach",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "text": "Every bulb flickered, then turned dark. Except the ones facing Dad.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.88,
+     "expr": "confused",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "That night, I heard the front door. And something heavy being dragged.",
+   "scene": "hallway",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "props": [],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "creak",
+    "thud"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "The tree was back at the curb. Dad's bed was empty. And the needles led out into the snow.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "scene": "outside",
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.75,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star",
+     "lights": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.55,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the Christmas tree comes back inside...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.7,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star",
+     "lights": false
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE OLD TREE COMES BACK",
+    "text": "DON'T PLUG IT IN",
+    "red": "PLUG IT IN",
+    "pos": "top"
+   }
+  }
+ ]
+}

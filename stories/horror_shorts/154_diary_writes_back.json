@@ -1,0 +1,233 @@
+{
+ "id": "154_diary_writes_back",
+ "style": "horror_shorts",
+ "title": "If Your New Diary Writes Back... DON'T TELL IT YOUR SECRETS #shorts",
+ "description": "Lily got a diary for Christmas. On January first she wrote: Dear diary, nobody listens to me. The next morning, under it, in grey pencil: I do.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If your new diary writes back... don't tell it your secrets.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.3,
+     "expr": "happy",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "dy",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.45,
+     "text": "DEAR DIARY",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF YOUR NEW DIARY WRITES BACK",
+    "text": "DON'T TELL IT",
+    "red": "TELL IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Lily got a diary for Christmas.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4
+  },
+  {
+   "text": "On January first, she wrote: Dear diary, nobody in this house listens to me.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.45
+  },
+  {
+   "text": "Next morning, under it, in grey pencil: I do.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "dy",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.45,
+     "text": "I DO.",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it listens to everything you write. Give it a secret, and it has something to trade.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Every night, Lily wrote. And every morning, it wrote back. She stopped talking to us.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "I snuck in and read the last page. She'd told it which window doesn't lock.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "expr": "terrified",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "dy",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.45,
+     "text": "WHICH WINDOW?",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Under it, in grey pencil: thank you. Tonight.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.65,
+   "red": 0.2,
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "At midnight, Lily's window slid open. And she was smiling, holding it open.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "props": [
+    {
+     "id": "dy",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.82,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.55,
+     "expr": "grin",
+     "act": "reach"
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if your new diary writes back...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.3,
+     "expr": "happy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "dy",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.45,
+     "text": "DEAR DIARY",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF YOUR NEW DIARY WRITES BACK",
+    "text": "DON'T TELL IT",
+    "red": "TELL IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

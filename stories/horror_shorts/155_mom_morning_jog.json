@@ -1,0 +1,273 @@
+{
+ "id": "155_mom_morning_jog",
+ "style": "horror_shorts",
+ "title": "If Mom Goes Jogging at 5 AM but She's Still in Bed... DON'T LET THE JOGGER BACK IN #shorts",
+ "description": "Mom's New Year's resolution: a jog every morning at 5 AM. I hear the front door close every day. Today I went into her room at 5:15. She was asleep in bed.",
+ "tags": [
+  "new year horror",
+  "new years",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "mom2": {
+   "skin": "#FFFFFF",
+   "hair": "bob",
+   "hair_color": "#BDBDBD",
+   "shirt": "#EEEEEE",
+   "outfit": "dress",
+   "pants": "#E0E0E0",
+   "voice": "af_nicole"
+  }
+ },
+ "lines": [
+  {
+   "text": "If Mom goes jogging at 5 AM but she's still in bed... don't let the jogger back in.",
+   "scene": "front_door",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.68,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "card": {
+    "top": "IF MOM JOGS BUT SHE'S STILL IN BED",
+    "text": "DON'T LET IT IN",
+    "red": "LET IT IN",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Mom's New Year's resolution: a jog every morning. Five AM.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.6,
+     "expr": "happy",
+     "act": "run",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Every morning, I hear the front door close behind her.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "mom",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "Today, at five fifteen, I went into her room. Mom was asleep in bed.",
+   "scene": "bedroom",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.6,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.6,
+     "expr": "sleepy",
+     "act": "sleep"
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it learns your routine. If you let it back in, it keeps the routine. And the house.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "At six, the doorbell rang. Mom's voice, out of breath: I forgot my key, sweetie.",
+   "scene": "front_door",
+   "shot": "medium",
+   "focus": 0.68,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.68,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "doorbell"
+   ]
+  },
+  {
+   "text": "I ran back upstairs. Mom's bed was empty. Still warm.",
+   "scene": "bedroom",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.6,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Downstairs, I heard the front door open. And Dad say: good run, honey?",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "She was in the kitchen, making breakfast. Still out of breath. She hasn't blinked since.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "scene": "kitchen",
+   "props": [],
+   "actors": [
+    {
+     "id": "mom2",
+     "x": 0.6,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.8,
+     "expr": "happy",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if Mom goes jogging but she's still in bed...",
+   "scene": "front_door",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.68,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF MOM JOGS BUT SHE'S STILL IN BED",
+    "text": "DON'T LET IT IN",
+    "red": "LET IT IN",
+    "pos": "top"
+   }
+  }
+ ]
+}

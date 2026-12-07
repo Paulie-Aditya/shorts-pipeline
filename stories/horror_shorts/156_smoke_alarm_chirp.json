@@ -1,0 +1,215 @@
+{
+ "id": "156_smoke_alarm_chirp",
+ "style": "horror_shorts",
+ "title": "If the Smoke Alarm Chirps at 3 AM... DON'T TAKE THE BATTERY OUT #shorts",
+ "description": "Every night at 3 AM, the hallway smoke alarm chirps. Once a minute. Dad says it's the battery. But last night, between chirps, I heard it whisper.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the smoke alarm chirps at 3 AM... don't take the battery out.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy"
+    }
+   ],
+   "props": [
+    {
+     "type": "clock",
+     "id": "ck",
+     "x": 0.7,
+     "y": -520,
+     "scale": 0.4,
+     "silent": true,
+     "time": "3:00"
+    }
+   ],
+   "card": {
+    "top": "IF THE ALARM CHIRPS AT 3 AM",
+    "text": "LEAVE THE BATTERY",
+    "red": "BATTERY",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every night at three AM, the hallway smoke alarm chirps. Once a minute.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Dad says it's the battery. But last night, between the chirps, it whispered.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Rule: the chirp isn't a warning. It's the only thing keeping something inside the ceiling.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad got the ladder, and pulled the battery out.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.6,
+     "expr": "angry",
+     "act": "reach",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "Silence. For one minute.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "smug"
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Then a chirp. From inside the wall. Then another, closer. Moving along the ceiling.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "ding",
+    "creak"
+   ]
+  },
+  {
+   "text": "The last chirp came from right above Dad's head.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.7,
+   "red": 0.2,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "ding",
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Dad looked up. And something in the ceiling looked back down.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.6,
+     "act": "float",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.6,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the smoke alarm chirps at 3 AM...",
+   "scene": "hallway",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "clock",
+     "id": "ck",
+     "x": 0.7,
+     "y": -520,
+     "scale": 0.4,
+     "silent": true,
+     "time": "3:00"
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE ALARM CHIRPS AT 3 AM",
+    "text": "LEAVE THE BATTERY",
+    "red": "BATTERY",
+    "pos": "top"
+   }
+  }
+ ]
+}
