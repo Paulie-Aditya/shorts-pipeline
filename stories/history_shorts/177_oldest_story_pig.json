@@ -1,0 +1,202 @@
+{
+ "id": "177_oldest_story_pig",
+ "style": "history_shorts",
+ "title": "The Oldest Story Ever Painted Is About a Pig #shorts",
+ "description": "In a limestone cave called Leang Karampuang on the island of Sulawesi, Indonesia, there's a painting in red pigment of three human-like figures around a wild pig. In 2024, a team led by Adhi Agus Oktaviana, Maxime Aubert and Adam Brumm (Griffith University, Southern Cross University and Indonesia's BRIN) dated mineral crusts that formed on top of the paint using laser-ablation uranium-series dating: the painting is at least 51,200 years old (a minimum age). It's the oldest known figurative cave art and the oldest known scene that seems to tell a story, older than famous European cave art; older hand stencils and abstract marks exist elsewhere. Some of the figures may be part-animal. What the story was, we can only guess: probably a hunt.\n\nSources: Oktaviana et al., \"Narrative cave art in Indonesia by 51,200 years ago\", Nature 631 (2024); Griffith University (2024); Smithsonian Magazine (2024); Live Science (2024).",
+ "tags": [
+  "cave art",
+  "sulawesi",
+  "indonesia",
+  "oldest art",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "What story would you paint on a cave wall? 👇",
+ "cast": {
+  "painter": {
+   "skin": "#8A6040",
+   "hair": "long",
+   "hair_color": "#2A1A10",
+   "shirt": "#6A4A30",
+   "pants": "#5A4028",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "hunter": {
+   "skin": "#8A6040",
+   "hair": "long",
+   "hair_color": "#3A2010",
+   "shirt": "#6A4A30",
+   "pants": "#5A4028",
+   "outfit": "tunic"
+  },
+  "pig": {
+   "type": "dog",
+   "breed": "pig",
+   "skin": "#8A5A4A",
+   "size": 1.1
+  },
+  "sci": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "The oldest story ever painted is about a *pig*.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "painter",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "On the island of Sulawesi, in Indonesia, there's a cave with a red painting on its wall.",
+   "shot": "medium",
+   "focus": 0.5,
+   "lower": "Sulawesi, Indonesia"
+  },
+  {
+   "text": "Three human-like figures, gathered around a wild pig.",
+   "scene": "wheat_field",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "painter",
+     "remove": true
+    },
+    {
+     "id": "hunter",
+     "x": 0.25,
+     "expr": "determined",
+     "act": "point"
+    },
+    {
+     "id": "pig",
+     "x": 0.6,
+     "act": "run"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "In 2024, scientists dated the thin crust of minerals that grew over the paint.",
+   "scene": "cave",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "hunter",
+     "remove": true
+    },
+    {
+     "id": "pig",
+     "remove": true
+    },
+    {
+     "id": "sci",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "kneel"
+    }
+   ],
+   "stat": {
+    "text": "2024",
+    "sub": "dated"
+   }
+  },
+  {
+   "text": "The painting is at least fifty-one thousand years old.",
+   "shot": "close",
+   "focus": "sci",
+   "actors": [
+    {
+     "id": "sci",
+     "expr": "shocked",
+     "act": "idle"
+    }
+   ],
+   "stat": {
+    "text": "51,200",
+    "sub": "years, at least"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Older than the famous cave paintings of Europe. By tens of thousands of years.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "And it's not just a picture. It's a scene. Someone is doing something, to something. A story.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "sci",
+     "remove": true
+    },
+    {
+     "id": "painter",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "point"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "We'll never know how it ended. But fifty thousand years ago, someone wanted to tell us about a pig.",
+   "shot": "close",
+   "focus": "painter",
+   "actors": [
+    {
+     "id": "painter",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "SULAWESI, 51,200 YEARS AGO",
+    "text": "THE PIG STORY",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

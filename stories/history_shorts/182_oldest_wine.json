@@ -1,0 +1,197 @@
+{
+ "id": "182_oldest_wine",
+ "style": "history_shorts",
+ "title": "People Were Making Wine 8,000 Years Ago #shorts",
+ "description": "At Gadachrili Gora and Shulaveris Gora, two Neolithic villages south of Tbilisi in Georgia (the country), archaeologists found pieces of large clay jars, some decorated with what may be clusters of grapes. A 2017 study in PNAS led by Patrick McGovern (University of Pennsylvania Museum) with Georgian and Canadian colleagues found tartaric acid, the chemical fingerprint of grapes and wine, along with other organic acids, in residues inside the jars, dated to about 6000-5800 BC: roughly 8,000 years ago, the oldest known evidence of grape wine. Grape pollen and starch from the site suggest grapes were growing nearby. The previous oldest evidence came from the Zagros Mountains in Iran, a few centuries later. Georgians still ferment wine in big clay jars called qvevri, buried in the ground.\n\nSources: McGovern et al., \"Early Neolithic wine of Georgia in the South Caucasus\", PNAS 114 (2017); Smithsonian Magazine (2017); National Geographic (2017); University of Toronto (2017).",
+ "tags": [
+  "oldest wine",
+  "georgia",
+  "neolithic",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "food history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "What's the oldest thing you've ever eaten or drunk? 👇",
+ "cast": {
+  "farmer": {
+   "skin": "#E0B890",
+   "hair": "long",
+   "hair_color": "#2A1A10",
+   "shirt": "#9A7A50",
+   "pants": "#5A4028",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "farmer2": {
+   "skin": "#E0B890",
+   "hair": "long",
+   "hair_color": "#2A1A10",
+   "shirt": "#8A5A3A",
+   "pants": "#5A4028",
+   "outfit": "dress"
+  },
+  "mcgovern": {
+   "skin": "#F0CFB0",
+   "hair": "balding",
+   "hair_color": "#D8D8D8",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "beard": "beard",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "People were making wine eight thousand years ago.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "cheer"
+    }
+   ],
+   "stat": {
+    "text": "8,000",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In the country of Georgia, archaeologists dug up pieces of big clay jars from an early farming village.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "farmer",
+     "remove": true
+    },
+    {
+     "id": "mcgovern",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "kneel"
+    }
+   ],
+   "lower": "Gadachrili Gora, Georgia",
+   "stat": null,
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "Some were decorated with little bumps that might be bunches of grapes.",
+   "shot": "close",
+   "focus": "mcgovern",
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Scientists tested the gunk inside. They found tartaric acid, the chemical fingerprint of grape wine.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "mcgovern",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "The jars were about eight thousand years old. The oldest known wine in the world.",
+   "shot": "close",
+   "focus": "mcgovern",
+   "stat": {
+    "text": "~6000 BC",
+    "sub": "oldest wine"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Older than writing. Older than the wheel.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "mcgovern",
+     "remove": true
+    },
+    {
+     "id": "farmer",
+     "x": 0.35,
+     "expr": "smug"
+    },
+    {
+     "id": "farmer2",
+     "x": 0.68,
+     "expr": "happy"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "And Georgians still make wine in huge clay jars, buried in the ground. A tradition that might go all the way back.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "farmer",
+     "expr": "happy"
+    },
+    {
+     "id": "farmer2",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Eight thousand years, and people still haven't found a better use for grapes.",
+   "shot": "close",
+   "focus": "farmer",
+   "actors": [
+    {
+     "id": "farmer",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "GEORGIA, 8,000 YEARS AGO",
+    "text": "THE FIRST WINE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

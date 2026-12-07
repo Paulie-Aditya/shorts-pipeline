@@ -1,0 +1,206 @@
+{
+ "id": "181_bluetooth_king",
+ "style": "history_shorts",
+ "title": "Bluetooth Is Named After a Viking King #shorts",
+ "description": "In the late 1990s, engineers from Intel, Ericsson and Nokia were working together on a short-range wireless standard. Intel's Jim Kardach, who'd been reading about Vikings, suggested the code name \"Bluetooth\" after Harald \"Bluetooth\" Gormsson, a 10th-century king of Denmark (died c. 985) who united Denmark and much of Norway, just as the new technology would unite PCs and phones. The name was meant to be temporary, but the alternatives (\"RadioWire\", \"PAN\") had problems, and it stuck when the standard launched in 1998-99. The logo is a bind-rune combining Harald's initials in Younger Futhark runes: ᚼ (Hagall, H) and ᛒ (Bjarkan, B). Nobody is quite sure why Harald was called Bluetooth; one theory is that he had a dead tooth that looked blue-grey.\n\nSources: Bluetooth SIG, \"The story behind how Bluetooth technology got its name\"; National Geographic, \"The Viking origins of your Bluetooth devices\"; Mental Floss; Snopes, \"Bluetooth Etymology\".",
+ "tags": [
+  "bluetooth",
+  "vikings",
+  "harald bluetooth",
+  "tech history",
+  "denmark",
+  "history facts",
+  "history",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "Which tech name has the weirdest origin? 👇",
+ "cast": {
+  "harald": {
+   "skin": "#F0CFB0",
+   "hair": "long",
+   "hair_color": "#C8A060",
+   "shirt": "#3A4A8A",
+   "pants": "#5A3A2A",
+   "outfit": "robe",
+   "beard": "long_beard",
+   "acc": [
+    "crown"
+   ]
+  },
+  "kardach": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#5A7AAA",
+   "pants": "#3A3A4A",
+   "acc": [
+    "glasses"
+   ]
+  },
+  "eng": {
+   "skin": "#F2D3B8",
+   "hair": "ponytail",
+   "hair_color": "#3A2218",
+   "shirt": "#8A5A6A",
+   "pants": "#3A3A4A"
+  }
+ },
+ "lines": [
+  {
+   "text": "Bluetooth is named after a *Viking king*.",
+   "scene": "throne_room",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "harald",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In the late 1990s, engineers from rival tech companies were building one wireless standard together.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "harald",
+     "remove": true
+    },
+    {
+     "id": "kardach",
+     "x": 0.35,
+     "expr": "happy",
+     "act": "talk"
+    },
+    {
+     "id": "eng",
+     "x": 0.68,
+     "expr": "happy"
+    }
+   ],
+   "stat": {
+    "text": "1997",
+    "sub": "code name"
+   }
+  },
+  {
+   "text": "One of them, Jim Kardach, had been reading about Vikings.",
+   "shot": "close",
+   "focus": "kardach",
+   "stat": null,
+   "actors": [
+    {
+     "id": "kardach",
+     "act": "hold",
+     "hold": {
+      "type": "book"
+     }
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "He suggested a code name: Harald Bluetooth. A Danish king from a thousand years ago.",
+   "scene": "throne_room",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "kardach",
+     "remove": true
+    },
+    {
+     "id": "eng",
+     "remove": true
+    },
+    {
+     "id": "harald",
+     "x": 0.5,
+     "expr": "happy"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Harald united Denmark and Norway. The engineers wanted to unite computers and phones.",
+   "shot": "medium",
+   "focus": "harald",
+   "actors": [
+    {
+     "id": "harald",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "It was only meant to be temporary. But the other names didn't work out. So it stuck.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "harald",
+     "remove": true
+    },
+    {
+     "id": "kardach",
+     "x": 0.5,
+     "expr": "laughing"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Even the logo is Viking. It's his initials, H and B, in old Norse runes, joined together.",
+   "shot": "close",
+   "focus": "kardach",
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "text": "And why was he called Bluetooth? Nobody knows for sure. One theory: a dead, bluish tooth.",
+   "scene": "throne_room",
+   "shot": "close",
+   "focus": "harald",
+   "actors": [
+    {
+     "id": "kardach",
+     "remove": true
+    },
+    {
+     "id": "harald",
+     "x": 0.5,
+     "expr": "grin"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "DENMARK, 10TH CENTURY",
+    "text": "KING BLUETOOTH",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

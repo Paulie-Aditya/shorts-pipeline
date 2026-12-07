@@ -1,0 +1,189 @@
+{
+ "id": "180_fortune_cookie_myth",
+ "style": "history_shorts",
+ "title": "Fortune Cookies Aren't Chinese #shorts",
+ "description": "Fortune cookies are served in Chinese restaurants across the US, but they aren't from China, and are rarely eaten there. Researcher Yasuko Nakamachi traced them to Japan: bakeries near Kyoto have long made tsujiura senbei, larger, darker crackers flavoured with sesame and miso with a fortune tucked into the fold, and an 1878 Japanese illustration shows them being made. In the US, they were probably first served by Japanese immigrants in California around the early 1900s; Makoto Hagiwara of San Francisco's Japanese Tea Garden is often credited, with cookies from the Benkyodo bakery, though others also claimed the invention. During World War II, when Japanese Americans were forced into internment camps, Chinese American businesses took over making them, and the cookie became linked with Chinese food.\n\nSources: Jennifer 8. Lee, \"The Fortune Cookie Chronicles\" (2008); The New York Times, \"Solving a Riddle Wrapped in a Mystery Inside a Cookie\" (2008); Smithsonian Asian Pacific American Center; History.com.",
+ "tags": [
+  "fortune cookies",
+  "food history",
+  "history myths",
+  "japan",
+  "chinese food",
+  "san francisco",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "What's the best fortune you've ever got? 👇",
+ "cast": {
+  "baker": {
+   "skin": "#F2D8B8",
+   "hair": "short",
+   "hair_color": "#1A1A1A",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "apron",
+   "acc": [
+    "bandana"
+   ]
+  },
+  "hagiwara": {
+   "skin": "#F2D8B8",
+   "hair": "short",
+   "hair_color": "#1A1A1A",
+   "shirt": "#3A3A4A",
+   "pants": "#2A2A2A",
+   "outfit": "suit",
+   "beard": "mustache"
+  },
+  "diner": {
+   "skin": "#F2D3B8",
+   "hair": "long",
+   "hair_color": "#8A5A2A",
+   "shirt": "#C85A7A",
+   "pants": "#3A3A4A"
+  }
+ },
+ "lines": [
+  {
+   "text": "Fortune cookies are *not* Chinese.",
+   "scene": "office_old",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "diner",
+     "x": 0.5,
+     "expr": "shocked",
+     "act": "hold",
+     "hold": {
+      "type": "letter"
+     }
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "You get them in Chinese restaurants all over America. But in China, almost nobody eats them.",
+   "shot": "medium",
+   "focus": "diner",
+   "actors": [
+    {
+     "id": "diner",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "A researcher traced them to Japan. Bakeries near Kyoto have made similar crackers for a long time.",
+   "scene": "temple",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "diner",
+     "remove": true
+    },
+    {
+     "id": "baker",
+     "x": 0.5,
+     "expr": "happy"
+    }
+   ],
+   "lower": "Kyoto, Japan",
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Bigger, darker, made with sesame and miso. With a little fortune tucked into the fold.",
+   "shot": "close",
+   "focus": "baker",
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Japanese immigrants probably brought them to California in the early 1900s.",
+   "scene": "garden",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "baker",
+     "remove": true
+    },
+    {
+     "id": "hagiwara",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "stat": {
+    "text": "~1900s",
+    "sub": "San Francisco"
+   }
+  },
+  {
+   "text": "Then, in World War Two, Japanese Americans were forced into camps. Chinese American bakers took over making the cookies.",
+   "shot": "medium",
+   "focus": "hagiwara",
+   "stat": null,
+   "actors": [
+    {
+     "id": "hagiwara",
+     "expr": "sad"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "And that's how a Japanese snack became a Chinese restaurant classic.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "hagiwara",
+     "remove": true
+    },
+    {
+     "id": "diner",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "Send this to the friend who saves the fortune cookie for last.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "diner",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "KYOTO, 1800s",
+    "text": "NOT FROM CHINA",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

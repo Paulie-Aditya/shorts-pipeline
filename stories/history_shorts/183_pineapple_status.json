@@ -1,0 +1,181 @@
+{
+ "id": "183_pineapple_status",
+ "style": "history_shorts",
+ "title": "Pineapples Used to Be Luxury Items You Could Rent #shorts",
+ "description": "When Europeans first encountered pineapples in the Americas (Columbus's crew tasted them on Guadeloupe in 1493), the fruit was nearly impossible to bring back fresh, and in Britain it could only be grown in expensive heated glasshouses called pineries, which took years to produce a single fruit. By the 1700s, a pineapple was a symbol of wealth and hospitality: it was displayed as the centrepiece of a dinner party, carved into gateposts and furniture, and Charles II was painted being presented with one (c. 1675-80). Popular histories say a pineapple could cost the equivalent of thousands of pounds today, and that people who couldn't afford one could rent one for an evening to show off, then return it to be sold; the rental story appears in many sources but is thinly documented, so treat it with some caution. Steamships and plantations made pineapples cheap by the late 1800s.\n\nSources: Historic UK, \"King Pine, The Pineapple\"; The Foundling Museum; Fran Beauman, \"The Pineapple: King of Fruits\" (2005); The Week, \"How pineapples became a status symbol\".",
+ "tags": [
+  "pineapple",
+  "food history",
+  "georgian britain",
+  "luxury",
+  "weird history",
+  "history facts",
+  "history",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "What's today's version of the rented pineapple? 👇",
+ "cast": {
+  "lord": {
+   "skin": "#F0CFB0",
+   "hair": "curly",
+   "hair_color": "#F2F2F2",
+   "shirt": "#7A2A4A",
+   "pants": "#2A2A2A",
+   "outfit": "coat"
+  },
+  "lady": {
+   "skin": "#F2D3B8",
+   "hair": "bun",
+   "hair_color": "#E8E0D0",
+   "shirt": "#6A8ABA",
+   "pants": "#4A5A8A",
+   "outfit": "dress"
+  },
+  "gardener": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#6A4A2A",
+   "shirt": "#6A7A4A",
+   "pants": "#4A3A2A",
+   "outfit": "apron"
+  }
+ },
+ "lines": [
+  {
+   "text": "In the 1700s, a pineapple was such a luxury, some people reportedly *rented* one for the night.",
+   "scene": "palace",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "lady",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Pineapples came from the Americas. They rotted on the long ship ride to Europe.",
+   "scene": "sea",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "lady",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In Britain, you could only grow one in a special heated glasshouse. It could take years to get a single fruit.",
+   "scene": "garden",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "gardener",
+     "x": 0.5,
+     "expr": "nervous"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "So owning one meant you were seriously rich.",
+   "scene": "palace",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "gardener",
+     "remove": true
+    },
+    {
+     "id": "lord",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "You didn't eat it. You put it in the middle of the dinner table, for everyone to admire.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "lord",
+     "x": 0.35,
+     "expr": "smug"
+    },
+    {
+     "id": "lady",
+     "x": 0.68,
+     "expr": "starstruck",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "Some accounts say people who couldn't afford one would rent one for a party, then hand it back.",
+   "shot": "close",
+   "focus": "lady",
+   "actors": [
+    {
+     "id": "lady",
+     "expr": "nervous"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Rich people even had stone pineapples carved on their gateposts.",
+   "scene": "palace",
+   "shot": "medium",
+   "focus": "lord"
+  },
+  {
+   "text": "Then steamships came, prices crashed, and the king of fruits ended up in a can.",
+   "shot": "close",
+   "focus": "lord",
+   "actors": [
+    {
+     "id": "lord",
+     "expr": "sad"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "BRITAIN, 1700s",
+    "text": "KING PINE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

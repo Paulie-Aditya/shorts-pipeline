@@ -1,0 +1,216 @@
+{
+ "id": "179_two_sleeps",
+ "style": "history_shorts",
+ "title": "People Used to Sleep Twice a Night #shorts",
+ "description": "Historian A. Roger Ekirch (Virginia Tech) found hundreds of references in diaries, court records, medical books and literature from pre-industrial Europe to a \"first sleep\" and a \"second sleep\": people went to bed a few hours after dark, woke around midnight for an hour or so, and then went back to sleep until morning. In the waking time they prayed, thought about dreams, tended the fire, did chores, had sex, or even visited neighbours. He argues the pattern faded from the late 1600s onward as street lighting, artificial light at home and later the industrial working day pushed bedtimes later. His work is in \"At Day's Close: Night in Times Past\" (2005). Some sleep researchers question how universal it was, since some modern hunter-gatherer groups don't sleep this way, but the historical references are widespread.\n\nSources: A. Roger Ekirch, \"Sleep We Have Lost\", American Historical Review (2001); Ekirch, \"At Day's Close: Night in Times Past\" (2005); National Geographic, \"Is sleeping through the night the 'right' way to sleep?\"; World Economic Forum / The Conversation (2018).",
+ "tags": [
+  "sleep history",
+  "first sleep",
+  "segmented sleep",
+  "middle ages",
+  "weird history",
+  "history facts",
+  "history",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "What would you do in the gap between sleeps? 👇",
+ "cast": {
+  "wife": {
+   "skin": "#F2D3B8",
+   "hair": "long",
+   "hair_color": "#5A3A22",
+   "shirt": "#E8E0D0",
+   "pants": "#C8C0B0",
+   "outfit": "dress"
+  },
+  "husband": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#E8E0D0",
+   "pants": "#C8C0B0",
+   "outfit": "robe",
+   "beard": "beard"
+  },
+  "ekirch": {
+   "skin": "#F0CFB0",
+   "hair": "balding",
+   "hair_color": "#8A8A8A",
+   "shirt": "#5A4A3A",
+   "pants": "#2A2A2A",
+   "outfit": "suit",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "For centuries, people didn't sleep through the night. They slept *twice*.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "husband",
+     "x": 0.5,
+     "expr": "sleepy"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "A historian, Roger Ekirch, found hundreds of old writings that mention a first sleep, and a second sleep.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "husband",
+     "remove": true
+    },
+    {
+     "id": "ekirch",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "hold",
+     "hold": {
+      "type": "book"
+     }
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Before electric light, people went to bed a few hours after dark.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "ekirch",
+     "remove": true
+    },
+    {
+     "id": "wife",
+     "x": 0.35,
+     "expr": "sleepy",
+     "act": "sit"
+    },
+    {
+     "id": "husband",
+     "x": 0.68,
+     "expr": "sleepy",
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "Around midnight, they'd wake up. For an hour or so. Totally normal.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "wife",
+     "expr": "happy",
+     "act": "sit"
+    },
+    {
+     "id": "husband",
+     "expr": "neutral",
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "They prayed. Stoked the fire. Did chores. Some even visited the neighbours.",
+   "shot": "medium",
+   "focus": "husband",
+   "actors": [
+    {
+     "id": "husband",
+     "act": "walk"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Then they went back to bed, for second sleep, until morning.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "wife",
+     "expr": "sleepy",
+     "act": "sit"
+    },
+    {
+     "id": "husband",
+     "expr": "sleepy",
+     "act": "sit"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Ekirch thinks it faded as lamps and street lights made nights longer.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "wife",
+     "remove": true
+    },
+    {
+     "id": "husband",
+     "remove": true
+    },
+    {
+     "id": "ekirch",
+     "x": 0.5,
+     "expr": "neutral",
+     "act": "idle",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "So if you wake up at three AM, maybe you're not broken. Maybe you're just medieval.",
+   "shot": "close",
+   "focus": "ekirch",
+   "actors": [
+    {
+     "id": "ekirch",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "BEFORE ELECTRIC LIGHT",
+    "text": "FIRST SLEEP",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "id": "186_ketchup_medicine",
+ "style": "history_shorts",
+ "title": "Ketchup Was Once Sold as Medicine #shorts",
+ "description": "In 1834, Dr. John Cook Bennett, an Ohio physician, began claiming that tomatoes could treat indigestion, diarrhoea, jaundice and rheumatism, and published recipes for tomato ketchup as medicine. (Ketchup itself had started as a fermented fish or mushroom sauce, and tomato versions appeared in the early 1800s.) By around 1837 he had teamed up with Archibald Miles to sell \"Dr. Miles' Compound Extract of Tomato\" as pills, and copycat \"tomato pills\" flooded the market, many of which contained no tomato at all, just laxatives. Critics exposed them, and the craze collapsed by the 1850s. Food historian Andrew F. Smith tells the story in \"The Tomato in America\" and \"Pure Ketchup\". Henry J. Heinz began selling bottled tomato ketchup in 1876.\n\nSources: Andrew F. Smith, \"The Tomato in America\" (1994) and \"Pure Ketchup\" (1996); JSTOR Daily, \"Tomatoes as Medicine\"; Mental Floss, \"When Tomatoes Were Marketed as Medicine\"; Popular Science.",
+ "tags": [
+  "ketchup",
+  "tomato pills",
+  "food history",
+  "medical history",
+  "quack medicine",
+  "weird history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "What food do you treat like medicine? 👇",
+ "cast": {
+  "bennett": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#2A2A2A",
+   "pants": "#2A2A2A",
+   "outfit": "suit",
+   "beard": "beard"
+  },
+  "patient": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#8A6A4A",
+   "shirt": "#7A6A5A",
+   "pants": "#4A4A4A",
+   "outfit": "vest",
+   "beard": "mustache"
+  },
+  "critic": {
+   "skin": "#F2D3B8",
+   "hair": "bun",
+   "hair_color": "#5A3A22",
+   "shirt": "#5A5A6A",
+   "pants": "#3A3A4A",
+   "outfit": "dress",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "In the 1830s, ketchup was sold as *medicine*.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "bennett",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "hold",
+     "hold": {
+      "type": "potion"
+     }
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1834, an Ohio doctor, John Cook Bennett, claimed tomatoes could cure all kinds of things.",
+   "shot": "medium",
+   "focus": "bennett",
+   "stat": {
+    "text": "1834",
+    "sub": "Dr. Bennett"
+   },
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Indigestion. Diarrhoea. Jaundice. Even rheumatism.",
+   "shot": "close",
+   "focus": "bennett",
+   "stat": null,
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "He handed out recipes for tomato ketchup. As a cure.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "bennett",
+     "x": 0.35,
+     "expr": "happy"
+    },
+    {
+     "id": "patient",
+     "x": 0.68,
+     "expr": "starstruck",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "Then came tomato pills. Ketchup, as tablets, sold everywhere.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "patient",
+     "remove": true
+    },
+    {
+     "id": "bennett",
+     "x": 0.5,
+     "expr": "laughing"
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "Copycats flooded the market. Many of their tomato pills had no tomato in them at all. Just laxatives.",
+   "shot": "close",
+   "focus": "bennett",
+   "actors": [
+    {
+     "id": "bennett",
+     "expr": "nervous"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Critics exposed them, and within a couple of decades the craze had collapsed.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "bennett",
+     "remove": true
+    },
+    {
+     "id": "critic",
+     "x": 0.5,
+     "expr": "angry",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "Ketchup survived, as a sauce. Turns out, it was never a cure. It was just delicious.",
+   "scene": "village",
+   "shot": "close",
+   "focus": "patient",
+   "actors": [
+    {
+     "id": "critic",
+     "remove": true
+    },
+    {
+     "id": "patient",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "eat"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "OHIO, 1834",
+    "text": "DR. KETCHUP",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

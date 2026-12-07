@@ -1,0 +1,187 @@
+{
+ "id": "185_plague_doctor_myth",
+ "style": "history_shorts",
+ "title": "Plague Doctors Didn't Wear Beak Masks in the Black Death #shorts",
+ "description": "The beaked plague doctor costume is often shown as a symbol of the Black Death (1346-1353), but there's no evidence anyone wore it then. The earliest description comes from the 1600s: Charles de Lorme, physician to French kings, was later credited with designing an outfit of waxed (Moroccan goat) leather with a beaked mask during a plague outbreak in Paris in 1619, though the account of it was written down later. The beak, about 15 cm long, was stuffed with herbs and spices because doctors believed disease spread through foul air (\"miasma\"). The best-known images, such as the engraving \"Doctor Schnabel von Rom\" (1656), date from the plague in Rome in 1656, and some were satirical. How widely the costume was actually used is debated; it was mostly in France and Italy. It didn't help much: plague was spread by fleas and, in some forms, coughs.\n\nSources: Live Science, \"Plague doctors: Separating medical myths from facts\"; National Geographic, \"Why plague doctors wore those strange beaked masks\"; Frank M. Snowden, \"Epidemics and Society\" (2019).",
+ "tags": [
+  "plague doctor",
+  "black death",
+  "history myths",
+  "medical history",
+  "plague",
+  "medieval",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Did you think plague doctors were medieval? 👇",
+ "cast": {
+  "doc": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#2A2A2A",
+   "shirt": "#2A2A2A",
+   "pants": "#2A2A2A",
+   "outfit": "coat",
+   "acc": [
+    "tophat"
+   ]
+  },
+  "peasant": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#6A4A2A",
+   "shirt": "#8A7A5A",
+   "pants": "#5A4A3A",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "lorme": {
+   "skin": "#F0CFB0",
+   "hair": "curly",
+   "hair_color": "#3A2A1A",
+   "shirt": "#5A2A3A",
+   "pants": "#2A2A2A",
+   "outfit": "coat",
+   "beard": "mustache"
+  }
+ },
+ "lines": [
+  {
+   "text": "Plague doctors in the Black Death did *not* wear beak masks.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "doc",
+     "x": 0.5,
+     "expr": "neutral"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "The Black Death hit Europe in the 1340s. Nobody back then described a beaked costume.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "doc",
+     "remove": true
+    },
+    {
+     "id": "peasant",
+     "x": 0.5,
+     "expr": "scared"
+    }
+   ],
+   "stat": {
+    "text": "1340s",
+    "sub": "Black Death"
+   }
+  },
+  {
+   "text": "The beak shows up about three hundred years later.",
+   "shot": "close",
+   "focus": 0.5,
+   "stat": {
+    "text": "1600s",
+    "sub": "the beak"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "A French royal doctor, Charles de Lorme, was later credited with designing it, during a plague in Paris in 1619.",
+   "scene": "palace",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "peasant",
+     "remove": true
+    },
+    {
+     "id": "lorme",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "A long leather coat. Gloves. A hat. And a beak, stuffed with herbs and spices.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "lorme",
+     "remove": true
+    },
+    {
+     "id": "doc",
+     "x": 0.5,
+     "expr": "neutral"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Doctors thought disease spread through bad smells. So the beak was a perfume filter.",
+   "shot": "close",
+   "focus": "doc",
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "It didn't work. Plague spread through flea bites and coughs. But the look stuck forever.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "doc",
+     "expr": "sad"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Send this to the friend whose medieval costume is a plague doctor.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "doc",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "PARIS, 1619",
+    "text": "THE BEAK CAME LATER",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

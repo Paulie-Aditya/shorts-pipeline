@@ -1,0 +1,227 @@
+{
+ "id": "188_first_webcam_coffee",
+ "style": "history_shorts",
+ "title": "The First Webcam Was Pointed at a Coffee Pot #shorts",
+ "description": "In 1991, computer scientists at the University of Cambridge's Computer Laboratory got tired of walking to the coffee pot in the \"Trojan Room\" only to find it empty. Quentin Stafford-Fraser and Paul Jardetzky set up a camera pointed at the pot, with software (XCoffee) that sent a small grayscale picture, updated about three times a minute, to computers on the lab's local network. In November 1993, Daniel Gordon and Martyn Johnson connected it to the then-new World Wide Web, making it one of the first webcams, and people around the world tuned in to watch a coffee pot. It became famous, with millions of visitors. It was switched off on 22 August 2001, when the lab moved, and the pot (not the original, but the longest-serving one) was sold on eBay to the German news site Spiegel Online for £3,350.\n\nSources: University of Cambridge Computer Laboratory, \"The Trojan Room Coffee Pot\" (Quentin Stafford-Fraser's account and timeline); The Register (2001); Techdirt (2001).",
+ "tags": [
+  "first webcam",
+  "trojan room coffee pot",
+  "internet history",
+  "tech history",
+  "cambridge",
+  "weird history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "What would you point a webcam at? 👇",
+ "cast": {
+  "quentin": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#8A6A3A",
+   "shirt": "#5A7AAA",
+   "pants": "#3A3A4A",
+   "acc": [
+    "glasses"
+   ]
+  },
+  "paul": {
+   "skin": "#F0CFB0",
+   "hair": "curly",
+   "hair_color": "#3A2A1A",
+   "shirt": "#8A5A5A",
+   "pants": "#3A3A4A",
+   "beard": "beard"
+  },
+  "viewer": {
+   "skin": "#F2D3B8",
+   "hair": "long",
+   "hair_color": "#8A5A2A",
+   "shirt": "#6A9A6A",
+   "pants": "#3A3A4A"
+  }
+ },
+ "lines": [
+  {
+   "text": "The first famous webcam was pointed at a *coffee pot*.",
+   "scene": "office_old",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "quentin",
+     "x": 0.5,
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "cp",
+     "x": 0.78,
+     "y": -300,
+     "scale": 0.4,
+     "text": "COFFEE: LOW",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1991, scientists at Cambridge University shared one coffee pot, in a room down the corridor.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "cp",
+     "remove": true
+    }
+   ],
+   "stat": {
+    "text": "1991",
+    "sub": "Cambridge"
+   }
+  },
+  {
+   "text": "They kept walking all the way there, only to find it empty.",
+   "shot": "close",
+   "focus": "quentin",
+   "stat": null,
+   "actors": [
+    {
+     "id": "quentin",
+     "expr": "angry"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "So two of them pointed a camera at the pot, and sent the picture to everyone's computer.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "quentin",
+     "x": 0.35,
+     "expr": "smug"
+    },
+    {
+     "id": "paul",
+     "x": 0.68,
+     "expr": "happy",
+     "act": "point",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "text": "A tiny black and white image. Updated about three times a minute.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "quentin",
+     "remove": true
+    },
+    {
+     "id": "paul",
+     "remove": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "cp",
+     "x": 0.5,
+     "y": -380,
+     "scale": 0.55,
+     "text": "COFFEE: LOW",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "In 1993, they put it on the new World Wide Web. And the world tuned in. To a coffee pot.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "cp",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "viewer",
+     "x": 0.4,
+     "expr": "starstruck"
+    }
+   ],
+   "stat": {
+    "text": "1993",
+    "sub": "online"
+   },
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Millions of people visited. It became one of the most famous sights on the early internet.",
+   "shot": "medium",
+   "focus": "viewer",
+   "stat": null,
+   "sfx": [
+    "applause"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "When it was switched off in 2001, the pot was sold on eBay. For over three thousand pounds.",
+   "shot": "close",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "viewer",
+     "remove": true
+    },
+    {
+     "id": "quentin",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ],
+   "stat": {
+    "text": "£3,350",
+    "sub": "eBay, 2001"
+   },
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "CAMBRIDGE, 1991",
+    "text": "COFFEE CAM",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

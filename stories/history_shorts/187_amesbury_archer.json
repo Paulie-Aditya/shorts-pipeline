@@ -1,0 +1,183 @@
+{
+ "id": "187_amesbury_archer",
+ "style": "history_shorts",
+ "title": "A Rich Stranger Was Buried Near Stonehenge #shorts",
+ "description": "In May 2002, Wessex Archaeology, excavating ahead of a housing development in Amesbury, Wiltshire, about 5 km (3 miles) from Stonehenge, found the grave of a man who died around 2300 BC. It held about 100 objects, the richest Early Bronze Age burial found in Britain: 16-18 flint arrowheads (hence \"the Archer\"), stone wrist-guards, three copper knives, five Beaker pots, metalworking tools and a pair of gold hair or ear ornaments, among the earliest gold found in Britain. He was about 35-45 and had a badly injured knee and a jaw abscess. Oxygen isotopes in his teeth show he didn't grow up in Britain but somewhere colder, probably in central Europe, perhaps near the Alps. He lived at the time Stonehenge's great stones were being arranged, but the press nickname \"King of Stonehenge\" is a guess. A younger man buried nearby, the \"Companion\", may have been a relative.\n\nSources: Wessex Archaeology, \"The Amesbury Archer\"; Salisbury Museum; Andrew Fitzpatrick, \"The Amesbury Archer and the Boscombe Bowmen\" (2011); Current Archaeology 384 (2022).",
+ "tags": [
+  "amesbury archer",
+  "stonehenge",
+  "bronze age",
+  "archaeology",
+  "prehistory",
+  "england",
+  "ancient humans",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Why do you think he travelled so far? 👇",
+ "cast": {
+  "archer": {
+   "skin": "#F0CFB0",
+   "hair": "long",
+   "hair_color": "#6A4A2A",
+   "shirt": "#6A5A3A",
+   "pants": "#4A3A28",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "arch": {
+   "skin": "#F2D3B8",
+   "hair": "ponytail",
+   "hair_color": "#3A2218",
+   "shirt": "#E8A030",
+   "pants": "#3A3A4A",
+   "outfit": "vest",
+   "acc": [
+    "helmet"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Near Stonehenge, archaeologists found the grave of a rich *stranger*.",
+   "scene": "dig_site",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "arch",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "kneel"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 2002, builders were about to put up houses about five kilometres from the stones.",
+   "shot": "medium",
+   "focus": 0.5,
+   "lower": "Amesbury, England",
+   "stat": {
+    "text": "2002",
+    "sub": "Amesbury"
+   },
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "Archaeologists dug first, and found a man buried around 2300 BC.",
+   "shot": "close",
+   "focus": "arch",
+   "stat": null,
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Arrowheads. Copper knives. Pots. And gold ornaments, among the oldest gold ever found in Britain.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "arch",
+     "expr": "happy",
+     "act": "point"
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "id": "g",
+     "x": 0.75,
+     "y": -300,
+     "scale": 0.4
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "The richest grave of its time in Britain.",
+   "shot": "close",
+   "focus": "arch",
+   "props": [
+    {
+     "id": "g",
+     "remove": true
+    }
+   ],
+   "stat": {
+    "text": "~100",
+    "sub": "objects"
+   },
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "But his teeth showed he grew up far away. Probably central Europe. Maybe near the Alps.",
+   "scene": "map",
+   "label": "Alps",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "arch",
+     "remove": true
+    }
+   ],
+   "stat": null,
+   "sfx": [
+    "whoosh"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "He'd travelled hundreds of kilometres, with a bad knee, at the time Stonehenge was being built.",
+   "scene": "mountain",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "archer",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "walk"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Why did he come? Nobody knows. But people at Stonehenge thought he was worth burying like a king.",
+   "shot": "close",
+   "focus": "archer",
+   "actors": [
+    {
+     "id": "archer",
+     "expr": "neutral"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "NEAR STONEHENGE, 2300 BC",
+    "text": "THE ARCHER",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "id": "184_egypt_pregnancy_test",
+ "style": "history_shorts",
+ "title": "Ancient Egyptians Had a Pregnancy Test That Sort of Worked #shorts",
+ "description": "Egyptian medical papyri, including the Berlin Medical Papyrus (Papyrus Berlin 3038, c. 1300 BC), and newly translated texts in the University of Copenhagen's Carlsberg collection, describe a pregnancy test: a woman urinates on bags or pots of barley and emmer wheat over several days. If they sprout, she is pregnant; if neither sprouts, she isn't. Some versions add that if barley grows first it will be a boy, and if wheat grows first, a girl. In 1963, a study (Ghalioungui and colleagues) tried it: urine from pregnant women made the seeds sprout in about 70% of cases (sources vary), while urine from men and non-pregnant women usually didn't; it could not predict the baby's sex. A likely reason is the high levels of hormones (such as oestrogen) in pregnant women's urine. The same idea turns up in later European folk medicine.\n\nSources: Ghalioungui, Khalil & Ammar, \"On an ancient Egyptian method of diagnosing pregnancy and determining foetal sex\", Medical History 7 (1963); University of Copenhagen, Carlsberg Papyrus Collection (2018); Smithsonian Magazine (2018).",
+ "tags": [
+  "ancient egypt",
+  "pregnancy test",
+  "medical history",
+  "egypt",
+  "weird history",
+  "history facts",
+  "history",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "Would you trust a barley pregnancy test? 👇",
+ "cast": {
+  "woman": {
+   "skin": "#C8946A",
+   "hair": "long",
+   "hair_color": "#1A1A1A",
+   "shirt": "#F2F2E0",
+   "pants": "#E8D8B0",
+   "outfit": "dress"
+  },
+  "doctor": {
+   "skin": "#C8946A",
+   "hair": "bald",
+   "hair_color": "#1A1A1A",
+   "shirt": "#F2F2E0",
+   "pants": "#E8D8B0",
+   "outfit": "robe"
+  },
+  "sci": {
+   "skin": "#C8946A",
+   "hair": "short",
+   "hair_color": "#1A1A1A",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "beard": "mustache",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Ancient Egyptians had a pregnancy test. And it kind of *worked*.",
+   "scene": "temple",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "woman",
+     "x": 0.5,
+     "expr": "happy"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Old Egyptian medical papyri describe it. Over three thousand years old.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "woman",
+     "remove": true
+    },
+    {
+     "id": "doctor",
+     "x": 0.5,
+     "expr": "neutral",
+     "act": "hold",
+     "hold": {
+      "type": "scroll"
+     }
+    }
+   ],
+   "stat": {
+    "text": "3,000+",
+    "sub": "years old"
+   }
+  },
+  {
+   "text": "A woman would pee on two bags of seeds. One of barley, and one of wheat. For several days.",
+   "scene": "wheat_field",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "doctor",
+     "remove": true
+    },
+    {
+     "id": "woman",
+     "x": 0.5,
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "If the seeds sprouted, she was pregnant. If nothing grew, she wasn't.",
+   "shot": "close",
+   "focus": "woman",
+   "actors": [
+    {
+     "id": "woman",
+     "expr": "happy"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Some versions even claimed to tell boy from girl, by which seed grew first.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "woman",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "In 1963, scientists actually tried it.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "woman",
+     "remove": true
+    },
+    {
+     "id": "sci",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "think"
+    }
+   ],
+   "stat": {
+    "text": "1963",
+    "sub": "tested"
+   }
+  },
+  {
+   "text": "Urine from pregnant women made the seeds sprout most of the time. About seventy percent. Others mostly didn't.",
+   "shot": "close",
+   "focus": "sci",
+   "stat": null,
+   "actors": [
+    {
+     "id": "sci",
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "The boy or girl part? Didn't work at all. But three thousand years ago, that's not a bad score.",
+   "shot": "close",
+   "focus": "sci",
+   "actors": [
+    {
+     "id": "sci",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "EGYPT, 3,000+ YEARS AGO",
+    "text": "THE BARLEY TEST",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

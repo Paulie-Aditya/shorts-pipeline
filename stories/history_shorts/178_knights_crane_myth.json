@@ -1,0 +1,200 @@
+{
+ "id": "178_knights_crane_myth",
+ "style": "history_shorts",
+ "title": "Knights Didn't Need Cranes to Get on Their Horses #shorts",
+ "description": "A popular myth says medieval knights' armour was so heavy that they had to be lifted onto their horses with cranes, and couldn't get up if they fell. Arms and armour experts (such as the Metropolitan Museum of Art's arms and armour department and Tobias Capwell of the Wallace Collection) say this is false: a full suit of field armour typically weighed about 20-25 kg (45-55 lb), spread over the whole body, less than the load many modern soldiers carry. Knights trained in it from youth and could run, climb, roll and mount a horse using the stirrup. The crane idea seems to come from 19th-century humour and later films (such as 1944's Henry V). Some heavy tournament armour of the 1500s was bulkier, but even that wasn't put on by crane.\n\nSources: The Metropolitan Museum of Art, \"Arms and Armor: Common Misconceptions and Frequently Asked Questions\"; Medievalists.net (2016, 2024); Smithsonian Magazine (2016), \"Study Shows Knights Were Pretty Spry in Their Suits of Armor\".",
+ "tags": [
+  "knights",
+  "medieval armour",
+  "middle ages",
+  "history myths",
+  "armor",
+  "medieval",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Could you run in 25 kg of armour? 👇",
+ "cast": {
+  "knight": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#B8B8C8",
+   "pants": "#9A9AAA",
+   "outfit": "armor"
+  },
+  "squire": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#8A6A3A",
+   "shirt": "#6A5A3A",
+   "pants": "#4A3A2A",
+   "outfit": "tunic"
+  },
+  "curator": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Medieval knights did *not* need cranes to get onto their horses.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "knight",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "You've seen it in movies. A knight so heavy, servants winch him up and drop him into the saddle.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "knight",
+     "x": 0.4,
+     "expr": "sad"
+    },
+    {
+     "id": "squire",
+     "x": 0.72,
+     "expr": "nervous",
+     "act": "reach",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "rattle"
+   ]
+  },
+  {
+   "text": "A full suit of battle armour weighed about twenty to twenty-five kilos.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "knight",
+     "remove": true
+    },
+    {
+     "id": "squire",
+     "remove": true
+    },
+    {
+     "id": "curator",
+     "x": 0.5,
+     "expr": "neutral",
+     "act": "point"
+    }
+   ],
+   "stat": {
+    "text": "20-25 kg",
+    "sub": "full armour"
+   }
+  },
+  {
+   "text": "That's less than many soldiers carry today. And it was spread over the whole body.",
+   "shot": "close",
+   "focus": "curator",
+   "stat": null
+  },
+  {
+   "text": "Knights trained in it from childhood. They could run, climb ladders, even roll on the ground.",
+   "scene": "battlefield",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "curator",
+     "remove": true
+    },
+    {
+     "id": "knight",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "run"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "To get on a horse, they used the stirrup. Like everyone else.",
+   "shot": "medium",
+   "focus": "knight",
+   "actors": [
+    {
+     "id": "knight",
+     "expr": "smug",
+     "act": "jump"
+    }
+   ],
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "text": "The crane story seems to come from jokes and films, centuries later.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "knight",
+     "remove": true
+    },
+    {
+     "id": "curator",
+     "x": 0.5,
+     "expr": "laughing"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Send this to the friend who thinks knights couldn't get up if they fell over.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "curator",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "THE MIDDLE AGES",
+    "text": "NO CRANES NEEDED",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}
