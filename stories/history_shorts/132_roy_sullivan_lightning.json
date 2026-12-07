@@ -1,0 +1,204 @@
+{
+ "id": "132_roy_sullivan_lightning",
+ "style": "history_shorts",
+ "title": "This Man Was Struck by Lightning Seven Times #shorts",
+ "description": "Roy Sullivan, a park ranger in Shenandoah National Park, Virginia, holds the Guinness World Record for being struck by lightning more times than any other recorded person: seven times between 1942 and 1977. The strikes cost him a big toenail, burned off his eyebrows, set his hair on fire twice and left burns on his body; he survived all of them. Two of his ranger hats, scorched by lightning, are on display at Guinness World Records exhibitions. Some details rest on Sullivan's own accounts, and no one else witnessed every strike. He died in 1983, aged 71, not from lightning.\n\nSources: Guinness World Records (2023), \"Incredible story of man who survived being struck by lightning seven times\"; Wikipedia, \"Roy Sullivan\"; Mental Floss.",
+ "tags": [
+  "roy sullivan",
+  "lightning",
+  "guinness world records",
+  "weird history",
+  "shenandoah",
+  "unlucky",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Lucky or unlucky? 👇",
+ "cast": {
+  "roy": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#7A6A3A",
+   "pants": "#4A4A2A",
+   "outfit": "coat",
+   "acc": [
+    "military_cap"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "This man was struck by lightning *seven* times. And survived every one.",
+   "scene": "mountain",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "roy",
+     "x": 0.5,
+     "expr": "dazed"
+    }
+   ],
+   "stat": {
+    "text": "7",
+    "sub": "strikes"
+   },
+   "shake": true,
+   "sfx": [
+    "zap",
+    "riser"
+   ]
+  },
+  {
+   "text": "Roy Sullivan was a park ranger in Virginia. First strike: 1942. It took off his big toenail.",
+   "shot": "medium",
+   "focus": "roy",
+   "stat": {
+    "text": "1",
+    "sub": "1942"
+   },
+   "lower": "Roy Sullivan, park ranger",
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "text": "Strike two burned off his eyebrows. Strike three, his shoulder.",
+   "shot": "close",
+   "focus": "roy",
+   "stat": {
+    "text": "3",
+    "sub": "strikes"
+   },
+   "actors": [
+    {
+     "id": "roy",
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "text": "Strike four set his hair on fire. So did strike five.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "5",
+    "sub": "strikes"
+   },
+   "actors": [
+    {
+     "id": "roy",
+     "expr": "terrified",
+     "act": "run"
+    }
+   ],
+   "sfx": [
+    "zap",
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Number six hit his ankle. Number seven, while he was out fishing.",
+   "scene": "river",
+   "shot": "wide",
+   "stat": {
+    "text": "7",
+    "sub": "1977"
+   },
+   "actors": [
+    {
+     "id": "roy",
+     "x": 0.5,
+     "expr": "dazed",
+     "act": "idle"
+    }
+   ],
+   "shake": true,
+   "sfx": [
+    "zap",
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "People started avoiding him in thunderstorms. Just in case.",
+   "scene": "village",
+   "shot": "wide",
+   "stat": null,
+   "crowd": {
+    "n": 4,
+    "expr": "scared",
+    "act": "run"
+   },
+   "actors": [
+    {
+     "id": "roy",
+     "x": 0.5,
+     "expr": "sad"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "He's still in the Guinness World Records. Two of his burned hats are on display.",
+   "scene": "museum",
+   "shot": "wide",
+   "crowd": null,
+   "actors": [
+    {
+     "id": "roy",
+     "remove": true
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "id": "s",
+     "x": 0.5,
+     "y": -300,
+     "scale": 0.7,
+     "text": "ROY'S HATS\n7 STRIKES"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "And how did he die? Not by lightning.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "roy",
+     "x": 0.5,
+     "expr": "smug",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "SHENANDOAH, VIRGINIA",
+    "text": "SEVEN STRIKES",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "id": "133_jericho_tower",
+ "style": "history_shorts",
+ "title": "This Stone Tower Is 10,000 Years Old #shorts",
+ "description": "The Tower of Jericho, in the West Bank, is an 8.5 m stone tower built around 8000 BC, in the Pre-Pottery Neolithic, by some of the first people to settle down and farm. It was uncovered by Kathleen Kenyon in the 1950s, has an internal staircase and is one of the oldest stone monuments known, thousands of years older than the Egyptian pyramids. Why it was built is debated: flood defence, a lookout, a community monument. In 2011 Ran Barkai and Roy Liran (Tel Aviv University) found that on the summer solstice, the shadow of a nearby mountain first touches the tower at sunset and then spreads over the town, and suggested it was built to give people a sense of protection and togetherness.\n\nSources: Barkai & Liran, \"Casting a shadow on Neolithic Jericho\", Antiquity (2011); Live Science (2011); National Geographic (2011); Kathleen Kenyon, \"Digging up Jericho\" (1957).",
+ "tags": [
+  "jericho",
+  "tower of jericho",
+  "neolithic",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "oldest building",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Why do you think they built it? 👇",
+ "cast": {
+  "farmer": {
+   "skin": "#C8A080",
+   "hair": "long",
+   "hair_color": "#2A1A10",
+   "shirt": "#8A6A4A",
+   "pants": "#4A3A2A",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "kenyon": {
+   "skin": "#F2D3B8",
+   "hair": "bun",
+   "hair_color": "#8A8A8A",
+   "shirt": "#C8B890",
+   "pants": "#5A5A4A",
+   "outfit": "vest"
+  }
+ },
+ "lines": [
+  {
+   "text": "This stone tower was built about *ten thousand* years ago.",
+   "scene": "mountain",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.5,
+     "expr": "happy"
+    }
+   ],
+   "stat": {
+    "text": "~8000 BC",
+    "sub": "Jericho"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "That's around five thousand years before the first Egyptian pyramid.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "5,000",
+    "sub": "years older"
+   }
+  },
+  {
+   "text": "It's in Jericho, one of the first towns on Earth. Built by some of the first farmers.",
+   "scene": "wheat_field",
+   "shot": "wide",
+   "stat": null,
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "idle"
+   },
+   "lower": "Jericho"
+  },
+  {
+   "text": "Eight and a half metres tall, made of stone, with a staircase inside.",
+   "scene": "mountain",
+   "shot": "medium",
+   "focus": 0.5,
+   "crowd": null,
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "point"
+    }
+   ],
+   "stat": {
+    "text": "8.5 M",
+    "sub": "tall"
+   }
+  },
+  {
+   "text": "An archaeologist uncovered it in the 1950s. Nobody knew what it was for.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": "kenyon",
+   "stat": null,
+   "actors": [
+    {
+     "id": "farmer",
+     "remove": true
+    },
+    {
+     "id": "kenyon",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "Then, in 2011, scientists noticed something about the longest day of the year.",
+   "shot": "close",
+   "focus": "kenyon",
+   "actors": [
+    {
+     "id": "kenyon",
+     "expr": "starstruck"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "At sunset, a mountain's shadow touches the tower first. Then it spreads over the whole town.",
+   "scene": "mountain",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "kenyon",
+     "remove": true
+    },
+    {
+     "id": "farmer",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ],
+   "pause": 0.2,
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Maybe it was built to make people feel safe in the dark. We still don't know for sure.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "farmer",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "JERICHO, ~8000 BC",
+    "text": "THE FIRST TOWER",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

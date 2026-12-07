@@ -1,0 +1,191 @@
+{
+ "id": "140_osborne_hiccups",
+ "style": "history_shorts",
+ "title": "This Man Hiccupped for 68 Years #shorts",
+ "description": "Charles Osborne, an Iowa farmer, began hiccupping in 1922 while lifting a pig to weigh or slaughter it, and fell; doctors later suggested he had damaged a small part of his brain. He hiccupped up to 40 times a minute at first and around 20 a minute in later years, an estimated 430 million times in total, and is listed by Guinness World Records for the longest attack of hiccups. He still married twice and had eight children. The hiccups stopped on their own in 1990 (some sources say 1991), about a year before he died.\n\nSources: Guinness World Records, \"Longest attack of hiccups\"; Smithsonian Magazine (2022), \"The Curious Case of Charles Osborne, Who Hiccuped for 68 Years Straight\"; Wikipedia, \"Charles Osborne (farmer)\".",
+ "tags": [
+  "charles osborne",
+  "hiccups",
+  "guinness world records",
+  "weird history",
+  "iowa",
+  "medical history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What's your best hiccup cure? 👇",
+ "cast": {
+  "charles": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#5A6A8A",
+   "pants": "#3A4A6A",
+   "outfit": "apron"
+  },
+  "pig": {
+   "type": "dog",
+   "breed": "pig",
+   "skin": "#F0A8A8"
+  }
+ },
+ "lines": [
+  {
+   "text": "This man had the hiccups for *sixty-eight years*.",
+   "scene": "wheat_field",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "charles",
+     "x": 0.5,
+     "expr": "dazed"
+    }
+   ],
+   "stat": {
+    "text": "68",
+    "sub": "years"
+   },
+   "sfx": [
+    "boing",
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1922, Charles Osborne, a farmer in Iowa, was lifting a pig.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "1922",
+    "sub": "Iowa"
+   },
+   "actors": [
+    {
+     "id": "charles",
+     "x": 0.38,
+     "expr": "determined",
+     "act": "reach"
+    },
+    {
+     "id": "pig",
+     "x": 0.65,
+     "act": "idle",
+     "silent_enter": true
+    }
+   ],
+   "lower": "Charles Osborne"
+  },
+  {
+   "text": "He fell. And started hiccupping.",
+   "shot": "close",
+   "focus": "charles",
+   "stat": null,
+   "actors": [
+    {
+     "id": "charles",
+     "expr": "shocked",
+     "act": "fall"
+    }
+   ],
+   "sfx": [
+    "thud",
+    "boing"
+   ]
+  },
+  {
+   "text": "He didn't stop. Up to forty times a minute at first.",
+   "shot": "medium",
+   "focus": "charles",
+   "actors": [
+    {
+     "id": "charles",
+     "expr": "nervous",
+     "act": "stand"
+    }
+   ],
+   "stat": {
+    "text": "40",
+    "sub": "per minute"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "text": "He tried every cure. Nothing worked. For years. Then decades.",
+   "shot": "close",
+   "focus": "charles",
+   "stat": null,
+   "actors": [
+    {
+     "id": "charles",
+     "expr": "sad"
+    }
+   ],
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "text": "He still got married, twice. And had eight children.",
+   "scene": "village",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "pig",
+     "remove": true
+    }
+   ],
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "wave"
+   },
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "In total, around four hundred and thirty million hiccups.",
+   "shot": "medium",
+   "focus": "charles",
+   "crowd": null,
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 430000000,
+    "sub": "hiccups"
+   },
+   "sfx": [
+    "boing"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Then, in 1990, they just stopped. Nobody knows why. He died about a year later.",
+   "shot": "close",
+   "focus": "charles",
+   "stat": null,
+   "actors": [
+    {
+     "id": "charles",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "IOWA, 1922",
+    "text": "68 YEARS OF HIC",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

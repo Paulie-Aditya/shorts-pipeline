@@ -1,0 +1,174 @@
+{
+ "id": "138_clever_hans",
+ "style": "history_shorts",
+ "title": "The Horse That Could Do Maths #shorts",
+ "description": "In the early 1900s in Berlin, schoolteacher Wilhelm von Osten exhibited his horse Hans, who appeared to answer arithmetic questions, tell the time and spell words by tapping his hoof. A commission in 1904 found no trickery. In 1907 psychologist Oskar Pfungst showed that Hans was reading tiny, unconscious cues from the questioner: people tensed or leaned forward slightly while he tapped and relaxed or lifted their head when he reached the right number. Hans failed when the questioner didn't know the answer or when he couldn't see them. Von Osten, who was not a fraud, never accepted the findings. Scientists still call unintended cueing in experiments the \"Clever Hans effect\".\n\nSources: Britannica, \"Clever Hans\"; Oskar Pfungst, \"Clever Hans (The Horse of Mr. von Osten)\" (1907, English 1911, Project Gutenberg); Wikipedia, \"Clever Hans\".",
+ "tags": [
+  "clever hans",
+  "horse",
+  "psychology",
+  "berlin",
+  "animal history",
+  "weird history",
+  "science history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Does your pet read your mind? 👇",
+ "cast": {
+  "osten": {
+   "skin": "#F0CFB0",
+   "hair": "balding",
+   "hair_color": "#F2F2F2",
+   "shirt": "#3A3A3A",
+   "pants": "#2A2A2A",
+   "outfit": "coat",
+   "beard": "beard",
+   "acc": [
+    "tophat"
+   ]
+  },
+  "hans": {
+   "type": "dog",
+   "skin": "#8A5A3A",
+   "size": 1.4
+  },
+  "pfungst": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#2A2A3A",
+   "pants": "#2A2A3A",
+   "outfit": "suit",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1904, a horse in Berlin could do *maths*. Or so everyone thought.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "hans",
+     "x": 0.6,
+     "act": "idle"
+    },
+    {
+     "id": "osten",
+     "x": 0.3,
+     "expr": "smug",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Ask Clever Hans what three plus two was, and he'd tap his hoof. Five times.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "{n}",
+    "count_from": 1,
+    "count_to": 5,
+    "sub": "taps"
+   },
+   "sfx": [
+    "knock"
+   ],
+   "lower": "Clever Hans"
+  },
+  {
+   "text": "He could tell the time. Add fractions. Even spell words.",
+   "shot": "close",
+   "focus": "hans",
+   "stat": null,
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "Scientists checked him. They found no trick.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "pfungst",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "Then a young psychologist tried something. He asked questions he didn't know the answer to.",
+   "shot": "close",
+   "focus": "pfungst",
+   "actors": [
+    {
+     "id": "pfungst",
+     "expr": "smug"
+    }
+   ],
+   "lower": "Oskar Pfungst"
+  },
+  {
+   "text": "Hans got them all wrong.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "hans",
+     "x": 0.6,
+     "act": "idle"
+    },
+    {
+     "id": "pfungst",
+     "x": 0.3,
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Hans was watching people. When he reached the right number, the asker would relax, just slightly. So Hans stopped.",
+   "shot": "close",
+   "focus": "hans"
+  },
+  {
+   "text": "He couldn't do maths. But he could read people. Which is honestly more impressive.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "pfungst",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "BERLIN, 1904",
+    "text": "CLEVER HANS",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

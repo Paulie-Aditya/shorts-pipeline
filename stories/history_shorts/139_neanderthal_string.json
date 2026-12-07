@@ -1,0 +1,175 @@
+{
+ "id": "139_neanderthal_string",
+ "style": "history_shorts",
+ "title": "Neanderthals Made String #shorts",
+ "description": "In 2020 Bruce Hardy and colleagues reported a tiny fragment of cord, about 6 mm long, stuck to a stone tool at Abri du Maras in southern France, in a layer dated to roughly 41,000-52,000 years ago, when Neanderthals lived there. Under the microscope it is made of three bundles of fibres, probably from the inner bark of a conifer, each twisted one way and then plied together the other way: true three-ply cord. Before this, the oldest known cord was about 19,000 years old (Ohalo II, Israel). The researchers argue it shows Neanderthals understood numbers, pairs and sets; not every archaeologist is sure Neanderthals made it.\n\nSources: Hardy et al., \"Direct evidence of Neanderthal fibre technology and its cognitive and behavioral implications\", Scientific Reports (2020); NPR (2020); CNRS (2020).",
+ "tags": [
+  "neanderthals",
+  "oldest string",
+  "abri du maras",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "france",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Were Neanderthals smarter than we think? 👇",
+ "cast": {
+  "neander": {
+   "skin": "#E8C4A0",
+   "hair": "long",
+   "hair_color": "#6A4A2A",
+   "shirt": "#7A5A3A",
+   "pants": "#4A3A2A",
+   "outfit": "tunic",
+   "beard": "beard",
+   "size": 1.05
+  },
+  "bruce": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#8A6A4A",
+   "shirt": "#C8B890",
+   "pants": "#5A5A4A",
+   "outfit": "vest",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Neanderthals were making *string* fifty thousand years ago.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "neander",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "think"
+    }
+   ],
+   "stat": {
+    "text": "~50,000",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In a rock shelter in France, scientists found a stone tool. Stuck to it, a tiny scrap of fibre.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": "bruce",
+   "stat": null,
+   "actors": [
+    {
+     "id": "neander",
+     "remove": true
+    },
+    {
+     "id": "bruce",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "Six millimetres long. Smaller than your fingernail.",
+   "shot": "close",
+   "focus": 0.5,
+   "stat": {
+    "text": "6 MM",
+    "sub": "long"
+   },
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Under a microscope, it was cord. Three strands of tree bark, each twisted, then twisted together.",
+   "shot": "close",
+   "focus": "bruce",
+   "stat": null,
+   "actors": [
+    {
+     "id": "bruce",
+     "expr": "starstruck"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "The oldest string found before that was about nineteen thousand years old.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "19,000",
+    "sub": "previous record"
+   }
+  },
+  {
+   "text": "To make three-ply cord, you have to plan it. Count. Keep track of pairs and sets.",
+   "scene": "cave",
+   "shot": "medium",
+   "focus": "neander",
+   "stat": null,
+   "actors": [
+    {
+     "id": "bruce",
+     "remove": true
+    },
+    {
+     "id": "neander",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "think"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "String means bags. Nets. Clothes that tie. Maybe even jewellery.",
+   "shot": "close",
+   "focus": "neander",
+   "actors": [
+    {
+     "id": "neander",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Some scientists aren't sure Neanderthals made it. But whoever did, they weren't cavemen grunting at rocks.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "neander",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ABRI DU MARAS, FRANCE",
+    "text": "THE OLDEST STRING",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

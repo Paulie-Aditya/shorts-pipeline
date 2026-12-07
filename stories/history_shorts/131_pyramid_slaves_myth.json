@@ -1,0 +1,180 @@
+{
+ "id": "131_pyramid_slaves_myth",
+ "style": "history_shorts",
+ "title": "Slaves Didn't Build the Pyramids #shorts",
+ "description": "The popular picture of slaves building the Egyptian pyramids goes back to the Greek historian Herodotus and was later spread by Hollywood films. Since 1990, excavations of the workers' cemetery and town beside the Giza pyramids, led by Zahi Hawass and Mark Lehner, have shown that the builders were Egyptian labourers who were buried with honour close to the pyramids, with bread and beer for the afterlife. Many seem to have worked in rotating shifts, and they ate cattle, sheep and goats supplied from estates. Their skeletons show hard lives (arthritis, injuries), but also healed broken bones that had been treated. Slavery did exist in ancient Egypt, but the pyramid builders were not slaves.\n\nSources: Harvard Magazine, \"Who Built the Pyramids?\" (2003); Associated Press / CBS News (2010); Ancient Egypt Research Associates (AERA, Mark Lehner); Herodotus, Histories 2.124.",
+ "tags": [
+  "pyramids",
+  "ancient egypt",
+  "giza",
+  "history myths",
+  "archaeology",
+  "egypt",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "What else did movies get wrong about Egypt? 👇",
+ "cast": {
+  "worker": {
+   "skin": "#B8865A",
+   "hair": "short",
+   "hair_color": "#1A1210",
+   "shirt": "#F2EEE6",
+   "pants": "#F2EEE6",
+   "outfit": "robe"
+  },
+  "worker2": {
+   "skin": "#B8865A",
+   "hair": "balding",
+   "hair_color": "#1A1210",
+   "shirt": "#E8DCC0",
+   "pants": "#E8DCC0",
+   "outfit": "robe"
+  }
+ },
+ "lines": [
+  {
+   "text": "The pyramids were *not* built by slaves.",
+   "scene": "desert",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "worker",
+     "x": 0.5,
+     "expr": "determined"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "That idea comes mostly from a Greek writer, two thousand years later. Then Hollywood ran with it.",
+   "scene": "newspaper",
+   "label": "SLAVES BUILT PYRAMIDS?"
+  },
+  {
+   "text": "In 1990, a horse in Giza tripped over a wall. It turned out to be part of the builders' own cemetery.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "gasp"
+   ],
+   "stat": {
+    "text": "1990",
+    "sub": "found"
+   }
+  },
+  {
+   "text": "They were buried with honour, right next to the pyramids. With bread and beer for the afterlife.",
+   "shot": "close",
+   "focus": 0.5,
+   "stat": null,
+   "props": [
+    {
+     "type": "meat",
+     "id": "m",
+     "x": 0.42,
+     "y": -150,
+     "scale": 0.5
+    },
+    {
+     "type": "potion",
+     "id": "bb",
+     "x": 0.6,
+     "y": -150,
+     "scale": 0.5
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Archaeologists found their town too. Bakeries. And bones from thousands of cattle, sheep and goats.",
+   "scene": "village",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "m",
+     "remove": true
+    },
+    {
+     "id": "bb",
+     "remove": true
+    }
+   ],
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "eat"
+   }
+  },
+  {
+   "text": "Many worked in shifts, then went home. It was brutally hard work. Their bones show it.",
+   "scene": "desert",
+   "shot": "medium",
+   "focus": 0.5,
+   "crowd": null,
+   "actors": [
+    {
+     "id": "worker",
+     "x": 0.38,
+     "expr": "sad",
+     "act": "hold",
+     "hold": {
+      "type": "box"
+     }
+    },
+    {
+     "id": "worker2",
+     "x": 0.65,
+     "expr": "determined",
+     "silent_enter": true
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "But some had broken bones that healed. Someone had looked after them.",
+   "shot": "close",
+   "focus": "worker2",
+   "actors": [
+    {
+     "id": "worker2",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Send this to the friend who still thinks the pyramids were built by slaves.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "worker",
+     "expr": "laughing",
+     "act": "idle",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "GIZA, EGYPT",
+    "text": "THE REAL BUILDERS",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

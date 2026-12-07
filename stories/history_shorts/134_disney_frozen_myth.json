@@ -1,0 +1,172 @@
+{
+ "id": "134_disney_frozen_myth",
+ "style": "history_shorts",
+ "title": "Walt Disney Was Not Frozen #shorts",
+ "description": "Walt Disney died of lung cancer on 15 December 1966. His death certificate records that he was cremated at Forest Lawn Memorial Park in Glendale, California, where his ashes are interred. The first person ever cryonically frozen, psychologist James Bedford, was frozen a month later, in January 1967. The rumour that Disney's body (or head) was frozen and hidden under Disneyland spread in the 1970s; Bob Nelson, who froze Bedford, said Disney never asked to be frozen, and Disney's daughter Diane said her father had probably never heard of cryonics.\n\nSources: Biography.com, \"Walt Disney frozen after death myth\"; Snopes; PBS NewsHour; Mental Floss, \"Disney on Ice\"; Walt Disney's death certificate (1966).",
+ "tags": [
+  "walt disney",
+  "disney",
+  "cryonics",
+  "history myths",
+  "urban legends",
+  "1966",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Which celebrity myth did you believe? 👇",
+ "cast": {
+  "walt": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#4A3220",
+   "shirt": "#3A4A6A",
+   "pants": "#2A2A3A",
+   "outfit": "suit",
+   "beard": "mustache"
+  },
+  "nelson": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#8A6A4A",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A3A",
+   "outfit": "coat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Walt Disney is *not* frozen under Disneyland.",
+   "scene": "palace",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "walt",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "Disney died in December 1966. Two days later, he was cremated.",
+   "shot": "medium",
+   "focus": "walt",
+   "lower": "Walt Disney",
+   "stat": {
+    "text": "1966",
+    "sub": "died"
+   },
+   "actors": [
+    {
+     "id": "walt",
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "It's on his death certificate. His ashes are in a cemetery in Los Angeles.",
+   "scene": "newspaper",
+   "label": "DISNEY DIES AT 65",
+   "stat": null
+  },
+  {
+   "text": "And the first person ever frozen? That was a month after Disney died.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "nelson",
+   "actors": [
+    {
+     "id": "nelson",
+     "x": 0.5,
+     "expr": "happy"
+    }
+   ],
+   "stat": {
+    "text": "1967",
+    "sub": "first frozen"
+   },
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "The man who froze him said Disney never asked to be frozen.",
+   "shot": "close",
+   "focus": "nelson",
+   "stat": null,
+   "actors": [
+    {
+     "id": "nelson",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "His daughter said her father had probably never even heard of it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "nelson",
+     "expr": "laughing"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "The rumour took off in the seventies, and it never melted.",
+   "scene": "village",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "nelson",
+     "remove": true
+    }
+   ],
+   "crowd": {
+    "n": 5,
+    "expr": "shocked",
+    "act": "idle"
+   },
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Send this to the friend who thinks Walt's head is in a freezer.",
+   "shot": "medium",
+   "focus": 0.5,
+   "crowd": null,
+   "scene": "palace",
+   "actors": [
+    {
+     "id": "walt",
+     "x": 0.5,
+     "expr": "laughing",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "LOS ANGELES, 1966",
+    "text": "NOT ON ICE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

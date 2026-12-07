@@ -1,0 +1,190 @@
+{
+ "id": "136_lomekwi_tools",
+ "style": "history_shorts",
+ "title": "Stone Tools Older Than Humans #shorts",
+ "description": "In 2011, a team led by Sonia Harmand took a wrong turn on the way to a dig site west of Lake Turkana, Kenya, and found stone tools at a site they named Lomekwi 3. Published in Nature in 2015, they were dated to about 3.3 million years ago, around 700,000 years older than the previous oldest known stone tools (from Gona, Ethiopia, ~2.6 million years) and older than the earliest known members of our genus, Homo. They are big, heavy cores, flakes and anvils. Who made them is unknown; candidates include Kenyanthropus platyops and Australopithecus afarensis (Lucy's species).\n\nSources: Harmand et al., \"3.3-million-year-old stone tools from Lomekwi 3, West Turkana, Kenya\", Nature 521 (2015); Scientific American (2015); National Geographic (2015).",
+ "tags": [
+  "lomekwi",
+  "oldest stone tools",
+  "human evolution",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "kenya",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Who do you think made them? 👇",
+ "cast": {
+  "sonia": {
+   "skin": "#E8C4A0",
+   "hair": "ponytail",
+   "hair_color": "#2A1A10",
+   "shirt": "#C8B890",
+   "pants": "#5A5A4A",
+   "outfit": "vest"
+  },
+  "ape": {
+   "skin": "#6A4A30",
+   "hair": "long",
+   "hair_color": "#3A2A1A",
+   "shirt": "#6A4A30",
+   "pants": "#5A3A20",
+   "size": 0.8,
+   "beard": "long_beard"
+  }
+ },
+ "lines": [
+  {
+   "text": "The oldest stone tools ever found are older than *humans*.",
+   "scene": "outback",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "sonia",
+     "x": 0.5,
+     "expr": "starstruck"
+    }
+   ],
+   "stat": {
+    "text": "3.3 MILLION",
+    "sub": "years old"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 2011, scientists in Kenya took a wrong turn on the way to their dig site.",
+   "shot": "medium",
+   "focus": "sonia",
+   "stat": null,
+   "actors": [
+    {
+     "id": "sonia",
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ],
+   "lower": "Sonia Harmand, archaeologist"
+  },
+  {
+   "text": "They stopped anyway, to look around. And found sharp stone flakes on the ground.",
+   "scene": "dig_site",
+   "shot": "close",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "box",
+     "id": "st",
+     "x": 0.5,
+     "y": -150,
+     "scale": 0.4
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "The tools were about three point three million years old.",
+   "shot": "medium",
+   "focus": "sonia",
+   "props": [
+    {
+     "id": "st",
+     "remove": true
+    }
+   ],
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 3300000,
+    "sub": "years ago"
+   },
+   "actors": [
+    {
+     "id": "sonia",
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "That's hundreds of thousands of years before the first members of our own family, Homo.",
+   "shot": "close",
+   "focus": "sonia",
+   "stat": null
+  },
+  {
+   "text": "So who made them? Some earlier human-like ape. Nobody knows which one.",
+   "scene": "outback",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "sonia",
+     "remove": true
+    },
+    {
+     "id": "ape",
+     "x": 0.5,
+     "act": "think"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Whoever it was, they hit rock against rock until it broke sharp. Then they used it.",
+   "shot": "close",
+   "focus": "ape",
+   "actors": [
+    {
+     "id": "ape",
+     "act": "shake"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "All because someone took a wrong turn.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "ape",
+     "remove": true
+    },
+    {
+     "id": "sonia",
+     "x": 0.5,
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "LAKE TURKANA, KENYA",
+    "text": "BEFORE HUMANS",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

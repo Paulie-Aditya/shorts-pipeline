@@ -1,0 +1,168 @@
+{
+ "id": "137_mussolini_trains_myth",
+ "style": "history_shorts",
+ "title": "Mussolini Didn't Make the Trains Run on Time #shorts",
+ "description": "\"At least Mussolini made the trains run on time\" is one of the best-known claims about Italy's fascist dictator. It was largely his own propaganda. Much of the repair of Italy's railways after the First World War had begun before he took power in 1922, and accounts from the period describe punctual express trains for tourists and officials but unreliable service on ordinary lines; the fascist press was censored, so complaints about late trains were not printed. Historians generally treat the line as a myth, though it is still quoted as if it were fact.\n\nSources: HowStuffWorks, \"Did Mussolini Really Keep the Trains Running on Time?\"; Bloomberg (2016), \"Stop Saying Mussolini Made the Trains Run on Time\"; Snopes; George Seldes, \"Sawdust Caesar\" (1935).",
+ "tags": [
+  "mussolini",
+  "trains on time",
+  "propaganda",
+  "history myths",
+  "italy",
+  "fascism",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "What other 'facts' are just propaganda? 👇",
+ "cast": {
+  "duce": {
+   "skin": "#E8C4A0",
+   "hair": "balding",
+   "hair_color": "#2A1A10",
+   "shirt": "#1A1A1A",
+   "pants": "#1A1A1A",
+   "outfit": "uniform",
+   "acc": [
+    "military_cap"
+   ]
+  },
+  "trav": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#5A4A3A",
+   "pants": "#3A3A3A",
+   "outfit": "coat",
+   "acc": [
+    "tophat"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Mussolini did *not* make the trains run on time.",
+   "scene": "palace",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "duce",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "It's the one nice thing people still say about Italy's fascist dictator.",
+   "shot": "medium",
+   "focus": "duce",
+   "lower": "Benito Mussolini",
+   "actors": [
+    {
+     "id": "duce",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "But it mostly came from his own propaganda.",
+   "scene": "newspaper",
+   "label": "TRAINS ON TIME!",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "A lot of the repairs to Italy's railways had started before he even took power.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "1922",
+    "sub": "Mussolini in power"
+   }
+  },
+  {
+   "text": "Fast express trains for tourists and officials were mostly on time.",
+   "scene": "village",
+   "shot": "wide",
+   "stat": null,
+   "crowd": {
+    "n": 4,
+    "expr": "happy",
+    "act": "idle"
+   }
+  },
+  {
+   "text": "Ordinary trains? Travellers said they were often late.",
+   "shot": "medium",
+   "focus": "trav",
+   "crowd": null,
+   "actors": [
+    {
+     "id": "trav",
+     "x": 0.5,
+     "expr": "angry"
+    }
+   ],
+   "props": [
+    {
+     "type": "clock",
+     "id": "ck",
+     "x": 0.75,
+     "y": -420,
+     "scale": 0.5
+    }
+   ],
+   "sfx": [
+    "clock"
+   ]
+  },
+  {
+   "text": "And newspapers that might have complained were censored.",
+   "scene": "newspaper",
+   "label": "CENSORED",
+   "props": [
+    {
+     "id": "ck",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Send this to the friend who says at least the trains ran on time.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "trav",
+     "x": 0.5,
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ITALY, 1920s",
+    "text": "LATE TRAINS",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

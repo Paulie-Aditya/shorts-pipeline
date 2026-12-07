@@ -1,0 +1,268 @@
+{
+ "id": "135_wojtek_bear",
+ "style": "history_shorts",
+ "title": "A Bear Served in the Polish Army in World War II #shorts",
+ "description": "In 1942, Polish soldiers released from Soviet camps and travelling through Iran bought an orphaned Syrian brown bear cub, whom they named Wojtek. He grew up with the 22nd Artillery Supply Company of the Polish II Corps, drinking from bottles, wrestling with the men and sleeping in their tents. To get him on a ship to Italy, where animals were not allowed, he was officially enlisted, with a rank and service number. At the Battle of Monte Cassino in 1944 he is said to have carried crates of artillery shells, and the company's badge became a bear carrying a shell. He was later promoted to corporal. After the war he lived at Edinburgh Zoo, where he died in 1963. There are statues of him in Edinburgh and Kraków.\n\nSources: Britannica, \"Wojtek\"; British Library, \"Wojtek the soldier bear from the Polish Army\"; Wikipedia, \"Wojtek (bear)\"; Aileen Orr, \"Wojtek the Bear: Polish War Hero\" (2010).",
+ "tags": [
+  "wojtek",
+  "soldier bear",
+  "ww2",
+  "poland",
+  "monte cassino",
+  "animal history",
+  "weird history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Which animal would you want in your squad? 👇",
+ "cast": {
+  "bear": {
+   "type": "dog",
+   "breed": "bear",
+   "skin": "#6A4A2A",
+   "size": 1.2
+  },
+  "cub": {
+   "type": "dog",
+   "breed": "bear",
+   "skin": "#7A5A3A",
+   "size": 0.6
+  },
+  "sol": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#5A6A3A",
+   "pants": "#4A5A3A",
+   "outfit": "uniform",
+   "acc": [
+    "helmet"
+   ]
+  },
+  "sol2": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#2A1A10",
+   "shirt": "#5A6A3A",
+   "pants": "#4A5A3A",
+   "outfit": "uniform",
+   "beard": "mustache",
+   "acc": [
+    "military_cap"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "In World War Two, the Polish army had a soldier who was a *bear*.",
+   "scene": "army_camp",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "bear",
+     "x": 0.7,
+     "act": "sit"
+    },
+    {
+     "id": "sol",
+     "x": 0.3,
+     "expr": "happy"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1942, Polish soldiers in Iran bought an orphaned bear cub. They named him Wojtek.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "bear",
+     "remove": true
+    },
+    {
+     "id": "cub",
+     "x": 0.6,
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "stat": {
+    "text": "1942",
+    "sub": "Iran"
+   },
+   "lower": "Wojtek"
+  },
+  {
+   "text": "He drank from a bottle, wrestled with the men, and slept in their tents.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "sol",
+     "x": 0.35,
+     "expr": "laughing"
+    },
+    {
+     "id": "cub",
+     "x": 0.6
+    }
+   ],
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "text": "Then the army sailed to Italy. Pets weren't allowed. So they enlisted him. Rank, number, the lot.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "cub",
+     "remove": true
+    },
+    {
+     "id": "bear",
+     "x": 0.62,
+     "silent_enter": true
+    },
+    {
+     "id": "sol2",
+     "x": 0.35,
+     "expr": "smug",
+     "act": "hold",
+     "hold": {
+      "type": "scroll"
+     }
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "At the Battle of Monte Cassino, soldiers said he carried heavy crates of artillery shells.",
+   "scene": "battlefield",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "sol",
+     "remove": true
+    },
+    {
+     "id": "sol2",
+     "remove": true
+    },
+    {
+     "id": "bear",
+     "x": 0.5,
+     "act": "walk"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "id": "bx",
+     "x": 0.5,
+     "y": -260,
+     "scale": 0.6
+    }
+   ],
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "His unit made its badge a bear carrying a shell. And he was promoted to corporal.",
+   "scene": "army_camp",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "bx",
+     "remove": true
+    },
+    {
+     "type": "sign",
+     "id": "s",
+     "x": 0.5,
+     "y": -360,
+     "scale": 0.6,
+     "text": "CPL. WOJTEK"
+    }
+   ],
+   "actors": [
+    {
+     "id": "bear",
+     "x": 0.5,
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "After the war, he retired to Edinburgh Zoo. Old comrades visited and threw him cigarettes.",
+   "scene": "garden",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "bear",
+     "x": 0.5,
+     "act": "idle"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Today there are statues of him in Scotland and Poland.",
+   "scene": "museum",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "bear",
+     "remove": true
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "id": "s2",
+     "x": 0.5,
+     "y": -300,
+     "scale": 0.7,
+     "text": "WOJTEK\n1942-1963"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "MONTE CASSINO, 1944",
+    "text": "PRIVATE BEAR",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

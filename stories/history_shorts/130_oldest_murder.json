@@ -1,0 +1,191 @@
+{
+ "id": "130_oldest_murder",
+ "style": "history_shorts",
+ "title": "The Oldest Murder Case Is 430,000 Years Old #shorts",
+ "description": "In the Sima de los Huesos (\"Pit of Bones\") in the Atapuerca mountains of northern Spain, at the bottom of a 13 m vertical shaft, archaeologists have found the remains of at least 28 early humans, about 430,000 years old and closely related to Neanderthals. One skull, Cranium 17, was pieced together from 52 fragments. It has two fractures above the left eye, made by two separate blows from the same object at slightly different angles. In 2015 Nohemi Sala and colleagues argued that either blow was likely lethal and that two blows imply an intent to kill, making it the earliest known case of lethal violence between humans. The motive, and who did it, will never be known.\n\nSources: Sala et al., \"Lethal Interpersonal Violence in the Middle Pleistocene\", PLOS ONE (2015); Binghamton University (2015); The Irish Times (2015).",
+ "tags": [
+  "sima de los huesos",
+  "atapuerca",
+  "oldest murder",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "spain",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Who do you think did it? 👇",
+ "cast": {
+  "sci": {
+   "skin": "#E8C4A0",
+   "hair": "ponytail",
+   "hair_color": "#3A2218",
+   "shirt": "#C8B890",
+   "pants": "#5A5A4A",
+   "outfit": "vest",
+   "acc": [
+    "glasses"
+   ]
+  },
+  "early": {
+   "skin": "#D8A882",
+   "hair": "long",
+   "hair_color": "#3A2218",
+   "shirt": "#6A5A3A",
+   "pants": "#4A3A2A",
+   "outfit": "tunic",
+   "beard": "beard"
+  }
+ },
+ "lines": [
+  {
+   "text": "The oldest murder case ever found is four hundred and thirty *thousand* years old.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "early",
+     "x": 0.5,
+     "expr": "suspicious"
+    }
+   ],
+   "stat": {
+    "text": "430,000",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In Spain, there's a pit at the bottom of a cave shaft. Scientists call it the Pit of Bones.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "early",
+     "remove": true
+    }
+   ],
+   "lower": "Sima de los Huesos, Spain"
+  },
+  {
+   "text": "It holds the bones of at least twenty-eight early humans. Relatives of the Neanderthals.",
+   "shot": "close",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "skull",
+     "id": "sk",
+     "x": 0.5,
+     "y": -150,
+     "scale": 0.6
+    }
+   ],
+   "stat": {
+    "text": "28+",
+    "sub": "people"
+   },
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "One skull took scientists years to rebuild, from fifty-two pieces.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": "sci",
+   "stat": null,
+   "props": [
+    {
+     "id": "sk",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "sci",
+     "x": 0.5,
+     "expr": "determined"
+    }
+   ]
+  },
+  {
+   "text": "Above the left eye, it has two holes. Two separate blows. From the same weapon.",
+   "shot": "close",
+   "focus": "sci",
+   "actors": [
+    {
+     "id": "sci",
+     "expr": "shocked"
+    }
+   ],
+   "stat": {
+    "text": "2 BLOWS",
+    "sub": "same weapon"
+   },
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "A fall would cause one injury, not two. Either blow could have killed. So someone meant to.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "sci",
+     "expr": "suspicious"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Then the body was probably dropped down the shaft.",
+   "scene": "cave",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "sci",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Who did it, and why? That's one case nobody will ever solve.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "early",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ATAPUERCA, SPAIN",
+    "text": "THE OLDEST COLD CASE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}
