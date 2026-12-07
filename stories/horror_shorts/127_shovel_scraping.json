@@ -1,0 +1,245 @@
+{
+ "id": "127_shovel_scraping",
+ "style": "horror_shorts",
+ "title": "If Dad Comes In From Shoveling Snow but the Shovel Is Still Scraping Outside... DON'T OPEN THE DOOR #shorts",
+ "description": "Dad went out to shovel the driveway. Scrape, scrape, scrape. He came back in, kicked off his boots, and sat down. The scraping outside didn't stop.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If Dad comes in from shoveling snow but the shovel is still scraping outside... don't open the door.",
+   "scene": "front_door",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.68,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "card": {
+    "top": "IF THE SHOVEL KEEPS SCRAPING",
+    "text": "DON'T OPEN THE DOOR",
+    "red": "OPEN THE DOOR",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Dad went out to shovel the driveway. Scrape. Scrape.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "An hour later, he came in and sat by the fire.",
+   "scene": "living_room",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.6,
+     "expr": "sleepy",
+     "act": "sit",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Outside, the scraping kept going.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ],
+   "sfx": [
+    "scratch",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Dad just stared at the fire. Snow on his shoulders, not melting.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "blank"
+    }
+   ]
+  },
+  {
+   "text": "Rule: it clears a path to your door. Whatever finishes the path gets in.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Out the window, Dad was in the driveway. Shoveling. Waving.",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "wave"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Then he knocked on the front door. Let me in, kiddo. I'm freezing.",
+   "scene": "front_door",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.68,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "sfx": [
+    "knock"
+   ]
+  },
+  {
+   "text": "Behind me, the Dad by the fire said: don't let him in. He's not me.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "red": 0.2,
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then they both said it. At the same time. In the same voice.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.55,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "it",
+     "x": 0.8,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the shovel keeps scraping after Dad comes in...",
+   "scene": "front_door",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.68,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE SHOVEL KEEPS SCRAPING",
+    "text": "DON'T OPEN THE DOOR",
+    "red": "OPEN THE DOOR",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "122_grace_extra_name",
+ "style": "horror_shorts",
+ "title": "If Grandma Says Grace for Someone Who Isn't at the Table... DON'T SAY AMEN #shorts",
+ "description": "Christmas dinner. Grandma said grace like always, thanking God for each of us by name. Then she said one more name. Nobody at our table is called that.",
+ "tags": [
+  "christmas horror",
+  "christmas",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "grandma": {
+   "skin": "#FFFFFF",
+   "hair": "bun",
+   "hair_color": "#F0F0F0",
+   "shirt": "#E0E0E0",
+   "outfit": "dress",
+   "pants": "#D0D0D0",
+   "voice": "bf_isabella"
+  }
+ },
+ "lines": [
+  {
+   "text": "If Grandma says grace for someone who isn't at the table... don't say amen.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "act": "sit"
+    },
+    {
+     "id": "grandma",
+     "x": 0.6,
+     "expr": "happy",
+     "act": "pray"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "id": "t",
+     "x": 0.45,
+     "scale": 0.9,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF GRANDMA SAYS AN EXTRA NAME",
+    "text": "DON'T SAY AMEN",
+    "red": "SAY AMEN",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Christmas dinner. Grandma says grace, and thanks God for each of us by name.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.35
+  },
+  {
+   "text": "Mom. Dad. Lily. Sam. Then: and Ellen.",
+   "shot": "close",
+   "focus": "grandma",
+   "dark": 0.4,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "There's no Ellen. Not in our family. Not at this table.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "Rule: saying amen agrees. Agree, and there's a place at the table for her. Forever.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Everyone else said amen. Without thinking. I didn't.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.82,
+     "expr": "happy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "After dinner, Mom set the table for breakfast. Six places.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "screen",
+     "id": "pl",
+     "x": 0.5,
+     "y": -420,
+     "scale": 0.4,
+     "text": "PLACES: 6",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "I asked who the sixth was for.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "For Ellen, sweetheart. She's always been with us.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "grin",
+     "look": "camera"
+    }
+   ],
+   "glitch": true,
+   "pause": 0.3,
+   "who": "mom"
+  },
+  {
+   "text": "Then I saw her, in the sixth chair. Looking at the only one who didn't say amen.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.55,
+   "props": [
+    {
+     "id": "pl",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.45,
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "terrified",
+     "act": "sit"
+    },
+    {
+     "id": "grandma",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "So if Grandma says grace for someone who isn't there...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "act": "sit",
+     "silent_enter": true
+    },
+    {
+     "id": "grandma",
+     "x": 0.6,
+     "expr": "happy",
+     "act": "pray",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "id": "t",
+     "x": 0.45,
+     "scale": 0.9,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF GRANDMA SAYS AN EXTRA NAME",
+    "text": "DON'T SAY AMEN",
+    "red": "SAY AMEN",
+    "pos": "top"
+   }
+  }
+ ]
+}

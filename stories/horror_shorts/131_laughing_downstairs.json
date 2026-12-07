@@ -1,0 +1,253 @@
+{
+ "id": "131_laughing_downstairs",
+ "style": "horror_shorts",
+ "title": "If You Hear Your Family Laughing Downstairs While They're All Asleep... DON'T GO DOWN #shorts",
+ "description": "3 AM. My whole family laughing downstairs. Mom's laugh, Dad's, Lily's. I checked every bedroom. All of them were asleep in bed.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "you2": {
+   "skin": "#FFFFFF",
+   "hair": null,
+   "shirt": "#FFFFFF",
+   "pants": "#E0E0E0",
+   "shoes": "#CCCCCC"
+  }
+ },
+ "lines": [
+  {
+   "text": "If you hear your family laughing downstairs while they're all asleep... don't go down.",
+   "scene": "staircase",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "ct",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.4,
+     "text": "ASLEEP: {n}",
+     "count_from": 0,
+     "count_to": 3,
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF YOUR FAMILY LAUGHS DOWNSTAIRS",
+    "text": "DON'T GO DOWN",
+    "red": "GO DOWN",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Three A.M. I woke up to laughing. Downstairs. My family.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Mom's laugh. Dad's snort. Lily's giggle.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "I checked their rooms first. Mom and Dad, asleep. Lily, asleep.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared",
+     "act": "sneak"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "ct",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.4,
+     "text": "ASLEEP: 3",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "The laughing downstairs got louder.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Rule: it's practising. It learns your laughs, then your faces, then your beds.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Then I heard my own laugh. Downstairs. Laughing at something.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "I went back to bed, and pulled up the covers.",
+   "scene": "bedroom",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.4,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "The laughing stopped. Then footsteps came up the stairs. Four of them.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "They stopped by my bed. And one of them said: there's only room for one of you.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you2",
+     "x": 0.62,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "it",
+     "x": 0.82,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if your family is laughing downstairs while they sleep...",
+   "scene": "staircase",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "ct",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.4,
+     "text": "ASLEEP: {n}",
+     "count_from": 0,
+     "count_to": 3,
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF YOUR FAMILY LAUGHS DOWNSTAIRS",
+    "text": "DON'T GO DOWN",
+    "red": "GO DOWN",
+    "pos": "top"
+   }
+  }
+ ]
+}

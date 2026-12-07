@@ -1,0 +1,263 @@
+{
+ "id": "132_decorations_back",
+ "style": "horror_shorts",
+ "title": "If the Christmas Decorations You Put Away Are Back Up in the Morning... DON'T TAKE THEM DOWN AGAIN #shorts",
+ "description": "We took the tree down on the 27th. Boxed up every ornament. Put it all in the basement. The next morning, it was all back up. Every ornament. And one more.",
+ "tags": [
+  "christmas horror",
+  "christmas",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the Christmas decorations you put away are back up in the morning... don't take them down again.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.72,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star"
+    }
+   ],
+   "card": {
+    "top": "IF THE DECORATIONS COME BACK",
+    "text": "DON'T TAKE THEM DOWN",
+    "red": "TAKE THEM DOWN",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Two days after Christmas, we boxed up the tree and put it in the basement.",
+   "scene": "basement",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "id": "bx",
+     "x": 0.65,
+     "scale": 0.6,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "The next morning, the tree was back up. Every ornament. Lights on.",
+   "scene": "living_room",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "shocked"
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.72,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Mom blamed Dad. Dad blamed Mom.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "Rule: something here loves Christmas. It doesn't want it to end.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad took it all down again. Angry. Stomping.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.5,
+     "expr": "angry",
+     "act": "walk",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "That night, I heard ornaments tinkling for hours.",
+   "scene": "hallway",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "rattle",
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "In the morning, the tree was back. With a new ornament. A little glass Dad.",
+   "scene": "living_room",
+   "shot": "close",
+   "focus": 0.72,
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.72,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Dad wasn't in his bed.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "Its tiny hands were pressed against the glass. From the inside.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the decorations are back up in the morning...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.72,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star"
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE DECORATIONS COME BACK",
+    "text": "DON'T TAKE THEM DOWN",
+    "red": "TAKE THEM DOWN",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "id": "130_sled_wet",
+ "style": "horror_shorts",
+ "title": "If Your Sister's Sled Is Wet Every Morning but She Never Leaves Her Room... DON'T ASK WHERE SHE WENT #shorts",
+ "description": "Lily keeps her new Christmas sled in her room. Every morning it's soaking wet and the runners are scraped. Her window's locked from the inside. Mom says she never left.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If your sister's sled is wet every morning but she never left her room... don't ask where she went.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "box",
+     "id": "sl",
+     "x": 0.72,
+     "scale": 0.5,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF HER SLED IS WET EVERY MORNING",
+    "text": "DON'T ASK HER",
+    "red": "ASK HER",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Lily got a sled for Christmas. She keeps it in her room.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Every morning, it's soaking wet. Snow melting off the runners.",
+   "shot": "close",
+   "focus": 0.72,
+   "dark": 0.45,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Her window's locked. Her boots are dry. She never left the house.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "blank"
+    }
+   ]
+  },
+  {
+   "text": "Rule: she goes somewhere when she sleeps. Ask her where, and she'll want to take you.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I asked her where she goes sledding.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.65,
+     "expr": "nervous",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "The big hill behind the house. Come tonight. Everyone's there.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "grin",
+     "look": "camera"
+    }
+   ],
+   "who": "sis"
+  },
+  {
+   "text": "We don't have a hill. Anywhere.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "This morning, there were two sets of wet footprints on her floor.",
+   "shot": "close",
+   "focus": 0.72,
+   "dark": 0.6,
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Mine. And my bed was soaking wet. With snow that didn't melt.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "scene": "bedroom",
+   "props": [
+    {
+     "type": "bed",
+     "id": "b2",
+     "x": 0.4,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.72,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if your sister's sled is wet every morning...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "box",
+     "id": "sl",
+     "x": 0.72,
+     "scale": 0.5,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF HER SLED IS WET EVERY MORNING",
+    "text": "DON'T ASK HER",
+    "red": "ASK HER",
+    "pos": "top"
+   }
+  }
+ ]
+}

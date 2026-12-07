@@ -1,0 +1,256 @@
+{
+ "id": "123_talking_doll",
+ "style": "horror_shorts",
+ "title": "If Your New Talking Doll Says Something It Wasn't Made to Say... DON'T TELL MOM #shorts",
+ "description": "Lily got a talking doll for Christmas. It knows ten phrases. I read the box. On the second night it said an eleventh: that's not your mom.",
+ "tags": [
+  "christmas horror",
+  "christmas",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "doll": {
+   "voice": "af_bella",
+   "speed": 0.85
+  }
+ },
+ "lines": [
+  {
+   "text": "If your new talking doll says something it wasn't made to say... don't tell Mom.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.6,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "dl",
+     "x": 0.62,
+     "y": -420,
+     "scale": 0.4,
+     "text": "PHRASES: 10",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE DOLL SAYS SOMETHING NEW",
+    "text": "DON'T TELL MOM",
+    "red": "TELL MOM",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Lily got a talking doll for Christmas. It knows ten phrases.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "Let's have a tea party. I love you. That sort of thing.",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.45,
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "The second night, I heard it say an eleventh.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "dl",
+     "x": 0.62,
+     "y": -420,
+     "scale": 0.4,
+     "text": "PHRASES: 11",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "That's not your mom.",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.6,
+   "red": 0.3,
+   "sfx": [
+    "whisper"
+   ],
+   "who": "doll"
+  },
+  {
+   "text": "Rule: it was made to love her, so it noticed first. And what it noticed can hear you.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "At five A.M., Mom was making pancakes. Humming.",
+   "scene": "kitchen",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "props": [],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "suspicious"
+    },
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "happy",
+     "act": "talk",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "I said, Mom, Lily's doll is saying weird stuff.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Mom stopped humming. She turned around very slowly.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "blank",
+     "look": "camera"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "That night, the doll was in the trash. Its voice box was gone.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.6,
+     "expr": "grin",
+     "look": "camera"
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "terrified"
+    }
+   ],
+   "props": [
+    {
+     "type": "trash",
+     "id": "tr",
+     "x": 0.82,
+     "scale": 0.6,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "So if the talking doll says something new...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.6,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "dl",
+     "x": 0.62,
+     "y": -420,
+     "scale": 0.4,
+     "text": "PHRASES: 10",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE DOLL SAYS SOMETHING NEW",
+    "text": "DON'T TELL MOM",
+    "red": "TELL MOM",
+    "pos": "top"
+   }
+  }
+ ]
+}

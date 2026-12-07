@@ -1,0 +1,240 @@
+{
+ "id": "126_bathroom_scale",
+ "style": "horror_shorts",
+ "title": "If the Bathroom Scale Says You Weigh Twice as Much as Yesterday... DON'T TURN AROUND #shorts",
+ "description": "Mom got a new bathroom scale for Christmas. Yesterday I weighed 95 pounds. Today it said 190. And something breathed on the back of my neck.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the bathroom scale says you weigh twice as much as yesterday... don't turn around.",
+   "scene": "bathroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "sc",
+     "x": 0.7,
+     "y": -420,
+     "scale": 0.42,
+     "text": "{n} LB",
+     "count_from": 95,
+     "count_to": 190,
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE SCALE DOUBLES",
+    "text": "DON'T TURN AROUND",
+    "red": "TURN AROUND",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Mom got a new bathroom scale for Christmas. Yesterday, I weighed ninety-five pounds.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.4,
+   "props": [
+    {
+     "type": "screen",
+     "id": "sc",
+     "x": 0.7,
+     "y": -420,
+     "scale": 0.42,
+     "text": "95 LB",
+     "screen": "#111111"
+    }
+   ]
+  },
+  {
+   "text": "This morning, I stepped on, and it said a hundred and ninety.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "screen",
+     "id": "sc",
+     "x": 0.7,
+     "y": -420,
+     "scale": 0.42,
+     "text": "190 LB",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Exactly double. Like I was carrying someone my size.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Then I felt it. Cold breath. On the back of my neck.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "sfx": [
+    "whisper",
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: it rides on whoever looks away first. As long as you don't see it, it's just weight.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I didn't turn around. I walked to Mom's room, slowly. Bent over. So heavy.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified",
+     "act": "walk"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Mom looked up from her bed. Her face went white. She said, don't move.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.7,
+     "expr": "terrified",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "Then she looked away. Just for a second.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "scared",
+     "look": "left"
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "I got lighter. And Mom got heavier.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.6,
+     "expr": "terrified",
+     "act": "sit"
+    },
+    {
+     "id": "it",
+     "x": 0.72,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the scale says you weigh double...",
+   "scene": "bathroom",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "sc",
+     "x": 0.7,
+     "y": -420,
+     "scale": 0.42,
+     "text": "{n} LB",
+     "count_from": 95,
+     "count_to": 190,
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE SCALE DOUBLES",
+    "text": "DON'T TURN AROUND",
+    "red": "TURN AROUND",
+    "pos": "top"
+   }
+  }
+ ]
+}

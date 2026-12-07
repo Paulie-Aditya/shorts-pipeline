@@ -1,0 +1,279 @@
+{
+ "id": "129_toy_car_night",
+ "style": "horror_shorts",
+ "title": "If Your Remote-Control Car Drives at Night and Stops Outside Your Door... DON'T GET IN #shorts",
+ "description": "Lily got a remote-control car for Christmas. At night it drives around by itself, with the remote switched off. Every night it gets further. Last night it parked outside my door and honked.",
+ "tags": [
+  "christmas horror",
+  "christmas",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If your remote-control car drives at night and stops outside your door... don't get in.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "happy",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.8,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star"
+    },
+    {
+     "type": "car",
+     "id": "tr",
+     "x": 0.55,
+     "scale": 0.35,
+     "silent": true,
+     "color": "#AA3333"
+    }
+   ],
+   "card": {
+    "top": "IF THE TOY CAR STOPS AT YOUR DOOR",
+    "text": "DON'T GET IN",
+    "red": "GET IN",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Lily got a remote-control car for Christmas. A little red one.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "The first night, I heard it driving around downstairs. The remote was switched off.",
+   "shot": "close",
+   "focus": 0.55,
+   "dark": 0.55,
+   "sfx": [
+    "rattle"
+   ]
+  },
+  {
+   "text": "The next night, it came upstairs. Into the hall.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared"
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "id": "tr",
+     "x": 0.55,
+     "scale": 0.35,
+     "color": "#AA3333",
+     "moving": true
+    }
+   ],
+   "sfx": [
+    "rattle"
+   ]
+  },
+  {
+   "text": "Then it honked its tiny horn. Like it was picking someone up.",
+   "shot": "close",
+   "focus": 0.55,
+   "dark": 0.6,
+   "sfx": [
+    "honk",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it's collecting. Every stop is somebody's room. Whoever gets in doesn't get out.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Last night, it parked outside my door. Honked. And waited.",
+   "scene": "bedroom",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "car",
+     "id": "tr",
+     "x": 0.75,
+     "scale": 0.35,
+     "silent": true,
+     "color": "#AA3333"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "I didn't move. After an hour, it drove off. Toward Lily's room.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "tr",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "rattle"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "This morning, the car was back under the tree. With someone in the driver's seat.",
+   "scene": "living_room",
+   "shot": "close",
+   "focus": 0.55,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared"
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.8,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star"
+    },
+    {
+     "type": "car",
+     "id": "tr",
+     "x": 0.55,
+     "scale": 0.35,
+     "silent": true,
+     "color": "#AA3333"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Someone tiny. Wearing Lily's pajamas. Banging on the window.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.7,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the toy car stops outside your door...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "happy",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.8,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star"
+    },
+    {
+     "type": "car",
+     "id": "tr",
+     "x": 0.55,
+     "scale": 0.35,
+     "silent": true,
+     "color": "#AA3333"
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE TOY CAR STOPS AT YOUR DOOR",
+    "text": "DON'T GET IN",
+    "red": "GET IN",
+    "pos": "top"
+   }
+  }
+ ]
+}

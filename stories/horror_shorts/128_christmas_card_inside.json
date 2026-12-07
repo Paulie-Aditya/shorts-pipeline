@@ -1,0 +1,252 @@
+{
+ "id": "128_christmas_card_inside",
+ "style": "horror_shorts",
+ "title": "If a Christmas Card Arrives With a Photo of Your Family Asleep... DON'T LOOK FOR THE SENDER #shorts",
+ "description": "A Christmas card came with no return address. Inside was a photo of our family. Asleep. In our beds. Taken from inside the house.",
+ "tags": [
+  "christmas horror",
+  "christmas",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If a Christmas card arrives with a photo of your family asleep... don't look for who sent it.",
+   "scene": "front_door",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "id": "c",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.6,
+     "text": "MERRY CHRISTMAS"
+    }
+   ],
+   "card": {
+    "top": "IF THE CARD SHOWS YOU ASLEEP",
+    "text": "DON'T SEARCH",
+    "red": "SEARCH",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "A Christmas card came through the door. No stamp. No return address.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.4,
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Inside was a family photo. Of us. Asleep in our beds.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "letter",
+     "id": "c",
+     "text": "PHOTO: US, ASLEEP"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Taken from inside the house. Standing over Mom and Dad's bed.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "On the back, it said: Merry Christmas. See you soon.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "letter",
+     "id": "c",
+     "text": "SEE YOU SOON"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Rule: it already knows where you sleep. Looking for it just tells it you're awake.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad searched the house. Every closet. Under every bed. Nothing.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.5,
+     "expr": "angry",
+     "act": "walk",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "scared"
+    }
+   ],
+   "props": [
+    {
+     "id": "c",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "The next morning, another card came. A new photo.",
+   "scene": "front_door",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "letter",
+     "id": "c2",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.6,
+     "text": "PHOTO: DAD, SEARCHING"
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Dad, searching the house. With a flashlight. Taken from just behind him.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "And today's card was a photo of me. Reading this card. Right now.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "letter",
+     "id": "c2",
+     "text": "PHOTO: YOU, RIGHT NOW"
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.55,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if a Christmas card shows your family asleep...",
+   "scene": "front_door",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "id": "c",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.6,
+     "text": "MERRY CHRISTMAS",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE CARD SHOWS YOU ASLEEP",
+    "text": "DON'T SEARCH",
+    "red": "SEARCH",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "id": "124_leftovers_eaten",
+ "style": "horror_shorts",
+ "title": "If Someone Eats the Christmas Leftovers at Night and Nobody Admits It... DON'T WAIT UP #shorts",
+ "description": "Every night since Christmas, someone has been eating the leftovers. Everyone swears it isn't them. So I stayed up to catch them.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If someone eats the leftovers every night and nobody admits it... don't stay up to catch them.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "fr",
+     "x": 0.65,
+     "y": -330,
+     "scale": 0.45,
+     "text": "TURKEY: {n}%",
+     "count_from": 100,
+     "count_to": 60,
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE LEFTOVERS KEEP DISAPPEARING",
+    "text": "DON'T WAIT UP",
+    "red": "WAIT UP",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every night since Christmas, someone's been eating the leftovers.",
+   "shot": "close",
+   "focus": 0.65,
+   "dark": 0.45
+  },
+  {
+   "text": "Turkey. Pie. Eaten straight from the fridge, like an animal.",
+   "shot": "close",
+   "focus": 0.65,
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "screen",
+     "id": "fr",
+     "x": 0.65,
+     "y": -330,
+     "scale": 0.45,
+     "text": "TURKEY: 20%",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "Mom blames Dad. Dad blames Lily. Lily blames the dog. The dog can't open a fridge.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dog",
+     "x": 0.7,
+     "act": "sit",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "Rule: it's eating because it's still growing. Don't let it see you watching.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Last night I hid behind the counter, and waited.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared",
+     "act": "cower"
+    },
+    {
+     "id": "dog",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "clock"
+   ]
+  },
+  {
+   "text": "At three A.M., the fridge opened. Someone crouched in front of it, eating.",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.65,
+     "expr": "blank",
+     "act": "eat",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "It was Dad. But he wasn't chewing. He was swallowing it whole.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.65,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "And Dad was snoring. Upstairs. I could hear him.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "It stopped eating. And said, in Dad's voice: I'm still hungry, kiddo.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.6,
+     "expr": "grin",
+     "look": "camera"
+    },
+    {
+     "id": "it",
+     "x": 0.82,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "terrified",
+     "act": "cower"
+    }
+   ]
+  },
+  {
+   "text": "So if the leftovers keep disappearing at night...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "fr",
+     "x": 0.65,
+     "y": -330,
+     "scale": 0.45,
+     "text": "TURKEY: {n}%",
+     "count_from": 100,
+     "count_to": 60,
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE LEFTOVERS KEEP DISAPPEARING",
+    "text": "DON'T WAIT UP",
+    "red": "WAIT UP",
+    "pos": "top"
+   }
+  }
+ ]
+}

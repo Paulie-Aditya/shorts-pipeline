@@ -1,0 +1,279 @@
+{
+ "id": "121_flour_footprints",
+ "style": "horror_shorts",
+ "title": "If Santa's Footprints in the Flour Go Up the Stairs... DON'T FOLLOW THEM #shorts",
+ "description": "Every Christmas Eve, Dad sprinkles flour by the fireplace so we can see Santa's boot prints in the morning. This year the prints didn't go back to the chimney. They went up the stairs.",
+ "tags": [
+  "christmas horror",
+  "christmas",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If Santa's footprints in the flour go up the stairs instead of back to the chimney... don't follow them.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.8,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star"
+    },
+    {
+     "type": "screen",
+     "id": "fp",
+     "x": 0.58,
+     "y": -330,
+     "scale": 0.4,
+     "text": "PRINTS: IN",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE FOOTPRINTS GO UPSTAIRS",
+    "text": "DON'T FOLLOW THEM",
+    "red": "FOLLOW THEM",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every Christmas Eve, Dad sprinkles flour by the fireplace, for Santa's boot prints.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4
+  },
+  {
+   "text": "Dad makes the prints himself. In, and back to the chimney.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "This morning, they came in from the chimney. And went up the stairs.",
+   "scene": "staircase",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "fp",
+     "x": 0.62,
+     "y": -330,
+     "scale": 0.4,
+     "text": "PRINTS: UP",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Those aren't mine. I fell asleep.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.6,
+     "expr": "confused",
+     "silent_enter": true
+    }
+   ],
+   "who": "dad"
+  },
+  {
+   "text": "Rule: real Santa leaves. If the prints don't leave, neither did whatever made them.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "We followed them. Up the stairs. Along the hall.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared",
+     "act": "sneak"
+    },
+    {
+     "id": "dad",
+     "x": 0.55,
+     "expr": "nervous",
+     "act": "sneak"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "They stopped at Lily's door. Then they went in.",
+   "shot": "close",
+   "focus": 0.65,
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "door",
+     "id": "ld",
+     "x": 0.68,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "And there were no prints coming back out.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Lily was asleep. And something sat at the end of her bed, covered in flour.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "door",
+     "id": "ld",
+     "x": 0.68,
+     "scale": 1.65,
+     "silent": true,
+     "open": 1,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.7,
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if Santa's footprints go up the stairs...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.8,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star"
+    },
+    {
+     "type": "screen",
+     "id": "fp",
+     "x": 0.58,
+     "y": -330,
+     "scale": 0.4,
+     "text": "PRINTS: IN",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE FOOTPRINTS GO UPSTAIRS",
+    "text": "DON'T FOLLOW THEM",
+    "red": "FOLLOW THEM",
+    "pos": "top"
+   }
+  }
+ ]
+}

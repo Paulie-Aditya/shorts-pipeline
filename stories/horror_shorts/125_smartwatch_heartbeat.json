@@ -1,0 +1,281 @@
+{
+ "id": "125_smartwatch_heartbeat",
+ "style": "horror_shorts",
+ "title": "If Your New Smartwatch Shows a Heartbeat While You're Not Wearing It... DON'T PUT IT BACK ON #shorts",
+ "description": "I got a smartwatch for Christmas. At night I take it off and leave it on my nightstand. Last night it was still counting a heartbeat. Slow. Steady. Close.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If your new smartwatch shows a heartbeat while you're not wearing it... don't put it back on.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "w",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.4,
+     "text": "HEART: -- BPM",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF IT READS A HEARTBEAT",
+    "text": "DON'T PUT IT ON",
+    "red": "PUT IT ON",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "I got a smartwatch for Christmas. It counts steps, sleep, heartbeat.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "screen",
+     "id": "w",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.4,
+     "text": "HEART: 72 BPM",
+     "screen": "#111111"
+    }
+   ]
+  },
+  {
+   "text": "At night, it sits on my nightstand.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "screen",
+     "id": "w",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.4,
+     "text": "HEART: -- BPM",
+     "screen": "#111111"
+    }
+   ]
+  },
+  {
+   "text": "Last night at three, it was reading a heartbeat.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "screen",
+     "id": "w",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.4,
+     "text": "HEART: 31 BPM",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "heartbeat",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Thirty-one beats a minute. Something very calm. Very close.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule: it's counting what's in the room with you. Put it on, and it counts you instead.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "The step counter showed four steps at two A.M. From the closet to my bed.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "screen",
+     "id": "w",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.4,
+     "text": "STEPS 2AM: 4",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "This morning it buzzed: put me on.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "w",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.4,
+     "text": "PUT ME ON",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "I didn't. Now it shows my heartbeat. From across the room.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "w",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.4,
+     "text": "YOU: 140 BPM",
+     "screen": "#111111"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "And a second one beside it. Thirty-one. Getting closer to mine.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "screen",
+     "id": "w",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.4,
+     "text": "YOU: 140\nIT: 31",
+     "screen": "#111111"
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.52,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if your smartwatch reads a heartbeat you don't have...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "w",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.4,
+     "text": "HEART: -- BPM",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF IT READS A HEARTBEAT",
+    "text": "DON'T PUT IT ON",
+    "red": "PUT IT ON",
+    "pos": "top"
+   }
+  }
+ ]
+}
