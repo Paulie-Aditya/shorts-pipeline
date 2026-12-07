@@ -1,0 +1,250 @@
+{
+ "id": "168_whos_watching",
+ "style": "horror_shorts",
+ "title": "If the TV Asks Who's Watching and There's One Profile Too Many... DON'T PICK IT #shorts",
+ "description": "Our TV asks who's watching. Four profiles: Mom, Dad, Lily, Sam. Last night there was a fifth. Grey. No picture. The name said: STILL HERE.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the TV asks who's watching and there's one profile too many... don't pick it.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "pf",
+     "x": 0.7,
+     "y": -380,
+     "scale": 0.55,
+     "text": "WHO'S WATCHING?",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THERE'S AN EXTRA PROFILE",
+    "text": "DON'T PICK IT",
+    "red": "PICK IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Our TV asks who's watching. Four profiles. Mom. Dad. Lily. Sam.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "screen",
+     "id": "pf",
+     "x": 0.7,
+     "y": -380,
+     "scale": 0.55,
+     "text": "MOM DAD\nLILY SAM",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Last night, there was a fifth. Grey. No picture.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "pf",
+     "x": 0.7,
+     "y": -380,
+     "scale": 0.55,
+     "text": "MOM DAD LILY\nSAM  ???",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "The name said: still here.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.6,
+   "red": 0.2,
+   "props": [
+    {
+     "type": "screen",
+     "id": "pf",
+     "x": 0.7,
+     "y": -380,
+     "scale": 0.55,
+     "text": "STILL HERE",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Rule: it watches through the house. Pick its profile, and you'll see what it's been watching.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily grabbed the remote and clicked it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "hold",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Continue watching: videos of us. Asleep. In our beds. Filmed from the end of the bed.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "screen",
+     "id": "pf",
+     "x": 0.7,
+     "y": -380,
+     "scale": 0.55,
+     "text": "CONTINUE\nWATCHING",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "The newest one was from tonight. Ten minutes long.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "And it was still recording. From right behind the couch.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "props": [
+    {
+     "id": "pf",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.7,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the TV has one profile too many...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "pf",
+     "x": 0.7,
+     "y": -380,
+     "scale": 0.55,
+     "text": "WHO'S WATCHING?",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE'S AN EXTRA PROFILE",
+    "text": "DON'T PICK IT",
+    "red": "PICK IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

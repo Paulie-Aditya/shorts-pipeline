@@ -1,0 +1,214 @@
+{
+ "id": "161_roof_melt_shape",
+ "style": "horror_shorts",
+ "title": "If the Snow on Your Roof Melts in the Shape of a Person... DON'T GO IN THE ATTIC #shorts",
+ "description": "After the blizzard, every roof on our street was white. Except ours. The snow had melted in one spot, right above my bedroom, in the shape of a person lying down.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "dad2": {
+   "skin": "#FFFFFF",
+   "hair": "short",
+   "hair_color": "#9E9E9E",
+   "shirt": "#E6E6E6",
+   "pants": "#D0D0D0",
+   "voice": "am_michael"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the snow on your roof melts in the shape of a person... don't go in the attic.",
+   "scene": "outside",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "card": {
+    "top": "IF THE ROOF MELTS IN A SHAPE",
+    "text": "DON'T GO UP",
+    "red": "GO UP",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "After the blizzard, every roof on our street was white.",
+   "shot": "wide",
+   "focus": 0.5,
+   "dark": 0.4,
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Except ours. The snow had melted in one spot. Right above my bedroom.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.45,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "In the shape of a person. Lying down. Like something warm had been sleeping there.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule: it sleeps where the house is warmest. Wake it, and it comes down to find somewhere warmer.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad climbed into the attic with a flashlight to check the insulation.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.55,
+     "expr": "determined",
+     "act": "hold",
+     "silent_enter": true,
+     "hold": {
+      "type": "torch"
+     }
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "He was up there a long time. Then he called down, very quietly: Sam, go to Mom's room.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Above my bed, the ceiling creaked. Then it started to drip.",
+   "scene": "bedroom",
+   "shot": "close",
+   "focus": 0.4,
+   "dark": 0.7,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.4,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "x": 0.65,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Dad came down an hour later. Warm. Smiling. He hasn't been cold since.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad2",
+     "x": 0.55,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if your roof melts in the shape of a person...",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE ROOF MELTS IN A SHAPE",
+    "text": "DON'T GO UP",
+    "red": "GO UP",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "id": "166_boot_prints_up",
+ "style": "horror_shorts",
+ "title": "If Wet Boot Prints Go Up the Stairs but Everyone's Boots Are Dry... DON'T FOLLOW THEM #shorts",
+ "description": "I came downstairs this morning and found wet boot prints on the stairs, going up. Snowmelt. Every pair of boots by the door was bone dry.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "dad2": {
+   "skin": "#FFFFFF",
+   "hair": "short",
+   "hair_color": "#9E9E9E",
+   "shirt": "#E6E6E6",
+   "pants": "#D0D0D0",
+   "voice": "am_michael"
+  }
+ },
+ "lines": [
+  {
+   "text": "If wet boot prints go up the stairs but everyone's boots are dry... don't follow them.",
+   "scene": "staircase",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "card": {
+    "top": "IF WET PRINTS GO UP THE STAIRS",
+    "text": "DON'T FOLLOW THEM",
+    "red": "FOLLOW THEM",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "This morning there were wet boot prints on the stairs. Going up.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "step"
+   ]
+  },
+  {
+   "text": "Melted snow. Big prints. Bigger than Dad's.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.5,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Every pair of boots by the front door was bone dry.",
+   "scene": "front_door",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.7,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule: the prints only go up. They lead to whoever it's chosen. Follow them, and you're next.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad followed the prints with a towel, wiping them up as he went.",
+   "scene": "staircase",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "props": [],
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.55,
+     "expr": "angry",
+     "act": "kneel",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "step"
+   ]
+  },
+  {
+   "text": "They went past my room. Past Lily's. Into his and Mom's.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.55,
+     "expr": "scared",
+     "act": "idle"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "creak",
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "And stopped. Right at his side of the bed.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "This morning, the boot prints were going down the stairs. And Dad's boots were wet.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "scene": "staircase",
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    },
+    {
+     "id": "dad2",
+     "x": 0.62,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if wet boot prints go up the stairs...",
+   "scene": "staircase",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF WET PRINTS GO UP THE STAIRS",
+    "text": "DON'T FOLLOW THEM",
+    "red": "FOLLOW THEM",
+    "pos": "top"
+   }
+  }
+ ]
+}

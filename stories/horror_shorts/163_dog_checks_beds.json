@@ -1,0 +1,254 @@
+{
+ "id": "163_dog_checks_beds",
+ "style": "horror_shorts",
+ "title": "If the Dog Checks Every Bed at Night and Stops at an Empty One... DON'T LIE DOWN THERE #shorts",
+ "description": "Every night, Max walks from bed to bed, sniffing each of us goodnight. Mom, Dad, Lily, me. Last night he went to a fifth spot. The empty guest bed. And growled.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "sis2": {
+   "skin": "#FFFFFF",
+   "hair": "ponytail",
+   "hair_color": "#C8C8C8",
+   "shirt": "#F0F0F0",
+   "pants": "#DADADA",
+   "size": 0.8,
+   "voice": "af_sky"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the dog checks every bed and stops at an empty one... don't lie down there.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit"
+    },
+    {
+     "id": "dog",
+     "x": 0.6,
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE DOG GROWLS AT AN EMPTY BED",
+    "text": "DON'T LIE IN IT",
+    "red": "LIE IN IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every night, Max goes from bed to bed. Sniffs each of us goodnight.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Mom. Dad. Lily. Me. Then he sleeps.",
+   "shot": "close",
+   "focus": "dog",
+   "dark": 0.55
+  },
+  {
+   "text": "Last night, he went to a fifth bed. The empty one in the guest room.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "props": [],
+   "actors": [
+    {
+     "id": "dog",
+     "x": 0.55,
+     "act": "walk"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "And growled at it.",
+   "shot": "close",
+   "focus": "dog",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "dog",
+     "act": "bark"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: dogs know who's in the house. If you lie where it's lying, you swap places.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily laughed and flopped down on the guest bed. Max went silent.",
+   "scene": "bedroom",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.55,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.55,
+     "expr": "laughing",
+     "act": "lie",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "scared"
+    },
+    {
+     "id": "dog",
+     "x": 0.8,
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "Then he walked over, sniffed her. And backed away, whining.",
+   "shot": "close",
+   "focus": "dog",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "dog",
+     "act": "cower"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Lily sat up and smiled at me. And the guest bed behind her was still warm. Still dented. Still breathing.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis",
+     "remove": true
+    },
+    {
+     "id": "sis2",
+     "x": 0.55,
+     "expr": "grin",
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "it",
+     "x": 0.82,
+     "act": "lurk",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the dog growls at an empty bed...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit",
+     "silent_enter": true
+    },
+    {
+     "id": "dog",
+     "x": 0.6,
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE DOG GROWLS AT AN EMPTY BED",
+    "text": "DON'T LIE IN IT",
+    "red": "LIE IN IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "id": "165_grandma_two_places",
+ "style": "horror_shorts",
+ "title": "If Grandma Calls From the Hospital but She's Asleep in the Guest Room... DON'T WAKE HER #shorts",
+ "description": "Grandma came to stay for the holidays. Tonight, the phone rang. It was Grandma, crying, calling from the hospital. She'd been there since Christmas Eve.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "mom2": {
+   "skin": "#FFFFFF",
+   "hair": "bob",
+   "hair_color": "#BDBDBD",
+   "shirt": "#EEEEEE",
+   "outfit": "dress",
+   "pants": "#E0E0E0",
+   "voice": "af_nicole"
+  }
+ },
+ "lines": [
+  {
+   "text": "If Grandma calls from the hospital but she's asleep in the guest room... don't wake her.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.6,
+     "expr": "nervous",
+     "act": "hold"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "ph",
+     "x": 0.75,
+     "y": -460,
+     "scale": 0.4,
+     "text": "GRANDMA\nHOSPITAL",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF GRANDMA IS IN TWO PLACES",
+    "text": "DON'T WAKE HER",
+    "red": "WAKE HER",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Grandma's been staying with us since Christmas. She's asleep in the guest room right now.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "Tonight, the phone rang. It was Grandma. Calling from the hospital.",
+   "shot": "close",
+   "focus": 0.75,
+   "dark": 0.5,
+   "sfx": [
+    "phone_buzz",
+    "stinger"
+   ]
+  },
+  {
+   "text": "She'd been there since Christmas Eve. She asked why nobody had come to visit.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Rule: whatever came in her place only stays while it sleeps. Wake it, and it has to choose a new face.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "We all stood outside the guest room. We could hear her snoring.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "door",
+     "id": "gd",
+     "x": 0.72,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.5,
+     "expr": "scared"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Lily, who didn't know, ran in to say goodnight.",
+   "shot": "medium",
+   "focus": 0.72,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "door",
+     "id": "gd",
+     "x": 0.72,
+     "scale": 1.65,
+     "open": 1,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.7,
+     "expr": "happy",
+     "act": "run",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "The snoring stopped.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.7,
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "And the thing that walked out of the guest room was wearing Mom's face. Mom was still standing beside me.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "sis",
+     "remove": true
+    },
+    {
+     "id": "mom2",
+     "x": 0.75,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "mom",
+     "x": 0.5,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if Grandma is in two places at once...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.6,
+     "expr": "nervous",
+     "act": "hold",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "ph",
+     "x": 0.75,
+     "y": -460,
+     "scale": 0.4,
+     "text": "GRANDMA\nHOSPITAL",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF GRANDMA IS IN TWO PLACES",
+    "text": "DON'T WAKE HER",
+    "red": "WAKE HER",
+    "pos": "top"
+   }
+  }
+ ]
+}

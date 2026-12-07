@@ -1,0 +1,245 @@
+{
+ "id": "159_video_call_five",
+ "style": "horror_shorts",
+ "title": "If Grandma Sees One More Person on Your Video Call... DON'T LOOK BEHIND YOU #shorts",
+ "description": "We video called Grandma to say happy new year. She smiled, waved, and said: who's the tall one at the back?",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If Grandma sees one more person on your video call... don't look behind you.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "happy",
+     "act": "sit"
+    },
+    {
+     "id": "sis",
+     "x": 0.45,
+     "expr": "happy",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "vc",
+     "x": 0.75,
+     "y": -420,
+     "scale": 0.45,
+     "text": "GRANDMA\nCALLING",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF GRANDMA SEES ONE MORE",
+    "text": "DON'T LOOK BEHIND",
+    "red": "LOOK BEHIND",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "We video called Grandma to say happy new year. All four of us, squeezed on the couch.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "happy",
+     "act": "sit",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.8,
+     "expr": "happy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "She waved. Then she squinted. Who's the tall one at the back?",
+   "shot": "close",
+   "focus": 0.75,
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "screen",
+     "id": "vc",
+     "x": 0.75,
+     "y": -420,
+     "scale": 0.45,
+     "text": "ON SCREEN: 5",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "There was nobody at the back. Just the wall.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule: cameras see it. People don't. Turn around, and it knows you've seen it too.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Our little square showed five people on the couch. The fifth was smiling, right behind Dad.",
+   "shot": "close",
+   "focus": 0.75,
+   "dark": 0.55,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Nobody turn around. Keep smiling. Say goodbye to Grandma.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ],
+   "who": "dad"
+  },
+  {
+   "text": "Lily turned around.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "The call cut off. And on the black screen, there were only four of us on the couch.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "vc",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "sis",
+     "remove": true
+    },
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if Grandma counts one more on the call...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "happy",
+     "act": "sit",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.45,
+     "expr": "happy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "vc",
+     "x": 0.75,
+     "y": -420,
+     "scale": 0.45,
+     "text": "GRANDMA\nCALLING",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF GRANDMA SEES ONE MORE",
+    "text": "DON'T LOOK BEHIND",
+    "red": "LOOK BEHIND",
+    "pos": "top"
+   }
+  }
+ ]
+}

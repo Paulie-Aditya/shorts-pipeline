@@ -1,0 +1,249 @@
+{
+ "id": "160_extra_pajamas",
+ "style": "horror_shorts",
+ "title": "If the Laundry Has a Pair of Pajamas Nobody Owns... DON'T PUT THEM ON #shorts",
+ "description": "Mom folds laundry for four. Tonight there was a fifth pile. Child-size pajamas. Still damp. Nobody in our house owns them.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "sis2": {
+   "skin": "#FFFFFF",
+   "hair": "ponytail",
+   "hair_color": "#C8C8C8",
+   "shirt": "#F0F0F0",
+   "pants": "#DADADA",
+   "size": 0.8,
+   "voice": "af_sky"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the laundry has a pair of pajamas nobody owns... don't put them on.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "confused",
+     "look": "left"
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.62,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THERE ARE PAJAMAS NOBODY OWNS",
+    "text": "DON'T WEAR THEM",
+    "red": "WEAR THEM",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Mom folds the laundry into four piles. One for each of us.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.62,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "ld",
+     "x": 0.62,
+     "y": -450,
+     "scale": 0.4,
+     "text": "PILES: 5",
+     "screen": "#111111"
+    }
+   ]
+  },
+  {
+   "text": "Tonight there were five. The fifth was a pair of child-size pajamas. Damp. With snow on the cuffs.",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.5,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "These aren't ours. Are they yours, Sam?",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "nervous"
+    }
+   ],
+   "who": "mom"
+  },
+  {
+   "text": "Rule: it leaves its clothes for whoever fits them. Put them on, and you'll be the one left over.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily thought they were cute. She put them on before anyone could stop her.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "props": [
+    {
+     "id": "ld",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.45,
+     "expr": "happy",
+     "act": "dance",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "They fit her perfectly. Too perfectly.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "blank",
+     "look": "camera"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "That night, Mom folded the laundry again. Four piles.",
+   "shot": "medium",
+   "focus": "mom",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "She doesn't remember Lily. Nobody does. Only me. And the girl in Lily's bed, wearing her clothes.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis",
+     "remove": true
+    },
+    {
+     "id": "sis2",
+     "x": 0.75,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "mom",
+     "x": 0.5,
+     "expr": "happy"
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if there's a pair of pajamas nobody owns...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "confused",
+     "look": "left",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.62,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE ARE PAJAMAS NOBODY OWNS",
+    "text": "DON'T WEAR THEM",
+    "red": "WEAR THEM",
+    "pos": "top"
+   }
+  }
+ ]
+}

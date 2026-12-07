@@ -1,0 +1,223 @@
+{
+ "id": "157_height_marks",
+ "style": "horror_shorts",
+ "title": "If There's a New Height Mark on the Doorframe... DON'T MEASURE YOURSELF #shorts",
+ "description": "Mom marks our heights on the kitchen doorframe every New Year. Lily, me, Mom, Dad. This morning there was a fifth mark, way above Dad's. Dated tonight.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "sist": {
+   "skin": "#FFFFFF",
+   "hair": "ponytail",
+   "hair_color": "#C8C8C8",
+   "shirt": "#F0F0F0",
+   "pants": "#DADADA",
+   "size": 1.25,
+   "voice": "af_sky"
+  }
+ },
+ "lines": [
+  {
+   "text": "If there's a new height mark on the doorframe... don't measure yourself.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "hm",
+     "x": 0.66,
+     "y": -420,
+     "scale": 0.45,
+     "text": "LILY\nSAM\nMOM\nDAD",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THERE'S A NEW HEIGHT MARK",
+    "text": "DON'T MEASURE",
+    "red": "MEASURE",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every New Year, Mom marks our heights on the kitchen doorframe.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4
+  },
+  {
+   "text": "Lily. Me. Mom. Dad. Four marks.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.45
+  },
+  {
+   "text": "This morning there was a fifth. Way above Dad's. And the date said: tonight.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "hm",
+     "x": 0.66,
+     "y": -420,
+     "scale": 0.45,
+     "text": "???\nTONIGHT",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it marks how tall it'll be when it's finished. Stand against the frame, and it measures you instead.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily stood against the doorframe to see if she'd grown.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.6,
+     "expr": "happy",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "A pencil line scratched itself across the wood. Above her head.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "That night, I heard something in Lily's room. Stretching.",
+   "scene": "hallway",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "props": [],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "creak",
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "In the morning, Lily had to duck to get through the kitchen door.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis",
+     "remove": true
+    },
+    {
+     "id": "sist",
+     "x": 0.6,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if there's a new mark on the doorframe...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "hm",
+     "x": 0.66,
+     "y": -420,
+     "scale": 0.45,
+     "text": "LILY\nSAM\nMOM\nDAD",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE'S A NEW HEIGHT MARK",
+    "text": "DON'T MEASURE",
+    "red": "MEASURE",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "id": "164_dark_tv_reflection",
+ "style": "horror_shorts",
+ "title": "If the Black TV Screen Shows One More of You... DON'T TURN THE TV ON #shorts",
+ "description": "When the TV is off, the black screen reflects the couch. Four of us. Last night I looked up, and the reflection had five. The fifth was standing right behind Mom.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the black TV screen shows one more of you... don't turn the TV on.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "tv",
+     "x": 0.7,
+     "y": -380,
+     "scale": 0.55,
+     "text": " ",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE DARK TV SHOWS ONE MORE",
+    "text": "DON'T TURN IT ON",
+    "red": "TURN IT ON",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "When the TV is off, the black screen reflects the couch.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55
+  },
+  {
+   "text": "Last night it was off. We were all talking. Four of us.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.45,
+     "expr": "happy",
+     "act": "sit",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.15,
+     "expr": "happy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "I looked up at the screen. In the reflection, there were five.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "screen",
+     "id": "tv",
+     "x": 0.7,
+     "y": -380,
+     "scale": 0.55,
+     "text": "5",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "The fifth was standing right behind Mom. With its hand on her shoulder.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: it lives in the dark glass. Turn the TV on, and there's nowhere for it to stay.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad picked up the remote. I screamed at him not to.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.62,
+     "expr": "confused",
+     "act": "hold",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The TV flicked on. The screen was bright. The reflection was gone.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "screen",
+     "id": "tv",
+     "x": 0.7,
+     "y": -380,
+     "scale": 0.55,
+     "text": "ON",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "zap"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "And the hand on Mom's shoulder wasn't in the reflection anymore.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "tv",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "mom",
+     "x": 0.45,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the black TV screen shows one more of you...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "tv",
+     "x": 0.7,
+     "y": -380,
+     "scale": 0.55,
+     "text": " ",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE DARK TV SHOWS ONE MORE",
+    "text": "DON'T TURN IT ON",
+    "red": "TURN IT ON",
+    "pos": "top"
+   }
+  }
+ ]
+}

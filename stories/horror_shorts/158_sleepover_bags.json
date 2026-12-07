@@ -1,0 +1,208 @@
+{
+ "id": "158_sleepover_bags",
+ "style": "horror_shorts",
+ "title": "If There's One More Sleeping Bag Than Guests... DON'T UNZIP IT #shorts",
+ "description": "Lily had three friends sleep over. Four girls on the living room floor. At 2 AM, I counted the sleeping bags. Five.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "sis2": {
+   "skin": "#FFFFFF",
+   "hair": "ponytail",
+   "hair_color": "#C8C8C8",
+   "shirt": "#F0F0F0",
+   "pants": "#DADADA",
+   "size": 0.8,
+   "voice": "af_sky"
+  }
+ },
+ "lines": [
+  {
+   "text": "If there's one more sleeping bag than guests... don't unzip it.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "scared",
+     "look": "right"
+    }
+   ],
+   "card": {
+    "top": "IF THERE'S AN EXTRA SLEEPING BAG",
+    "text": "DON'T UNZIP IT",
+    "red": "UNZIP IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Lily had three friends sleep over. Four girls on the living room floor.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "crowd": {
+    "n": 4,
+    "expr": "sleepy",
+    "act": "lie"
+   }
+  },
+  {
+   "text": "At two AM, I came down for water. And counted the sleeping bags.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "crowd": null,
+   "props": [
+    {
+     "type": "screen",
+     "id": "sb",
+     "x": 0.65,
+     "y": -470,
+     "scale": 0.4,
+     "text": "BAGS: {n}",
+     "count_from": 1,
+     "count_to": 5,
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Five.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it sleeps where children sleep. If you open its bag, it gets to pick a new one.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "The fifth bag was by the fireplace. Zipped right up over the top. Breathing.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "props": [
+    {
+     "id": "sb",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Then one of Lily's friends woke up, and reached for the zip.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.7,
+   "sfx": [
+    "creak"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "I shouted. Everyone woke up. The fifth bag was empty.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "crowd": {
+    "n": 4,
+    "expr": "scared",
+    "act": "sit"
+   },
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "In the morning, Lily's friends went home. But one of them is still asleep in Lily's bag.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "crowd": null,
+   "actors": [
+    {
+     "id": "sis2",
+     "x": 0.6,
+     "expr": "grin",
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.4,
+     "expr": "terrified",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if there's one sleeping bag too many...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "scared",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE'S AN EXTRA SLEEPING BAG",
+    "text": "DON'T UNZIP IT",
+    "red": "UNZIP IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

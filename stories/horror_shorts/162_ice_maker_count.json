@@ -1,0 +1,224 @@
+{
+ "id": "162_ice_maker_count",
+ "style": "horror_shorts",
+ "title": "If the Ice Maker Drops One Cube for Each of You at 3 AM... DON'T COUNT THEM #shorts",
+ "description": "Every night at 3 AM, the ice maker drops cubes. Always four. One for each of us. Last night, it dropped five.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the ice maker drops one cube for each of you at 3 AM... don't count them.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "clock",
+     "id": "ck",
+     "x": 0.9,
+     "y": -560,
+     "scale": 0.4,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE ICE MAKER COUNTS YOU",
+    "text": "DON'T COUNT ALONG",
+    "red": "COUNT ALONG",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every night at three AM, the ice maker drops its cubes. Clunk. Clunk. Clunk. Clunk.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "Always four. One for each of us.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "Rule: it counts the people in the house. When there's one more, it tells you.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Last night I came down for water. Clunk. Clunk. Clunk. Clunk.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "screen",
+     "id": "ic",
+     "x": 0.65,
+     "y": -450,
+     "scale": 0.4,
+     "text": "ICE: {n}",
+     "count_from": 1,
+     "count_to": 4,
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "Clunk.",
+   "shot": "close",
+   "focus": 0.65,
+   "dark": 0.7,
+   "red": 0.2,
+   "props": [
+    {
+     "type": "screen",
+     "id": "ic",
+     "x": 0.65,
+     "y": -450,
+     "scale": 0.4,
+     "text": "ICE: 5",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "thud",
+    "stinger"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "I ran upstairs and checked every room. Mom. Dad. Lily. All asleep.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "props": [],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified",
+     "act": "run"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Then, downstairs, the freezer door opened. And someone took the fifth cube.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "act": "idle"
+    }
+   ],
+   "sfx": [
+    "creak",
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "I heard it crunching. Slowly. Coming up the stairs.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "staircase",
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.7,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the ice maker drops one for each of you...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "clock",
+     "id": "ck",
+     "x": 0.9,
+     "y": -560,
+     "scale": 0.4,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE ICE MAKER COUNTS YOU",
+    "text": "DON'T COUNT ALONG",
+    "red": "COUNT ALONG",
+    "pos": "top"
+   }
+  }
+ ]
+}

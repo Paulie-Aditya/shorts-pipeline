@@ -1,0 +1,236 @@
+{
+ "id": "167_tooth_fairy_wrong",
+ "style": "horror_shorts",
+ "title": "If the Tooth Fairy Leaves Back a Tooth That Isn't Yours... DON'T PUT IT UNDER YOUR PILLOW #shorts",
+ "description": "Lily lost a tooth and put it under her pillow. In the morning, there was no coin. Just a tooth. Long, grey, and definitely not hers.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "sis2": {
+   "skin": "#FFFFFF",
+   "hair": "ponytail",
+   "hair_color": "#C8C8C8",
+   "shirt": "#F0F0F0",
+   "pants": "#DADADA",
+   "size": 0.8,
+   "voice": "af_sky"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the tooth fairy leaves back a tooth that isn't yours... don't put it under your pillow.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.35,
+     "expr": "happy",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE TOOTH FAIRY TRADES BACK",
+    "text": "DON'T TRADE AGAIN",
+    "red": "TRADE AGAIN",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Lily lost a tooth. She put it under her pillow.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "In the morning, there was no coin. Just a tooth. Long. Grey. Not hers.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: something else collects teeth now. It trades. And it always wants the whole set.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily thought it was a mistake. So she put it back under the pillow, to trade again.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "smug"
+    },
+    {
+     "id": "you",
+     "x": 0.7,
+     "expr": "scared",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "At midnight, I heard something in her room. Something with very small, careful hands.",
+   "scene": "hallway",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "props": [],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "scratch",
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "In the morning, Lily wouldn't open her mouth.",
+   "scene": "kitchen",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.5,
+     "expr": "blank",
+     "look": "camera"
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Lily, sweetie. Smile for me?",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.75,
+     "expr": "nervous",
+     "silent_enter": true
+    }
+   ],
+   "who": "mom"
+  },
+  {
+   "text": "She smiled. And every single tooth was long, and grey.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis",
+     "remove": true
+    },
+    {
+     "id": "sis2",
+     "x": 0.5,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "mom",
+     "x": 0.75,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the tooth fairy leaves a tooth that isn't yours...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.35,
+     "expr": "happy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE TOOTH FAIRY TRADES BACK",
+    "text": "DON'T TRADE AGAIN",
+    "red": "TRADE AGAIN",
+    "pos": "top"
+   }
+  }
+ ]
+}
