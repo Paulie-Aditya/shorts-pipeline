@@ -1,0 +1,228 @@
+{
+ "id": "213_fireplace_ash",
+ "style": "horror_shorts",
+ "title": "If There Are Handprints in the Fireplace Ashes... DON'T LIGHT A FIRE #shorts",
+ "description": "Every morning, Dad cleans the fireplace. Today, the cold ashes had handprints in them. Small ones. Coming down from the chimney, as if something had climbed in.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "sis2": {
+   "skin": "#FFFFFF",
+   "hair": "ponytail",
+   "hair_color": "#C8C8C8",
+   "shirt": "#F0F0F0",
+   "pants": "#DADADA",
+   "size": 0.8,
+   "voice": "af_sky"
+  }
+ },
+ "lines": [
+  {
+   "text": "If there are handprints in the fireplace ashes... don't light a fire.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.62,
+     "expr": "confused",
+     "act": "kneel"
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused"
+    }
+   ],
+   "card": {
+    "top": "IF THERE ARE HANDS IN THE ASHES",
+    "text": "DON'T LIGHT IT",
+    "red": "LIGHT IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every morning, Dad cleans out the fireplace.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "Today, the cold ashes had handprints in them. Small ones.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Leading from the chimney. Into the room.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: it came down to get warm. Light a fire, and it has nowhere to go but out. Into the house.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad blocked the chimney with a board. Then, that night, it was freezing, so he lit a fire anyway.",
+   "shot": "medium",
+   "focus": "dad",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "determined",
+     "act": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "torch",
+     "id": "fi",
+     "x": 0.5,
+     "scale": 0.6,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Something screamed inside the chimney. Then it went quiet.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.7,
+   "sfx": [
+    "whisper",
+    "thud"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "In the morning, there were new handprints in the ash. Leading out of the fireplace. Across the rug. Up the stairs.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.7,
+   "props": [
+    {
+     "id": "fi",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "They stopped at Lily's bed. And Lily woke up warm, smelling of smoke, and smiling.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "bedroom",
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.45,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    },
+    {
+     "id": "sis2",
+     "x": 0.48,
+     "expr": "grin",
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if there are handprints in the fireplace ashes...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.62,
+     "expr": "confused",
+     "act": "kneel",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE ARE HANDS IN THE ASHES",
+    "text": "DON'T LIGHT IT",
+    "red": "LIGHT IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

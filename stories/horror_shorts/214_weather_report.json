@@ -1,0 +1,218 @@
+{
+ "id": "214_weather_report",
+ "style": "horror_shorts",
+ "title": "If the TV Weather Report Mentions Only Your Street... DON'T STAY HOME TONIGHT #shorts",
+ "description": "The local news came on at 11 PM. The weatherman looked straight at the camera and said: tonight, on Alder Street, one degree colder. And one person fewer.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the TV weather report mentions only your street... don't stay home tonight.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.78,
+     "expr": "sleepy",
+     "act": "sit"
+    },
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "sleepy",
+     "act": "sit"
+    }
+   ],
+   "card": {
+    "top": "IF THE WEATHER NAMES YOUR STREET",
+    "text": "DON'T STAY HOME",
+    "red": "STAY HOME",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "The local news came on at eleven PM. Then the weather.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "The weatherman looked right at the camera. He said: tonight, on Alder Street, one degree colder.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "tv",
+     "x": 0.5,
+     "y": -400,
+     "scale": 0.45,
+     "text": "ALDER ST.\n-1°",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "We live on Alder Street. And then he said: and one person fewer.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: it only forecasts one street at a time. Leave before midnight, and it has nobody to count.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad laughed and changed the channel. Every channel had the same weatherman. Same words.",
+   "shot": "medium",
+   "focus": "dad",
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "screen",
+     "id": "tv",
+     "x": 0.5,
+     "y": -400,
+     "scale": 0.45,
+     "text": "ALDER ST.\n-1 PERSON",
+     "screen": "#111111"
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "At midnight, the house went cold. Every light went off.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "props": [
+    {
+     "id": "tv",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then the TV came back on, by itself. The weatherman said: good evening, Alder Street. Let's count you.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.7,
+   "red": 0.2,
+   "sfx": [
+    "static",
+    "whisper"
+   ]
+  },
+  {
+   "text": "And he climbed out of the screen.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.8,
+     "expr": "terrified",
+     "act": "sit"
+    },
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if the weather report names your street...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.78,
+     "expr": "sleepy",
+     "act": "sit",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "sleepy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE WEATHER NAMES YOUR STREET",
+    "text": "DON'T STAY HOME",
+    "red": "STAY HOME",
+    "pos": "top"
+   }
+  }
+ ]
+}

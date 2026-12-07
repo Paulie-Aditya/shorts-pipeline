@@ -1,0 +1,236 @@
+{
+ "id": "216_wet_mittens",
+ "style": "horror_shorts",
+ "title": "If There's an Extra Pair of Wet Mittens on the Radiator... DON'T ASK WHOSE THEY ARE #shorts",
+ "description": "After sledding, we line our wet mittens up on the radiator to dry. Four pairs. This afternoon there were five. Tiny ones. Still dripping. Nobody in our family has hands that small.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "sis2": {
+   "skin": "#FFFFFF",
+   "hair": "ponytail",
+   "hair_color": "#C8C8C8",
+   "shirt": "#F0F0F0",
+   "pants": "#DADADA",
+   "size": 0.8,
+   "voice": "af_sky"
+  }
+ },
+ "lines": [
+  {
+   "text": "If there's an extra pair of wet mittens on the radiator... don't ask whose they are.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "happy"
+    },
+    {
+     "id": "sis",
+     "x": 0.62,
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "mt",
+     "x": 0.72,
+     "y": -500,
+     "scale": 0.38,
+     "text": "MITTENS: 5",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THERE'S AN EXTRA PAIR OF MITTENS",
+    "text": "DON'T ASK WHOSE",
+    "red": "ASK WHOSE",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "After sledding, we line our wet mittens up on the radiator. Four pairs.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "This afternoon, there were five. Tiny ones. Still dripping.",
+   "shot": "close",
+   "focus": 0.72,
+   "dark": 0.55,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Nobody in our family has hands that small.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule: it followed you home from the hill. Ask whose they are, and it has to tell you. And then it stays.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Whose are these?",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "mt",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "confused"
+    }
+   ],
+   "who": "sis"
+  },
+  {
+   "text": "From behind the radiator, a little voice said: mine. Can I stay for dinner?",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.7,
+   "red": 0.2,
+   "sfx": [
+    "whisper",
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Mom set a fifth plate at the table. She didn't remember doing it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.75,
+     "expr": "blank",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "And now every day, the small mittens are on the radiator. And Lily's are the ones that never get wet.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "sis",
+     "remove": true
+    },
+    {
+     "id": "mom",
+     "remove": true
+    },
+    {
+     "id": "sis2",
+     "x": 0.6,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "it",
+     "x": 0.82,
+     "act": "sit",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if there's an extra pair of mittens drying...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "happy",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.62,
+     "expr": "happy",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "mt",
+     "x": 0.72,
+     "y": -500,
+     "scale": 0.38,
+     "text": "MITTENS: 5",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE'S AN EXTRA PAIR OF MITTENS",
+    "text": "DON'T ASK WHOSE",
+    "red": "ASK WHOSE",
+    "pos": "top"
+   }
+  }
+ ]
+}

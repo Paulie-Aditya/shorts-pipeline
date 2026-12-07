@@ -1,0 +1,221 @@
+{
+ "id": "210_locked_bathroom",
+ "style": "horror_shorts",
+ "title": "If the Bathroom Is Locked From the Inside and Everyone Is Downstairs... DON'T KNOCK #shorts",
+ "description": "I went upstairs to use the bathroom. The door was locked. From the inside. The shower was running. Mom, Dad and Lily were all downstairs watching TV.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "dad2": {
+   "skin": "#FFFFFF",
+   "hair": "short",
+   "hair_color": "#9E9E9E",
+   "shirt": "#E6E6E6",
+   "pants": "#D0D0D0",
+   "voice": "am_michael"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the bathroom is locked from the inside and everyone is downstairs... don't knock.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "bd",
+     "x": 0.7,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "card": {
+    "top": "IF THE BATHROOM IS LOCKED",
+    "text": "DON'T KNOCK",
+    "red": "KNOCK",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "I went upstairs to use the bathroom. The door was locked. From the inside.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "rattle"
+   ]
+  },
+  {
+   "text": "The shower was running. Mom, Dad and Lily were all downstairs. Watching TV.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it borrows the house when everyone's busy. Knock, and it has to answer. In a voice you know.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I knocked anyway. The shower stopped.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.6,
+   "sfx": [
+    "knock",
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Just a minute, Sam.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.65,
+   "red": 0.2,
+   "sfx": [
+    "whisper"
+   ],
+   "who": "dad"
+  },
+  {
+   "text": "Dad's voice. But I could hear Dad laughing at the TV downstairs.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "I ran down. Everyone was on the couch. Dad counted us. Four.",
+   "scene": "living_room",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "props": [],
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.62,
+     "expr": "scared"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Then the bathroom door unlocked. Someone with wet hair came down, and sat next to Dad. Dad counted again. Five.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "dad2",
+     "x": 0.82,
+     "expr": "grin",
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.6,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the bathroom is locked and everyone's downstairs...",
+   "scene": "hallway",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "bd",
+     "x": 0.7,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE BATHROOM IS LOCKED",
+    "text": "DON'T KNOCK",
+    "red": "KNOCK",
+    "pos": "top"
+   }
+  }
+ ]
+}

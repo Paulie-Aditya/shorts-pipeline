@@ -1,0 +1,201 @@
+{
+ "id": "215_music_box",
+ "style": "horror_shorts",
+ "title": "If Grandma's Music Box Plays When It Isn't Wound... DON'T CLOSE THE LID #shorts",
+ "description": "Grandma's music box has been broken for years. The key snapped off. Last night, it started playing on its own. And the little dancer inside wasn't spinning. She was facing my bed.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If Grandma's music box plays when it isn't wound... don't close the lid.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "chest",
+     "id": "mb",
+     "x": 0.7,
+     "scale": 0.45,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE MUSIC BOX PLAYS ITSELF",
+    "text": "DON'T CLOSE IT",
+    "red": "CLOSE IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Grandma's music box has been broken for years. The key snapped off.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5
+  },
+  {
+   "text": "Last night, it started playing. On its own.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.6,
+   "sfx": [
+    "bell",
+    "stinger"
+   ]
+  },
+  {
+   "text": "The little dancer inside wasn't spinning. She was facing my bed.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: the song keeps something asleep. While it plays, it can only watch. Close the lid, and the song stops.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I couldn't sleep with it playing. So I closed the lid.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "act": "reach"
+    }
+   ],
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "Silence. Then, from inside the box, something tapped. Asking to be let out.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.7,
+   "sfx": [
+    "knock",
+    "knock"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then the lid opened by itself. The dancer was gone.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.7,
+   "sfx": [
+    "creak",
+    "whisper"
+   ]
+  },
+  {
+   "text": "And something tiny was standing on my pillow. Still on its toes. Still facing me.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.45,
+     "act": "float",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if the music box plays and nobody wound it...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "chest",
+     "id": "mb",
+     "x": 0.7,
+     "scale": 0.45,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE MUSIC BOX PLAYS ITSELF",
+    "text": "DON'T CLOSE IT",
+    "red": "CLOSE IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

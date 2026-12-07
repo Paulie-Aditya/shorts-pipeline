@@ -1,0 +1,214 @@
+{
+ "id": "208_hallway_longer",
+ "style": "horror_shorts",
+ "title": "If the Hallway Takes More Steps at Night... DON'T KEEP WALKING #shorts",
+ "description": "It's twelve steps from my bedroom to the bathroom. I've counted since I was little. Last night, at 3 AM, it was nineteen. And the bathroom door was still just as far away.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the hallway takes more steps at night... don't keep walking.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "sleepy",
+     "act": "walk"
+    }
+   ],
+   "card": {
+    "top": "IF THE HALLWAY GETS LONGER",
+    "text": "DON'T KEEP WALKING",
+    "red": "KEEP WALKING",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "It's twelve steps from my room to the bathroom. I've counted since I was little.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "screen",
+     "id": "sc",
+     "x": 0.75,
+     "y": -470,
+     "scale": 0.4,
+     "text": "STEPS: {n}",
+     "count_from": 1,
+     "count_to": 12,
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Last night, at three AM, I counted twelve. Then thirteen. Fourteen.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "screen",
+     "id": "sc",
+     "x": 0.75,
+     "y": -470,
+     "scale": 0.4,
+     "text": "STEPS: {n}",
+     "count_from": 12,
+     "count_to": 19,
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "footsteps",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Nineteen. And the bathroom door was still just as far away.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: at night, the hallway goes somewhere else. Keep walking, and you get there.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I turned around. My bedroom door was gone. Just hallway. Both ways.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.7,
+   "props": [
+    {
+     "id": "sc",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then, far ahead, the bathroom door opened. And someone said: almost there, Sam.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "red": 0.2,
+   "sfx": [
+    "creak",
+    "whisper"
+   ]
+  },
+  {
+   "text": "I sat down on the floor, shut my eyes, and counted backwards from twelve.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "When I opened them, I was back in bed. But nineteen wet footprints led to my door.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "bedroom",
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.4,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified",
+     "act": "sit"
+    },
+    {
+     "id": "it",
+     "x": 0.82,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "So if the hallway gets longer at night...",
+   "scene": "hallway",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "sleepy",
+     "act": "walk",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE HALLWAY GETS LONGER",
+    "text": "DON'T KEEP WALKING",
+    "red": "KEEP WALKING",
+    "pos": "top"
+   }
+  }
+ ]
+}

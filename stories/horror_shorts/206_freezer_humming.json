@@ -1,0 +1,213 @@
+{
+ "id": "206_freezer_humming",
+ "style": "horror_shorts",
+ "title": "If the Garage Freezer Starts Humming a Song... DON'T OPEN THE LID #shorts",
+ "description": "The big chest freezer in our garage has always buzzed. Last night it wasn't buzzing. It was humming. A lullaby. The one Mom sings. And Mom was asleep.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "dad2": {
+   "skin": "#FFFFFF",
+   "hair": "short",
+   "hair_color": "#9E9E9E",
+   "shirt": "#E6E6E6",
+   "pants": "#D0D0D0",
+   "voice": "am_michael"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the garage freezer starts humming a song... don't open the lid.",
+   "scene": "basement",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "chest",
+     "id": "fz",
+     "x": 0.66,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE FREEZER HUMS A SONG",
+    "text": "DON'T OPEN IT",
+    "red": "OPEN IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "The big chest freezer in our garage has always buzzed.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "rattle"
+   ]
+  },
+  {
+   "text": "Last night, it wasn't buzzing. It was humming. A tune.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.6,
+   "sfx": [
+    "whisper",
+    "stinger"
+   ]
+  },
+  {
+   "text": "The lullaby Mom sings to us. And Mom was asleep upstairs.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: it's learning the house's voices from the cold. Open the lid, and it learns yours too.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad went out with a flashlight. He said it was just the motor. He put his hand on the lid.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.55,
+     "expr": "smug",
+     "act": "reach",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "The humming stopped. Then, from inside, Dad's own voice said: don't, Sam.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.7,
+   "red": 0.2,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "He opened it anyway. Frost poured out. Under the frozen peas, something was curled up. Breathing.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.7,
+   "sfx": [
+    "creak",
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Now the freezer hums the lullaby in Mom's voice, and Dad's voice, and mine. And Dad doesn't hum anything anymore.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.66,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "dad2",
+     "x": 0.42,
+     "expr": "blank"
+    },
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the freezer starts humming a song...",
+   "scene": "basement",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "chest",
+     "id": "fz",
+     "x": 0.66,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE FREEZER HUMS A SONG",
+    "text": "DON'T OPEN IT",
+    "red": "OPEN IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

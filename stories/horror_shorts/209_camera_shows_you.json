@@ -1,0 +1,228 @@
+{
+ "id": "209_camera_shows_you",
+ "style": "horror_shorts",
+ "title": "If the Indoor Camera Shows You Asleep While You're Watching It... DON'T WAKE YOURSELF UP #shorts",
+ "description": "Mom installed a camera in our hallway. At 2 AM, I couldn't sleep, so I opened the app. The camera in my room showed me. In bed. Asleep. I was sitting up, holding my phone.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "you2": {
+   "skin": "#FFFFFF",
+   "hair": null,
+   "shirt": "#FFFFFF",
+   "pants": "#E0E0E0",
+   "shoes": "#CCCCCC"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the indoor camera shows you asleep while you're watching it... don't wake yourself up.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE CAMERA SHOWS YOU ASLEEP",
+    "text": "DON'T WAKE IT",
+    "red": "WAKE IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Mom put cameras in the house over Christmas. One in my room.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "At two AM, I couldn't sleep. I opened the app to check it.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "It showed me. In bed. Fast asleep. I was sitting up, holding my phone.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "cm",
+     "x": 0.68,
+     "y": -460,
+     "scale": 0.42,
+     "text": "BEDROOM CAM\nLIVE",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: when you can't sleep, something sleeps in your place. Wake it, and one of you has to leave.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "On the screen, the sleeping me rolled over. And opened its eyes. And looked at the camera.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.7,
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "In the room, the bed beside me creaked. Like someone had just sat up in it.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "id": "cm",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "I didn't move. I didn't look. I just kept watching the screen.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "On the screen, the bed was empty. And the camera showed something sitting right next to me, holding my phone.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you2",
+     "x": 0.55,
+     "expr": "grin",
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if the camera shows you asleep while you're awake...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit",
+     "hold": {
+      "type": "phone"
+     },
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE CAMERA SHOWS YOU ASLEEP",
+    "text": "DON'T WAKE IT",
+    "red": "WAKE IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

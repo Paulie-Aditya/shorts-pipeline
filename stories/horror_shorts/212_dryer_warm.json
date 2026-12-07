@@ -1,0 +1,226 @@
+{
+ "id": "212_dryer_warm",
+ "style": "horror_shorts",
+ "title": "If the Dryer Is Warm and Nobody Used It... DON'T TAKE OUT THE CLOTHES #shorts",
+ "description": "The dryer in our basement was warm this morning. Nobody had done laundry. Inside were clothes. Mine. From when I was six. Clothes we gave away years ago.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "you2": {
+   "skin": "#FFFFFF",
+   "hair": null,
+   "shirt": "#FFFFFF",
+   "pants": "#E0E0E0",
+   "shoes": "#CCCCCC"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the dryer is warm and nobody used it... don't take out the clothes.",
+   "scene": "basement",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "id": "dr",
+     "x": 0.68,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE DRYER IS WARM",
+    "text": "DON'T EMPTY IT",
+    "red": "EMPTY IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "The dryer in our basement was warm this morning. Nobody had done laundry.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "rattle"
+   ]
+  },
+  {
+   "text": "Inside were clothes. Mine. From when I was six.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.55,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Clothes we gave away years ago. Still warm.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule: something has been wearing your old self. Take its clothes, and it has to take your new ones.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Mom pulled them out and threw them in a bag for the trash.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.6,
+     "expr": "angry",
+     "act": "reach",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "That night, my closet door was open. My hoodie was gone. My jeans. My shoes.",
+   "scene": "bedroom",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.4,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "creak",
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "And from the basement, I heard the dryer start. Tumbling. Thump. Thump.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "sfx": [
+    "thud",
+    "thud"
+   ]
+  },
+  {
+   "text": "In the morning, a kid my size was sitting at breakfast in my clothes. And Mom poured him cereal.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "kitchen",
+   "props": [],
+   "actors": [
+    {
+     "id": "you2",
+     "x": 0.62,
+     "expr": "grin",
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "mom",
+     "x": 0.82,
+     "expr": "happy"
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the dryer is warm and nobody used it...",
+   "scene": "basement",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "id": "dr",
+     "x": 0.68,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE DRYER IS WARM",
+    "text": "DON'T EMPTY IT",
+    "red": "EMPTY IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

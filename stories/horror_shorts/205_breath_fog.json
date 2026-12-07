@@ -1,0 +1,224 @@
+{
+ "id": "205_breath_fog",
+ "style": "horror_shorts",
+ "title": "If Someone's Breath Doesn't Fog in the Cold... DON'T LET THEM IN THE CAR #shorts",
+ "description": "It was minus fifteen at the bus stop. Everyone's breath was making little clouds. Then I noticed Mom, standing next to me. Talking. And no cloud at all.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "mom2": {
+   "skin": "#FFFFFF",
+   "hair": "bob",
+   "hair_color": "#BDBDBD",
+   "shirt": "#EEEEEE",
+   "outfit": "dress",
+   "pants": "#E0E0E0",
+   "voice": "af_nicole"
+  }
+ },
+ "lines": [
+  {
+   "text": "If someone's breath doesn't fog in the cold... don't let them in the car.",
+   "scene": "outside",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy"
+    },
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "happy"
+    }
+   ],
+   "card": {
+    "top": "IF THEIR BREATH DOESN'T FOG",
+    "text": "DON'T LET THEM IN",
+    "red": "LET THEM IN",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "It was minus fifteen at the bus stop. Everyone's breath made little white clouds.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Then I noticed Mom. Talking to me. And no cloud at all.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "blank"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: things that don't breathe can still learn to talk. Let one in the car, and it knows the way home.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I texted Mom. She replied: I'm at work. Why?",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "hold",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ],
+   "sfx": [
+    "phone_buzz",
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "The thing next to me smiled. It said: the bus is late. Let's drive. The car's just there.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.65,
+   "red": 0.2,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Mom's car was parked across the road. Engine running. Nobody inside.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "car",
+     "id": "cr",
+     "x": 0.75,
+     "scale": 0.7,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "rattle"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then the bus came. I got on, and didn't look back.",
+   "shot": "medium",
+   "focus": "you",
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "cr",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified",
+     "act": "walk",
+     "hold": null
+    }
+   ],
+   "sfx": [
+    "honk"
+   ]
+  },
+  {
+   "text": "When I got home, Mom was at the window, breathing on the glass. Nothing fogged.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "front_door",
+   "actors": [
+    {
+     "id": "mom2",
+     "x": 0.65,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "So if someone's breath doesn't fog in the cold...",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "silent_enter": true
+    },
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "happy",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THEIR BREATH DOESN'T FOG",
+    "text": "DON'T LET THEM IN",
+    "red": "LET THEM IN",
+    "pos": "top"
+   }
+  }
+ ]
+}

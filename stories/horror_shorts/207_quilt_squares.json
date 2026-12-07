@@ -1,0 +1,190 @@
+{
+ "id": "207_quilt_squares",
+ "style": "horror_shorts",
+ "title": "If Grandma's Quilt Has a New Square Every Morning... DON'T LOOK FOR YOURS #shorts",
+ "description": "Grandma made a quilt from our old clothes, one square for each of us. Since she died, it gets a new square every morning. Cut from clothes we're still wearing.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If Grandma's quilt has a new square every morning... don't look for yours.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sad",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.55,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE QUILT GROWS EVERY MORNING",
+    "text": "DON'T FIND YOURS",
+    "red": "FIND YOURS",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Grandma made a quilt from our old clothes. One square for each of us.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "Since she died, it gets a new square every morning.",
+   "shot": "close",
+   "focus": 0.55,
+   "dark": 0.55,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Cut from clothes we're still wearing. Mom's shirt. Dad's scarf.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule: the quilt is finishing what she started. When it has all of you, it's done. Don't help it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "This morning, there was a square from Lily's pajamas. She was wearing them.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.8,
+     "expr": "confused",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "They had a hole cut out of the back. The exact shape of the square.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "terrified"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "One space was left in the quilt. My size. My favourite hoodie.",
+   "shot": "close",
+   "focus": 0.55,
+   "dark": 0.7,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Tonight I felt the scissors. Cold. Careful. And Grandma's voice said: hold still, sweetheart. Nearly finished.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "sis",
+     "remove": true
+    },
+    {
+     "id": "it",
+     "x": 0.62,
+     "act": "reach",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "lie"
+    }
+   ]
+  },
+  {
+   "text": "So if Grandma's quilt gets a new square...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sad",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.55,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE QUILT GROWS EVERY MORNING",
+    "text": "DON'T FIND YOURS",
+    "red": "FIND YOURS",
+    "pos": "top"
+   }
+  }
+ ]
+}
