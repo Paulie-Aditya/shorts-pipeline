@@ -66,7 +66,7 @@ facepalm, hold, show, fall, faint, lie, sleep, sit, cower, reach, dance, attack,
 crawl, kneel, pray, float, eat. Dogs: idle, walk, run, bark, sit, stare, wag. Birds: idle, walk, run.
 
 ### Character look (cast entries)
-`type` (person | creature | dog | bird), `voice`, `skin`, `hair` (short, spiky, bob, long, bun,
+`type` (person | creature | dog | bird; a dog takes `"breed": "bear"` or `"pig"`), `voice`, `skin`, `hair` (short, spiky, bob, long, bun,
 ponytail, curly, mohawk, cap, beanie, balding, bald, null), `hair_color`, `shirt`, `pants`,
 `shoes`, `outfit` (stripe, tie, suit, collar, apron, hoodie, uniform, police, armor, labcoat,
 vest, robe, toga, dress, tunic, coat), `trim` (outfit accent colour), `beard` (mustache, beard,

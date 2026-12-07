@@ -1,0 +1,175 @@
+{
+ "id": "108_rudolph_ad",
+ "style": "history_shorts",
+ "title": "Rudolph Was Invented to Sell Things at a Department Store #shorts",
+ "description": "Rudolph the Red-Nosed Reindeer was created in 1939 by Robert L. May, a copywriter at the Chicago department store chain Montgomery Ward, for a free Christmas booklet for children. The store gave away about 2.4 million copies that first year. May had been widowed and was in debt; in 1947 the company gave him the copyright. His brother-in-law Johnny Marks turned the story into a song in 1949, and Gene Autry's recording reached No. 1 around Christmas 1949, going on to sell millions.\n\nSources: Smithsonian, \"Montgomery Ward Rudolph the Red-Nosed Reindeer Book, 1939\"; Library of Congress blog (2024); NPR, \"The History of Rudolph\" (2015); US Census Bureau history.",
+ "tags": [
+  "rudolph",
+  "red nosed reindeer",
+  "montgomery ward",
+  "christmas",
+  "advertising history",
+  "1939",
+  "christmas history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Which Christmas song can you not escape? 👇",
+ "cast": {
+  "may": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#4A4A5A",
+   "pants": "#3A3A4A",
+   "outfit": "suit",
+   "acc": [
+    "glasses"
+   ]
+  },
+  "boss": {
+   "skin": "#F2D3B8",
+   "hair": "balding",
+   "hair_color": "#5A5A5A",
+   "shirt": "#2A2A3A",
+   "pants": "#2A2A3A",
+   "outfit": "suit",
+   "beard": "mustache"
+  }
+ },
+ "lines": [
+  {
+   "text": "Rudolph the Red-Nosed Reindeer was invented to get people into a *department store*.",
+   "scene": "office_old",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "may",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "show"
+    }
+   ],
+   "props": [
+    {
+     "type": "book",
+     "id": "bk",
+     "x": 0.75,
+     "y": -220,
+     "scale": 0.7,
+     "text": "RUDOLPH"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1939, Montgomery Ward wanted a free Christmas booklet for kids.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "boss",
+     "x": 0.3,
+     "expr": "smug",
+     "silent_enter": true
+    }
+   ],
+   "stat": {
+    "text": "1939",
+    "sub": "Chicago"
+   }
+  },
+  {
+   "text": "A copywriter named Robert May wrote a story about a reindeer everyone laughed at.",
+   "shot": "close",
+   "focus": "may",
+   "stat": null,
+   "lower": "Robert L. May, copywriter"
+  },
+  {
+   "text": "His boss worried a red nose looked like a drunk. May drew it with an artist friend to win him over.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "boss",
+     "expr": "angry"
+    },
+    {
+     "id": "may",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "That Christmas, the store gave away about two point four million copies.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "boss",
+     "remove": true
+    }
+   ],
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 2400000,
+    "sub": "copies, 1939"
+   },
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "Years later, the company gave May the rights to his own character.",
+   "shot": "close",
+   "focus": "may",
+   "stat": null,
+   "actors": [
+    {
+     "id": "may",
+     "expr": "starstruck"
+    }
+   ]
+  },
+  {
+   "text": "His brother-in-law turned it into a song. Gene Autry's version hit number one in 1949.",
+   "scene": "newspaper",
+   "label": "NO. 1: RUDOLPH",
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "So one of the most famous Christmas songs ever started as an ad.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "may",
+   "actors": [
+    {
+     "id": "may",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "CHICAGO, 1939",
+    "text": "RUDOLPH WAS AN AD",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

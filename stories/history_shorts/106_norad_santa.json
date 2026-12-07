@@ -1,0 +1,169 @@
+{
+ "id": "106_norad_santa",
+ "style": "history_shorts",
+ "title": "The Army Started Tracking Santa Because of a Wrong Number #shorts",
+ "description": "In 1955 a Sears ad in a Colorado Springs newspaper invited children to phone Santa, but the number reached the Continental Air Defense Command (CONAD), on the desk of Colonel Harry Shoup. As the family has told it, Shoup played along with the child who called, and his staff began giving radio stations updates on Santa's position. NORAD, created in 1958, kept up the tradition, and it now answers calls and runs a Santa tracker website every Christmas Eve. Details such as the exact date and whether it was a misprint or a misdial vary between accounts.\n\nSources: NORAD Tracks Santa (official history); NPR, \"NORAD's Santa Tracker Began With a Typo and a Good Sport\" (2014); Smithsonian Air and Space Museum (2020); Snopes.",
+ "tags": [
+  "norad",
+  "santa tracker",
+  "1955",
+  "cold war",
+  "christmas",
+  "weird history",
+  "christmas history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Did you ever track Santa as a kid? 👇",
+ "cast": {
+  "shoup": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A5A5A",
+   "shirt": "#4A5A3A",
+   "pants": "#3A4A2A",
+   "outfit": "uniform",
+   "trim": "#C9A227",
+   "acc": [
+    "military_cap"
+   ]
+  },
+  "kid": {
+   "skin": "#F2D3B8",
+   "hair": "short",
+   "hair_color": "#8A5A2A",
+   "shirt": "#3A7ABA",
+   "pants": "#3A3A5A",
+   "outfit": "hoodie",
+   "size": 0.7
+  }
+ },
+ "lines": [
+  {
+   "text": "The US military started tracking Santa because of a *wrong number*.",
+   "scene": "office_old",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "shoup",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "hold",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "In 1955, a store ad told kids: call Santa. And printed a phone number.",
+   "scene": "newspaper",
+   "label": "CALL SANTA!"
+  },
+  {
+   "text": "But the number rang somewhere else. A secret line at the US air defence command.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "screen",
+     "id": "rd",
+     "x": 0.75,
+     "y": -420,
+     "scale": 0.45,
+     "text": "RADAR",
+     "screen": "#1A3A2A"
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "Colonel Harry Shoup picked up. A small voice asked: are you Santa?",
+   "shot": "close",
+   "focus": "shoup",
+   "lower": "Colonel Harry Shoup",
+   "actors": [
+    {
+     "id": "shoup",
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "He could have hung up. Instead, he said: ho ho ho.",
+   "shot": "close",
+   "focus": "shoup",
+   "actors": [
+    {
+     "id": "shoup",
+     "expr": "laughing"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "His team started telling radio stations where Santa's sleigh was on the radar.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "screen",
+     "id": "rd",
+     "text": "SANTA: NORTH POLE"
+    }
+   ]
+  },
+  {
+   "text": "NORAD has tracked Santa every Christmas Eve since. Volunteers answer the phones.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "rd",
+     "remove": true
+    }
+   ],
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "talk"
+   },
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "text": "Some details of the story change depending on who tells it. But Santa still shows up on the radar.",
+   "shot": "medium",
+   "focus": "shoup",
+   "crowd": null,
+   "actors": [
+    {
+     "id": "shoup",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "COLORADO, 1955",
+    "text": "NORAD TRACKS SANTA",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

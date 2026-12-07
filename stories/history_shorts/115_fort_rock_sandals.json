@@ -1,0 +1,198 @@
+{
+ "id": "115_fort_rock_sandals",
+ "style": "history_shorts",
+ "title": "These 10,000-Year-Old Sandals Are Some of the Oldest Shoes Ever Found #shorts",
+ "description": "In 1938, University of Oregon archaeologist Luther Cressman excavated Fort Rock Cave in Oregon and found about 75-100 sandals woven from shredded sagebrush bark, preserved under volcanic ash from the eruption of Mount Mazama (about 7,700 years ago, the eruption that formed Crater Lake). In 1951 one was among the first artifacts dated with the new radiocarbon method, at about 9,000 years old; later dates put Fort Rock-style sandals at roughly 10,500-9,200 years ago, among the oldest known footwear in the world.\n\nSources: University of Oregon Museum of Natural and Cultural History, \"Great Basin Sandals\"; Oregon Encyclopedia, \"Fort Rock Sandals\"; Connolly et al., American Antiquity (2016).",
+ "tags": [
+  "fort rock sandals",
+  "oldest shoes",
+  "oregon",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "native american history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "What's the oldest thing you own? 👇",
+ "cast": {
+  "cressman": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A5A5A",
+   "shirt": "#C8B890",
+   "pants": "#5A5A4A",
+   "outfit": "vest",
+   "acc": [
+    "glasses"
+   ]
+  },
+  "maker": {
+   "skin": "#B8805A",
+   "hair": "long",
+   "hair_color": "#1A1210",
+   "shirt": "#8A6A4A",
+   "pants": "#5A4A3A",
+   "outfit": "tunic"
+  }
+ },
+ "lines": [
+  {
+   "text": "Some of the oldest shoes ever found are ten thousand years old. And made of *bark*.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "maker",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "show"
+    }
+   ],
+   "stat": {
+    "text": "~10,000",
+    "sub": "years old"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1938, archaeologist Luther Cressman dug into Fort Rock Cave, in Oregon.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": "cressman",
+   "stat": null,
+   "actors": [
+    {
+     "id": "maker",
+     "remove": true
+    },
+    {
+     "id": "cressman",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ],
+   "lower": "Luther Cressman, 1938"
+  },
+  {
+   "text": "Under a layer of volcanic ash, he found dozens of sandals.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "sign",
+     "id": "s",
+     "x": 0.75,
+     "y": -300,
+     "scale": 0.6,
+     "text": "SANDALS:\n~75-100"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Woven from shredded sagebrush bark, with straps to tie on.",
+   "scene": "cave",
+   "shot": "close",
+   "focus": "maker",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "cressman",
+     "remove": true
+    },
+    {
+     "id": "maker",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "The ash came from the eruption that made Crater Lake. It sealed them in.",
+   "scene": "mountain",
+   "shot": "wide",
+   "sfx": [
+    "bass_drop"
+   ],
+   "shake": true
+  },
+  {
+   "text": "In 1951, one sandal was tested with a brand new method. Radiocarbon dating.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "cressman",
+     "x": 0.5,
+     "expr": "happy"
+    }
+   ],
+   "stat": {
+    "text": "9,000+",
+    "sub": "years, 1951 test"
+   }
+  },
+  {
+   "text": "Newer tests put sandals like these at up to about ten and a half thousand years old.",
+   "shot": "close",
+   "focus": "cressman",
+   "stat": {
+    "text": "{n}",
+    "count_from": 9000,
+    "count_to": 10500,
+    "sub": "years"
+   }
+  },
+  {
+   "text": "Made of bark. And they lasted ten thousand years.",
+   "scene": "museum",
+   "shot": "wide",
+   "stat": null,
+   "actors": [
+    {
+     "id": "cressman",
+     "remove": true
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "id": "s2",
+     "x": 0.5,
+     "y": -300,
+     "scale": 0.7,
+     "text": "SAGEBRUSH\nSANDAL"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "FORT ROCK, OREGON",
+    "text": "THE OLDEST SHOES",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

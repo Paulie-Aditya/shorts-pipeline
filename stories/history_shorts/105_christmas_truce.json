@@ -1,0 +1,222 @@
+{
+ "id": "105_christmas_truce",
+ "style": "history_shorts",
+ "title": "Enemy Soldiers Stopped a War for Christmas #shorts",
+ "description": "On Christmas Eve and Christmas Day 1914, along large stretches of the Western Front, British and German soldiers stopped fighting without orders. Germans put up candles and small trees on their trenches, both sides sang carols, and men met in no man's land to swap cigarettes, food and souvenirs and to bury their dead. Estimates put the number involved at around 100,000. Letters and regimental histories describe kickabouts with a football in some places, though evidence for a full organised match is thin. Commanders disapproved, and later Christmases saw no truce on that scale.\n\nSources: Imperial War Museums, \"The Real Story Behind the Christmas Truce\"; Stanley Weintraub, \"Silent Night\" (2001); Iain Adams, \"A Game for Christmas?\" (2015); NPR (2014).",
+ "tags": [
+  "christmas truce",
+  "1914",
+  "world war 1",
+  "western front",
+  "ww1 history",
+  "christmas",
+  "christmas history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Would you have climbed out of the trench? 👇",
+ "cast": {
+  "tommy": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#7A6A3A",
+   "pants": "#6A5A3A",
+   "outfit": "uniform",
+   "acc": [
+    "helmet"
+   ]
+  },
+  "fritz": {
+   "skin": "#F2D3B8",
+   "hair": "short",
+   "hair_color": "#C89A50",
+   "shirt": "#5A6A6A",
+   "pants": "#4A5A5A",
+   "outfit": "uniform",
+   "beard": "mustache",
+   "acc": [
+    "military_cap"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1914, enemy soldiers stopped a world war. For *Christmas*.",
+   "scene": "battlefield",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "tommy",
+     "x": 0.3,
+     "expr": "sad"
+    },
+    {
+     "id": "fritz",
+     "x": 0.7,
+     "expr": "sad"
+    }
+   ],
+   "stat": {
+    "text": "1914",
+    "sub": "Christmas Eve"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "British and German troops faced each other in muddy trenches. Sometimes just a few dozen metres apart.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null
+  },
+  {
+   "text": "On Christmas Eve, the Germans put candles and little trees along their trench.",
+   "shot": "close",
+   "focus": "fritz",
+   "actors": [
+    {
+     "id": "fritz",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tr",
+     "x": 0.85,
+     "scale": 0.5,
+     "shape": "pine",
+     "top": "star"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Then they started singing carols. And the British sang back.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "tommy",
+     "expr": "happy"
+    }
+   ],
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "text": "On Christmas Day, men climbed out, unarmed, and met in no man's land.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "tommy",
+     "x": 0.42,
+     "expr": "happy",
+     "act": "wave"
+    },
+    {
+     "id": "fritz",
+     "x": 0.6,
+     "expr": "happy",
+     "act": "wave"
+    }
+   ],
+   "stat": {
+    "text": "~100,000",
+    "sub": "men, by one estimate"
+   }
+  },
+  {
+   "text": "They swapped cigarettes, food and buttons. Some even kicked a football around.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "tommy",
+     "act": "show"
+    },
+    {
+     "id": "fritz",
+     "act": "show"
+    }
+   ],
+   "props": [
+    {
+     "type": "ball",
+     "id": "b",
+     "x": 0.5,
+     "y": -60,
+     "scale": 0.4
+    }
+   ],
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "text": "Generals on both sides were furious. It never happened on that scale again.",
+   "shot": "close",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "b",
+     "remove": true
+    },
+    {
+     "id": "tr",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "tommy",
+     "expr": "sad"
+    },
+    {
+     "id": "fritz",
+     "expr": "sad"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "A few days later, they went back to the trenches. And the war went on for almost four more years.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "tommy",
+     "x": 0.3,
+     "expr": "sad",
+     "act": "walk"
+    },
+    {
+     "id": "fritz",
+     "x": 0.7,
+     "expr": "sad",
+     "act": "walk"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "THE WESTERN FRONT, 1914",
+    "text": "THE CHRISTMAS TRUCE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

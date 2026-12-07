@@ -40,6 +40,7 @@
   },
   "pig": {
    "type": "dog",
+   "breed": "pig",
    "skin": "#F0A8A8"
   }
  },

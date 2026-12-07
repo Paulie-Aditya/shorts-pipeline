@@ -1,0 +1,186 @@
+{
+ "id": "109_oldest_fire",
+ "style": "history_shorts",
+ "title": "Humans Have Been Using Fire for About a Million Years #shorts",
+ "description": "In 2012, a team led by Francesco Berna and Michael Chazan reported microscopic traces of burnt bone and plant ash in sediments about 30 m inside Wonderwerk Cave, South Africa, dated to about one million years ago. The bone fragments had been heated to around 500°C, and the ash lay deep in the cave, where lightning-sparked wildfire is unlikely to reach, which the team took as the oldest secure evidence of controlled fire, probably used by Homo erectus. Some researchers argue it doesn't prove people could make fire whenever they liked, since there are no clear hearths.\n\nSources: Berna et al., \"Microstratigraphic evidence of in situ fire in the Acheulean strata of Wonderwerk Cave\", PNAS (2012); Boston University (2012); Smithsonian Magazine; Scientific American.",
+ "tags": [
+  "oldest fire",
+  "wonderwerk cave",
+  "homo erectus",
+  "prehistory",
+  "ancient humans",
+  "human evolution",
+  "south africa",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "What would you have cooked first? 👇",
+ "cast": {
+  "erectus": {
+   "skin": "#8A5A3A",
+   "hair": "short",
+   "hair_color": "#1A1210",
+   "shirt": "#7A5A3A",
+   "pants": "#5A4A3A",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "erectus2": {
+   "skin": "#8A5A3A",
+   "hair": "short",
+   "hair_color": "#1A1210",
+   "shirt": "#8A6A4A",
+   "pants": "#5A4A3A",
+   "outfit": "tunic"
+  }
+ },
+ "lines": [
+  {
+   "text": "Someone was sitting around a fire about a *million* years ago.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "erectus",
+     "x": 0.4,
+     "expr": "happy",
+     "act": "sit"
+    },
+    {
+     "id": "erectus2",
+     "x": 0.65,
+     "expr": "happy",
+     "act": "sit"
+    }
+   ],
+   "stat": {
+    "text": "1,000,000",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In Wonderwerk Cave, in South Africa, scientists studied the dirt under a microscope.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "erectus",
+     "remove": true
+    },
+    {
+     "id": "erectus2",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "They found tiny bits of burnt bone and plant ash. Deep inside the cave.",
+   "shot": "close",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "skull",
+     "id": "sk",
+     "x": 0.5,
+     "y": -100,
+     "scale": 0.6
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "The bones had been heated to around five hundred degrees.",
+   "shot": "close",
+   "focus": 0.5,
+   "stat": {
+    "text": "~500°C",
+    "sub": "burnt bone"
+   }
+  },
+  {
+   "text": "And they were thirty metres from the entrance. Where wildfire is very unlikely to reach.",
+   "scene": "cave",
+   "shot": "wide",
+   "stat": null,
+   "props": [
+    {
+     "id": "sk",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "erectus",
+     "x": 0.45,
+     "expr": "determined",
+     "act": "hold",
+     "hold": {
+      "type": "torch"
+     }
+    }
+   ]
+  },
+  {
+   "text": "So probably, someone brought fire in. Most likely a species called Homo erectus.",
+   "shot": "close",
+   "focus": "erectus",
+   "lower": "Homo erectus"
+  },
+  {
+   "text": "Some scientists say it doesn't prove they could start a fire whenever they wanted.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "erectus",
+     "expr": "confused",
+     "act": "shrug",
+     "hold": null
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "But for a million years, our ancestors have been keeping warm the same way we do.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "erectus",
+     "x": 0.4,
+     "expr": "happy",
+     "act": "sit"
+    },
+    {
+     "id": "erectus2",
+     "x": 0.65,
+     "expr": "happy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "WONDERWERK CAVE",
+    "text": "ONE MILLION YEARS OF FIRE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

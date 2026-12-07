@@ -1,0 +1,170 @@
+{
+ "id": "107_candy_cane_myth",
+ "style": "history_shorts",
+ "title": "The Candy Cane J for Jesus Story Is a Myth #shorts",
+ "description": "A popular story says the candy cane was invented around 1670 by a choirmaster at Cologne Cathedral, bent like a shepherd's crook to keep children quiet, or that it was shaped like a J for Jesus, with stripes for his blood. There is no evidence for either. Striped sugar sticks are documented from at least 1844, and pictures of the modern J-shaped, red-striped cane don't appear until around 1900. Food historians call the religious symbolism a later story. Machines to bend the canes came in the 1950s (Bob McCormack's company and Gregory Keller's machine).\n\nSources: Snopes, \"Raising Cane\"; History.com, \"Were Candy Canes Invented in Germany?\"; Christianity Today, \"Raising Cane\" (2008); Smithsonian Magazine.",
+ "tags": [
+  "candy cane",
+  "christmas myths",
+  "christmas history",
+  "history myths",
+  "food history",
+  "christmas",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "What Christmas fact turned out to be fake? 👇",
+ "cast": {
+  "choir": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#F2EEE6",
+   "pants": "#F2EEE6",
+   "outfit": "robe",
+   "trim": "#8A1A2A"
+  },
+  "kid": {
+   "skin": "#F2D3B8",
+   "hair": "ponytail",
+   "hair_color": "#8A5A2A",
+   "shirt": "#C83A3A",
+   "pants": "#3A3A5A",
+   "outfit": "dress",
+   "size": 0.7
+  }
+ },
+ "lines": [
+  {
+   "text": "The candy cane was *not* shaped like a J for Jesus.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "kid",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "eat"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "You've heard the story. In 1670, a choirmaster in Germany handed out sugar sticks to keep kids quiet in church.",
+   "scene": "temple",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "choir",
+     "x": 0.4,
+     "expr": "smug",
+     "act": "show"
+    },
+    {
+     "id": "kid",
+     "x": 0.68,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "He bent them like a shepherd's staff. And the J stood for Jesus.",
+   "shot": "close",
+   "focus": "choir",
+   "stat": {
+    "text": "1670?",
+    "sub": "the legend"
+   }
+  },
+  {
+   "text": "Nobody has ever found any evidence for it.",
+   "shot": "close",
+   "focus": "choir",
+   "stat": null,
+   "actors": [
+    {
+     "id": "choir",
+     "expr": "nervous"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "Striped sugar sticks show up in the eighteen forties. Straight ones.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "choir",
+     "remove": true
+    },
+    {
+     "id": "kid",
+     "remove": true
+    }
+   ],
+   "stat": {
+    "text": "1844",
+    "sub": "first striped sticks"
+   }
+  },
+  {
+   "text": "The hooked, red-striped cane doesn't appear in pictures until about 1900.",
+   "shot": "close",
+   "focus": 0.5,
+   "stat": {
+    "text": "~1900",
+    "sub": "the J shape"
+   }
+  },
+  {
+   "text": "The meanings were added later, as a nice story. Food historians call it a legend.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "kid",
+     "x": 0.5,
+     "expr": "confused"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Send this to the friend who told you the J for Jesus story.",
+   "shot": "medium",
+   "focus": "kid",
+   "actors": [
+    {
+     "id": "kid",
+     "expr": "laughing",
+     "act": "eat"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "CHRISTMAS, ~1900",
+    "text": "NOT A J FOR JESUS",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "id": "114_byron_bear",
+ "style": "history_shorts",
+ "title": "Lord Byron Kept a Bear at University Because Dogs Were Banned #shorts",
+ "description": "The poet Lord Byron studied at Trinity College, Cambridge, from 1805 to 1808. College rules banned students from keeping dogs, which upset Byron, who loved his dog Boatswain. Since the rules said nothing about bears, he got a tame bear instead. In a letter to Elizabeth Pigot on 26 October 1807, he wrote that he had a new friend, a tame bear, and joked that it should sit for a fellowship. Accounts differ on where the bear was kept (one scholar doubts it lived in his rooms) and how he got it.\n\nSources: Lord Byron, letter to Elizabeth Pigot (26 October 1807); University of Cambridge, \"Lord Byron and the bears beneath Cambridge\"; Wordsworth Trust; Trinity College, Cambridge.",
+ "tags": [
+  "lord byron",
+  "cambridge",
+  "trinity college",
+  "pet bear",
+  "weird history",
+  "poets",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What loophole would you have used? 👇",
+ "cast": {
+  "byron": {
+   "skin": "#F2D3B8",
+   "hair": "curly",
+   "hair_color": "#3A2218",
+   "shirt": "#2A2A3A",
+   "pants": "#2A2A3A",
+   "outfit": "coat",
+   "trim": "#F2F2F2"
+  },
+  "dean": {
+   "skin": "#F0CFB0",
+   "hair": "balding",
+   "hair_color": "#8A8A8A",
+   "shirt": "#1E1E24",
+   "pants": "#1E1E24",
+   "outfit": "robe"
+  },
+  "bear": {
+   "type": "dog",
+   "breed": "bear",
+   "skin": "#6A4A2A",
+   "size": 1.2
+  }
+ },
+ "lines": [
+  {
+   "text": "Lord Byron kept a bear at university. Because dogs were *banned*.",
+   "scene": "palace",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "byron",
+     "x": 0.38,
+     "expr": "smug"
+    },
+    {
+     "id": "bear",
+     "x": 0.68,
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1805, the poet went to Trinity College, Cambridge. He loved his dog.",
+   "shot": "medium",
+   "focus": "byron",
+   "lower": "Lord Byron, student",
+   "actors": [
+    {
+     "id": "bear",
+     "remove": true
+    }
+   ],
+   "stat": {
+    "text": "1805",
+    "sub": "Cambridge"
+   }
+  },
+  {
+   "text": "But college rules said students could not keep dogs.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "dean",
+   "stat": null,
+   "actors": [
+    {
+     "id": "dean",
+     "x": 0.5,
+     "expr": "angry",
+     "act": "point"
+    }
+   ],
+   "props": [
+    {
+     "type": "scroll",
+     "id": "r",
+     "x": 0.78,
+     "y": -300,
+     "scale": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Byron read the rules very carefully. They said nothing about bears.",
+   "shot": "close",
+   "focus": "byron",
+   "actors": [
+    {
+     "id": "byron",
+     "x": 0.35,
+     "expr": "evil"
+    },
+    {
+     "id": "dean",
+     "x": 0.65,
+     "expr": "angry"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "So he got a tame bear.",
+   "scene": "palace",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "r",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "dean",
+     "remove": true
+    },
+    {
+     "id": "byron",
+     "x": 0.38,
+     "expr": "happy"
+    },
+    {
+     "id": "bear",
+     "x": 0.68,
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "text": "He wrote to a friend that he had a new friend. The finest in the world. A tame bear.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "letter",
+     "id": "l",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.5,
+     "text": "26 OCT 1807"
+    }
+   ]
+  },
+  {
+   "text": "He even joked that the bear should sit for a fellowship. A place as a college teacher.",
+   "shot": "close",
+   "focus": "byron",
+   "props": [
+    {
+     "id": "l",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "byron",
+     "expr": "laughing"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Historians argue about where exactly the bear lived. But the college never managed to throw it out.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "bear",
+     "x": 0.62,
+     "act": "walk"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "CAMBRIDGE, 1807",
+    "text": "NO DOGS. BEAR OK.",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

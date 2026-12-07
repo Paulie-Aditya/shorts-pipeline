@@ -1,0 +1,203 @@
+{
+ "id": "110_boxing_day",
+ "style": "history_shorts",
+ "title": "Boxing Day Has Nothing to Do With Boxing #shorts",
+ "description": "Boxing Day, 26 December, takes its name from the \"Christmas box\": a gift of money or goods given to servants, apprentices, tradespeople and postmen, a custom recorded in English from the early 1600s. Many households let servants go home on 26 December with their Christmas box. The Oxford English Dictionary's earliest citation for the day's name is from 1833, though earlier examples have been found back to the 1700s. Some historians also point to church alms boxes opened around Christmas. It was made a bank holiday in England and Wales in 1871.\n\nSources: National Geographic, \"Why historians disagree about the origins of Boxing Day\"; Britannica, \"Boxing Day\"; Oxford English Dictionary; World Wide Words.",
+ "tags": [
+  "boxing day",
+  "christmas",
+  "british history",
+  "history myths",
+  "victorian",
+  "christmas history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "What did you always think Boxing Day meant? 👇",
+ "cast": {
+  "boxer": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#C83A3A",
+   "pants": "#2A2A3A",
+   "outfit": "tunic"
+  },
+  "maid": {
+   "skin": "#F2D3B8",
+   "hair": "bun",
+   "hair_color": "#5A3A22",
+   "shirt": "#3A3A4A",
+   "pants": "#2A2A3A",
+   "outfit": "apron"
+  },
+  "lady": {
+   "skin": "#F2D3B8",
+   "hair": "bun",
+   "hair_color": "#8A5A2A",
+   "shirt": "#6A2A4A",
+   "pants": "#3A2A3A",
+   "outfit": "dress"
+  }
+ },
+ "lines": [
+  {
+   "text": "Boxing Day has nothing to do with *boxing*.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "boxer",
+     "x": 0.5,
+     "expr": "angry",
+     "act": "attack"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "The name comes from the Christmas box. A gift, usually money, for people who worked for you.",
+   "scene": "palace",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "boxer",
+     "remove": true
+    },
+    {
+     "id": "lady",
+     "x": 0.38,
+     "expr": "happy",
+     "act": "show"
+    },
+    {
+     "id": "maid",
+     "x": 0.65,
+     "expr": "starstruck"
+    }
+   ],
+   "props": [
+    {
+     "type": "gift",
+     "id": "g",
+     "x": 0.52,
+     "y": -150,
+     "scale": 0.6
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "Servants, apprentices, delivery boys, postmen. People were giving Christmas boxes in the sixteen hundreds.",
+   "shot": "wide",
+   "crowd": {
+    "n": 4,
+    "expr": "happy",
+    "act": "wave"
+   },
+   "stat": {
+    "text": "1600s",
+    "sub": "Christmas boxes"
+   }
+  },
+  {
+   "text": "Servants often worked on Christmas Day. So on the twenty-sixth, many got the day off.",
+   "shot": "medium",
+   "focus": "maid",
+   "crowd": null,
+   "stat": null,
+   "actors": [
+    {
+     "id": "maid",
+     "expr": "happy",
+     "act": "wave"
+    }
+   ]
+  },
+  {
+   "text": "And went home to their families, carrying their Christmas box.",
+   "scene": "village",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "lady",
+     "remove": true
+    },
+    {
+     "id": "maid",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "walk"
+    }
+   ]
+  },
+  {
+   "text": "Some historians also point to church collection boxes, opened for the poor at Christmas.",
+   "scene": "temple",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "box",
+     "id": "bx",
+     "x": 0.5,
+     "y": -100,
+     "scale": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "maid",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "Either way, the box is a gift box. Not a fight.",
+   "shot": "close",
+   "focus": 0.5,
+   "pause": 0.2
+  },
+  {
+   "text": "Send this to the friend who thinks Boxing Day is about boxing.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "bx",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "boxer",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "26 DECEMBER",
+    "text": "CHRISTMAS BOXES",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

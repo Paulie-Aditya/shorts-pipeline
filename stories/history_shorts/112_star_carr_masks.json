@@ -1,0 +1,217 @@
+{
+ "id": "112_star_carr_masks",
+ "style": "history_shorts",
+ "title": "Stone Age People Wore Deer Skulls on Their Heads #shorts",
+ "description": "Star Carr, a Mesolithic site in North Yorkshire, England, was occupied about 11,000 years ago by hunter-gatherers living beside an ancient lake. Excavations since 1949 have found more than 30 \"frontlets\": the tops of red deer skulls with the antlers still attached, carved down, smoothed inside and pierced with holes, so they could probably be worn. They are about 90% of the examples known from early prehistoric Europe. Whether they were hunting disguises, ritual costumes or something else is debated. The site also has some of the earliest known evidence of house-like structures in Britain.\n\nSources: Little et al., PLOS ONE (2016); University of York, \"Headdress reconstruction\" (2016); Museum of Archaeology and Anthropology, Cambridge; Milner et al., \"Star Carr\" (2018).",
+ "tags": [
+  "star carr",
+  "mesolithic",
+  "deer headdress",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "yorkshire",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Hunting disguise or ritual costume? 👇",
+ "cast": {
+  "hunter": {
+   "skin": "#F0CFB0",
+   "hair": "long",
+   "hair_color": "#5A3A22",
+   "shirt": "#7A5A3A",
+   "pants": "#4A3A2A",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "scientist": {
+   "skin": "#F2D3B8",
+   "hair": "ponytail",
+   "hair_color": "#5A3A22",
+   "shirt": "#C8B890",
+   "pants": "#5A5A4A",
+   "outfit": "vest",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Eleven thousand years ago, people in England wore *deer skulls* on their heads.",
+   "scene": "river",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "hunter",
+     "x": 0.5,
+     "expr": "determined"
+    }
+   ],
+   "props": [
+    {
+     "type": "skull",
+     "id": "sk",
+     "x": 0.5,
+     "y": -470,
+     "scale": 0.5
+    }
+   ],
+   "stat": {
+    "text": "11,000",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "At Star Carr, in Yorkshire, archaeologists keep digging up the tops of red deer skulls. Antlers still attached.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "props": [
+    {
+     "id": "sk",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "hunter",
+     "remove": true
+    },
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "The insides were scraped smooth. Holes were cut in the sides. Probably for straps.",
+   "shot": "close",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "skull",
+     "id": "s2",
+     "x": 0.75,
+     "y": -250,
+     "scale": 0.6
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "More than thirty of them. Almost every example known from early Europe comes from this one place.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 33,
+    "sub": "headdresses"
+   }
+  },
+  {
+   "text": "So what were they for? A disguise, to sneak up on deer?",
+   "scene": "river",
+   "shot": "medium",
+   "focus": "hunter",
+   "stat": null,
+   "props": [
+    {
+     "id": "s2",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "scientist",
+     "remove": true
+    },
+    {
+     "id": "hunter",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "sneak"
+    }
+   ]
+  },
+  {
+   "text": "Or a costume, for dancing and rituals? Archaeologists still argue about it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "hunter",
+     "expr": "happy",
+     "act": "dance"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "In 2016, students tried making one with stone tools. It worked, but it took hours.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "hunter",
+     "remove": true
+    },
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "show"
+    }
+   ]
+  },
+  {
+   "text": "Either way, they're some of the oldest costumes ever found in Britain.",
+   "scene": "museum",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "scientist",
+     "remove": true
+    }
+   ],
+   "props": [
+    {
+     "type": "skull",
+     "id": "s3",
+     "x": 0.5,
+     "y": -150,
+     "scale": 0.7
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "STAR CARR, ENGLAND",
+    "text": "THE ANTLER MASKS",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "id": "111_apollo8_christmas",
+ "style": "history_shorts",
+ "title": "The First People to See the Earth Rise Did It on Christmas Eve #shorts",
+ "description": "Apollo 8, launched on 21 December 1968, carried Frank Borman, Jim Lovell and Bill Anders, the first people to leave Earth's orbit and orbit the Moon. On 24 December, on their fourth orbit, Anders photographed the Earth rising over the lunar horizon: the picture now called Earthrise. That evening the crew broadcast live from lunar orbit, reading the opening verses of the Book of Genesis, and the broadcast was one of the most watched of its time. They splashed down safely on 27 December.\n\nSources: NASA, \"Apollo 8: Christmas at the Moon\" and \"Earthrise\" (2018); Smithsonian Air and Space Museum; Britannica, \"Apollo 8\".",
+ "tags": [
+  "apollo 8",
+  "earthrise",
+  "nasa",
+  "space history",
+  "1968",
+  "moon",
+  "christmas",
+  "christmas history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Would you have gone on Apollo 8? 👇",
+ "cast": {
+  "anders": {
+   "skin": "#F2D3B8",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#F2F2F2",
+   "pants": "#E8E8E8",
+   "outfit": "uniform",
+   "trim": "#3A5A9A"
+  },
+  "lovell": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#F2F2F2",
+   "pants": "#E8E8E8",
+   "outfit": "uniform",
+   "trim": "#3A5A9A"
+  },
+  "borman": {
+   "skin": "#F0CFB0",
+   "hair": "balding",
+   "hair_color": "#5A3A22",
+   "shirt": "#F2F2F2",
+   "pants": "#E8E8E8",
+   "outfit": "uniform",
+   "trim": "#3A5A9A"
+  }
+ },
+ "lines": [
+  {
+   "text": "On Christmas Eve 1968, three people became the first to watch the Earth *rise*.",
+   "scene": "title",
+   "label": " ",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "anders",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "float"
+    }
+   ],
+   "stat": {
+    "text": "24 DEC 1968",
+    "sub": "Apollo 8"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Apollo 8 was the first crewed spacecraft to leave Earth's orbit, and go around the Moon.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "borman",
+     "x": 0.25,
+     "expr": "determined",
+     "act": "float"
+    },
+    {
+     "id": "lovell",
+     "x": 0.75,
+     "expr": "determined",
+     "act": "float"
+    }
+   ],
+   "lower": "Borman, Lovell and Anders"
+  },
+  {
+   "text": "On their fourth time around, they came out from behind the Moon.",
+   "shot": "wide",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "And there, above the grey lunar horizon, was the Earth. Blue and white, rising.",
+   "shot": "close",
+   "focus": "anders",
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Bill Anders grabbed a camera. The photo is called Earthrise.",
+   "shot": "medium",
+   "focus": "anders",
+   "actors": [
+    {
+     "id": "anders",
+     "expr": "happy",
+     "act": "show"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "ph",
+     "x": 0.75,
+     "y": -420,
+     "scale": 0.45,
+     "text": "EARTHRISE",
+     "screen": "#0A1A3A"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "That night they broadcast live, from lunar orbit, to a huge audience back home.",
+   "scene": "newspaper",
+   "label": "CHRISTMAS AT THE MOON",
+   "props": [
+    {
+     "id": "ph",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "They ended with: Merry Christmas, and God bless all of you, all of you on the good Earth.",
+   "scene": "title",
+   "label": " ",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "borman",
+     "x": 0.3,
+     "expr": "happy",
+     "act": "wave"
+    },
+    {
+     "id": "anders",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "wave"
+    },
+    {
+     "id": "lovell",
+     "x": 0.7,
+     "expr": "happy",
+     "act": "wave"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Three days later, they splashed down safely. Nobody had ever been that far from home.",
+   "scene": "newspaper",
+   "label": "SAFE SPLASHDOWN",
+   "sfx": [
+    "splat"
+   ],
+   "stat": {
+    "text": "~380,000 KM",
+    "sub": "from Earth"
+   }
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "APOLLO 8, 1968",
+    "text": "EARTHRISE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

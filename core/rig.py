@@ -824,20 +824,28 @@ def draw_dog(cv, pen, spec, pose, t=0.0, act="idle", talk=0.0, facing=1):
     bark = act == "bark"
     stare = act in ("stare", "still")
     sitting = act == "sit" or stare
+    breed = spec.get("breed")  # None (dog) | "bear" | "pig"
     # legs
     for x in (-70, -45, 45, 70):
         if sitting and x < 0:
             continue
         sw = math.sin(t * 12 + x) * 10 if act in ("walk", "run") else 0
-        shape(cv, pen, capsule(x, -70 + bob, x + sw, -6, 22), c)
+        shape(cv, pen, capsule(x, -70 + bob, x + sw, -6, 30 if breed == "bear" else 22), c)
     if sitting:
         shape(cv, pen, oval_path(-60, -40, 50, 38), c)
     tail_a = math.sin(t * (14 if act in ("wag", "happy") else 3)) * 25
-    tp = skia.Path()
-    tp.moveTo(-95, -95 + bob)
-    tp.quadTo(-140, -130 + bob + tail_a, -150, -165 + tail_a)
-    cv.drawPath(tp, paint(pen.ink, stroke=24))
-    cv.drawPath(tp, paint(pen.col(c), stroke=12))
+    if breed == "pig":  # curly tail
+        tp = skia.Path()
+        tp.moveTo(-105, -100 + bob)
+        tp.cubicTo(-150, -110 + bob, -140, -150 + bob, -120, -135 + bob)
+        cv.drawPath(tp, paint(pen.ink, stroke=14))
+        cv.drawPath(tp, paint(pen.col(c), stroke=6))
+    elif breed != "bear":
+        tp = skia.Path()
+        tp.moveTo(-95, -95 + bob)
+        tp.quadTo(-140, -130 + bob + tail_a, -150, -165 + tail_a)
+        cv.drawPath(tp, paint(pen.ink, stroke=24))
+        cv.drawPath(tp, paint(pen.col(c), stroke=12))
     body_y = -95 + bob - (25 if sitting else 0)
     body = rrect_path(-110, body_y - 40, 200, 85, 42)
     if sitting:
@@ -845,18 +853,32 @@ def draw_dog(cv, pen, spec, pose, t=0.0, act="idle", talk=0.0, facing=1):
     shape(cv, pen, body, c, shade_side=1)
     hb = -40 if bark else 0
     hx, hy = 100, body_y - 70 + math.sin(t * 9) * 6 * bark - (20 if sitting else 0)
-    shape(cv, pen, oval_path(hx - 20, hy - 25, 26, 46), shade(pen.col(c), 0.7))  # ear back
+    if breed == "bear":
+        for ex in (-28, 18):
+            shape(cv, pen, oval_path(hx + ex, hy - 46, 18, 18), c)
+    elif breed == "pig":
+        for ex in (-30, 10):
+            shape(cv, pen, poly_path([(hx + ex - 16, hy - 36), (hx + ex + 4, hy - 78), (hx + ex + 22, hy - 32)]), shade(pen.col(c), 0.85))
+    else:
+        shape(cv, pen, oval_path(hx - 20, hy - 25, 26, 46), shade(pen.col(c), 0.7))  # ear back
     shape(cv, pen, oval_path(hx, hy, 58, 52), c, shade_side=1)
-    snout = rrect_path(hx + 20, hy - 2 + (6 if bark else 0), 70, 42, 20)
-    shape(cv, pen, snout, shade(pen.col(c), 1.15))
-    cv.drawCircle(hx + 88, hy + 6, 11, paint(pen.ink))
+    if breed == "pig":
+        shape(cv, pen, oval_path(hx + 58, hy + 10, 20, 26), shade(pen.col(c), 1.1))
+        for dy in (2, 18):
+            cv.drawCircle(hx + 62, hy + dy, 4, paint(pen.ink))
+    else:
+        sw_ = 48 if breed == "bear" else 70
+        snout = rrect_path(hx + 20, hy - 2 + (6 if bark else 0), sw_, 42, 20)
+        shape(cv, pen, snout, shade(pen.col(c), 1.15))
+        cv.drawCircle(hx + 20 + sw_ - 2, hy + 6, 11, paint(pen.ink))
     if bark:
         cv.drawRect(skia.Rect.MakeXYWH(hx + 30, hy + 34, 54, 16), paint(0xFF3B1414))
     eye_open = 1.0 if not stare else 1.0
     cv.drawCircle(hx + 14, hy - 14, 9 * eye_open, paint(pen.ink))
     if stare:
         cv.drawCircle(hx + 14, hy - 14, 14, paint(pen.ink, stroke=3))
-    shape(cv, pen, oval_path(hx - 30, hy - 10, 22, 44), shade(pen.col(c), 0.7))  # ear front
+    if breed is None:
+        shape(cv, pen, oval_path(hx - 30, hy - 10, 22, 44), shade(pen.col(c), 0.7))  # ear front
     cv.restore()
     return [], (hx * facing * s, hy * s, 116 * s, 104 * s)
 

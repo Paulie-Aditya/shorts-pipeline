@@ -1,0 +1,174 @@
+{
+ "id": "116_cleopatra_greek",
+ "style": "history_shorts",
+ "title": "Cleopatra Wasn't Egyptian #shorts",
+ "description": "Cleopatra VII (69-30 BC), the last active ruler of Ptolemaic Egypt, belonged to a dynasty descended from Ptolemy I, a Macedonian Greek general of Alexander the Great, who took Egypt after Alexander's death in 323 BC. The family ruled from Alexandria for nearly 300 years, spoke Greek and often married within the family. According to Plutarch, Cleopatra was the first of her line to learn the Egyptian language, and she presented herself to Egyptians as a pharaoh and as the goddess Isis. Her mother's identity is uncertain, so her full ancestry is debated.\n\nSources: Plutarch, Life of Antony 27; Britannica, \"Cleopatra\"; Stacy Schiff, \"Cleopatra: A Life\" (2010); Duane Roller, \"Cleopatra: A Biography\" (2010).",
+ "tags": [
+  "cleopatra",
+  "ancient egypt",
+  "ptolemaic",
+  "alexander the great",
+  "history myths",
+  "ancient greece",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "What history fact broke your brain? 👇",
+ "cast": {
+  "cleo": {
+   "skin": "#E8C4A0",
+   "hair": "long",
+   "hair_color": "#1A1210",
+   "shirt": "#F2EEE6",
+   "pants": "#C9A227",
+   "outfit": "dress",
+   "acc": [
+    "crown"
+   ]
+  },
+  "ptolemy": {
+   "skin": "#F0CFB0",
+   "hair": "curly",
+   "hair_color": "#5A3A22",
+   "shirt": "#8A1A2A",
+   "pants": "#5A4A3A",
+   "outfit": "uniform",
+   "trim": "#C9A227",
+   "acc": [
+    "helmet"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Cleopatra wasn't *Egyptian*. Her family was Greek.",
+   "scene": "desert",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "cleo",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "When Alexander the Great died, his general Ptolemy took Egypt for himself.",
+   "scene": "battlefield",
+   "shot": "medium",
+   "focus": "ptolemy",
+   "actors": [
+    {
+     "id": "cleo",
+     "remove": true
+    },
+    {
+     "id": "ptolemy",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "point"
+    }
+   ],
+   "lower": "Ptolemy I, Macedonian general",
+   "stat": {
+    "text": "323 BC",
+    "sub": "Alexander dies"
+   }
+  },
+  {
+   "text": "His family ruled Egypt for almost three hundred years. From Alexandria, a Greek city.",
+   "scene": "palace",
+   "shot": "wide",
+   "stat": null,
+   "actors": [
+    {
+     "id": "ptolemy",
+     "remove": true
+    },
+    {
+     "id": "cleo",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "They spoke Greek. They mostly married each other. Brothers married sisters.",
+   "shot": "medium",
+   "focus": "cleo",
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "Cleopatra was the last of them. And, according to one ancient writer, the first who bothered to learn Egyptian.",
+   "shot": "close",
+   "focus": "cleo",
+   "actors": [
+    {
+     "id": "cleo",
+     "expr": "happy",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "She played the part brilliantly. Dressing as a pharaoh, and as the goddess Isis.",
+   "scene": "desert",
+   "shot": "medium",
+   "focus": "cleo",
+   "actors": [
+    {
+     "id": "cleo",
+     "expr": "smug",
+     "act": "wave"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "We don't know for sure who her mother was. So her full family tree is still debated.",
+   "shot": "close",
+   "focus": "cleo",
+   "actors": [
+    {
+     "id": "cleo",
+     "expr": "confused"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Send this to the friend who thinks Cleopatra built the pyramids.",
+   "shot": "medium",
+   "focus": "cleo",
+   "actors": [
+    {
+     "id": "cleo",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ALEXANDRIA, EGYPT",
+    "text": "A GREEK PHARAOH",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}
