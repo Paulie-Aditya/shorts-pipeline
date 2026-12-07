@@ -1,0 +1,204 @@
+{
+ "id": "184_grandpa_cane_taps",
+ "style": "horror_shorts",
+ "title": "If Grandpa's Cane Taps at Night After He's Gone... DON'T COUNT THE TAPS #shorts",
+ "description": "Grandpa used to tap his cane on the floor to call us. He passed away in the fall. His cane is still by the door. Last night, at 2 AM, it tapped three times.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "grandpa": {
+   "skin": "#FFFFFF",
+   "hair": "balding",
+   "hair_color": "#F0F0F0",
+   "shirt": "#D8D8D8",
+   "pants": "#C8C8C8",
+   "beard": "mustache",
+   "acc": [
+    "glasses"
+   ],
+   "voice": "bm_lewis"
+  }
+ },
+ "lines": [
+  {
+   "text": "If Grandpa's cane taps at night after he's gone... don't count the taps.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "sad",
+     "look": "right"
+    }
+   ],
+   "card": {
+    "top": "IF GRANDPA'S CANE TAPS AT NIGHT",
+    "text": "DON'T COUNT THEM",
+    "red": "COUNT THEM",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Grandpa used to tap his cane on the floor when he needed us. Tap. Tap. Tap.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "sfx": [
+    "knock"
+   ]
+  },
+  {
+   "text": "He passed away in the fall. His cane still leans by the front door.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6
+  },
+  {
+   "text": "Last night at two AM, I heard it. Three taps.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "knock",
+    "knock",
+    "knock",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it isn't Grandpa calling. It's counting down. Count the taps, and you'll know how many nights you have.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Tonight, it tapped twice.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "knock",
+    "knock"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "I crept downstairs. The cane was standing on its own. Not leaning. Standing.",
+   "scene": "front_door",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.7,
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.75,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "creak",
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Don't let it reach zero, kiddo. Go back to bed.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.75,
+   "sfx": [
+    "whisper"
+   ],
+   "who": "grandpa"
+  },
+  {
+   "text": "Then something behind me tapped once. And it wasn't the cane.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.72,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if Grandpa's cane taps at night...",
+   "scene": "hallway",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "sad",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF GRANDPA'S CANE TAPS AT NIGHT",
+    "text": "DON'T COUNT THEM",
+    "red": "COUNT THEM",
+    "pos": "top"
+   }
+  }
+ ]
+}

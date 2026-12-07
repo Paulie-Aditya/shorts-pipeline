@@ -1,0 +1,199 @@
+{
+ "id": "190_warm_coat_pocket",
+ "style": "horror_shorts",
+ "title": "If Your Coat Pocket Is Warm When You Put It On... DON'T HOLD WHAT'S INSIDE #shorts",
+ "description": "My coat hangs by the door all night. It's always freezing in the morning. Today the right pocket was warm. Like someone's hand had just been in it. Then something in there held my fingers.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If your coat pocket is warm when you put it on... don't hold what's inside.",
+   "scene": "front_door",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "sleepy"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.75,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "card": {
+    "top": "IF YOUR POCKET IS WARM",
+    "text": "DON'T HOLD ON",
+    "red": "HOLD ON",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "My coat hangs by the front door all night. In January, it's always freezing in the morning.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "Today, the right pocket was warm. Like a hand had just been in it.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "I put my hand in. And something in there held my fingers.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: it waits in the warm places we leave. Hold its hand back, and it walks with you all day.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I pulled out. Empty pocket. But my fingers were warm all the way to school.",
+   "scene": "outside",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "props": [],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "scared",
+     "act": "walk"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "And everywhere I went, I heard a second set of footsteps. Matching mine.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "sfx": [
+    "footsteps",
+    "whisper"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "In class, the kid behind me whispered: who's that holding your hand?",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "red": 0.2,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "I looked down. My hand was closed around nothing. But something squeezed back, and smiled.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.62,
+     "act": "walk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.38,
+     "expr": "terrified",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "So if your coat pocket is warm in the morning...",
+   "scene": "front_door",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "sleepy",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.75,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF YOUR POCKET IS WARM",
+    "text": "DON'T HOLD ON",
+    "red": "HOLD ON",
+    "pos": "top"
+   }
+  }
+ ]
+}

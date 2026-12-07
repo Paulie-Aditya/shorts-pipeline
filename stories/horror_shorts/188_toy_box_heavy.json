@@ -1,0 +1,206 @@
+{
+ "id": "188_toy_box_heavy",
+ "style": "horror_shorts",
+ "title": "If the Toy Box Gets Heavier Every Night... DON'T OPEN THE LID #shorts",
+ "description": "Lily's toy box is light enough for her to carry. Every morning lately, it's been heavier. Today I couldn't lift it at all. Something in there shifted.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the toy box gets heavier every night... don't open the lid.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused"
+    }
+   ],
+   "props": [
+    {
+     "type": "chest",
+     "id": "tb",
+     "x": 0.65,
+     "scale": 0.7,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE TOY BOX GETS HEAVIER",
+    "text": "DON'T OPEN IT",
+    "red": "OPEN IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Lily's toy box is light enough for her to carry around.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "Every morning lately, it's been heavier. Today, I couldn't lift it at all.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "confused",
+     "act": "reach"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "And something inside it shifted. On its own.",
+   "shot": "close",
+   "focus": 0.65,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared",
+     "act": "idle"
+    }
+   ],
+   "sfx": [
+    "rattle",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it grows a little every night, from the toys. Open the lid before it's finished, and it doesn't need the toys anymore.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily said her toys keep disappearing. One a night. She thought I took them.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.82,
+     "expr": "sad",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Tonight, the box was so heavy the floor creaked under it.",
+   "shot": "close",
+   "focus": 0.65,
+   "dark": 0.65,
+   "sfx": [
+    "creak",
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Lily wanted her bear back. Before I could stop her, she opened the lid.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.75,
+     "expr": "determined",
+     "act": "reach"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "It was folded up inside, wearing all her toys like a coat. And it was smiling at her.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.65,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.85,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the toy box gets heavier every night...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "chest",
+     "id": "tb",
+     "x": 0.65,
+     "scale": 0.7,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE TOY BOX GETS HEAVIER",
+    "text": "DON'T OPEN IT",
+    "red": "OPEN IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

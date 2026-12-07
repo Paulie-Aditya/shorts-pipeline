@@ -1,0 +1,212 @@
+{
+ "id": "187_old_landline",
+ "style": "horror_shorts",
+ "title": "If the Old Phone Jack in the Basement Starts Ringing... DON'T PICK UP #shorts",
+ "description": "Our house hasn't had a landline in years. There's just an old phone jack in the basement wall. Last night we heard a phone ringing down there. Coming from the wall.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the old phone jack in the basement starts ringing... don't pick up.",
+   "scene": "basement",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "card": {
+    "top": "IF THE OLD PHONE RINGS",
+    "text": "DON'T PICK UP",
+    "red": "PICK UP",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Our house hasn't had a landline in years. There's just an old jack in the basement wall.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5
+  },
+  {
+   "text": "Last night, a phone started ringing down there. Coming from the wall.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.6,
+   "sfx": [
+    "phone_buzz",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Dad found an old phone in the attic, and plugged it in. It was still ringing.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.6,
+     "expr": "confused",
+     "act": "hold",
+     "silent_enter": true,
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "Rule: it calls from inside the line. Pick up, and it can talk to you from any phone in the house.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "He picked up. A woman's voice said: is this the Miller house? Is Sam home?",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.65,
+   "red": 0.2,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Dad hung up. And then my phone rang. Then Mom's. Then the TV went to static.",
+   "scene": "living_room",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.6,
+     "expr": "terrified",
+     "act": "idle",
+     "hold": null
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "phone_buzz",
+    "phone_buzz",
+    "static"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Every screen in the house said the same thing. Incoming call. Basement.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.7,
+   "props": [
+    {
+     "type": "screen",
+     "id": "ic",
+     "x": 0.5,
+     "y": -450,
+     "scale": 0.45,
+     "text": "INCOMING CALL\nBASEMENT",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Then the basement door creaked open. Someone was coming up the stairs. Still holding the phone.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "props": [
+    {
+     "id": "ic",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.78,
+     "act": "walk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.5,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the old phone jack starts ringing...",
+   "scene": "basement",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE OLD PHONE RINGS",
+    "text": "DON'T PICK UP",
+    "red": "PICK UP",
+    "pos": "top"
+   }
+  }
+ ]
+}

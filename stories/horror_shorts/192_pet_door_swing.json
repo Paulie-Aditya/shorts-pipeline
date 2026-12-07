@@ -1,0 +1,201 @@
+{
+ "id": "192_pet_door_swing",
+ "style": "horror_shorts",
+ "title": "If the Pet Door Swings at Night and You Don't Have a Pet... DON'T LOCK IT #shorts",
+ "description": "The old owners had a cat, so our back door still has a pet flap. We don't have a cat. Every night at 3 AM, I hear it swing. In. Then out. Tonight it only swung in.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the pet door swings at night and you don't have a pet... don't lock it.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared",
+     "look": "right"
+    }
+   ],
+   "card": {
+    "top": "IF THE PET DOOR SWINGS AT NIGHT",
+    "text": "DON'T LOCK IT",
+    "red": "LOCK IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Our back door has a pet flap from the old owners. We don't have a pet.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5
+  },
+  {
+   "text": "Every night at three AM, I hear it swing. In. Then a few minutes later, out.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "sfx": [
+    "creak",
+    "creak"
+   ]
+  },
+  {
+   "text": "Rule: it just passes through. Lock the flap while it's inside, and it has to find another way out.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad got sick of the noise. He nailed the flap shut. At five past three.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.65,
+     "expr": "angry",
+     "act": "reach",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "thud",
+    "thud"
+   ]
+  },
+  {
+   "text": "It had already come in.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "stinger",
+    "heartbeat"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "It scratched at the flap. Then footsteps. Slow. Looking for another way out.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "scratch",
+    "footsteps"
+   ]
+  },
+  {
+   "text": "They went upstairs. Past my door. Into Lily's room. And her window opened.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "creak",
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In the morning, the flap was still nailed shut. And Lily's bed was empty.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "bedroom",
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.55,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.68,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the pet door swings and you don't have a pet...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE PET DOOR SWINGS AT NIGHT",
+    "text": "DON'T LOCK IT",
+    "red": "LOCK IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

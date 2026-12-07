@@ -1,0 +1,248 @@
+{
+ "id": "185_sleep_steps",
+ "style": "horror_shorts",
+ "title": "If Your Phone Counts Steps While You're Asleep... DON'T CHECK WHERE YOU WENT #shorts",
+ "description": "My phone counts my steps. This morning it said 4,312 steps between 2 AM and 4 AM. I was asleep the whole night. My feet were freezing and black with dirt.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If your phone counts steps while you're asleep... don't check where you went.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF YOUR PHONE COUNTS NIGHT STEPS",
+    "text": "DON'T CHECK THE MAP",
+    "red": "CHECK THE MAP",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "My phone counts my steps. This morning, it said I'd walked at two AM.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "st",
+     "x": 0.68,
+     "y": -460,
+     "scale": 0.42,
+     "text": "2:00-4:00 AM\nSTEPS: {n}",
+     "count_from": 1,
+     "count_to": 4312,
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "Four thousand steps. I was asleep the whole night.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Then I saw my feet. Freezing cold. Black with dirt.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "Rule: something walks you at night. If you look at the route, you'll remember where it took you.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I opened the map anyway. A line from my bed, out the back door, into the woods.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "mp",
+     "x": 0.68,
+     "y": -460,
+     "scale": 0.42,
+     "text": "ROUTE:\nBED > WOODS\n> BED",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "It stopped at one spot, deep in the trees, for an hour. And then I remembered.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "I'd been digging. With my hands. Next to someone else who was digging.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "sfx": [
+    "scratch",
+    "whisper"
+   ]
+  },
+  {
+   "text": "Tonight, my phone buzzed at two AM. Something was already standing by my bed, holding out its hand.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.68,
+     "act": "reach",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "lie",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "So if your phone counted steps while you slept...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit",
+     "hold": {
+      "type": "phone"
+     },
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF YOUR PHONE COUNTS NIGHT STEPS",
+    "text": "DON'T CHECK THE MAP",
+    "red": "CHECK THE MAP",
+    "pos": "top"
+   }
+  }
+ ]
+}

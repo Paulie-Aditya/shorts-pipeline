@@ -1,0 +1,215 @@
+{
+ "id": "186_frozen_pond_face",
+ "style": "horror_shorts",
+ "title": "If There's a Face Under the Ice on the Pond... DON'T KNOCK ON IT #shorts",
+ "description": "The pond behind our house froze solid. Lily and I went skating. Under the ice, right below my feet, there was a face looking up at us. It blinked.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "sis2": {
+   "skin": "#FFFFFF",
+   "hair": "ponytail",
+   "hair_color": "#C8C8C8",
+   "shirt": "#F0F0F0",
+   "pants": "#DADADA",
+   "size": 0.8,
+   "voice": "af_sky"
+  }
+ },
+ "lines": [
+  {
+   "text": "If there's a face under the ice on the pond... don't knock on it.",
+   "scene": "outside",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.32,
+     "expr": "happy"
+    },
+    {
+     "id": "sis",
+     "x": 0.62,
+     "expr": "happy"
+    }
+   ],
+   "card": {
+    "top": "IF THERE'S A FACE UNDER THE ICE",
+    "text": "DON'T KNOCK",
+    "red": "KNOCK",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "The pond behind our house froze solid. Lily and I went out to skate.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Under the ice, right below my feet, there was a face. Looking up at us.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Pale. Calm. And then it blinked.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.6,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: it's waiting for someone to knock. Every knock is an answer. And it only needs one.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily crouched down, and knocked on the ice. Just once. Knock.",
+   "shot": "medium",
+   "focus": "sis",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "smug",
+     "act": "kneel"
+    }
+   ],
+   "sfx": [
+    "knock"
+   ]
+  },
+  {
+   "text": "From under the ice, it knocked back. Then it pressed its hand flat against the other side.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "knock",
+    "creak"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "We ran inside. Lily laughed it off at dinner. But her hands were wet. And so cold.",
+   "scene": "kitchen",
+   "shot": "medium",
+   "focus": "sis",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.6,
+     "expr": "happy",
+     "act": "idle"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "This morning, there's a crack in the ice. And a girl's face under it. Lily's face.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "outside",
+   "actors": [
+    {
+     "id": "sis",
+     "remove": true
+    },
+    {
+     "id": "sis2",
+     "x": 0.62,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if there's a face under the ice...",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.32,
+     "expr": "happy",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.62,
+     "expr": "happy",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE'S A FACE UNDER THE ICE",
+    "text": "DON'T KNOCK",
+    "red": "KNOCK",
+    "pos": "top"
+   }
+  }
+ ]
+}

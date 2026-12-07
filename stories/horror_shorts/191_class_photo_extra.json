@@ -1,0 +1,218 @@
+{
+ "id": "191_class_photo_extra",
+ "style": "horror_shorts",
+ "title": "If There's One More Kid in the Class Photo Than in Your Class... DON'T LOOK FOR THEM #shorts",
+ "description": "Our class photos came home today. There are 24 kids in my class. I counted 25 faces. The extra one is standing right behind me, with its hand on my shoulder.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "you2": {
+   "skin": "#FFFFFF",
+   "hair": null,
+   "shirt": "#FFFFFF",
+   "pants": "#E0E0E0",
+   "shoes": "#CCCCCC"
+  }
+ },
+ "lines": [
+  {
+   "text": "If there's one more kid in the class photo than in your class... don't look for them.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "happy",
+     "act": "hold"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "cp",
+     "x": 0.66,
+     "y": -450,
+     "scale": 0.42,
+     "text": "CLASS PHOTO\nKIDS: {n}",
+     "count_from": 1,
+     "count_to": 25,
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE CLASS PHOTO HAS ONE EXTRA",
+    "text": "DON'T LOOK FOR THEM",
+    "red": "LOOK FOR THEM",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Our class photos came home today. There are twenty-four kids in my class.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "I counted twenty-five faces.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.55,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "The extra one is standing right behind me. With its hand on my shoulder.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: it joins a class every year. If you look for it, it knows you can see it, and it takes your place.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Mom said it was just a smudge. Then she looked closer, and went quiet.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "cp",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.72,
+     "expr": "scared",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "She found my old class photos. Every year since kindergarten. The same kid. Right behind me.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Getting a little closer every year.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "red": 0.2,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Tonight, I felt a hand rest on my shoulder. And in the mirror, I was the one standing behind.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "bathroom",
+   "actors": [
+    {
+     "id": "mom",
+     "remove": true
+    },
+    {
+     "id": "you2",
+     "x": 0.48,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.62,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if there's an extra kid in the class photo...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "happy",
+     "act": "hold",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "cp",
+     "x": 0.66,
+     "y": -450,
+     "scale": 0.42,
+     "text": "CLASS PHOTO\nKIDS: {n}",
+     "count_from": 1,
+     "count_to": 25,
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE CLASS PHOTO HAS ONE EXTRA",
+    "text": "DON'T LOOK FOR THEM",
+    "red": "LOOK FOR THEM",
+    "pos": "top"
+   }
+  }
+ ]
+}

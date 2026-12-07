@@ -1,0 +1,256 @@
+{
+ "id": "182_dog_microchip",
+ "style": "horror_shorts",
+ "title": "If the Vet Scans Your Dog's Microchip and It Shows Another Address... DON'T GO THERE #shorts",
+ "description": "We adopted Max as a puppy. Today the vet scanned his microchip. It wasn't registered to us. It was registered to our own address. In 1961.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "you2": {
+   "skin": "#FFFFFF",
+   "hair": null,
+   "shirt": "#FFFFFF",
+   "pants": "#E0E0E0",
+   "shoes": "#CCCCCC"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the vet scans your dog's microchip and it shows another address... don't go there.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dog",
+     "x": 0.65,
+     "act": "sit"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "happy"
+    }
+   ],
+   "card": {
+    "top": "IF THE CHIP SHOWS ANOTHER OWNER",
+    "text": "DON'T GO THERE",
+    "red": "GO THERE",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "We adopted Max as a puppy. Today, the vet scanned his microchip.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "It wasn't registered to us. It was registered to our address.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "mc",
+     "x": 0.6,
+     "y": -450,
+     "scale": 0.45,
+     "text": "OWNER: ???\nADDRESS: YOURS\nSINCE: 1961",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "In 1961. Max is three years old.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "mc",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule: some dogs belong to the house. Look for the old owner, and the house wants you to replace him.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad looked up the 1961 owner. A boy my age, who vanished that winter.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.82,
+     "expr": "confused",
+     "act": "hold",
+     "silent_enter": true,
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Last seen walking his dog. In the woods behind our house.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Tonight, Max scratched at the back door. He wanted a walk.",
+   "scene": "front_door",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.72,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    },
+    {
+     "id": "dog",
+     "x": 0.55,
+     "act": "bark"
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "Outside, a boy in an old coat was holding a leash. He said: my turn to stay inside.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.72,
+     "scale": 1.65,
+     "open": 1,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "you2",
+     "x": 0.72,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "dog",
+     "x": 0.55,
+     "act": "sit"
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the dog's microchip says he's someone else's...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dog",
+     "x": 0.65,
+     "act": "sit",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "happy",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE CHIP SHOWS ANOTHER OWNER",
+    "text": "DON'T GO THERE",
+    "red": "GO THERE",
+    "pos": "top"
+   }
+  }
+ ]
+}

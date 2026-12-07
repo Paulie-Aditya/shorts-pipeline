@@ -1,0 +1,231 @@
+{
+ "id": "183_library_book_due",
+ "style": "horror_shorts",
+ "title": "If Your Name Is Already Stamped in an Old Library Book... DON'T RETURN IT LATE #shorts",
+ "description": "I borrowed an old book from the school library. Inside the cover was the paper card with every borrower's name. Mine was on it. Six times. Starting in 1974.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If your name is already stamped in an old library book... don't return it late.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "hold",
+     "hold": {
+      "type": "book"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.65,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF YOUR NAME IS ALREADY IN THE BOOK",
+    "text": "DON'T BE LATE",
+    "red": "BE LATE",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "I borrowed an old library book. Inside the cover was the borrowers' card.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "My name was on it. Six times. Starting in 1974.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.65,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "lc",
+     "x": 0.68,
+     "y": -460,
+     "scale": 0.42,
+     "text": "SAM - 1974\nSAM - 1983\nSAM - 1991\nSAM - 2002",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Same handwriting as mine. And every one was returned late.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule: the book keeps its readers. Bring it back late, and you stay inside with the others.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Every Sam on that card went missing the week the book was due.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.65,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "idle",
+     "hold": null
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Mine was due Friday. I forgot. It's Saturday.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "sfx": [
+    "tick"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Tonight, I heard pages turning by themselves. Faster and faster.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.7,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.65,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "book",
+     "id": "bk",
+     "x": 0.6,
+     "scale": 0.6,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "And from inside the book, five voices that sound like me said: it's okay, Sam. There's room.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.68,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if your name is already in an old library book...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "hold",
+     "hold": {
+      "type": "book"
+     },
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.65,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF YOUR NAME IS ALREADY IN THE BOOK",
+    "text": "DON'T BE LATE",
+    "red": "BE LATE",
+    "pos": "top"
+   }
+  }
+ ]
+}

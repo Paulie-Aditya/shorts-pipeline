@@ -1,0 +1,229 @@
+{
+ "id": "181_baby_first_word",
+ "style": "horror_shorts",
+ "title": "If the Baby's First Word Is a Name Nobody in Your Family Has... DON'T ANSWER TO IT #shorts",
+ "description": "We'd waited months for my baby brother's first word. Mom bet on Mama. Dad bet on Dada. He pointed at the dark hallway and said: Agnes. Nobody in our family is called Agnes.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "baby": {
+   "skin": "#FFFFFF",
+   "hair": null,
+   "shirt": "#F4F4F4",
+   "pants": "#E8E8E8",
+   "size": 0.5,
+   "voice": "af_sky"
+  },
+  "dad2": {
+   "skin": "#FFFFFF",
+   "hair": "short",
+   "hair_color": "#9E9E9E",
+   "shirt": "#E6E6E6",
+   "pants": "#D0D0D0",
+   "voice": "am_michael"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the baby's first word is a name nobody in your family has... don't answer to it.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.3,
+     "expr": "happy"
+    },
+    {
+     "id": "baby",
+     "x": 0.62,
+     "expr": "happy",
+     "act": "sit"
+    }
+   ],
+   "card": {
+    "top": "IF THE BABY SAYS A STRANGE NAME",
+    "text": "DON'T ANSWER IT",
+    "red": "ANSWER IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "We'd waited months for my baby brother's first word.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "Then he pointed at the dark hallway, and said: Agnes.",
+   "shot": "close",
+   "focus": "baby",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "baby",
+     "expr": "blank",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Nobody in our family is called Agnes. Nobody we know is.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule: babies can see who else lives in a house. Say its name back, and it knows you can hear it too.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "He kept saying it. Every night. Pointing at the same dark doorway.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "mom",
+     "remove": true
+    },
+    {
+     "id": "baby",
+     "x": 0.4,
+     "expr": "happy",
+     "act": "point"
+    },
+    {
+     "id": "you",
+     "x": 0.7,
+     "expr": "nervous"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Last night, Dad laughed and called into the hallway: Agnes? Is that you?",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.82,
+     "expr": "smug",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Something in the dark answered, in a soft old voice: Yes, dear.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.7,
+   "red": 0.2,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Now the baby points at Dad when he says Agnes. And Dad turns around and smiles.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    },
+    {
+     "id": "dad2",
+     "x": 0.75,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "baby",
+     "x": 0.4,
+     "expr": "happy",
+     "act": "point"
+    },
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the baby's first word is a stranger's name...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.3,
+     "expr": "happy",
+     "silent_enter": true
+    },
+    {
+     "id": "baby",
+     "x": 0.62,
+     "expr": "happy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE BABY SAYS A STRANGE NAME",
+    "text": "DON'T ANSWER IT",
+    "red": "ANSWER IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

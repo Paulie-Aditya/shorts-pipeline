@@ -1,0 +1,231 @@
+{
+ "id": "189_ring_engraving",
+ "style": "horror_shorts",
+ "title": "If the Name Engraved in Mom's Wedding Ring Isn't Dad's... DON'T READ IT OUT LOUD #shorts",
+ "description": "Mom took off her wedding ring to do the dishes. I looked inside. Dad's ring says Mom's name. Mom's should say Dad's. It said a name I'd never heard.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the name engraved in Mom's wedding ring isn't Dad's... don't read it out loud.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "ring",
+     "id": "rg",
+     "x": 0.62,
+     "scale": 0.5,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF MOM'S RING HAS ANOTHER NAME",
+    "text": "DON'T SAY IT",
+    "red": "SAY IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Mom took off her wedding ring to do the dishes. I looked at the inside.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "It should say Dad's name. It said a name I'd never heard.",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.55,
+   "props": [
+    {
+     "id": "rg",
+     "remove": true
+    },
+    {
+     "type": "screen",
+     "id": "en",
+     "x": 0.66,
+     "y": -440,
+     "scale": 0.45,
+     "text": "FOREVER,\nELIAS",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Dad's name is Mark.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule: Mom made a promise before she met Dad. Say the name out loud, and he hears that she's ready.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily read it over my shoulder. Out loud. Elias.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "en",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.75,
+     "expr": "smug",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Mom dropped the plate she was holding. She looked at the back door.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.55,
+     "expr": "terrified",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "splat",
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Kids. Go upstairs. Now. And whatever you hear, don't come down.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.65,
+   "who": "mom"
+  },
+  {
+   "text": "Someone knocked on the back door. And the voice outside said: I'm here, darling. Just like you promised.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "scene": "front_door",
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.72,
+     "scale": 1.65,
+     "open": 1,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "sis",
+     "remove": true
+    },
+    {
+     "id": "it",
+     "x": 0.72,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "mom",
+     "x": 0.4,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.18,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if Mom's ring has someone else's name...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "ring",
+     "id": "rg",
+     "x": 0.62,
+     "scale": 0.5,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF MOM'S RING HAS ANOTHER NAME",
+    "text": "DON'T SAY IT",
+    "red": "SAY IT",
+    "pos": "top"
+   }
+  }
+ ]
+}
