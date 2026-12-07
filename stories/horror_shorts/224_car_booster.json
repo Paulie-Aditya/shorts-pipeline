@@ -1,0 +1,201 @@
+{
+ "id": "224_car_booster",
+ "style": "horror_shorts",
+ "title": "If There's a Booster Seat in the Car and Nobody's Little... DON'T BUCKLE IT #shorts",
+ "description": "Lily is twelve. Nobody in our family needs a booster seat. This morning, there was one in the back of our car. Between me and Lily. Worn. Old. And the buckle was undone.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If there's a booster seat in the car and nobody's little... don't buckle it.",
+   "scene": "car",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit"
+    },
+    {
+     "id": "sis",
+     "x": 0.7,
+     "expr": "sleepy",
+     "act": "sit"
+    }
+   ],
+   "card": {
+    "top": "IF THERE'S A BOOSTER SEAT",
+    "text": "DON'T BUCKLE IT",
+    "red": "BUCKLE IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Lily is twelve. Nobody in our family needs a booster seat.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "This morning, there was one in the back of our car. Between me and Lily.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "chair",
+     "id": "bs",
+     "x": 0.5,
+     "scale": 0.55,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Worn. Old. Little crumbs in it. And the buckle undone.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "rattle"
+   ]
+  },
+  {
+   "text": "Rule: it rides with families who forgot it. Buckle the seat, and you've remembered it again.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Mom didn't see a seat. She said: buckle up, everyone. And the seat belt clicked. By itself.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.85,
+     "expr": "happy",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "ding",
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then a little voice from the middle said: are we there yet?",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.7,
+   "red": 0.2,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Mom smiled into the mirror. Almost, sweetie. She's never called me sweetie.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "blank"
+    }
+   ]
+  },
+  {
+   "text": "Now there are three kids in every family photo. And Mom says the little one has always been our favourite.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "living_room",
+   "props": [],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    },
+    {
+     "id": "sis",
+     "x": 0.78,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if there's a booster seat in your car and nobody's little...",
+   "scene": "car",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.7,
+     "expr": "sleepy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE'S A BOOSTER SEAT",
+    "text": "DON'T BUCKLE IT",
+    "red": "BUCKLE IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

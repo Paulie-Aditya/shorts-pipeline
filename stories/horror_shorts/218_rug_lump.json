@@ -1,0 +1,214 @@
+{
+ "id": "218_rug_lump",
+ "style": "horror_shorts",
+ "title": "If the Lump Under the Hallway Rug Moves... DON'T STEP ON IT #shorts",
+ "description": "There's a lump under our hallway rug. Dad says it's just a fold. This morning it was by my door. Last night, it was by the stairs. The dog won't walk past it.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the lump under the hallway rug moves... don't step on it.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    },
+    {
+     "id": "dog",
+     "x": 0.65,
+     "expr": "scared"
+    }
+   ],
+   "card": {
+    "top": "IF THE LUMP UNDER THE RUG MOVES",
+    "text": "DON'T STEP ON IT",
+    "red": "STEP ON IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "There's a lump under our hallway rug. Dad says it's just a fold.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "Last night, it was by the stairs. This morning, it was by my door.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "And the dog won't walk past it. She just whines.",
+   "shot": "close",
+   "focus": "dog",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dog",
+     "act": "cower"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Rule: it moves along the floor, looking for a way into a room. Step on it, and it knows whose room to choose.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad laughed and stamped on it, hard. Something under the rug went: ow.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.55,
+     "expr": "smug",
+     "act": "jump",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "thud",
+    "stinger"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Dad's face went white. He lifted the corner. Nothing. Just floor.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "terrified",
+     "act": "kneel"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "That night, I heard something slide past my door. Towards Mom and Dad's room.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "scratch",
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "In the morning, the lump was gone from the hallway. And Dad's side of the bed had a lump under the blanket that wasn't Dad.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "bedroom",
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.5,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "dog",
+     "remove": true
+    },
+    {
+     "id": "it",
+     "x": 0.55,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the lump under the rug moves...",
+   "scene": "hallway",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    },
+    {
+     "id": "dog",
+     "x": 0.65,
+     "expr": "scared",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE LUMP UNDER THE RUG MOVES",
+    "text": "DON'T STEP ON IT",
+    "red": "STEP ON IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

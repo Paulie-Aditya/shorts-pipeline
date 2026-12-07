@@ -1,0 +1,208 @@
+{
+ "id": "226_baby_nickname",
+ "style": "horror_shorts",
+ "title": "If Mom Calls You a Baby Nickname She Stopped Using Years Ago... DON'T ANSWER TO IT #shorts",
+ "description": "When I was little, Mom called me Bug. She stopped when I was five. Last night, from the dark hallway, Mom's voice called: Bug? Bug, come here. Mom was right next to me, on the couch.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "mom2": {
+   "skin": "#FFFFFF",
+   "hair": "bob",
+   "hair_color": "#BDBDBD",
+   "shirt": "#EEEEEE",
+   "outfit": "dress",
+   "pants": "#E0E0E0",
+   "voice": "af_nicole"
+  }
+ },
+ "lines": [
+  {
+   "text": "If Mom calls you a baby nickname she stopped using years ago... don't answer to it.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "happy",
+     "act": "sit"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "happy",
+     "act": "sit"
+    }
+   ],
+   "card": {
+    "top": "IF SHE USES YOUR BABY NAME",
+    "text": "DON'T ANSWER",
+    "red": "ANSWER",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "When I was little, Mom called me Bug. She stopped when I turned five.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "Last night, from the dark hallway, Mom's voice called: Bug? Come here, Bug.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "red": 0.2,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "whisper",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Mom was sitting right next to me. On the couch. Her face went pale.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: it remembers you from before you can remember. Answer to the old name, and you go back to being small.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Mom grabbed my hand and whispered: that's not me. Don't you dare answer.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "determined"
+    }
+   ]
+  },
+  {
+   "text": "The voice got closer. Bug. It's late. Bedtime, Bug.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "red": 0.2,
+   "sfx": [
+    "footsteps",
+    "whisper"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Without thinking, I said: coming.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "blank"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "Now I sleep in the old crib, in the attic. It still fits me. And Mom, the real one, can't find the stairs to come get me.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "bedroom",
+   "actors": [
+    {
+     "id": "mom",
+     "remove": true
+    },
+    {
+     "id": "mom2",
+     "x": 0.68,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if you hear your old baby nickname...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "happy",
+     "act": "sit",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "happy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF SHE USES YOUR BABY NAME",
+    "text": "DON'T ANSWER",
+    "red": "ANSWER",
+    "pos": "top"
+   }
+  }
+ ]
+}

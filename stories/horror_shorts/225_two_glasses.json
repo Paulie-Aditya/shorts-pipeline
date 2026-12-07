@@ -1,0 +1,220 @@
+{
+ "id": "225_two_glasses",
+ "style": "horror_shorts",
+ "title": "If Dad's Glasses Are on the Table While He's Wearing Them... DON'T TELL HIM #shorts",
+ "description": "Dad came down for breakfast wearing his glasses. He only has one pair. And there they were, also on the kitchen table, folded, next to his coffee. Exactly the same scratch on the left lens.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "dad2": {
+   "skin": "#FFFFFF",
+   "hair": "short",
+   "hair_color": "#9E9E9E",
+   "shirt": "#E6E6E6",
+   "pants": "#D0D0D0",
+   "voice": "am_michael"
+  }
+ },
+ "lines": [
+  {
+   "text": "If Dad's glasses are on the table while he's wearing them... don't tell him.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.78,
+     "expr": "sleepy"
+    },
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "sleepy"
+    }
+   ],
+   "card": {
+    "top": "IF DAD'S GLASSES ARE IN TWO PLACES",
+    "text": "DON'T TELL HIM",
+    "red": "TELL HIM",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Dad came down to breakfast in his glasses. He owns one pair.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "And there they were, on the kitchen table. Folded, next to his coffee.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "gl",
+     "x": 0.5,
+     "y": -400,
+     "scale": 0.42,
+     "text": "SAME SCRATCH.\nLEFT LENS.",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Same scratch on the left lens. Same tape on the arm.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: one of them belongs to Dad, and one belongs to something wearing Dad. Tell him, and it knows you noticed.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I couldn't help it. I said: Dad, your glasses are on the table.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "gl",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "He stopped chewing. He looked at the glasses. Then at me. For a very long time.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "blank"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "He said: those are for the other one. And took them upstairs.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.7,
+   "red": 0.2,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "grin"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "From upstairs, I heard Dad's voice say: thanks, I couldn't see a thing. And now there are two of him at dinner.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "living_room",
+   "actors": [
+    {
+     "id": "dad2",
+     "x": 0.78,
+     "expr": "grin",
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.55,
+     "expr": "grin",
+     "act": "sit"
+    },
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if Dad's glasses are on the table and on his face...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.78,
+     "expr": "sleepy",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "sleepy",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF DAD'S GLASSES ARE IN TWO PLACES",
+    "text": "DON'T TELL HIM",
+    "red": "TELL HIM",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "id": "217_tucked_in",
+ "style": "horror_shorts",
+ "title": "If Your Blanket Is Tucked In Tighter Than You Left It... DON'T PULL IT LOOSE #shorts",
+ "description": "I always kick my blanket loose before I fall asleep. Last night, I woke up tucked in. Tight. Corners folded under the mattress. Everyone else was asleep.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If your blanket is tucked in tighter than you left it... don't pull it loose.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "sleepy",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.4,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF YOU WAKE UP TUCKED IN",
+    "text": "DON'T PULL IT LOOSE",
+    "red": "PULL IT LOOSE",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "I always kick my blanket loose before I fall asleep.",
+   "shot": "medium",
+   "focus": 0.45,
+   "dark": 0.5
+  },
+  {
+   "text": "Last night I woke up tucked in. Tight. Corners folded under the mattress.",
+   "shot": "medium",
+   "focus": 0.45,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "confused",
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Mom and Dad were asleep. Lily was asleep. I checked.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "scared",
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Rule: something tucks you in so you stay where it left you. Pull it loose, and it comes back to do it again.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I pulled the blanket loose. All of it. And lay there, waiting.",
+   "shot": "medium",
+   "focus": 0.45,
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "determined",
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "At three AM, the mattress dipped. Like someone sitting on the edge.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.7,
+   "sfx": [
+    "creak",
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Cold hands started folding the blanket under me. Tighter than before. Tighter.",
+   "shot": "close",
+   "focus": 0.45,
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "And a voice I didn't know whispered: there. Now you can't wander off again.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.68,
+     "act": "reach",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if you wake up tucked in tighter than you left it...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "sleepy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.4,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF YOU WAKE UP TUCKED IN",
+    "text": "DON'T PULL IT LOOSE",
+    "red": "PULL IT LOOSE",
+    "pos": "top"
+   }
+  }
+ ]
+}

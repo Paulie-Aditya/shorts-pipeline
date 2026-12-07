@@ -1,0 +1,232 @@
+{
+ "id": "220_wall_ringing",
+ "style": "horror_shorts",
+ "title": "If You Hear a Phone Ringing Inside the Walls... DON'T ANSWER IT #shorts",
+ "description": "We haven't had a landline in years. But at night, we hear one ringing. Inside the wall behind my bed. An old-fashioned ring. It stops when you put your ear to the wall.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "you2": {
+   "skin": "#FFFFFF",
+   "hair": null,
+   "shirt": "#FFFFFF",
+   "pants": "#E0E0E0",
+   "shoes": "#CCCCCC"
+  }
+ },
+ "lines": [
+  {
+   "text": "If you hear a phone ringing inside the walls... don't answer it.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE WALL RINGS",
+    "text": "DON'T ANSWER IT",
+    "red": "ANSWER IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "We haven't had a landline in years.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "But at night, a phone rings. Inside the wall behind my bed.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "bell",
+    "stinger"
+   ]
+  },
+  {
+   "text": "An old-fashioned ring. It stops the second you put your ear to the wall.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "act": "reach"
+    }
+   ],
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "text": "Rule: whoever's calling is calling for someone in the house. Answer, and you're the one they wanted.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Last night, Dad got a hammer and knocked a hole in the wall.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.65,
+     "expr": "angry",
+     "act": "hold",
+     "silent_enter": true,
+     "hold": {
+      "type": "hammer"
+     }
+    }
+   ],
+   "sfx": [
+    "thud",
+    "thud"
+   ]
+  },
+  {
+   "text": "Inside, there was an old black phone. No wire. Still ringing.",
+   "shot": "close",
+   "focus": 0.65,
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "bell",
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Dad picked it up. He listened. Then he said: it's for you, Sam. It's... you.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.7,
+   "red": 0.2,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "blank",
+     "act": "hold",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "I took it. And my own voice said: thanks for picking up. I'm coming out now.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    },
+    {
+     "id": "you2",
+     "x": 0.68,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "hold",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "So if you hear a phone ringing inside the walls...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE WALL RINGS",
+    "text": "DON'T ANSWER IT",
+    "red": "ANSWER IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

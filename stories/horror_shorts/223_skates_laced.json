@@ -1,0 +1,216 @@
+{
+ "id": "223_skates_laced",
+ "style": "horror_shorts",
+ "title": "If Your Ice Skates Are Laced Up in the Morning... DON'T PUT THEM ON #shorts",
+ "description": "My ice skates hang by the back door. This morning they were laced up, tight, the way you do before you skate. Wet blades. Ice in the laces. The pond is a mile away, and nobody went out.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "sis2": {
+   "skin": "#FFFFFF",
+   "hair": "ponytail",
+   "hair_color": "#C8C8C8",
+   "shirt": "#F0F0F0",
+   "pants": "#DADADA",
+   "size": 0.8,
+   "voice": "af_sky"
+  }
+ },
+ "lines": [
+  {
+   "text": "If your ice skates are laced up in the morning... don't put them on.",
+   "scene": "front_door",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "sleepy"
+    }
+   ],
+   "card": {
+    "top": "IF YOUR SKATES ARE LACED UP",
+    "text": "DON'T PUT THEM ON",
+    "red": "PUT THEM ON",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "My ice skates hang by the back door.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "This morning they were laced up. Tight. The way you do right before you skate.",
+   "shot": "close",
+   "focus": 0.65,
+   "dark": 0.55,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Wet blades. Ice in the laces. And nobody went out.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: something skated in them all night, and wants a partner. Put them on, and you'll skate till dawn.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily tried them on. They fit perfectly. They're two sizes too big.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.65,
+     "expr": "happy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "She stood up. And her feet started moving on their own. Gliding. Across the kitchen floor.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "terrified",
+     "act": "walk"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Dad cut the laces. The skates glided off by themselves, out the door.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.82,
+     "expr": "angry",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "act": "fall"
+    }
+   ],
+   "sfx": [
+    "scratch",
+    "slam"
+   ]
+  },
+  {
+   "text": "Tonight, from the pond, we hear skating. And Lily's feet are cold, wet, and moving under her blanket.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "bedroom",
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.5,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    },
+    {
+     "id": "sis",
+     "remove": true
+    },
+    {
+     "id": "sis2",
+     "x": 0.5,
+     "expr": "grin",
+     "act": "lie",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if your skates are laced up in the morning...",
+   "scene": "front_door",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "sleepy",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF YOUR SKATES ARE LACED UP",
+    "text": "DON'T PUT THEM ON",
+    "red": "PUT THEM ON",
+    "pos": "top"
+   }
+  }
+ ]
+}

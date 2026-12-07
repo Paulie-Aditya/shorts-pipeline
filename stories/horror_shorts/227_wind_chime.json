@@ -1,0 +1,223 @@
+{
+ "id": "227_wind_chime",
+ "style": "horror_shorts",
+ "title": "If the Wind Chime Rings When There's No Wind... DON'T COUNT THE NOTES #shorts",
+ "description": "The wind chime on our porch only rings when it's windy. Last night, the snow was falling straight down. Not a breath of wind. And the chime played. Four notes. Then a fifth.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the wind chime rings when there's no wind... don't count the notes.",
+   "scene": "front_door",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "sleepy"
+    }
+   ],
+   "card": {
+    "top": "IF THE CHIME RINGS WITH NO WIND",
+    "text": "DON'T COUNT THE NOTES",
+    "red": "COUNT THE NOTES",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "The wind chime on our porch only rings when it's windy.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "text": "Last night, the snow fell straight down. No wind at all. And the chime rang.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "bell",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it rings one note for each person in the house. Count them, and you'll know there's one too many.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Four notes. One for each of us.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "screen",
+     "id": "nt",
+     "x": 0.6,
+     "y": -520,
+     "scale": 0.4,
+     "text": "NOTES: {n}",
+     "count_from": 1,
+     "count_to": 4,
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "bell",
+    "bell"
+   ]
+  },
+  {
+   "text": "Then a fifth. Slower. Lower.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "props": [
+    {
+     "type": "screen",
+     "id": "nt",
+     "x": 0.6,
+     "y": -520,
+     "scale": 0.4,
+     "text": "NOTES: {n}",
+     "count_from": 4,
+     "count_to": 5,
+     "screen": "#111111"
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "bell",
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "I ran upstairs and checked every bed. Mom. Dad. Lily. All asleep. That's four, with me.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.7,
+   "scene": "hallway",
+   "props": [],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.45,
+     "expr": "scared",
+     "act": "walk"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "And the fifth note rang again. From inside my room.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "idle"
+    }
+   ],
+   "sfx": [
+    "bell",
+    "whisper"
+   ]
+  },
+  {
+   "text": "Something tall was standing under my bedroom ceiling, swaying gently. Like a chime. Waiting for the wind.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "bedroom",
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.4,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.62,
+     "act": "float",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the wind chime rings and there's no wind...",
+   "scene": "front_door",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "sleepy",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE CHIME RINGS WITH NO WIND",
+    "text": "DON'T COUNT THE NOTES",
+    "red": "COUNT THE NOTES",
+    "pos": "top"
+   }
+  }
+ ]
+}

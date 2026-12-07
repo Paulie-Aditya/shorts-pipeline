@@ -1,0 +1,216 @@
+{
+ "id": "228_vent_whisper",
+ "style": "horror_shorts",
+ "title": "If the Heating Vent Whispers Your Family's Secrets... DON'T WHISPER BACK #shorts",
+ "description": "When the heating comes on at night, the vent in my floor whispers. At first I thought it was the pipes. Then it said Mom's secret. Something only Mom knows. In Mom's voice.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "mom2": {
+   "skin": "#FFFFFF",
+   "hair": "bob",
+   "hair_color": "#BDBDBD",
+   "shirt": "#EEEEEE",
+   "outfit": "dress",
+   "pants": "#E0E0E0",
+   "voice": "af_nicole"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the heating vent whispers your family's secrets... don't whisper back.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "sleepy",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE VENT WHISPERS SECRETS",
+    "text": "DON'T WHISPER BACK",
+    "red": "WHISPER BACK",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "When the heating comes on at night, the vent in my floor whispers.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "sfx": [
+    "whoosh",
+    "whisper"
+   ]
+  },
+  {
+   "text": "I thought it was the pipes. Then it said something only Mom knows. In Mom's voice.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Then Dad's secret. Then Lily's. Every night, one more.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.6,
+   "sfx": [
+    "whisper",
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: it collects the house's secrets through the vents. Whisper one back, and it has all of you.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Last night it said: your turn, Sam. Tell me yours. And then I'll stop.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.7,
+   "red": 0.2,
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "I knelt down by the vent. Warm air on my face. I wanted it to stop.",
+   "shot": "medium",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous",
+     "act": "kneel"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "So I whispered my secret into the dark. The air went cold.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "kneel"
+    }
+   ],
+   "sfx": [
+    "whisper",
+    "thud"
+   ]
+  },
+  {
+   "text": "This morning, the vent was quiet. But now everyone in my family knows my secret. And someone at breakfast keeps smiling about it.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "kitchen",
+   "props": [],
+   "actors": [
+    {
+     "id": "mom2",
+     "x": 0.7,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.88,
+     "expr": "blank"
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the heating vent whispers secrets...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "sleepy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE VENT WHISPERS SECRETS",
+    "text": "DON'T WHISPER BACK",
+    "red": "WHISPER BACK",
+    "pos": "top"
+   }
+  }
+ ]
+}

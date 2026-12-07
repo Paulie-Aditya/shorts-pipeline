@@ -1,0 +1,203 @@
+{
+ "id": "222_recipe_card",
+ "style": "horror_shorts",
+ "title": "If Grandma's Recipe Card Has a New Step... DON'T FOLLOW IT #shorts",
+ "description": "Mom makes Grandma's soup every winter, from the same old card in Grandma's handwriting. Grandma died three years ago. This year, the card had a new step. Same handwriting. The ink was still wet.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If Grandma's recipe card has a new step... don't follow it.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "happy"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "happy"
+    }
+   ],
+   "card": {
+    "top": "IF THE RECIPE HAS A NEW STEP",
+    "text": "DON'T FOLLOW IT",
+    "red": "FOLLOW IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every winter, Mom makes Grandma's soup. From the same old card, in Grandma's handwriting.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "Grandma died three years ago. This year, the card had a new step.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Same handwriting. The ink was still wet. Step nine: set a place for me.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "screen",
+     "id": "rc",
+     "x": 0.5,
+     "y": -420,
+     "scale": 0.45,
+     "text": "9. SET A PLACE\nFOR ME",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Rule: she's not the one who writes it. Follow the new step, and you invite whatever learned her handwriting.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Mom cried. Then she set a place for Grandma. Bowl, spoon, her old chair.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "props": [
+    {
+     "id": "rc",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "sad"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "We ate in silence. Then the empty bowl started to steam.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.7,
+   "sfx": [
+    "whoosh",
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Somebody was slurping. Loudly. From the empty chair.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Now the card has a step ten. Same handwriting. It says: and keep it set forever.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "mom",
+     "x": 0.8,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if Grandma's recipe has a new step...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "happy",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "happy",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE RECIPE HAS A NEW STEP",
+    "text": "DON'T FOLLOW IT",
+    "red": "FOLLOW IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

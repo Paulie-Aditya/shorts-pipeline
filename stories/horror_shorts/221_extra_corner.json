@@ -1,0 +1,256 @@
+{
+ "id": "221_extra_corner",
+ "style": "horror_shorts",
+ "title": "If Your Bedroom Has Five Corners at Night... DON'T SLEEP FACING THE NEW ONE #shorts",
+ "description": "My room is a square. Four corners. I counted them every night when I was little. Last night I counted again. Five. The fifth one was dark, behind my door, where there's just a flat wall.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If your bedroom has five corners at night... don't sleep facing the new one.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "sleepy",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF YOUR ROOM HAS FIVE CORNERS",
+    "text": "DON'T FACE THE NEW ONE",
+    "red": "FACE IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "My room is a square. Four corners. I used to count them every night.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "cn",
+     "x": 0.75,
+     "y": -470,
+     "scale": 0.4,
+     "text": "CORNERS: {n}",
+     "count_from": 1,
+     "count_to": 4,
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "Last night I counted again. Five.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "cn",
+     "x": 0.75,
+     "y": -470,
+     "scale": 0.4,
+     "text": "CORNERS: {n}",
+     "count_from": 4,
+     "count_to": 5,
+     "screen": "#111111"
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "The fifth was behind my door. Where there's just flat wall. And it went back much further than the house does.",
+   "shot": "close",
+   "focus": 0.75,
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "id": "cn",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: the new corner is where it stands. Sleep facing it, and it can see what you dream.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I turned to face the window. All night. I didn't move.",
+   "shot": "medium",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared",
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "But at four AM, I woke up. Facing the corner.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "And deep inside it, something was facing me back. Smiling. It had been watching the whole dream.",
+   "shot": "close",
+   "focus": 0.75,
+   "dark": 0.7,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "This morning, my room had four corners again. But my bed is in a different one. And I didn't move it.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.65,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.65,
+     "expr": "terrified",
+     "act": "sit"
+    },
+    {
+     "id": "it",
+     "x": 0.2,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "So if your room has five corners at night...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "sleepy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF YOUR ROOM HAS FIVE CORNERS",
+    "text": "DON'T FACE THE NEW ONE",
+    "red": "FACE IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "id": "219_swing_snow",
+ "style": "horror_shorts",
+ "title": "If the Backyard Swing Is Moving and There's No Snow on the Seat... DON'T PUSH IT #shorts",
+ "description": "Snow fell all night. Everything in the backyard was white. Except the swing. Its seat was clean and dry. And it was still moving. Back and forth. Slowly.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "sis2": {
+   "skin": "#FFFFFF",
+   "hair": "ponytail",
+   "hair_color": "#C8C8C8",
+   "shirt": "#F0F0F0",
+   "pants": "#DADADA",
+   "size": 0.8,
+   "voice": "af_sky"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the backyard swing is moving and there's no snow on the seat... don't push it.",
+   "scene": "outside",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy"
+    },
+    {
+     "id": "sis",
+     "x": 0.6,
+     "expr": "happy"
+    }
+   ],
+   "card": {
+    "top": "IF THE SWING HAS NO SNOW",
+    "text": "DON'T PUSH IT",
+    "red": "PUSH IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Snow fell all night. The whole backyard was white.",
+   "shot": "wide",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Except the swing. Its seat was clean. Dry. And still moving.",
+   "shot": "close",
+   "focus": 0.75,
+   "dark": 0.55,
+   "sfx": [
+    "creak",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Back and forth. Slowly. No footprints anywhere around it.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "Rule: something sits there all night, waiting for someone to play with. Push it, and you've said yes.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily ran out, laughing, and gave the swing a big push.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.65,
+     "expr": "happy",
+     "act": "run"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "It stopped. Dead still. In mid-air.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then two small footprints pressed into the snow. Next to Lily's. Walking with her, back to the house.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "terrified",
+     "act": "walk"
+    }
+   ],
+   "sfx": [
+    "step",
+    "step",
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Now Lily won't come out of her room. She says she has to keep playing. And from inside, I hear the swing creak.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "bedroom",
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.55,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "sis",
+     "remove": true
+    },
+    {
+     "id": "sis2",
+     "x": 0.5,
+     "expr": "grin",
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the swing is moving and the seat is clean...",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.6,
+     "expr": "happy",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE SWING HAS NO SNOW",
+    "text": "DON'T PUSH IT",
+    "red": "PUSH IT",
+    "pos": "top"
+   }
+  }
+ ]
+}
