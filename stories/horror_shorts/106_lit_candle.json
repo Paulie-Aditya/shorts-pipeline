@@ -1,0 +1,232 @@
+{
+ "id": "106_lit_candle",
+ "style": "horror_shorts",
+ "title": "If the Power Goes Out and There's Already a Candle Lit... DON'T BLOW IT OUT #shorts",
+ "description": "The power went out. We felt our way to the kitchen for candles. One was already lit, on the table. None of us had lit it.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the power goes out and there's already a candle lit... don't blow it out.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "id": "t",
+     "x": 0.62,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "torch",
+     "id": "c",
+     "x": 0.62,
+     "y": -280,
+     "scale": 0.5,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF A CANDLE IS ALREADY LIT",
+    "text": "DON'T BLOW IT OUT",
+    "red": "BLOW IT OUT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "The power went out at eleven. The whole street went dark.",
+   "shot": "wide",
+   "dark": 0.75,
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "text": "We felt our way to the kitchen for candles. One was already lit.",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.7,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Mom didn't light it. Dad didn't. Lily was holding my hand.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.15,
+     "expr": "scared",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "Rule: that candle is for it. As long as it's lit, it can see. And if it can see, it doesn't need to touch.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.7,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily leaned over the table. Took a deep breath.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "reach"
+    }
+   ]
+  },
+  {
+   "text": "I pulled her back. But Dad came in behind us, and blew it out.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.85,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.8,
+     "expr": "neutral",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "id": "c",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Total darkness.",
+   "shot": "wide",
+   "dark": 0.95,
+   "pause": 0.4
+  },
+  {
+   "text": "Then something cold took Lily's other hand.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.85,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "The power came back on. Lily was holding two hands.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.68,
+     "act": "reach",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.5,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    },
+    {
+     "id": "dad",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "So if the power goes out and a candle's already lit...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "id": "t",
+     "x": 0.62,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "torch",
+     "id": "c",
+     "x": 0.62,
+     "y": -280,
+     "scale": 0.5,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF A CANDLE IS ALREADY LIT",
+    "text": "DON'T BLOW IT OUT",
+    "red": "BLOW IT OUT",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "id": "77_ring_a_roses",
+ "style": "history_shorts",
+ "title": "\"Ring Around the Rosie\" Isn't About the Plague #shorts",
+ "description": "The rhyme \"Ring a Ring o' Roses\" (US: \"Ring Around the Rosie\") was first printed in 1881, in Kate Greenaway's Mother Goose; American versions were recorded in the 1880s too, many with different words, some without any falling down. The plague reading only appeared in the mid-20th century; folklorists Iona and Peter Opie, in The Oxford Dictionary of Nursery Rhymes (1951) and later, rejected it, noting the symptoms don't match the plague, and the rhyme first shows up centuries after the Great Plague of London (1665). Most folklorists now see it as a simple ring game.\n\nSources: Iona and Peter Opie, The Oxford Dictionary of Nursery Rhymes (1951, 1997); Snopes; Philip Hiscock, folklorist (Memorial University); Kate Greenaway, Mother Goose (1881).",
+ "tags": [
+  "ring around the rosie",
+  "nursery rhymes",
+  "plague",
+  "history myths",
+  "folklore",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "What nursery rhyme 'dark origin' did you hear? 👇",
+ "cast": {
+  "kid1": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#8A6A4A",
+   "shirt": "#5A8AC0",
+   "pants": "#3A4A6A",
+   "size": 0.6
+  },
+  "kid2": {
+   "skin": "#C89A70",
+   "hair": "ponytail",
+   "hair_color": "#1A1210",
+   "shirt": "#E07A8A",
+   "pants": "#6A4A5A",
+   "outfit": "dress",
+   "size": 0.6
+  },
+  "kid3": {
+   "skin": "#E8C4A0",
+   "hair": "curly",
+   "hair_color": "#3A2A1A",
+   "shirt": "#7AB07A",
+   "pants": "#3A4A3A",
+   "size": 0.6
+  }
+ },
+ "lines": [
+  {
+   "text": "Ring around the rosie is *not* about the plague.",
+   "scene": "garden",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "kid1",
+     "x": 0.3,
+     "expr": "happy",
+     "act": "dance"
+    },
+    {
+     "id": "kid2",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "dance"
+    },
+    {
+     "id": "kid3",
+     "x": 0.7,
+     "expr": "happy",
+     "act": "dance"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "The story goes: rosie is a plague rash. Posies hid the smell. All fall down means dead.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "kid1",
+     "act": "fall"
+    },
+    {
+     "id": "kid2",
+     "act": "fall"
+    },
+    {
+     "id": "kid3",
+     "act": "fall"
+    }
+   ]
+  },
+  {
+   "text": "But the rhyme was first printed in 1881. Over two hundred years after London's Great Plague.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "book",
+     "id": "b",
+     "x": 0.5,
+     "y": -200,
+     "scale": 0.8,
+     "text": "1881"
+    }
+   ],
+   "stat": {
+    "text": "1881",
+    "sub": "first printed"
+   }
+  },
+  {
+   "text": "Early versions didn't all have anyone falling down. Some just bowed or curtsied.",
+   "shot": "close",
+   "focus": 0.5,
+   "stat": null
+  },
+  {
+   "text": "And the plague explanation? It only shows up in the twentieth century.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "book",
+     "id": "b",
+     "text": "1900s"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Experts on nursery rhymes say it's just a ring game. Kids holding hands and falling over.",
+   "scene": "garden",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "b",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "kid1",
+     "x": 0.3,
+     "expr": "laughing",
+     "act": "sit"
+    },
+    {
+     "id": "kid2",
+     "x": 0.5,
+     "expr": "laughing",
+     "act": "sit"
+    },
+    {
+     "id": "kid3",
+     "x": 0.7,
+     "expr": "laughing",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "Send this to the friend who ruined this song for you.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "kid1",
+     "act": "cheer"
+    },
+    {
+     "id": "kid2",
+     "act": "cheer"
+    },
+    {
+     "id": "kid3",
+     "act": "cheer"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "NURSERY RHYMES",
+    "text": "NOT ABOUT THE PLAGUE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

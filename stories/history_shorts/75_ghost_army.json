@@ -1,0 +1,216 @@
+{
+ "id": "75_ghost_army",
+ "style": "history_shorts",
+ "title": "The US Army Fought With Inflatable Tanks #shorts",
+ "description": "The US Army's 23rd Headquarters Special Troops, known as the Ghost Army, was about 1,100 men, many of them artists and designers (including fashion designer Bill Blass and painter Ellsworth Kelly). Between 1944 and 1945 they staged more than 20 deceptions in Europe, using inflatable rubber tanks and trucks, huge speakers playing recorded sounds of tanks and construction, fake radio traffic, and actors pretending to be officers of other units. Their work stayed classified until the 1990s. In 2024 they received the Congressional Gold Medal.\n\nSources: Ghost Army Legacy Project; Smithsonian Magazine; US Army Center of Military History; National WWII Museum; Congress.gov, Ghost Army Congressional Gold Medal Act (2022).",
+ "tags": [
+  "ghost army",
+  "ww2",
+  "inflatable tanks",
+  "military history",
+  "deception",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Would you have fallen for a rubber tank? 👇",
+ "cast": {
+  "artist": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#5A6A4A",
+   "pants": "#4A4A3A",
+   "outfit": "uniform",
+   "trim": "#C9A227",
+   "acc": [
+    "helmet"
+   ]
+  },
+  "artist2": {
+   "skin": "#C89A70",
+   "hair": "curly",
+   "hair_color": "#1A1210",
+   "shirt": "#5A6A4A",
+   "pants": "#4A4A3A",
+   "outfit": "uniform",
+   "trim": "#C9A227",
+   "acc": [
+    "helmet"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "In World War Two, the US Army fought with *inflatable* tanks.",
+   "scene": "army_camp",
+   "shot": "wide",
+   "move": "push",
+   "props": [
+    {
+     "type": "car",
+     "id": "t1",
+     "x": 0.5,
+     "scale": 0.8,
+     "silent": true,
+     "color": "#5A6A4A"
+    }
+   ],
+   "stat": {
+    "text": "1944",
+    "sub": "the Ghost Army"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "They were called the Ghost Army. About eleven hundred men.",
+   "shot": "wide",
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 1100,
+    "sub": "soldiers"
+   },
+   "crowd": {
+    "n": 5,
+    "expr": "determined",
+    "act": "idle"
+   }
+  },
+  {
+   "text": "Many were artists. Painters, designers, even a future fashion designer.",
+   "shot": "medium",
+   "focus": 0.5,
+   "crowd": null,
+   "stat": null,
+   "actors": [
+    {
+     "id": "artist",
+     "x": 0.35,
+     "expr": "happy",
+     "act": "show"
+    },
+    {
+     "id": "artist2",
+     "x": 0.68,
+     "expr": "happy"
+    }
+   ],
+   "lower": "23rd Headquarters Special Troops"
+  },
+  {
+   "text": "Their job was to make a few men look like a whole army.",
+   "shot": "wide",
+   "props": [
+    {
+     "type": "car",
+     "id": "t2",
+     "x": 0.25,
+     "scale": 0.6,
+     "color": "#5A6A4A"
+    },
+    {
+     "type": "car",
+     "id": "t3",
+     "x": 0.75,
+     "scale": 0.6,
+     "color": "#5A6A4A"
+    }
+   ],
+   "sfx": [
+    "pop",
+    "pop"
+   ]
+  },
+  {
+   "text": "Rubber tanks. Giant speakers blasting recorded engine noise. Fake radio chatter.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "screen",
+     "id": "sp",
+     "x": 0.5,
+     "y": -600,
+     "scale": 0.45,
+     "text": "TANK SOUNDS: ON"
+    }
+   ],
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "By one story, two Frenchmen once saw four soldiers lift a tank. And stared.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "sp",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "artist",
+     "x": 0.35,
+     "expr": "nervous",
+     "act": "hold"
+    },
+    {
+     "id": "artist2",
+     "x": 0.68,
+     "expr": "nervous",
+     "act": "hold"
+    }
+   ],
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "text": "They pulled off more than twenty deceptions. It stayed secret for fifty years.",
+   "shot": "wide",
+   "stat": {
+    "text": "20+",
+    "sub": "operations"
+   }
+  },
+  {
+   "text": "In 2024 they got the Congressional Gold Medal.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [],
+   "props": [
+    {
+     "type": "trophy",
+     "id": "t",
+     "x": 0.5,
+     "y": -150,
+     "scale": 0.8
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "EUROPE, 1944",
+    "text": "THE GHOST ARMY",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

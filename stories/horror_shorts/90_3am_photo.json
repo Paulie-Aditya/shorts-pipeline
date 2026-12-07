@@ -1,0 +1,237 @@
+{
+ "id": "90_3am_photo",
+ "style": "horror_shorts",
+ "title": "If Your Phone Has a Photo Taken at 3 AM That You Didn't Take... DON'T ZOOM IN #shorts",
+ "description": "My camera roll had a new photo. Taken at 3:04 AM. Of me, asleep, from the end of my bed. I zoomed in on the mirror.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If your phone has a photo taken at three A.M. that you didn't take... don't zoom in.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "confused",
+     "act": "sit",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "ph",
+     "x": 0.72,
+     "y": -330,
+     "scale": 0.45,
+     "text": "3:04 AM",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THERE'S A 3 AM PHOTO",
+    "text": "DON'T ZOOM IN",
+    "red": "ZOOM IN",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Morning. There was a new photo in my camera roll. Taken at three oh four A.M.",
+   "shot": "close",
+   "focus": 0.72,
+   "dark": 0.4,
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "It was me. Asleep. From the end of my bed.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "My phone was charging on the desk all night. Across the room.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "Rule: if you zoom in, you'll find it. And then it knows you've seen it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I zoomed in anyway. On the mirror behind the bed.",
+   "shot": "close",
+   "focus": 0.72,
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "screen",
+     "id": "ph",
+     "x": 0.72,
+     "y": -330,
+     "scale": 0.45,
+     "text": "ZOOM: 400%",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "In the mirror, you could see who was holding the phone.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then my phone buzzed. A new photo. Taken just now.",
+   "shot": "close",
+   "focus": 0.72,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "ph",
+     "x": 0.72,
+     "y": -330,
+     "scale": 0.45,
+     "text": "NEW PHOTO: NOW",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "Of me. Looking at my phone. From behind.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "red": 0.2,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "I didn't turn around. I didn't have to. It leaned over my shoulder.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.55,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if there's a photo you didn't take...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "confused",
+     "act": "sit",
+     "hold": {
+      "type": "phone"
+     },
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "ph",
+     "x": 0.72,
+     "y": -330,
+     "scale": 0.45,
+     "text": "3:04 AM",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE'S A 3 AM PHOTO",
+    "text": "DON'T ZOOM IN",
+    "red": "ZOOM IN",
+    "pos": "top"
+   }
+  }
+ ]
+}

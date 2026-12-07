@@ -1,0 +1,180 @@
+{
+ "id": "70_skara_brae",
+ "style": "history_shorts",
+ "title": "A Storm Uncovered a 5,000-Year-Old Village. With Furniture. #shorts",
+ "description": "In the winter of 1850, a great storm stripped the grass from a dune called Skara Brae on Orkney, Scotland, revealing stone houses. The village was lived in from about 3180 to 2500 BC, older than Stonehenge's great stones and the Great Pyramid. Because Orkney had few trees, the people built their furniture from stone: dressers, box beds, hearths and water tanks. Its houses were joined by covered passages. It's now part of the Heart of Neolithic Orkney World Heritage Site.\n\nSources: Historic Environment Scotland, \"Skara Brae\"; UNESCO, Heart of Neolithic Orkney; Britannica, \"Skara Brae\"; Orkneyjar.",
+ "tags": [
+  "skara brae",
+  "orkney",
+  "neolithic",
+  "prehistory",
+  "scotland",
+  "ancient humans",
+  "archaeology",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Would you live in a stone house with stone furniture? 👇",
+ "cast": {
+  "farmer": {
+   "skin": "#E8C4A0",
+   "hair": "long",
+   "hair_color": "#5A3A22",
+   "shirt": "#8A7A5A",
+   "pants": "#5A4A3A",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "mum": {
+   "skin": "#F0CFB0",
+   "hair": "bun",
+   "hair_color": "#6A4A2A",
+   "shirt": "#7A6A4A",
+   "pants": "#5A4A3A",
+   "outfit": "tunic"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1850, a storm blew away a sand dune. Underneath was a village. Five thousand years *old*.",
+   "scene": "sea",
+   "shot": "wide",
+   "move": "push",
+   "stat": {
+    "text": "5,000",
+    "sub": "years old"
+   },
+   "sfx": [
+    "riser",
+    "whoosh"
+   ]
+  },
+  {
+   "text": "It's Skara Brae, on Orkney, off the tip of Scotland.",
+   "scene": "map",
+   "label": "@generic:Orkney",
+   "stat": null,
+   "props": [
+    {
+     "type": "pin",
+     "id": "p",
+     "x": 0.5,
+     "y": -420
+    }
+   ]
+  },
+  {
+   "text": "People lived here from about 3200 BC. Before Stonehenge's big stones. Before the Great Pyramid.",
+   "scene": "village",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.35,
+     "expr": "happy"
+    },
+    {
+     "id": "mum",
+     "x": 0.65,
+     "expr": "happy"
+    }
+   ],
+   "stat": {
+    "text": "3200 BC",
+    "sub": "first homes"
+   }
+  },
+  {
+   "text": "Orkney had almost no trees. So they made their furniture out of stone.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.35,
+     "expr": "determined",
+     "act": "hold"
+    },
+    {
+     "id": "mum",
+     "x": 0.65,
+     "expr": "neutral"
+    }
+   ]
+  },
+  {
+   "text": "Stone dressers. Stone beds. Stone tanks in the floor, maybe for keeping bait.",
+   "scene": "cave",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "box",
+     "id": "d",
+     "x": 0.5,
+     "y": -60,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "The houses were joined by covered tunnels. You could visit the neighbours without going outside.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.3,
+     "expr": "happy",
+     "act": "wave"
+    },
+    {
+     "id": "mum",
+     "x": 0.7,
+     "expr": "happy",
+     "act": "wave"
+    }
+   ]
+  },
+  {
+   "text": "Then, around 2500 BC, everyone left. We don't know why.",
+   "scene": "village",
+   "shot": "wide",
+   "actors": [],
+   "props": [
+    {
+     "id": "d",
+     "remove": true
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "The sand kept it, until a storm gave it back.",
+   "scene": "sea",
+   "shot": "wide",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ORKNEY, SCOTLAND",
+    "text": "SKARA BRAE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

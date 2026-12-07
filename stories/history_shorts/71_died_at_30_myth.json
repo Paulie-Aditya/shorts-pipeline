@@ -1,0 +1,165 @@
+{
+ "id": "71_died_at_30_myth",
+ "style": "history_shorts",
+ "title": "Medieval People Didn't All Die at 30 #shorts",
+ "description": "Average life expectancy at birth in medieval Europe is often estimated at around 30-35 years, but that average is dragged down by very high infant and child mortality (often a quarter or more of children died before age 5). People who survived childhood commonly lived into their 50s, 60s and beyond. In 13th-century England, landholding men who reached 21 could expect, on average, to live to their mid-60s (Russell's figures; estimates vary). Ancient writers also describe old age at 70 as normal, for example Psalm 90's \"threescore years and ten\".\n\nSources: Our World in Data, \"Life expectancy\"; Britannica, \"Life expectancy\"; J. C. Russell, British Medieval Population (1948); Smithsonian Magazine.",
+ "tags": [
+  "medieval",
+  "life expectancy",
+  "history myths",
+  "middle ages",
+  "history facts",
+  "history",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Which 'they all died young' fact did you believe? 👇",
+ "cast": {
+  "grandpa": {
+   "skin": "#F0CFB0",
+   "hair": "balding",
+   "hair_color": "#E8E8E8",
+   "shirt": "#6A5A3A",
+   "pants": "#4A3A2A",
+   "outfit": "tunic",
+   "beard": "long_beard"
+  },
+  "knight": {
+   "skin": "#F2D3B8",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#8A8A9A",
+   "pants": "#5A5A6A",
+   "outfit": "armor"
+  }
+ },
+ "lines": [
+  {
+   "text": "Medieval people did *not* all die at thirty.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "grandpa",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "You've heard average life expectancy was about thirty. That part's roughly true.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "~30",
+    "sub": "average at birth"
+   }
+  },
+  {
+   "text": "But it's an average. And it includes babies.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "So many children died young that the average was pulled way down.",
+   "shot": "close",
+   "focus": "grandpa",
+   "actors": [
+    {
+     "id": "grandpa",
+     "expr": "sad"
+    }
+   ],
+   "stat": {
+    "text": "1 IN 4+",
+    "sub": "died before age 5"
+   }
+  },
+  {
+   "text": "If you made it to adulthood, you'd often live into your fifties, sixties, or beyond.",
+   "shot": "wide",
+   "stat": null,
+   "actors": [
+    {
+     "id": "grandpa",
+     "x": 0.4,
+     "expr": "happy"
+    },
+    {
+     "id": "knight",
+     "x": 0.68,
+     "expr": "happy",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "In thirteenth century England, a landowner who reached twenty-one might expect to reach his sixties.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "{n}",
+    "count_from": 21,
+    "count_to": 64,
+    "sub": "average age at death"
+   }
+  },
+  {
+   "text": "Even the Bible calls seventy a normal lifespan.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "props": [
+    {
+     "type": "book",
+     "id": "b",
+     "x": 0.5,
+     "y": -200,
+     "scale": 0.8,
+     "text": "70"
+    }
+   ]
+  },
+  {
+   "text": "Send this to the friend who says they'd be dead by now in the Middle Ages.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": "grandpa",
+   "props": [
+    {
+     "id": "b",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "grandpa",
+     "x": 0.5,
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "MIDDLE AGES",
+    "text": "NOT DEAD AT 30",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "id": "103_attic_ladder",
+ "style": "horror_shorts",
+ "title": "If the Attic Ladder Is Down in the Morning... DON'T PUSH IT BACK UP #shorts",
+ "description": "Nobody's been up in our attic in years. This morning the ladder was down. And there were footprints in the dust. Coming down. None going up.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the attic ladder is down in the morning... don't push it back up.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "lad",
+     "x": 0.68,
+     "y": -470,
+     "scale": 0.45,
+     "text": "ATTIC: OPEN",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE ATTIC LADDER IS DOWN",
+    "text": "DON'T PUSH IT BACK UP",
+    "red": "PUSH IT BACK UP",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Nobody's been in our attic for years. This morning the ladder was down.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "Dust on every step. And footprints. Coming down.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.5,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "None going up.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Rule: it's out now. Close the attic, and it can't go home. It'll have to stay down here with you.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad got home from work. He saw the ladder and sighed.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.6,
+     "expr": "bored",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "I yelled, don't! But he pushed it back up. Click.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "dad",
+     "act": "reach"
+    },
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "lad",
+     "x": 0.68,
+     "y": -470,
+     "scale": 0.45,
+     "text": "ATTIC: CLOSED",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "That night, there were wet footprints in every room. Pacing. Looking for a way back.",
+   "scene": "bedroom",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "scared",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.4,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "The footprints stopped at my bed.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "It had found a new attic. Somewhere dark, and quiet, and close.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.65,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if the attic ladder is down in the morning...",
+   "scene": "hallway",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "lad",
+     "x": 0.68,
+     "y": -470,
+     "scale": 0.45,
+     "text": "ATTIC: OPEN",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE ATTIC LADDER IS DOWN",
+    "text": "DON'T PUSH IT BACK UP",
+    "red": "PUSH IT BACK UP",
+    "pos": "top"
+   }
+  }
+ ]
+}

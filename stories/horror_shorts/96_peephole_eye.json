@@ -1,0 +1,232 @@
+{
+ "id": "96_peephole_eye",
+ "style": "horror_shorts",
+ "title": "If You Look Through the Peephole and See Only an Eye... DON'T BLINK FIRST #shorts",
+ "description": "Someone knocked at midnight. I looked through the peephole. All I could see was an eye, looking back. It didn't blink. Neither could I.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If you look through the peephole and see only an eye... don't blink first.",
+   "scene": "front_door",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.6,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "card": {
+    "top": "IF YOU SEE AN EYE IN THE PEEPHOLE",
+    "text": "DON'T BLINK FIRST",
+    "red": "BLINK FIRST",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Midnight. Three soft knocks.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "sfx": [
+    "knock"
+   ]
+  },
+  {
+   "text": "I looked through the peephole. There was an eye. Right up against the glass.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.6,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Looking straight back at me. Grey. Wet. Not blinking.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule: the first one to blink gives up the door. Whoever blinks, the other one gets in.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "My eyes burned. Ten seconds. Thirty. A minute.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "t",
+     "x": 0.75,
+     "y": -330,
+     "scale": 0.4,
+     "text": "{n} SEC",
+     "screen": "#111111",
+     "count_from": 0,
+     "count_to": 60
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "Then, behind me, Lily flicked on the hallway light.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "flash": true,
+   "props": [
+    {
+     "id": "t",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.15,
+     "expr": "sleepy",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "text": "I blinked.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "shocked"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "The knocking stopped. The peephole went dark.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.55,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Because it wasn't outside anymore. It was standing between me and the door.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.6,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified"
+    },
+    {
+     "id": "sis",
+     "x": 0.15,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if there's an eye in the peephole...",
+   "scene": "front_door",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.6,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF YOU SEE AN EYE IN THE PEEPHOLE",
+    "text": "DON'T BLINK FIRST",
+    "red": "BLINK FIRST",
+    "pos": "top"
+   }
+  }
+ ]
+}

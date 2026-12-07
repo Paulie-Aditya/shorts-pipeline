@@ -1,0 +1,192 @@
+{
+ "id": "94_goldfish_watching",
+ "style": "horror_shorts",
+ "title": "If Your Goldfish Stares at the Hallway Every Night... DON'T LOOK WHERE IT'S LOOKING #shorts",
+ "description": "Bubbles always faces the hallway at night. Nose to the glass. Tonight he started swimming to the other side of the bowl. Slowly. Like something was coming closer.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If your goldfish stares at the hallway every night... don't look where it's looking.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "potion",
+     "id": "fish",
+     "x": 0.68,
+     "y": -200,
+     "scale": 1.0,
+     "color": "#5A8AA0"
+    }
+   ],
+   "card": {
+    "top": "IF THE GOLDFISH STARES",
+    "text": "DON'T LOOK",
+    "red": "LOOK",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "My goldfish, Bubbles, always faces the hallway at night. Nose against the glass.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.55
+  },
+  {
+   "text": "Fish don't stare. But Bubbles does. Every night. At the same spot.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "Rule: animals see what we can't. If you look where it's looking, it sees you seeing it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Tonight, Bubbles started backing away. To the far side of the bowl. Slowly.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.6,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Like something in the hallway was getting closer.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Then Bubbles hid behind the little castle. And didn't come out.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.65,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "I kept my eyes on the bowl. Only the bowl.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "In the glass, I could see the reflection of the room. And the shape standing right behind the couch.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.7,
+   "red": 0.2
+  },
+  {
+   "text": "It wasn't looking at the fish.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.45,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if your goldfish stares at the hallway...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "potion",
+     "id": "fish",
+     "x": 0.68,
+     "y": -200,
+     "scale": 1.0,
+     "color": "#5A8AA0",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE GOLDFISH STARES",
+    "text": "DON'T LOOK",
+    "red": "LOOK",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "id": "85_third_snow_angel",
+ "style": "horror_shorts",
+ "title": "If There's a Third Snow Angel Next to Yours and Your Sister's... DON'T LIE IN IT #shorts",
+ "description": "Lily and I made two snow angels. In the morning there were three. No footprints going to the third one.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If there's a third snow angel next to yours and your sister's... don't lie in it.",
+   "scene": "outside",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "confused",
+     "look": "right"
+    },
+    {
+     "id": "sis",
+     "x": 0.6,
+     "expr": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "sa",
+     "x": 0.8,
+     "y": -430,
+     "scale": 0.4,
+     "text": "ANGELS: {n}",
+     "screen": "#111111",
+     "count_from": 2,
+     "count_to": 3
+    }
+   ],
+   "card": {
+    "top": "IF THERE'S A THIRD SNOW ANGEL",
+    "text": "DON'T LIE IN IT",
+    "red": "LIE IN IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Lily and I made snow angels before bed. Two of them.",
+   "shot": "wide",
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "screen",
+     "id": "sa",
+     "x": 0.8,
+     "y": -430,
+     "scale": 0.4,
+     "text": "ANGELS: 2",
+     "screen": "#111111"
+    }
+   ]
+  },
+  {
+   "text": "In the morning there were three.",
+   "shot": "close",
+   "focus": 0.8,
+   "dark": 0.4,
+   "props": [
+    {
+     "type": "screen",
+     "id": "sa",
+     "x": 0.8,
+     "y": -430,
+     "scale": 0.4,
+     "text": "ANGELS: 3",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "No footprints going to it. No footprints coming out.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "And it was the wrong shape. The arms were too long.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.5,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "It's lonely. I'm going to lie in it.",
+   "shot": "medium",
+   "focus": "sis",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "happy",
+     "act": "walk"
+    }
+   ],
+   "who": "sis"
+  },
+  {
+   "text": "Rule: it isn't a snow angel. It's a mould. And it's waiting for someone to fill it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I grabbed her arm, just in time.",
+   "shot": "medium",
+   "focus": 0.45,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "terrified",
+     "act": "reach"
+    },
+    {
+     "id": "sis",
+     "x": 0.6,
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "That night, the snow outside our window was pressed flat. In the shape of two kids.",
+   "scene": "bedroom",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared",
+     "act": "sit"
+    },
+    {
+     "id": "sis",
+     "x": 0.7,
+     "expr": "sleepy",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "bed",
+     "id": "b2",
+     "x": 0.7,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "And the third angel was empty. Because it had come inside.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "sit"
+    },
+    {
+     "id": "sis",
+     "x": 0.7,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if there's a third snow angel in the yard...",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.6,
+     "expr": "neutral",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "sa",
+     "x": 0.8,
+     "y": -430,
+     "scale": 0.4,
+     "text": "ANGELS: {n}",
+     "screen": "#111111",
+     "count_from": 2,
+     "count_to": 3,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE'S A THIRD SNOW ANGEL",
+    "text": "DON'T LIE IN IT",
+    "red": "LIE IN IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

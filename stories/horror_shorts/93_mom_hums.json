@@ -1,0 +1,194 @@
+{
+ "id": "93_mom_hums",
+ "style": "horror_shorts",
+ "title": "If Mom Hums a Song She Says She's Never Heard... DON'T SING THE NEXT LINE #shorts",
+ "description": "Mom hums the same tune every night while she washes up. I asked her what it was. She said she wasn't humming. Then I realised I knew the words.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If Mom hums a song she says she's never heard... don't sing the next line.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "blank",
+     "act": "idle",
+     "look": "left"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "card": {
+    "top": "IF MOM HUMS A STRANGE SONG",
+    "text": "DON'T SING THE NEXT LINE",
+    "red": "SING THE NEXT LINE",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every night, Mom hums the same tune while she washes up.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "I asked her what song it was.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.4
+  },
+  {
+   "text": "What song? I'm not humming, sweetie.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "confused",
+     "act": "talk"
+    }
+   ],
+   "who": "mom"
+  },
+  {
+   "text": "She was. Even while she talked, the humming kept going.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "blank"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it's not her song. It's using her to look for the one who knows the words.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "And the worst part? I knew the words. I'd never heard it, and I knew them.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "The next line was right there. On my tongue. I bit down hard.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Then, from upstairs, a tiny voice sang the next line. Lily.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "red": 0.2,
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Mom stopped humming. She smiled. Something had found who it was looking for.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.5,
+   "scene": "staircase",
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.6,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.35,
+     "expr": "blank",
+     "look": "camera",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "So if Mom hums a song nobody knows...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "blank",
+     "act": "idle",
+     "look": "left",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF MOM HUMS A STRANGE SONG",
+    "text": "DON'T SING THE NEXT LINE",
+    "red": "SING THE NEXT LINE",
+    "pos": "top"
+   }
+  }
+ ]
+}

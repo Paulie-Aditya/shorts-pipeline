@@ -1,0 +1,231 @@
+{
+ "id": "86_early_pickup",
+ "style": "horror_shorts",
+ "title": "If Mom Picks You Up Early and Doesn't Know Your Teacher's Name... DON'T GET IN THE CAR #shorts",
+ "description": "Mom showed up at school at noon. She said there was an emergency. She called Mr. Hale \"your teacher, that man\". Mom knows Mr. Hale. They went to school together.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "mom2": {
+   "skin": "#FFFFFF",
+   "hair": "bob",
+   "hair_color": "#BDBDBD",
+   "shirt": "#EEEEEE",
+   "outfit": "dress",
+   "pants": "#E0E0E0",
+   "voice": "af_nicole"
+  }
+ },
+ "lines": [
+  {
+   "text": "If Mom picks you up early and doesn't know your teacher's name... don't get in the car.",
+   "scene": "outside",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    },
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "id": "c",
+     "x": 0.75,
+     "scale": 0.6,
+     "silent": true,
+     "color": "#777777"
+    }
+   ],
+   "card": {
+    "top": "IF MOM FORGETS YOUR TEACHER'S NAME",
+    "text": "DON'T GET IN THE CAR",
+    "red": "GET IN THE CAR",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Noon. Mom was at the school gate. She never picks me up.",
+   "shot": "wide",
+   "dark": 0.35
+  },
+  {
+   "text": "Family emergency, sweetie. I told your teacher. That man.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "mom",
+     "act": "talk"
+    }
+   ],
+   "who": "mom"
+  },
+  {
+   "text": "That man? Mr. Hale has been her friend since kindergarten.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "I asked: What's his name, Mom?",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.4
+  },
+  {
+   "text": "Get in the car.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.45,
+   "glitch": true,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "blank",
+     "look": "camera"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "who": "mom"
+  },
+  {
+   "text": "Rule: it only knows what it's seen. It's never been inside the school.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I ran back inside. Mr. Hale called my house.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "scared",
+     "act": "hold",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "Hello? I'm at home, Sam's at school. Why?",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.4,
+   "pause": 0.3,
+   "who": "mom"
+  },
+  {
+   "text": "Through the window, Mom's car was still at the gate. And Mom was still smiling at me.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.4,
+   "scene": "outside",
+   "actors": [
+    {
+     "id": "mom2",
+     "x": 0.5,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "id": "c",
+     "x": 0.75,
+     "scale": 0.6,
+     "silent": true,
+     "color": "#777777"
+    }
+   ]
+  },
+  {
+   "text": "So if Mom picks you up early...",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    },
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "happy",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "id": "c",
+     "x": 0.75,
+     "scale": 0.6,
+     "silent": true,
+     "color": "#777777"
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF MOM FORGETS YOUR TEACHER'S NAME",
+    "text": "DON'T GET IN THE CAR",
+    "red": "GET IN THE CAR",
+    "pos": "top"
+   }
+  }
+ ]
+}

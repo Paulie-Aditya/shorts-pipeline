@@ -1,0 +1,226 @@
+{
+ "id": "105_dog_bowl_empty",
+ "style": "horror_shorts",
+ "title": "If the Dog's Bowl Is Empty in the Morning and the Dog Is at the Vet... DON'T REFILL IT #shorts",
+ "description": "Max stayed overnight at the vet. In the morning, his food bowl was licked clean. His water bowl too. And there was a long grey hair in it.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the dog's bowl is empty in the morning and the dog is at the vet... don't refill it.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "bw",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.45,
+     "text": "BOWL: EMPTY",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE DOG BOWL IS EMPTY",
+    "text": "DON'T REFILL IT",
+    "red": "REFILL IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Max had surgery. He stayed overnight at the vet.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.35
+  },
+  {
+   "text": "In the morning, his food bowl was licked clean. I'd filled it by habit the night before.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.35,
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Something had eaten every bite. Then licked the bowl, slowly.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule: if you feed it, it thinks it's yours. And it'll protect its family. From everything.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad refilled it. He thought we had a raccoon.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.62,
+     "expr": "bored",
+     "act": "hold",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "bw",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.45,
+     "text": "BOWL: FULL",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "The next day, Max came home. He wouldn't go into the kitchen. He just whined.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    },
+    {
+     "id": "dog",
+     "x": 0.65,
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "Then the growling started. Not from Max. From under the table.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.55,
+   "sfx": [
+    "heartbeat",
+    "stinger"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Something in our kitchen didn't want another dog.",
+   "shot": "close",
+   "focus": "dog",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "dog",
+     "act": "stare"
+    }
+   ]
+  },
+  {
+   "text": "It sat by the bowl. Wagging. Waiting for dinner.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "dog",
+     "remove": true
+    },
+    {
+     "id": "it",
+     "x": 0.6,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the dog bowl is empty and the dog is away...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "bw",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.45,
+     "text": "BOWL: EMPTY",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE DOG BOWL IS EMPTY",
+    "text": "DON'T REFILL IT",
+    "red": "REFILL IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

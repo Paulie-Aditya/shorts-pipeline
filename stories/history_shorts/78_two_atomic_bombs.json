@@ -1,0 +1,195 @@
+{
+ "id": "78_two_atomic_bombs",
+ "style": "history_shorts",
+ "title": "He Survived Both Atomic Bombs #shorts",
+ "description": "Tsutomu Yamaguchi, a 29-year-old Mitsubishi engineer from Nagasaki, was on a business trip to Hiroshima on 6 August 1945 when the first atomic bomb exploded about 3 km away. He was burned and temporarily blinded, spent the night in an air-raid shelter, and returned to Nagasaki. On 9 August, while he was describing the Hiroshima blast to his supervisor, the second bomb exploded about 3 km away. He survived again. In 2009 Japan officially recognised him as a survivor of both bombings, the only person given that status; he later campaigned against nuclear weapons and died in 2010, aged 93.\n\nSources: The Guardian (2010), \"Tsutomu Yamaguchi obituary\"; BBC News; The Independent; Nagasaki City records.",
+ "tags": [
+  "tsutomu yamaguchi",
+  "hiroshima",
+  "nagasaki",
+  "1945",
+  "ww2",
+  "true story",
+  "history",
+  "history facts",
+  "animated history"
+ ],
+ "comment_prompt": "What would you have done after the first one? 👇",
+ "cast": {
+  "yamaguchi": {
+   "skin": "#E8C4A0",
+   "hair": "short",
+   "hair_color": "#1A1210",
+   "shirt": "#3A3A4A",
+   "pants": "#2A2A3A",
+   "outfit": "suit",
+   "acc": [
+    "glasses"
+   ]
+  },
+  "boss": {
+   "skin": "#E0B890",
+   "hair": "balding",
+   "hair_color": "#1A1210",
+   "shirt": "#4A4A5A",
+   "pants": "#2A2A3A",
+   "outfit": "suit"
+  }
+ },
+ "lines": [
+  {
+   "text": "One man survived *both* atomic bombs.",
+   "scene": "office_old",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "yamaguchi",
+     "x": 0.5,
+     "expr": "dazed"
+    }
+   ],
+   "stat": {
+    "text": "2",
+    "sub": "atomic bombs"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In August 1945, engineer Tsutomu Yamaguchi was on a business trip to Hiroshima.",
+   "scene": "map",
+   "label": "@generic:Hiroshima",
+   "stat": null,
+   "props": [
+    {
+     "type": "pin",
+     "id": "p",
+     "x": 0.5,
+     "y": -420
+    }
+   ]
+  },
+  {
+   "text": "On August sixth, the bomb exploded about three kilometres away.",
+   "scene": "village",
+   "shot": "wide",
+   "flash": true,
+   "actors": [
+    {
+     "id": "yamaguchi",
+     "x": 0.5,
+     "expr": "terrified",
+     "act": "cower"
+    }
+   ],
+   "stat": {
+    "text": "3 KM",
+    "sub": "from the blast"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Burned and half-blind, he took a train home. To Nagasaki.",
+   "shot": "medium",
+   "focus": "yamaguchi",
+   "stat": null,
+   "actors": [
+    {
+     "id": "yamaguchi",
+     "expr": "sad",
+     "act": "walk"
+    }
+   ],
+   "lower": "Tsutomu Yamaguchi, 29"
+  },
+  {
+   "text": "Three days later, he went to work. He was telling his boss about the bomb.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "yamaguchi",
+     "x": 0.35,
+     "expr": "scared",
+     "act": "talk"
+    },
+    {
+     "id": "boss",
+     "x": 0.68,
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "Then the second bomb hit Nagasaki. Again, about three kilometres away.",
+   "shot": "wide",
+   "flash": true,
+   "shake": true,
+   "actors": [
+    {
+     "id": "yamaguchi",
+     "act": "cower"
+    },
+    {
+     "id": "boss",
+     "expr": "terrified",
+     "act": "cower"
+    }
+   ],
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "He survived that too.",
+   "shot": "close",
+   "focus": "yamaguchi",
+   "actors": [
+    {
+     "id": "yamaguchi",
+     "expr": "dazed",
+     "act": "idle"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "He lived to ninety-three, and spent his last years campaigning against nuclear weapons.",
+   "shot": "medium",
+   "focus": "yamaguchi",
+   "actors": [
+    {
+     "id": "boss",
+     "remove": true
+    },
+    {
+     "id": "yamaguchi",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "talk"
+    }
+   ],
+   "stat": {
+    "text": "93",
+    "sub": "years old"
+   }
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "HIROSHIMA & NAGASAKI, 1945",
+    "text": "TSUTOMU YAMAGUCHI",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

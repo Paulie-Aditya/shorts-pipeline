@@ -1,0 +1,185 @@
+{
+ "id": "80_newtons_apple",
+ "style": "history_shorts",
+ "title": "The Apple Never Hit Newton on the Head #shorts",
+ "description": "Isaac Newton did tell the apple story, in old age, to his friend William Stukeley (written up in 1752), and to others: around 1666, at his family farm at Woolsthorpe Manor, Lincolnshire, he watched an apple fall and wondered why it always fell straight down, toward the centre of the Earth. In no early account does it hit him; the bonk on the head is a later embellishment. A tree descended from the original still grows at Woolsthorpe, and the Royal Society has Stukeley's manuscript.\n\nSources: The Royal Society, William Stukeley's \"Memoirs of Sir Isaac Newton's Life\" (1752 manuscript, digitised); National Trust, Woolsthorpe Manor; Britannica; New Scientist.",
+ "tags": [
+  "isaac newton",
+  "newton apple",
+  "gravity",
+  "science history",
+  "history myths",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "What famous 'genius moment' do you think was made up? 👇",
+ "cast": {
+  "newton": {
+   "skin": "#F2D3B8",
+   "hair": "long",
+   "hair_color": "#E8E8E8",
+   "shirt": "#4A3A5A",
+   "pants": "#2A2A2A",
+   "outfit": "coat"
+  },
+  "stukeley": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#8A8A8A",
+   "shirt": "#3A4A3A",
+   "pants": "#2A2A2A",
+   "outfit": "coat"
+  }
+ },
+ "lines": [
+  {
+   "text": "The apple never hit Isaac Newton on the *head*.",
+   "scene": "garden",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "newton",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tr",
+     "x": 0.75,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "Newton did tell the apple story himself. Late in life, to his friend William Stukeley.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "newton",
+     "x": 0.35,
+     "expr": "happy",
+     "act": "talk"
+    },
+    {
+     "id": "stukeley",
+     "x": 0.65,
+     "expr": "starstruck",
+     "silent_enter": true
+    }
+   ],
+   "lower": "Isaac Newton, as told in 1726"
+  },
+  {
+   "text": "Around 1666, at his family farm, he saw an apple fall from a tree.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "stukeley",
+     "remove": true
+    },
+    {
+     "id": "newton",
+     "x": 0.45,
+     "expr": "neutral",
+     "act": "think"
+    }
+   ],
+   "props": [
+    {
+     "type": "apple",
+     "id": "ap",
+     "x": 0.72,
+     "y": -300,
+     "scale": 0.7
+    }
+   ],
+   "stat": {
+    "text": "1666",
+    "sub": "Woolsthorpe"
+   }
+  },
+  {
+   "text": "He wondered: why does it always fall straight down? Why not sideways, or up?",
+   "shot": "close",
+   "focus": "newton",
+   "stat": null,
+   "actors": [
+    {
+     "id": "newton",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "No early account says it hit him. The bonk on the head was added later.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "ap",
+     "x": 0.72,
+     "y": -80,
+     "scale": 0.7
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "The tree is still there. Or at least a descendant of it, in Lincolnshire.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "ap",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "Gravity didn't need a headache. Just a good question.",
+   "shot": "medium",
+   "focus": "newton",
+   "actors": [
+    {
+     "id": "newton",
+     "expr": "happy"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Send this to the friend who says they're waiting for their apple moment.",
+   "shot": "medium",
+   "focus": "newton",
+   "actors": [
+    {
+     "id": "newton",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "WOOLSTHORPE, 1666",
+    "text": "NO BONK",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

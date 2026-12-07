@@ -1,0 +1,211 @@
+{
+ "id": "91_frost_name",
+ "style": "horror_shorts",
+ "title": "If Someone Writes Your Name in the Frost Outside Your Window... DON'T WRITE BACK #shorts",
+ "description": "My bedroom is on the second floor. This morning SAM was written in the frost. On the outside of the glass. Backwards, so I could read it.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If someone writes your name in the frost outside your window... don't write back.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "id": "fr",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.6,
+     "text": "SAM"
+    }
+   ],
+   "card": {
+    "top": "IF YOUR NAME IS IN THE FROST",
+    "text": "DON'T WRITE BACK",
+    "red": "WRITE BACK",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "My room is on the second floor. This morning my name was written in the frost.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.45
+  },
+  {
+   "text": "On the outside of the glass. Written backwards, so I could read it.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Under the window, there's nothing but a forty-foot drop.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5
+  },
+  {
+   "text": "Rule: it can't come in. Unless you invite it. And writing back is an invitation.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "The next morning it said: hi Sam.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "sign",
+     "id": "fr",
+     "text": "HI SAM"
+    }
+   ]
+  },
+  {
+   "text": "The morning after: let me in.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "sign",
+     "id": "fr",
+     "text": "LET ME IN"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Lily saw it. Before I could stop her, she breathed on the glass and wrote: okay.",
+   "shot": "medium",
+   "focus": 0.55,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.62,
+     "expr": "happy",
+     "act": "reach",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "id": "fr",
+     "text": "OKAY"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "The frost melted. All at once. From the inside.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.55,
+   "props": [
+    {
+     "id": "fr",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.68,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.45,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if your name is written in the frost...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "id": "fr",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.6,
+     "text": "SAM",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF YOUR NAME IS IN THE FROST",
+    "text": "DON'T WRITE BACK",
+    "red": "WRITE BACK",
+    "pos": "top"
+   }
+  }
+ ]
+}

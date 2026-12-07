@@ -1,0 +1,244 @@
+{
+ "id": "87_fridge_magnets",
+ "style": "horror_shorts",
+ "title": "If the Fridge Magnets Spell a New Word Every Morning... DON'T SPELL BACK #shorts",
+ "description": "Every morning the alphabet magnets on our fridge spell something new. HI. HUNGRY. Then I spelled back: WHO ARE YOU. The next morning: YOUR SISTER.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the fridge magnets spell a new word every morning... don't spell back.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "id": "fm",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.75,
+     "text": "HI"
+    }
+   ],
+   "card": {
+    "top": "IF THE MAGNETS SPELL A WORD",
+    "text": "DON'T SPELL BACK",
+    "red": "SPELL BACK",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Monday morning, our fridge magnets said hi.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.35
+  },
+  {
+   "text": "Tuesday they said hungry. Nobody in my family admits to doing it.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.35,
+   "props": [
+    {
+     "type": "letter",
+     "id": "fm",
+     "text": "HUNGRY"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Wednesday they said: dog food. And Max's bowl was licked clean.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.4,
+   "props": [
+    {
+     "type": "letter",
+     "id": "fm",
+     "text": "DOG\nFOOD"
+    }
+   ]
+  },
+  {
+   "text": "So I spelled back. Who are you?",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "determined",
+     "act": "reach"
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "id": "fm",
+     "text": "WHO\nARE YOU"
+    }
+   ]
+  },
+  {
+   "text": "Rule: if you talk to it, it learns. And it learns fast.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Thursday morning the fridge said: your sister.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "letter",
+     "id": "fm",
+     "text": "YOUR\nSISTER"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "I ran upstairs. Lily was fine. Asleep. Breathing.",
+   "scene": "bedroom",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.6,
+     "expr": "sleepy",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.6,
+     "scale": 0.8,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "At breakfast, Lily ate dog food. Smiling.",
+   "scene": "kitchen",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.55,
+     "expr": "grin",
+     "act": "eat",
+     "look": "camera"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "And the fridge said: thanks.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "letter",
+     "id": "fm",
+     "text": "THANKS"
+    }
+   ],
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.55,
+     "expr": "grin",
+     "look": "camera"
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "So if the fridge magnets spell a new word...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "id": "fm",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.75,
+     "text": "HI",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE MAGNETS SPELL A WORD",
+    "text": "DON'T SPELL BACK",
+    "red": "SPELL BACK",
+    "pos": "top"
+   }
+  }
+ ]
+}

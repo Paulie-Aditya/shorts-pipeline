@@ -1,0 +1,233 @@
+{
+ "id": "104_im_home_text",
+ "style": "horror_shorts",
+ "title": "If Mom Texts \"I'm Home\" and You Didn't Hear the Door... DON'T TEXT WHERE ARE YOU #shorts",
+ "description": "9 PM. Mom texted: I'm home! I didn't hear the car. I didn't hear the door. I texted: where are you? She answered: right behind you.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If Mom texts \"I'm home\" and you didn't hear the door... don't ask where she is.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "ph",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.5,
+     "text": "MOM: I'M HOME!",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF MOM TEXTS \"I'M HOME\"",
+    "text": "DON'T ASK WHERE SHE IS",
+    "red": "ASK WHERE SHE IS",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Nine P.M. Mom texted. I'm home!",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.5,
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "I didn't hear her car. I didn't hear the front door. I was right next to it.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "Rule: if you ask where it is, you're asking it to come and show you.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I almost typed it. Where are you? My thumb was on send.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "ph",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.5,
+     "text": "WHERE ARE YO_",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "Then my phone buzzed again. Another text. From Mom.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.55,
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "Stuck in traffic, sweetie. Home in an hour.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "screen",
+     "id": "ph",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.5,
+     "text": "MOM: STUCK IN TRAFFIC",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Both texts came from Mom's number.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then a third one appeared. I hadn't asked anything.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "screen",
+     "id": "ph",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.5,
+     "text": "MOM: RIGHT BEHIND YOU",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "It doesn't need you to ask. It just likes it when you do.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if Mom texts that she's home...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit",
+     "hold": {
+      "type": "phone"
+     },
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "ph",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.5,
+     "text": "MOM: I'M HOME!",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF MOM TEXTS \"I'M HOME\"",
+    "text": "DON'T ASK WHERE SHE IS",
+    "red": "ASK WHERE SHE IS",
+    "pos": "top"
+   }
+  }
+ ]
+}

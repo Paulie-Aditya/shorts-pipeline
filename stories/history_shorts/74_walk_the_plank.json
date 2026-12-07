@@ -1,0 +1,178 @@
+{
+ "id": "74_walk_the_plank",
+ "style": "history_shorts",
+ "title": "Pirates Almost Never Made People Walk the Plank #shorts",
+ "description": "There are only a handful of reports of pirates making captives walk the plank, and most date from the late 1700s and 1800s, after the \"Golden Age of Piracy\" (about 1650-1730). One of the clearest is an 1829 newspaper report of pirates forcing the crew of the Dutch ship Vhan Fredericka to walk a plank in the Caribbean. Golden Age pirates who killed captives usually just threw them overboard. The image was popularized by 19th-century writers and illustrators and by J. M. Barrie's Peter Pan (1904).\n\nSources: Britannica, \"walking the plank\"; Royal Museums Greenwich; David Cordingly, \"Under the Black Flag\" (1995); The Times (London), 1829.",
+ "tags": [
+  "walk the plank",
+  "pirates",
+  "golden age of piracy",
+  "history myths",
+  "peter pan",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Which pirate myth did you believe? 👇",
+ "cast": {
+  "pirate": {
+   "skin": "#E8C4A0",
+   "hair": "bandana",
+   "hair_color": "#2A1A12",
+   "shirt": "#B22A2A",
+   "pants": "#2A2A2A",
+   "outfit": "coat",
+   "beard": "beard"
+  },
+  "captive": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#8A6A4A",
+   "shirt": "#F2EEE6",
+   "pants": "#4A4A5A"
+  }
+ },
+ "lines": [
+  {
+   "text": "Pirates almost *never* made people walk the plank.",
+   "scene": "sea",
+   "shot": "wide",
+   "move": "push",
+   "props": [
+    {
+     "type": "ship",
+     "id": "sh",
+     "x": 0.5,
+     "y": 40,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "In the golden age of piracy, there's barely a single solid report of it.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "pirate",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "stat": {
+    "text": "1650-1730",
+    "sub": "golden age"
+   }
+  },
+  {
+   "text": "If pirates wanted to get rid of you, they just threw you overboard.",
+   "shot": "wide",
+   "stat": null,
+   "actors": [
+    {
+     "id": "pirate",
+     "x": 0.35,
+     "expr": "angry",
+     "act": "attack"
+    },
+    {
+     "id": "captive",
+     "x": 0.68,
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "splat"
+   ]
+  },
+  {
+   "text": "Why build a plank? That's extra work.",
+   "shot": "close",
+   "focus": "pirate",
+   "actors": [
+    {
+     "id": "pirate",
+     "expr": "bored",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "The few real reports come later. Like one from 1829, about a Dutch ship.",
+   "scene": "newspaper",
+   "label": "1829: THE PLANK",
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "The plank really took off in books and plays. Especially Peter Pan, in 1904.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "book",
+     "id": "b",
+     "x": 0.5,
+     "y": -200,
+     "scale": 0.8,
+     "text": "1904"
+    }
+   ]
+  },
+  {
+   "text": "Captain Hook did more for the plank than any real pirate.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "b",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "pirate",
+     "x": 0.5,
+     "expr": "laughing"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Send this to the friend who still says arr when they see water.",
+   "scene": "sea",
+   "shot": "wide",
+   "props": [
+    {
+     "type": "ship",
+     "id": "sh",
+     "x": 0.5,
+     "y": 40,
+     "scale": 0.8,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "THE CARIBBEAN",
+    "text": "PIRATES DIDN'T DO THAT",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

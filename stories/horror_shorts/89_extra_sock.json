@@ -1,0 +1,225 @@
+{
+ "id": "89_extra_sock",
+ "style": "horror_shorts",
+ "title": "If There's One More Sock in the Laundry Every Week... DON'T MATCH IT #shorts",
+ "description": "Every laundry day there's one extra sock. Grey. Too long. Nobody owns it. This week I found its pair. It was still on a foot.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If there's one more sock in the laundry every week... don't match it.",
+   "scene": "basement",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "sk",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.45,
+     "text": "SOCKS: {n}",
+     "screen": "#111111",
+     "count_from": 20,
+     "count_to": 21
+    }
+   ],
+   "card": {
+    "top": "IF THERE'S AN EXTRA SOCK",
+    "text": "DON'T MATCH IT",
+    "red": "MATCH IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Laundry day. Twenty socks in. Twenty-one out. Every week.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.5
+  },
+  {
+   "text": "The extra one is always grey. And really, really long.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "Nobody in my family owns it. I asked everyone.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5
+  },
+  {
+   "text": "Rule: it isn't missing a sock. It's leaving one behind, so it has a reason to come back.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "This week, I decided to find the other one.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.45,
+     "expr": "determined",
+     "act": "sneak"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "I checked every drawer. Every bed. Every closet.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "nervous",
+     "act": "walk"
+    }
+   ]
+  },
+  {
+   "text": "The last one was the hall closet. The door was already open a crack.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "door",
+     "id": "cl",
+     "x": 0.72,
+     "scale": 1.65,
+     "open": 0.15,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "There it was. The other grey sock.",
+   "shot": "close",
+   "focus": 0.72,
+   "dark": 0.65,
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "It was still on a foot.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "door",
+     "id": "cl",
+     "x": 0.72,
+     "scale": 1.65,
+     "silent": true,
+     "open": 1,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.72,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if there's one extra sock in the laundry...",
+   "scene": "basement",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "sk",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.45,
+     "text": "SOCKS: {n}",
+     "screen": "#111111",
+     "count_from": 20,
+     "count_to": 21,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE'S AN EXTRA SOCK",
+    "text": "DON'T MATCH IT",
+    "red": "MATCH IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

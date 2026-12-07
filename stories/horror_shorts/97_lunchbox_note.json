@@ -1,0 +1,239 @@
+{
+ "id": "97_lunchbox_note",
+ "style": "horror_shorts",
+ "title": "If There's a Note From Mom in Your Lunchbox While She's Away... DON'T EAT THE LUNCH #shorts",
+ "description": "Mom's been on a work trip all week. Dad makes our lunches. Today my lunchbox had a note: Love you! Eat every bite. Mom. In Mom's handwriting.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If there's a note from Mom in your lunchbox while she's away... don't eat the lunch.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "id": "n",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.75,
+     "text": "EAT EVERY BITE. LOVE, MOM"
+    }
+   ],
+   "card": {
+    "top": "IF MOM'S NOTE IS IN YOUR LUNCH",
+    "text": "DON'T EAT IT",
+    "red": "EAT IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Mom's been away on a work trip all week. Dad packs our lunches.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.3
+  },
+  {
+   "text": "Today, there was a note in my lunchbox. In Mom's handwriting.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.3,
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Dad's lunches are always a sandwich and an apple. This one was a whole meal. Still warm.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "I called Mom. She said she hadn't written any note.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared",
+     "act": "hold",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "Rule: if someone's feeding you while pretending to be family, they want something back.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I threw the whole thing in the trash.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "determined",
+     "hold": null
+    }
+   ],
+   "props": [
+    {
+     "type": "trash",
+     "id": "tr",
+     "x": 0.7,
+     "scale": 0.8
+    }
+   ]
+  },
+  {
+   "text": "That night, the lunchbox was back on my bed. Packed again. With a new note.",
+   "scene": "bedroom",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.4,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "letter",
+     "id": "n",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.75,
+     "text": "YOU DIDN'T EAT. SO I WILL."
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Under my bed, I heard chewing.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "It was hungry. And it had been packing lunches for the wrong one.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "n",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.6,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if there's a note from Mom while she's away...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "id": "n",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.75,
+     "text": "EAT EVERY BITE. LOVE, MOM",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF MOM'S NOTE IS IN YOUR LUNCH",
+    "text": "DON'T EAT IT",
+    "red": "EAT IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

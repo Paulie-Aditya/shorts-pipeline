@@ -1,0 +1,200 @@
+{
+ "id": "69_operation_mincemeat",
+ "style": "history_shorts",
+ "title": "Britain Fooled Hitler With a Dead Man's Briefcase #shorts",
+ "description": "In 1943 British intelligence officers Ewen Montagu and Charles Cholmondeley dressed the body of Glyndwr Michael, a homeless Welshman who had died after eating rat poison, as a Royal Marines officer, \"Major William Martin\". They gave him fake letters suggesting the Allies would land in Greece and Sardinia rather than Sicily, plus pocket litter: a photo and love letters from a fiancée \"Pam\", theatre tickets and bills. On 30 April 1943 the submarine HMS Seraph released the body off Huelva, Spain, where the papers reached German intelligence. Hitler strengthened Greece and Sardinia, and the Allies invaded Sicily on 10 July 1943.\n\nSources: The National Archives (UK), \"Operation Mincemeat\"; Ben Macintyre, \"Operation Mincemeat\" (2010); Imperial War Museums; Britannica.",
+ "tags": [
+  "operation mincemeat",
+  "ww2",
+  "1943",
+  "military history",
+  "spy history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Would you have fallen for it? 👇",
+ "cast": {
+  "montagu": {
+   "skin": "#F2D3B8",
+   "hair": "short",
+   "hair_color": "#2A1A12",
+   "shirt": "#2A3A5A",
+   "pants": "#2A2A3A",
+   "outfit": "uniform",
+   "trim": "#C9A227",
+   "acc": [
+    "military_cap"
+   ]
+  },
+  "martin": {
+   "skin": "#D8D8D0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#5A6A4A",
+   "pants": "#4A4A3A",
+   "outfit": "uniform",
+   "trim": "#C9A227"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1943, a dead man fooled *Hitler*.",
+   "scene": "sea",
+   "shot": "wide",
+   "move": "push",
+   "props": [
+    {
+     "type": "ship",
+     "id": "sh",
+     "x": 0.5,
+     "y": 40,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "stat": {
+    "text": "1943",
+    "sub": "Operation Mincemeat"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "British spies needed Germany to think the Allies would invade Greece, not Sicily.",
+   "scene": "map",
+   "label": "@generic:Sicily",
+   "stat": null,
+   "props": [
+    {
+     "type": "pin",
+     "id": "p",
+     "x": 0.5,
+     "y": -420
+    }
+   ]
+  },
+  {
+   "text": "So they found a body. A homeless Welshman who had died of rat poison.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "montagu",
+     "x": 0.35,
+     "expr": "determined",
+     "act": "point"
+    },
+    {
+     "id": "martin",
+     "x": 0.85,
+     "expr": "blank",
+     "act": "lie"
+    }
+   ],
+   "lower": "Ewen Montagu, Naval Intelligence"
+  },
+  {
+   "text": "They dressed him as an officer, Major William Martin. With fake secret plans.",
+   "shot": "medium",
+   "focus": "martin",
+   "actors": [
+    {
+     "id": "martin",
+     "x": 0.6,
+     "expr": "blank",
+     "act": "still"
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "id": "l",
+     "x": 0.3,
+     "y": -300,
+     "scale": 0.7,
+     "text": "TOP SECRET: GREECE"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "They even gave him love letters from a fake fiancée, and theatre tickets.",
+   "shot": "close",
+   "focus": 0.3,
+   "props": [
+    {
+     "type": "letter",
+     "id": "l",
+     "text": "LOVE, PAM"
+    }
+   ]
+  },
+  {
+   "text": "A submarine dropped him into the sea off Spain. The papers reached German spies.",
+   "scene": "sea",
+   "shot": "wide",
+   "props": [
+    {
+     "type": "ship",
+     "id": "sh",
+     "x": 0.5,
+     "y": 40,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "splat"
+   ]
+  },
+  {
+   "text": "Hitler moved troops to Greece and Sardinia.",
+   "scene": "map",
+   "label": "@greece:Greece",
+   "props": [
+    {
+     "type": "pin",
+     "id": "p",
+     "x": 0.5,
+     "y": -420
+    }
+   ],
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "On July tenth, the Allies landed in Sicily.",
+   "scene": "battlefield",
+   "shot": "wide",
+   "crowd": {
+    "n": 6,
+    "expr": "determined",
+    "act": "run"
+   },
+   "stat": {
+    "text": "JULY 10",
+    "sub": "Sicily"
+   },
+   "pause": 0.3
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "SPAIN, 1943",
+    "text": "OPERATION MINCEMEAT",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

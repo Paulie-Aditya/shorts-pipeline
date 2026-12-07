@@ -1,0 +1,188 @@
+{
+ "id": "79_cheddar_man",
+ "style": "history_shorts",
+ "title": "The Oldest Complete Skeleton in Britain Had Blue Eyes and Dark Skin #shorts",
+ "description": "Cheddar Man is the skeleton of a man who lived about 10,000 years ago (Mesolithic), found in Gough's Cave in Cheddar Gorge, Somerset, in 1903. He's Britain's oldest almost-complete human skeleton. In 2018 researchers at the Natural History Museum and University College London analysed his DNA and found gene variants associated with blue (or green) eyes and dark to black skin, suggesting that lighter skin became common in Britain later; predicting skin colour from ancient DNA is uncertain, so it's a best estimate. In 1997, a mitochondrial DNA test linked him to a living local history teacher, Adrian Targett.\n\nSources: Natural History Museum, \"Cheddar Man: Mesolithic Britain's blue-eyed boy\" (2018); Brace et al., Nature Ecology & Evolution 2019; BBC News; Britannica.",
+ "tags": [
+  "cheddar man",
+  "mesolithic",
+  "prehistory",
+  "britain",
+  "ancient dna",
+  "ancient humans",
+  "archaeology",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Did this surprise you? 👇",
+ "cast": {
+  "cheddar": {
+   "skin": "#5A3A2A",
+   "hair": "curly",
+   "hair_color": "#1A1210",
+   "shirt": "#7A5A3A",
+   "pants": "#5A4A3A",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "scientist": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#5A3A22",
+   "shirt": "#F2F2F2",
+   "pants": "#4A4A5A",
+   "outfit": "labcoat"
+  }
+ },
+ "lines": [
+  {
+   "text": "Britain's oldest complete skeleton had blue eyes, and *dark* skin.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "cheddar",
+     "x": 0.5,
+     "expr": "happy"
+    }
+   ],
+   "stat": {
+    "text": "10,000",
+    "sub": "years old"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "He's called Cheddar Man. Found in 1903, in a cave in Cheddar Gorge. Yes, that Cheddar.",
+   "scene": "dig_site",
+   "shot": "wide",
+   "stat": null,
+   "props": [
+    {
+     "type": "skull",
+     "id": "sk",
+     "x": 0.5,
+     "y": -100,
+     "scale": 0.8
+    }
+   ]
+  },
+  {
+   "text": "He lived about ten thousand years ago. A hunter-gatherer, after the Ice Age.",
+   "scene": "cave",
+   "shot": "medium",
+   "focus": "cheddar",
+   "props": [
+    {
+     "id": "sk",
+     "remove": true
+    }
+   ],
+   "lower": "Cheddar Man, about 8000 BC"
+  },
+  {
+   "text": "In 2018, scientists read his DNA.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "scientist",
+     "x": 0.3,
+     "expr": "determined",
+     "act": "show"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "dna",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.55,
+     "text": "DNA: ANALYSING"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "The genes pointed to blue eyes, and dark to black skin.",
+   "shot": "close",
+   "focus": 0.68,
+   "props": [
+    {
+     "type": "screen",
+     "id": "dna",
+     "text": "EYES: BLUE\nSKIN: DARK"
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "So pale skin probably spread in Britain thousands of years later.",
+   "shot": "medium",
+   "focus": "scientist",
+   "props": [
+    {
+     "id": "dna",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "scientist",
+     "expr": "happy",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Reading skin colour from ancient DNA isn't certain. But it's the best guess we have.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "scientist",
+     "expr": "neutral",
+     "act": "shrug"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "The first Brits looked nothing like we pictured.",
+   "scene": "cave",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "cheddar",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "CHEDDAR GORGE, ENGLAND",
+    "text": "CHEDDAR MAN",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

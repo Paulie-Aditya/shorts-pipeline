@@ -1,0 +1,257 @@
+{
+ "id": "101_house_number",
+ "style": "horror_shorts",
+ "title": "If Your House Number Changes by One... DON'T GO INSIDE #shorts",
+ "description": "We live at number 14. Tonight the brass numbers on our door said 15. Everything else was the same. Same door. Same lights on. Same Mom waving from the window.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "mom2": {
+   "skin": "#FFFFFF",
+   "hair": "bob",
+   "hair_color": "#BDBDBD",
+   "shirt": "#EEEEEE",
+   "outfit": "dress",
+   "pants": "#E0E0E0",
+   "voice": "af_nicole"
+  }
+ },
+ "lines": [
+  {
+   "text": "If your house number changes by one... don't go inside.",
+   "scene": "outside",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "no",
+     "x": 0.7,
+     "y": -420,
+     "scale": 0.4,
+     "text": "{n}",
+     "count_from": 14,
+     "count_to": 15,
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF YOUR HOUSE NUMBER CHANGES",
+    "text": "DON'T GO INSIDE",
+    "red": "GO INSIDE",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "We live at number fourteen. I've walked home from school a thousand times.",
+   "shot": "wide",
+   "dark": 0.5
+  },
+  {
+   "text": "Tonight the number on the door said fifteen.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "no",
+     "x": 0.7,
+     "y": -420,
+     "scale": 0.4,
+     "text": "15",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Same door. Same curtains. Same lights on in the kitchen.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55
+  },
+  {
+   "text": "And Mom waving at me from the window.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "mom2",
+     "x": 0.6,
+     "expr": "happy",
+     "act": "wave",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "Rule: if the number's wrong, it's not your house. It's a copy, waiting for someone to come home to it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I walked to the end of the street. And back.",
+   "shot": "medium",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "mom2",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "nervous",
+     "act": "walk"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Now there were two houses. Fourteen. And fifteen. Side by side.",
+   "shot": "wide",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "house",
+     "id": "h1",
+     "x": 0.3,
+     "y": -150,
+     "scale": 0.45
+    },
+    {
+     "type": "house",
+     "id": "h2",
+     "x": 0.72,
+     "y": -150,
+     "scale": 0.45
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Mom was waving from both windows.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.6,
+   "red": 0.2,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.3,
+     "expr": "happy",
+     "act": "wave",
+     "silent_enter": true
+    },
+    {
+     "id": "mom2",
+     "x": 0.72,
+     "expr": "happy",
+     "act": "wave",
+     "silent_enter": true
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then the door of fifteen opened. And I heard my own voice inside say: I'm home.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.72,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "mom2",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "x": 0.45,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if your house number changes by one...",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "no",
+     "x": 0.7,
+     "y": -420,
+     "scale": 0.4,
+     "text": "{n}",
+     "count_from": 14,
+     "count_to": 15,
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF YOUR HOUSE NUMBER CHANGES",
+    "text": "DON'T GO INSIDE",
+    "red": "GO INSIDE",
+    "pos": "top"
+   }
+  }
+ ]
+}

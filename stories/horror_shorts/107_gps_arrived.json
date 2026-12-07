@@ -1,0 +1,245 @@
+{
+ "id": "107_gps_arrived",
+ "style": "horror_shorts",
+ "title": "If the Car's GPS Says \"You Have Arrived\" a Street Before Home... DON'T GET OUT #shorts",
+ "description": "Driving home in the dark. The GPS said: You have arrived. We were a street away. The house it stopped at looked exactly like ours.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the GPS says \"you have arrived\" a street before home... don't get out.",
+   "scene": "car",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "confused",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "gps",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.5,
+     "text": "YOU HAVE ARRIVED",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE GPS SAYS YOU'VE ARRIVED",
+    "text": "DON'T GET OUT",
+    "red": "GET OUT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Driving home late with Dad. The GPS said: You have arrived.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.6,
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "We were one street away from home. Dad laughed and kept going.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.6,
+     "expr": "laughing",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "The car stopped. By itself. Engine still on. Doors unlocked.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "The house outside looked exactly like ours. Same door. Same porch light.",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "house",
+     "id": "h",
+     "x": 0.5,
+     "y": -150,
+     "scale": 0.5
+    }
+   ],
+   "actors": []
+  },
+  {
+   "text": "Rule: it's not lost. It brought you where it wanted. Don't get out.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad got out. He said he'd just knock and ask.",
+   "scene": "car",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "gps",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.5,
+     "text": "YOU HAVE ARRIVED",
+     "screen": "#111111"
+    }
+   ]
+  },
+  {
+   "text": "The front door opened. I saw Dad go inside. And the door closed.",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "house",
+     "id": "h",
+     "x": 0.5,
+     "y": -150,
+     "scale": 0.5
+    }
+   ],
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "The GPS spoke again. Recalculating. One passenger.",
+   "scene": "car",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "screen",
+     "id": "gps",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.5,
+     "text": "1 PASSENGER",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then the driver's door opened. And Dad got back in. Smiling.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.62,
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.32,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if the GPS says you've arrived too early...",
+   "scene": "car",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "confused",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "gps",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.5,
+     "text": "YOU HAVE ARRIVED",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE GPS SAYS YOU'VE ARRIVED",
+    "text": "DON'T GET OUT",
+    "red": "GET OUT",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "id": "88_grandpa_birthday_call",
+ "style": "horror_shorts",
+ "title": "If Grandpa Calls on His Birthday... and He Died Last Year... DON'T SING TO HIM #shorts",
+ "description": "Grandpa died in March. On his birthday, his number called the house. Dad answered. Grandpa asked if we'd sing for him.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If Grandpa calls on his birthday, and he died last year... don't sing to him.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.4,
+     "expr": "shocked",
+     "act": "hold",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "ph",
+     "x": 0.72,
+     "y": -330,
+     "scale": 0.45,
+     "text": "GRANDPA CALLING",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF GRANDPA CALLS ON HIS BIRTHDAY",
+    "text": "DON'T SING TO HIM",
+    "red": "SING TO HIM",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Grandpa died in March. Today would've been his birthday.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "At eight P.M., Dad's phone rang. Grandpa's number.",
+   "shot": "close",
+   "focus": 0.72,
+   "dark": 0.45,
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "Dad?",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "crying"
+    }
+   ],
+   "who": "dad"
+  },
+  {
+   "text": "Is the whole family there? Sing to me. Like every year.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.5,
+   "glitch": true,
+   "voice": "bm_lewis",
+   "sfx": [
+    "static"
+   ],
+   "who": "narrator"
+  },
+  {
+   "text": "Rule: a birthday song is an invitation. Everyone who sings is on the guest list.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Mom started singing. Lily joined in.",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "sad",
+     "act": "talk",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.8,
+     "expr": "sad",
+     "act": "talk",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "I didn't. I couldn't. My mouth wouldn't open.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.15,
+     "expr": "scared",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "Thank you. I'll see you all very soon. Except Sam.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.55,
+   "red": 0.2,
+   "glitch": true,
+   "voice": "bm_lewis",
+   "pause": 0.3,
+   "who": "narrator"
+  },
+  {
+   "text": "That night, the house was full of party noise. I was the only one not invited.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.15,
+     "expr": "terrified"
+    }
+   ],
+   "props": [
+    {
+     "id": "ph",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "So if Grandpa calls on his birthday...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.4,
+     "expr": "shocked",
+     "act": "hold",
+     "hold": {
+      "type": "phone"
+     },
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "ph",
+     "x": 0.72,
+     "y": -330,
+     "scale": 0.45,
+     "text": "GRANDPA CALLING",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF GRANDPA CALLS ON HIS BIRTHDAY",
+    "text": "DON'T SING TO HIM",
+    "red": "SING TO HIM",
+    "pos": "top"
+   }
+  }
+ ]
+}

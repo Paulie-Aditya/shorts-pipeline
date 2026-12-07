@@ -1,0 +1,184 @@
+{
+ "id": "73_lion_man",
+ "style": "history_shorts",
+ "title": "40,000 Years Ago, Someone Carved a Lion-Headed Man #shorts",
+ "description": "The Löwenmensch (Lion Man) from Hohlenstein-Stadel cave in southern Germany is a 31 cm figure carved from mammoth ivory with a cave lion's head and a human-like body, made roughly 40,000 years ago. Its pieces were found in 1939, just before World War II, and sat in a museum box for 30 years before being pieced together in 1969, with more fragments added in later decades. Experiments suggest carving it with stone tools took around 400 hours. It's one of the oldest known figurative sculptures, and one of the oldest known images of something that doesn't exist. It's in the Ulm Museum.\n\nSources: Museum Ulm, \"Der Löwenmensch\"; UNESCO, Caves and Ice Age Art in the Swabian Jura; British Museum (exhibition 2017); Kind et al., Quartär 2014.",
+ "tags": [
+  "lion man",
+  "lowenmensch",
+  "ice age art",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "germany",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Why do you think they carved it? 👇",
+ "cast": {
+  "carver": {
+   "skin": "#E8C4A0",
+   "hair": "long",
+   "hair_color": "#3A2A1A",
+   "shirt": "#7A5A3A",
+   "pants": "#5A4A3A",
+   "outfit": "tunic",
+   "beard": "beard"
+  }
+ },
+ "lines": [
+  {
+   "text": "Forty thousand years ago, someone carved a man with a *lion's* head.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "carver",
+     "x": 0.4,
+     "expr": "determined",
+     "act": "hold"
+    }
+   ],
+   "stat": {
+    "text": "40,000",
+    "sub": "years old"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "It's made of mammoth ivory. About thirty centimetres tall.",
+   "shot": "close",
+   "focus": "carver",
+   "stat": {
+    "text": "31 CM",
+    "sub": "mammoth ivory"
+   }
+  },
+  {
+   "text": "Using only stone tools, it may have taken around four hundred hours to carve.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "props": [
+    {
+     "type": "screen",
+     "id": "h",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.45,
+     "text": "{n} HOURS",
+     "count_from": 0,
+     "count_to": 400,
+     "screen": "#2A2018"
+    }
+   ]
+  },
+  {
+   "text": "That's weeks of work, in the Ice Age, for something you can't eat or wear.",
+   "shot": "close",
+   "focus": "carver",
+   "actors": [
+    {
+     "id": "carver",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "id": "h",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "It's one of the oldest sculptures of an animal, and of a creature that doesn't exist.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "screen",
+     "id": "lm",
+     "x": 0.5,
+     "y": -350,
+     "scale": 0.6,
+     "text": "LION MAN\n31 CM",
+     "screen": "#2A2018"
+    }
+   ],
+   "actors": [],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "The pieces were found in a German cave in 1939. Days before World War Two.",
+   "scene": "dig_site",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "lm",
+     "remove": true
+    }
+   ],
+   "stat": {
+    "text": "1939",
+    "sub": "found"
+   }
+  },
+  {
+   "text": "They sat in a box for thirty years before anyone put them together.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "props": [
+    {
+     "type": "box",
+     "id": "bx",
+     "x": 0.5,
+     "y": -60,
+     "scale": 0.8
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Ice Age people weren't just surviving. They were imagining.",
+   "scene": "cave",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "bx",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "carver",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "show"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "SWABIAN JURA, GERMANY",
+    "text": "THE LION MAN",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

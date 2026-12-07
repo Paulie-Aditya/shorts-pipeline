@@ -1,0 +1,238 @@
+{
+ "id": "95_tv_live_room",
+ "style": "horror_shorts",
+ "title": "If the TV Shows Your Living Room Live... DON'T WAVE #shorts",
+ "description": "Channel 99 isn't a real channel. Tonight it showed our living room. From the corner. Live. Lily waved at herself. On the TV, she didn't wave back.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the TV shows your own living room, live... don't wave.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit"
+    },
+    {
+     "id": "sis",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "tv",
+     "x": 0.72,
+     "y": -330,
+     "scale": 0.55,
+     "text": "CH 99: LIVE",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE TV SHOWS YOUR ROOM",
+    "text": "DON'T WAVE",
+    "red": "WAVE",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Our TV has channels up to ninety-eight. Tonight it showed ninety-nine.",
+   "shot": "close",
+   "focus": 0.72,
+   "dark": 0.5,
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "It was our living room. Filmed from the corner. Live.",
+   "shot": "close",
+   "focus": 0.72,
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "screen",
+     "id": "tv",
+     "x": 0.72,
+     "y": -330,
+     "scale": 0.55,
+     "text": "LIVE: LIVING ROOM",
+     "screen": "#111111"
+    }
+   ]
+  },
+  {
+   "text": "There's no camera in that corner. Just a dark spot where the lamp doesn't reach.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Look! We're on TV!",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "happy",
+     "act": "wave"
+    }
+   ],
+   "who": "sis"
+  },
+  {
+   "text": "Lily waved. On the TV, she didn't wave back.",
+   "shot": "close",
+   "focus": 0.72,
+   "dark": 0.55,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: when you wave, it knows you've noticed it. Then it stops pretending to be a picture.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "On the screen, TV Lily slowly turned her head. Towards the corner.",
+   "shot": "close",
+   "focus": 0.72,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "screen",
+     "id": "tv",
+     "x": 0.72,
+     "y": -330,
+     "scale": 0.55,
+     "text": "LIVE: SHE SEES ME",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "The real Lily didn't move.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "blank",
+     "act": "sit"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "The corner wasn't dark anymore. Something stepped out of it, and waved.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.82,
+     "act": "wave",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.5,
+     "expr": "terrified",
+     "act": "sit"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if the TV shows your living room...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "tv",
+     "x": 0.72,
+     "y": -330,
+     "scale": 0.55,
+     "text": "CH 99: LIVE",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE TV SHOWS YOUR ROOM",
+    "text": "DON'T WAVE",
+    "red": "WAVE",
+    "pos": "top"
+   }
+  }
+ ]
+}

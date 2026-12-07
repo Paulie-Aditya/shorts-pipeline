@@ -1,0 +1,243 @@
+{
+ "id": "100_piano_one_note",
+ "style": "horror_shorts",
+ "title": "If the Piano Plays One Note at Night... DON'T PLAY THE NEXT ONE #shorts",
+ "description": "At 2 AM our piano plays one note. Every night. Always C. Last night I went down and played D. Then the piano played E. And something sat down next to me.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the piano plays one note at night... don't play the next one.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "id": "pn",
+     "x": 0.68,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "nt",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.4,
+     "text": "C",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE PIANO PLAYS ONE NOTE",
+    "text": "DON'T PLAY THE NEXT",
+    "red": "PLAY THE NEXT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every night at two A.M., our piano plays one note. Always the same one. C.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.55,
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Nobody in my family plays piano. Grandma left it to us.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "Last night I went down and waited. Two A.M. C.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "And I couldn't help it. I played the next note. D.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "reach"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "nt",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.4,
+     "text": "C D",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Rule: it's not playing a song. It's playing a game. And now you're in it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "The piano played E.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "screen",
+     "id": "nt",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.4,
+     "text": "C D E",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "ding",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Then the bench creaked. Like someone sat down next to me.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Grandma used to say: never leave a duet unfinished.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "red": 0.2,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "So I didn't. We played until sunrise.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.58,
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.32,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if the piano plays one note at night...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "id": "pn",
+     "x": 0.68,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "nt",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.4,
+     "text": "C",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE PIANO PLAYS ONE NOTE",
+    "text": "DON'T PLAY THE NEXT",
+    "red": "PLAY THE NEXT",
+    "pos": "top"
+   }
+  }
+ ]
+}

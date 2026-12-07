@@ -1,0 +1,222 @@
+{
+ "id": "92_saturday_bus",
+ "style": "horror_shorts",
+ "title": "If the School Bus Stops at Your House on a Saturday... DON'T GET ON #shorts",
+ "description": "Saturday morning, the yellow school bus stopped outside our house. Doors open. Every seat full of kids from my class. Every one of them waving.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the school bus stops at your house on a Saturday... don't get on.",
+   "scene": "outside",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "id": "bus",
+     "x": 0.7,
+     "scale": 0.75,
+     "silent": true,
+     "color": "#C9A227"
+    }
+   ],
+   "card": {
+    "top": "IF THE BUS COMES ON A SATURDAY",
+    "text": "DON'T GET ON",
+    "red": "GET ON",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Saturday, eight A.M. The school bus stopped outside our house.",
+   "shot": "wide",
+   "dark": 0.4,
+   "sfx": [
+    "honk"
+   ]
+  },
+  {
+   "text": "No school today. No driver either. But the doors opened.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.45,
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "Every seat was full. Kids from my class. All waving. All at the same speed.",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.5,
+   "crowd": {
+    "n": 4,
+    "expr": "grin",
+    "act": "wave"
+   },
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it only runs on days with no school. And it never brings anyone back.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Then I saw Jamie. My best friend. Pressed against the back window.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.5,
+   "crowd": null
+  },
+  {
+   "text": "Jamie wasn't waving. Jamie was mouthing: run.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.55,
+   "red": 0.2,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "I ran inside and locked the door. The bus sat there all day.",
+   "scene": "front_door",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.6,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "On Monday, Jamie wasn't at school. Nobody remembered a Jamie.",
+   "scene": "hallway",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "scared"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "And on Saturday the bus came back. With one empty seat. Mine.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.45,
+   "scene": "outside",
+   "props": [
+    {
+     "type": "car",
+     "id": "bus",
+     "x": 0.7,
+     "scale": 0.75,
+     "silent": true,
+     "color": "#C9A227"
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.45,
+     "act": "wave",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the school bus comes on a Saturday...",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "id": "bus",
+     "x": 0.7,
+     "scale": 0.75,
+     "silent": true,
+     "color": "#C9A227"
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE BUS COMES ON A SATURDAY",
+    "text": "DON'T GET ON",
+    "red": "GET ON",
+    "pos": "top"
+   }
+  }
+ ]
+}

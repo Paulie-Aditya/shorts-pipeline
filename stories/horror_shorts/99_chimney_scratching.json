@@ -1,0 +1,221 @@
+{
+ "id": "99_chimney_scratching",
+ "style": "horror_shorts",
+ "title": "If You Hear Scratching in the Chimney a Week Before Christmas... DON'T OPEN THE FLUE #shorts",
+ "description": "Every night this week, something has been scratching inside our chimney. Dad says it's a bird. Birds don't knock. Birds don't count down the days.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If you hear scratching in the chimney a week before Christmas... don't open the flue.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "id": "fp",
+     "x": 0.7,
+     "y": -60,
+     "scale": 0.9,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE CHIMNEY SCRATCHES EARLY",
+    "text": "DON'T OPEN THE FLUE",
+    "red": "OPEN THE FLUE",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "December eighteenth. Scratching in the chimney. Every night, three A.M.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.55,
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "Dad says it's a bird stuck in there.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.55,
+     "expr": "bored",
+     "act": "shrug",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "Then the scratching knocked. Three times. Like it wanted to be let down.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "knock"
+   ]
+  },
+  {
+   "text": "Rule: whatever comes down the chimney early isn't bringing presents.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "The next night it spoke. It sounded like a little kid.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "I'm stuck. Open the little door. Please. It's so cold up here.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.6,
+   "glitch": true,
+   "sfx": [
+    "whisper"
+   ],
+   "who": "sis"
+  },
+  {
+   "text": "Lily was asleep in her room. I checked.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "In the morning, Dad lit the fire. He opened the flue to let the smoke out.",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.6,
+     "expr": "happy",
+     "act": "reach",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "The smoke didn't go up. Something came down.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.72,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.5,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if the chimney scratches a week early...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "id": "fp",
+     "x": 0.7,
+     "y": -60,
+     "scale": 0.9,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE CHIMNEY SCRATCHES EARLY",
+    "text": "DON'T OPEN THE FLUE",
+    "red": "OPEN THE FLUE",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "id": "102_heavy_blanket",
+ "style": "horror_shorts",
+ "title": "If Your Blanket Gets Heavier in the Night... DON'T PULL IT OFF #shorts",
+ "description": "I woke up at 3 AM and my blanket weighed a ton. I couldn't lift it. Then it shifted. Like something underneath it rolled over.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If your blanket gets heavier in the night... don't pull it off.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.45,
+     "expr": "sleepy",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.45,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF YOUR BLANKET GETS HEAVIER",
+    "text": "DON'T PULL IT OFF",
+    "red": "PULL IT OFF",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "I woke up at three A.M. My blanket was heavy. Really heavy.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6
+  },
+  {
+   "text": "Like someone had piled every coat in the house on me.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "I tried to sit up. I couldn't.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Then the blanket moved. By itself. Like something under it had rolled over.",
+   "shot": "medium",
+   "focus": 0.45,
+   "dark": 0.65,
+   "sfx": [
+    "creak",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it's not on top of you. It's under the covers with you. Pull them off, and you'll see it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I lay completely still, eyes shut, until the sun came up.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "At seven, the weight lifted. I heard footsteps leaving my room.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Mom came in. She pulled back my blanket to wake me up.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.7,
+     "expr": "happy",
+     "act": "reach",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "The footsteps weren't leaving. They were going under the bed.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.45,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "mom",
+     "x": 0.75,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if your blanket gets heavier at night...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.45,
+     "expr": "sleepy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.45,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF YOUR BLANKET GETS HEAVIER",
+    "text": "DON'T PULL IT OFF",
+    "red": "PULL IT OFF",
+    "pos": "top"
+   }
+  }
+ ]
+}
