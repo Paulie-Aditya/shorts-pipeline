@@ -1,0 +1,203 @@
+{
+ "id": "169_mozart_twinkle_myth",
+ "style": "history_shorts",
+ "title": "Mozart Didn't Write Twinkle Twinkle Little Star #shorts",
+ "description": "It's often said that Mozart composed \"Twinkle, Twinkle, Little Star\". He didn't. The tune is a French folk song, \"Ah! vous dirai-je, maman\", first published in 1761, when Mozart was five. Around 1781-82, as an adult in Vienna, Mozart wrote a set of twelve piano variations on the tune (K. 265), published in 1785, which is why his name got attached. The English words were a poem, \"The Star\", by Jane Taylor, published in 1806 in \"Rhymes for the Nursery\" by Jane and her sister Ann Taylor; it was later sung to the French tune (in print with it by 1838). The same melody is used for the Alphabet Song and \"Baa, Baa, Black Sheep\".\n\nSources: Britannica, \"Did Mozart Write 'Twinkle, Twinkle, Little Star'?\"; Henle edition notes to K. 265; Jane and Ann Taylor, \"Rhymes for the Nursery\" (1806).",
+ "tags": [
+  "mozart",
+  "twinkle twinkle little star",
+  "music history",
+  "history myths",
+  "nursery rhymes",
+  "classical music",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Which song did you learn first: ABC or Twinkle? 👇",
+ "cast": {
+  "mozart": {
+   "skin": "#F2D8C0",
+   "hair": "curly",
+   "hair_color": "#F2F2F2",
+   "shirt": "#C83A5A",
+   "pants": "#F2F2F2",
+   "outfit": "coat"
+  },
+  "jane": {
+   "skin": "#F2D3B8",
+   "hair": "bun",
+   "hair_color": "#5A3A22",
+   "shirt": "#6A7A9A",
+   "pants": "#3A3A4A",
+   "outfit": "dress"
+  },
+  "mom": {
+   "skin": "#F2D3B8",
+   "hair": "long",
+   "hair_color": "#3A2218",
+   "shirt": "#9A6A4A",
+   "pants": "#4A3A2A",
+   "outfit": "dress"
+  },
+  "kid": {
+   "skin": "#F2D3B8",
+   "hair": "curly",
+   "hair_color": "#C8A870",
+   "shirt": "#5A8AC8",
+   "pants": "#3A3A4A",
+   "size": 0.65
+  }
+ },
+ "lines": [
+  {
+   "text": "Mozart did *not* write Twinkle Twinkle Little Star.",
+   "scene": "palace",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "mozart",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "The tune is an old French song, Ah, vous dirai-je, maman. Oh, shall I tell you, Mama.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "mozart",
+     "remove": true
+    },
+    {
+     "id": "kid",
+     "x": 0.35,
+     "expr": "happy",
+     "act": "talk"
+    },
+    {
+     "id": "mom",
+     "x": 0.68,
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "text": "It was printed in 1761. Mozart was five years old.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "1761",
+    "sub": "French tune printed"
+   }
+  },
+  {
+   "text": "About twenty years later, adult Mozart wrote twelve piano variations on it. Fancy versions.",
+   "scene": "palace",
+   "shot": "medium",
+   "focus": "mozart",
+   "stat": null,
+   "actors": [
+    {
+     "id": "kid",
+     "remove": true
+    },
+    {
+     "id": "mom",
+     "remove": true
+    },
+    {
+     "id": "mozart",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "dance"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "That's how his name got stuck to it.",
+   "shot": "close",
+   "focus": "mozart",
+   "actors": [
+    {
+     "id": "mozart",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "And the words? An English poem by Jane Taylor, from 1806. Mozart had died fifteen years earlier.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "mozart",
+     "remove": true
+    },
+    {
+     "id": "jane",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "hold",
+     "hold": {
+      "type": "book"
+     }
+    }
+   ],
+   "stat": {
+    "text": "1806",
+    "sub": "Jane Taylor"
+   }
+  },
+  {
+   "text": "Someone later put her poem to the French tune. And it stuck.",
+   "shot": "medium",
+   "focus": "jane",
+   "stat": null,
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Send this to the friend who says Mozart wrote a nursery rhyme.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "jane",
+     "expr": "laughing",
+     "act": "idle",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "FRANCE, 1761",
+    "text": "TWINKLE, TWINKLE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

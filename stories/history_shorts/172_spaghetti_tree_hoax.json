@@ -1,0 +1,223 @@
+{
+ "id": "172_spaghetti_tree_hoax",
+ "style": "history_shorts",
+ "title": "The BBC Told Britain Spaghetti Grows on Trees #shorts",
+ "description": "On 1 April 1957, the respected BBC current-affairs programme Panorama ended with a three-minute report on the annual spaghetti harvest in Ticino, southern Switzerland, narrated by its trusted presenter Richard Dimbleby. It showed a family picking long strands of spaghetti from trees and laying them in the sun to dry, and explained that a mild winter and the disappearance of the \"spaghetti weevil\" had led to a bumper crop. Spaghetti was then an unusual food in Britain, and an estimated eight million people watched; hundreds called the BBC, many asking how to grow their own spaghetti tree. The BBC reportedly told them to \"place a sprig of spaghetti in a tin of tomato sauce and hope for the best.\" The idea is credited to cameraman Charles de Jaeger; it's often called one of the first, and greatest, April Fools' hoaxes on television.\n\nSources: BBC, \"Spaghetti harvest in Ticino\" (Panorama, 1 April 1957); Museum of Hoaxes, \"The Swiss Spaghetti Harvest\"; SWI swissinfo.ch; HistoryNet, \"BBC Spaghetti Tree Hoax\".",
+ "tags": [
+  "spaghetti tree",
+  "bbc",
+  "april fools",
+  "hoax",
+  "panorama",
+  "weird history",
+  "1957",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "What's the best prank you've ever fallen for? 👇",
+ "cast": {
+  "dimbleby": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#3A3A4A",
+   "pants": "#2A2A2A",
+   "outfit": "suit"
+  },
+  "farmer": {
+   "skin": "#F2D3B8",
+   "hair": "long",
+   "hair_color": "#3A2218",
+   "shirt": "#C85A5A",
+   "pants": "#3A3A3A",
+   "outfit": "apron"
+  },
+  "viewer": {
+   "skin": "#F0CFB0",
+   "hair": "balding",
+   "hair_color": "#8A8A8A",
+   "shirt": "#7A6A5A",
+   "pants": "#4A4A4A",
+   "outfit": "vest",
+   "beard": "mustache"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1957, the BBC told Britain that spaghetti grows on *trees*.",
+   "scene": "garden",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.35,
+     "expr": "happy",
+     "act": "reach"
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tr",
+     "x": 0.68,
+     "scale": 0.9,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "It was on Panorama, a serious news show, narrated by one of the most trusted voices on TV.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [],
+   "actors": [
+    {
+     "id": "farmer",
+     "remove": true
+    },
+    {
+     "id": "dimbleby",
+     "x": 0.5,
+     "expr": "neutral"
+    }
+   ],
+   "stat": {
+    "text": "1957",
+    "sub": "BBC Panorama"
+   }
+  },
+  {
+   "text": "It showed a family in Switzerland picking long strands of spaghetti off trees, and drying them in the sun.",
+   "scene": "garden",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "dimbleby",
+     "remove": true
+    },
+    {
+     "id": "farmer",
+     "x": 0.35,
+     "expr": "happy",
+     "act": "reach"
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tr",
+     "x": 0.68,
+     "scale": 0.9,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "A mild winter, it said, had given them a bumper crop.",
+   "shot": "close",
+   "focus": "farmer",
+   "actors": [
+    {
+     "id": "farmer",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Back then, most British people had barely eaten spaghetti. About eight million watched.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [],
+   "actors": [
+    {
+     "id": "farmer",
+     "remove": true
+    },
+    {
+     "id": "viewer",
+     "x": 0.5,
+     "expr": "starstruck"
+    }
+   ],
+   "stat": {
+    "text": "8 million",
+    "sub": "viewers"
+   }
+  },
+  {
+   "text": "Hundreds called the BBC. Many wanted to know how to grow their own.",
+   "shot": "close",
+   "focus": "viewer",
+   "stat": null,
+   "actors": [
+    {
+     "id": "viewer",
+     "act": "hold",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "The reported reply: put a sprig of spaghetti in a tin of tomato sauce, and hope for the best.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "viewer",
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "The date of the broadcast? April the first.",
+   "shot": "close",
+   "focus": "viewer",
+   "actors": [
+    {
+     "id": "viewer",
+     "expr": "shocked",
+     "act": "idle",
+     "hold": null
+    }
+   ],
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "BRITAIN, 1957",
+    "text": "THE SPAGHETTI HARVEST",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "id": "175_catalhoyuk_roofs",
+ "style": "history_shorts",
+ "title": "A 9,000-Year-Old Town With No Streets #shorts",
+ "description": "Çatalhöyük, in central Turkey, was one of the largest early farming settlements, lived in from about 7100 to 5950 BC (some date its start earlier, around 7400 BC), with perhaps several thousand people at its peak. Its mud-brick houses were packed wall to wall with almost no streets: people walked across the rooftops and climbed down wooden ladders through a hole in the roof, which also let out smoke from the oven. Inside, walls were plastered and often painted, with bulls' horns set into walls and benches. People buried their dead under the floors of their homes, beneath platforms they sat and slept on. When a house got old, it was filled in and a new one built on top, so the mound rose about 20 m over the centuries. The site was excavated by James Mellaart in the 1960s and by Ian Hodder's team from 1993; it's a UNESCO World Heritage Site.\n\nSources: Çatalhöyük Research Project guidebook; UNESCO World Heritage, \"Neolithic Site of Çatalhöyük\"; Ian Hodder, \"The Leopard's Tale\" (2006); TheCollector, \"Why Did Çatalhöyük Have No Streets?\"",
+ "tags": [
+  "catalhoyuk",
+  "neolithic",
+  "turkey",
+  "first towns",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Would you live in a house with only a roof door? 👇",
+ "cast": {
+  "farmer": {
+   "skin": "#C8946A",
+   "hair": "long",
+   "hair_color": "#2A1A10",
+   "shirt": "#9A7A50",
+   "pants": "#5A4028",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "woman": {
+   "skin": "#C8946A",
+   "hair": "long",
+   "hair_color": "#2A1A10",
+   "shirt": "#8A5A3A",
+   "pants": "#5A4028",
+   "outfit": "dress"
+  },
+  "kid": {
+   "skin": "#C8946A",
+   "hair": "short",
+   "hair_color": "#2A1A10",
+   "shirt": "#9A7A50",
+   "pants": "#5A4028",
+   "outfit": "tunic",
+   "size": 0.65
+  }
+ },
+ "lines": [
+  {
+   "text": "Nine thousand years ago, there was a town in Turkey with *no streets*.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.5,
+     "expr": "happy"
+    }
+   ],
+   "lower": "Çatalhöyük, Turkey",
+   "stat": {
+    "text": "9,000",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "It's called Çatalhöyük. One of the first big farming towns. Maybe thousands of people.",
+   "shot": "medium",
+   "focus": "farmer",
+   "stat": null
+  },
+  {
+   "text": "The houses were built wall to wall, like a honeycomb. No gaps. No front doors.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "farmer",
+     "expr": "smug",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "To get home, you walked across everyone's roofs. Then climbed down a ladder through a hole in yours.",
+   "shot": "wide",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.3,
+     "expr": "happy",
+     "act": "walk"
+    },
+    {
+     "id": "woman",
+     "x": 0.7,
+     "expr": "happy",
+     "act": "walk"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "That hole was also the chimney. So you climbed in through the smoke.",
+   "shot": "close",
+   "focus": "woman",
+   "actors": [
+    {
+     "id": "woman",
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Inside, walls were painted. Some had bull horns set into them.",
+   "scene": "temple",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "farmer",
+     "remove": true
+    },
+    {
+     "id": "woman",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "And the family's dead were buried right under the floor. Under the platforms where they slept.",
+   "shot": "close",
+   "focus": "woman",
+   "actors": [
+    {
+     "id": "kid",
+     "x": 0.75,
+     "expr": "scared",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "When a house got old, they filled it in and built a new one on top. For over a thousand years.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "kid",
+     "remove": true
+    },
+    {
+     "id": "woman",
+     "x": 0.5,
+     "expr": "neutral"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "TURKEY, 9,000 YEARS AGO",
+    "text": "THE ROOFTOP TOWN",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

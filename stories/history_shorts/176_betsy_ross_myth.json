@@ -1,0 +1,185 @@
+{
+ "id": "176_betsy_ross_myth",
+ "style": "history_shorts",
+ "title": "There's No Proof Betsy Ross Made the First US Flag #shorts",
+ "description": "The story that Philadelphia upholsterer Betsy Ross sewed the first Stars and Stripes in 1776, after a visit from George Washington, comes from her grandson, William J. Canby, who presented it to the Historical Society of Pennsylvania in 1870, 34 years after her death. His evidence was family memory: affidavits from her daughter, granddaughter and niece repeating what she had told them. Historians haven't found any document from the time linking her to the design of the national flag; Washington's papers don't mention her, and the Flag Resolution of 14 June 1777 doesn't say who designed it. There is a 1777 record of payment to her for making flags (ships' colours) for the Pennsylvania navy, so she really was a flag maker. Congressman Francis Hopkinson later claimed credit for the flag design, and asked to be paid for it. The story isn't disproved, but it can't be confirmed.\n\nSources: National Geographic, \"Betsy Ross likely didn't sew the first U.S. flag\"; ushistory.org (Independence Hall Association), \"Betsy Ross and the American Flag\"; Smithsonian Magazine; Marc Leepson, \"Flag: An American Biography\" (2005).",
+ "tags": [
+  "betsy ross",
+  "american flag",
+  "stars and stripes",
+  "history myths",
+  "american revolution",
+  "us history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Family legend or real history? 👇",
+ "cast": {
+  "betsy": {
+   "skin": "#F2D3B8",
+   "hair": "bun",
+   "hair_color": "#5A3A22",
+   "shirt": "#5A6A8A",
+   "pants": "#3A3A4A",
+   "outfit": "dress"
+  },
+  "canby": {
+   "skin": "#F0CFB0",
+   "hair": "balding",
+   "hair_color": "#8A8A8A",
+   "shirt": "#2A2A2A",
+   "pants": "#2A2A2A",
+   "outfit": "suit",
+   "beard": "beard"
+  },
+  "hopkinson": {
+   "skin": "#F0CFB0",
+   "hair": "curly",
+   "hair_color": "#F2F2F2",
+   "shirt": "#5A3A5A",
+   "pants": "#2A2A2A",
+   "outfit": "coat"
+  }
+ },
+ "lines": [
+  {
+   "text": "There's no proof that Betsy Ross made the first American *flag*.",
+   "scene": "office_old",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "betsy",
+     "x": 0.4,
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "flag",
+     "id": "fl",
+     "x": 0.7,
+     "scale": 0.7,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "The legend says George Washington visited her shop in 1776, and asked her to sew it.",
+   "shot": "medium",
+   "focus": "betsy",
+   "stat": {
+    "text": "1776",
+    "sub": "the legend"
+   }
+  },
+  {
+   "text": "But that story was first told in 1870, by her grandson, from family memory. Decades after she died.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [],
+   "stat": {
+    "text": "1870",
+    "sub": "first told"
+   },
+   "actors": [
+    {
+     "id": "betsy",
+     "remove": true
+    },
+    {
+     "id": "canby",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "hold",
+     "hold": {
+      "type": "scroll"
+     }
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Historians have found no record from the time linking her to the national flag.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "canby",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "She did make flags, though. A 1777 record shows she was paid for flags for Pennsylvania's navy.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "betsy",
+   "actors": [
+    {
+     "id": "betsy",
+     "x": 0.5,
+     "expr": "happy"
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "And a congressman, Francis Hopkinson, later claimed he'd designed it, and asked to be paid.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "betsy",
+     "remove": true
+    },
+    {
+     "id": "hopkinson",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Send this to the friend who's sure Betsy Ross sewed the first flag.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "hopkinson",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "PHILADELPHIA, 1776",
+    "text": "WHO MADE THE FLAG?",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

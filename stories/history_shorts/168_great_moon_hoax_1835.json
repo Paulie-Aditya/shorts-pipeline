@@ -1,0 +1,185 @@
+{
+ "id": "168_great_moon_hoax_1835",
+ "style": "history_shorts",
+ "title": "A Newspaper Said There Were Bat-People on the Moon #shorts",
+ "description": "Starting on 25 August 1835, the New York newspaper The Sun ran six articles claiming that the famous astronomer Sir John Herschel, using a giant new telescope at the Cape of Good Hope, had seen life on the Moon: forests, oceans, unicorn-like goats, beavers walking on two legs, and winged humanoid \"man-bats\" (Vespertilio-homo) who built temples. The articles pretended to be reprinted from the Edinburgh Journal of Science, which had stopped publishing years earlier. They are usually credited to Sun reporter Richard Adams Locke, who later said he meant them as satire. Many readers believed it, and the Sun's sales grew; the paper never formally retracted it, though it joked about the hoax on 16 September. Herschel, who was really in South Africa, was reportedly amused at first and later annoyed by questions about it.\n\nSources: Library of Congress, \"The Great Moon Hoax\" (2014); Britannica, \"The Great Moon Hoax of 1835 Was Sci-Fi Passed Off as News\"; Smithsonian Libraries (2013); JSTOR Daily, \"How The Sun Conned the World with the Moon Hoax\".",
+ "tags": [
+  "great moon hoax",
+  "fake news",
+  "the sun newspaper",
+  "john herschel",
+  "moon",
+  "weird history",
+  "1835",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "Would you have believed it in 1835? 👇",
+ "cast": {
+  "locke": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#3A3A3A",
+   "pants": "#2A2A2A",
+   "outfit": "suit",
+   "beard": "mustache"
+  },
+  "reader": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#8A6A4A",
+   "shirt": "#5A4A3A",
+   "pants": "#3A3A3A",
+   "outfit": "vest",
+   "acc": [
+    "tophat"
+   ]
+  },
+  "herschel": {
+   "skin": "#F0CFB0",
+   "hair": "curly",
+   "hair_color": "#D8D8D8",
+   "shirt": "#2A2A3A",
+   "pants": "#2A2A2A",
+   "outfit": "coat"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1835, a newspaper told New York there were *bat-people* living on the Moon.",
+   "scene": "newspaper",
+   "label": "LIFE ON THE MOON!",
+   "shot": "wide",
+   "move": "push",
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "The Sun said a famous astronomer, John Herschel, had built a giant telescope, and looked.",
+   "scene": "mountain",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "herschel",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "point"
+    }
+   ],
+   "stat": {
+    "text": "1835",
+    "sub": "The Sun, New York"
+   }
+  },
+  {
+   "text": "He'd seen forests. Oceans. Beavers walking on two legs.",
+   "shot": "close",
+   "focus": "herschel",
+   "stat": null,
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "And winged people, about four feet tall, who flew around and built temples.",
+   "scene": "newspaper",
+   "label": "MAN-BATS FOUND",
+   "shot": "wide",
+   "sfx": [
+    "whoosh",
+    "gasp"
+   ]
+  },
+  {
+   "text": "New Yorkers believed it. Sales of the paper went up.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "reader",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "hold",
+     "hold": {
+      "type": "letter"
+     }
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "None of it was real. The whole thing was most likely written by a Sun reporter, Richard Adams Locke.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "reader",
+     "remove": true
+    },
+    {
+     "id": "locke",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "Herschel was real. He was in South Africa, with no idea he'd discovered moon people.",
+   "scene": "mountain",
+   "shot": "medium",
+   "focus": "herschel",
+   "actors": [
+    {
+     "id": "locke",
+     "remove": true
+    },
+    {
+     "id": "herschel",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "He later got letters asking about the bat-men. He was not amused.",
+   "shot": "close",
+   "focus": "herschel",
+   "actors": [
+    {
+     "id": "herschel",
+     "expr": "angry"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "NEW YORK, 1835",
+    "text": "MAN-BATS ON THE MOON",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

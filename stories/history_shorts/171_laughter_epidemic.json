@@ -1,0 +1,202 @@
+{
+ "id": "171_laughter_epidemic",
+ "style": "history_shorts",
+ "title": "A Laughing Epidemic Closed 14 Schools #shorts",
+ "description": "On 30 January 1962, at a mission-run girls' boarding school in Kashasha, in what was then Tanganyika (now Tanzania), three girls began laughing uncontrollably. It spread to many of the 159 pupils (95, by one count); the attacks lasted from minutes to hours and came with crying and restlessness, though the laughing itself wasn't joyful. The school closed on 18 March. Sent home, the girls carried it to their villages; over the following months it spread to other schools and villages, and around 14 schools closed and roughly 1,000 people were affected before it faded (sources differ on how long it lasted, from months to about 18 months). No infection or poison was found; researchers, such as Christian Hempelmann (2007), describe it as mass psychogenic illness, likely linked to stress at a time of big social change after independence.\n\nSources: Rankin & Philip, \"An epidemic of laughing in the Bukoba district of Tanganyika\", Central African Journal of Medicine (1963); Hempelmann, \"The laughter of the 1962 Tanganyika 'laughter epidemic'\", Humor (2007); Mental Floss; IFLScience.",
+ "tags": [
+  "laughter epidemic",
+  "tanganyika",
+  "tanzania",
+  "mass hysteria",
+  "weird history",
+  "1962",
+  "history facts",
+  "history",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "Have you ever laughed and couldn't stop? 👇",
+ "cast": {
+  "girl1": {
+   "skin": "#7A5030",
+   "hair": "short",
+   "hair_color": "#1A1A1A",
+   "shirt": "#F2F2F2",
+   "pants": "#3A6AAA",
+   "outfit": "dress",
+   "size": 0.85
+  },
+  "girl2": {
+   "skin": "#6A4428",
+   "hair": "short",
+   "hair_color": "#1A1A1A",
+   "shirt": "#F2F2F2",
+   "pants": "#3A6AAA",
+   "outfit": "dress",
+   "size": 0.85
+  },
+  "teacher": {
+   "skin": "#F2D3B8",
+   "hair": "bun",
+   "hair_color": "#5A3A22",
+   "shirt": "#5A5A6A",
+   "pants": "#3A3A4A",
+   "outfit": "dress",
+   "acc": [
+    "glasses"
+   ]
+  },
+  "doc": {
+   "skin": "#7A5030",
+   "hair": "short",
+   "hair_color": "#1A1A1A",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1962, a laughing epidemic shut down *fourteen schools*.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "girl1",
+     "x": 0.35,
+     "expr": "laughing"
+    },
+    {
+     "id": "girl2",
+     "x": 0.65,
+     "expr": "laughing"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "It started at a girls' boarding school in Tanganyika, now Tanzania. Three girls began laughing, and couldn't stop.",
+   "shot": "medium",
+   "focus": 0.5,
+   "lower": "Kashasha, Tanganyika",
+   "stat": {
+    "text": "1962",
+    "sub": "Tanganyika"
+   }
+  },
+  {
+   "text": "Then it spread. Dozens of pupils. Attacks lasting minutes, or hours.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "girl1",
+     "expr": "crying"
+    },
+    {
+     "id": "teacher",
+     "x": 0.85,
+     "expr": "shocked",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "It wasn't fun. It came with crying, and panic.",
+   "shot": "close",
+   "focus": "girl1",
+   "actors": [
+    {
+     "id": "girl1",
+     "act": "shake"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "The school closed. The girls went home. And the laughter went with them, into their villages.",
+   "shot": "wide",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "teacher",
+     "remove": true
+    },
+    {
+     "id": "girl1",
+     "act": "walk"
+    },
+    {
+     "id": "girl2",
+     "act": "walk"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Around fourteen schools shut down. About a thousand people were affected.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "~1,000",
+    "sub": "people affected"
+   },
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "Doctors tested everything. No germ. No poison. Most now think it was mass stress, spreading between people.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "girl1",
+     "remove": true
+    },
+    {
+     "id": "girl2",
+     "remove": true
+    },
+    {
+     "id": "doc",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "It faded after many months. But nobody has ever fully explained it.",
+   "shot": "close",
+   "focus": "doc",
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "TANGANYIKA, 1962",
+    "text": "IT WASN'T FUNNY",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "id": "170_homo_erectus_shell",
+ "style": "history_shorts",
+ "title": "The Oldest Doodle Was Made Before Our Species Existed #shorts",
+ "description": "In the 1890s, Eugène Dubois dug at Trinil on Java, Indonesia, where he found the first fossils of \"Java Man\", now known as Homo erectus. He also collected freshwater mussel shells, which sat in a museum in Leiden, the Netherlands, for over a century. In 2007, researcher Stephen Munro, photographing them, noticed a zigzag pattern scratched into one. A team led by Josephine Joordens published it in Nature in 2014: the shell was dated to about 430,000-540,000 years ago, the engraving was made deliberately with a hard pointed tool (perhaps a shark's tooth), and other shells had been opened by drilling a hole where the muscle attaches. That makes it the oldest known geometric engraving, made by Homo erectus long before Homo sapiens existed. What it meant, nobody knows.\n\nSources: Joordens et al., \"Homo erectus at Trinil on Java used shells for tool production and engraving\", Nature 518 (2014); Naturalis Biodiversity Center; Scientific American (2014).",
+ "tags": [
+  "homo erectus",
+  "java man",
+  "oldest art",
+  "engraving",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Is it art, or just a doodle? 👇",
+ "cast": {
+  "erectus": {
+   "skin": "#8A6040",
+   "hair": "long",
+   "hair_color": "#2A1A10",
+   "shirt": "#6A4A30",
+   "pants": "#5A4028",
+   "outfit": "tunic",
+   "beard": "long_beard"
+  },
+  "dubois": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#E8E0C8",
+   "pants": "#5A5A4A",
+   "outfit": "vest",
+   "beard": "mustache"
+  },
+  "munro": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "The oldest doodle we know of was made before our species even *existed*.",
+   "scene": "river",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "erectus",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "hold"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In the 1890s, a Dutch doctor digging on Java found fossils of an early human. Homo erectus.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "erectus",
+     "remove": true
+    },
+    {
+     "id": "dubois",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "point"
+    }
+   ],
+   "lower": "Trinil, Java",
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "He also kept some old mussel shells. They sat in a museum drawer for over a century.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "dubois",
+     "remove": true
+    },
+    {
+     "id": "munro",
+     "x": 0.5,
+     "expr": "bored"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "Then, in 2007, a researcher photographing them spotted something. A zigzag, scratched into one shell.",
+   "shot": "close",
+   "focus": "munro",
+   "actors": [
+    {
+     "id": "munro",
+     "expr": "shocked"
+    }
+   ],
+   "stat": {
+    "text": "2007",
+    "sub": "zigzag spotted"
+   },
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "Carved on purpose, with a sharp point. Maybe a shark's tooth.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "munro",
+     "remove": true
+    },
+    {
+     "id": "erectus",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "hold"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "The shell was about half a million years old.",
+   "shot": "close",
+   "focus": "erectus",
+   "stat": {
+    "text": "500,000",
+    "sub": "years old"
+   },
+   "sfx": [
+    "bass_drop"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Our species, Homo sapiens, wouldn't appear for another two hundred thousand years.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "erectus",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "What did it mean? Nobody knows. But someone, very long ago, wanted to make a mark.",
+   "shot": "close",
+   "focus": "erectus",
+   "actors": [
+    {
+     "id": "erectus",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "JAVA, 500,000 YEARS AGO",
+    "text": "THE FIRST DOODLE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "id": "167_oldest_cheese",
+ "style": "history_shorts",
+ "title": "The Oldest Cheese Was Found on Mummies #shorts",
+ "description": "At the Xiaohe cemetery in the Tarim Basin, Xinjiang, north-west China, Bronze Age people were buried in boat-shaped coffins about 3,600 years ago, and the desert preserved their bodies. Some had lumps of a whitish substance placed on their heads and necks. A 2024 study in Cell led by Qiaomei Fu (Institute of Vertebrate Paleontology and Paleoanthropology, Beijing) sequenced ancient DNA from three samples and identified them as kefir cheese, made with cow and goat milk and kefir grains (bacteria and yeasts), making it the oldest known cheese. The bacteria were related to today's kefir strains, suggesting kefir was being made in the region far earlier than thought; fermented cheese has little lactose, which may have helped the lactose-intolerant Xiaohe people eat dairy.\n\nSources: Liu et al., \"Bronze Age Lactobacillus genomes reveal origins of kefir cheese\", Cell (2024); National Geographic (2024); Science News (2024); NBC News (2024).",
+ "tags": [
+  "oldest cheese",
+  "kefir",
+  "tarim basin",
+  "mummies",
+  "bronze age",
+  "prehistory",
+  "food history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "What would you want buried with you? 👇",
+ "cast": {
+  "mummy": {
+   "skin": "#C8A880",
+   "hair": "long",
+   "hair_color": "#8A5A2A",
+   "shirt": "#E0D0B0",
+   "pants": "#C8B890",
+   "outfit": "robe",
+   "beard": "beard"
+  },
+  "fu": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "The oldest cheese in the world was found on *mummies*.",
+   "scene": "outback",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "mummy",
+     "x": 0.5,
+     "expr": "sleepy",
+     "act": "still"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In a desert in western China, people were buried in boat-shaped coffins about three thousand six hundred years ago.",
+   "shot": "medium",
+   "focus": 0.5,
+   "lower": "Xiaohe, China",
+   "stat": {
+    "text": "3,600",
+    "sub": "years ago"
+   }
+  },
+  {
+   "text": "The dry sand preserved them. And some had white lumps placed on their heads and necks.",
+   "shot": "close",
+   "focus": "mummy",
+   "stat": null,
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "For years, nobody knew what the lumps were.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "mummy",
+     "remove": true
+    },
+    {
+     "id": "fu",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "In 2024, scientists read the DNA inside them. It was cheese. Kefir cheese, made from cow and goat milk.",
+   "scene": "dig_site",
+   "shot": "close",
+   "focus": "fu",
+   "actors": [
+    {
+     "id": "fu",
+     "expr": "starstruck"
+    }
+   ],
+   "stat": {
+    "text": "2024",
+    "sub": "DNA study"
+   },
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "The bacteria were still in it. Ancient cousins of the ones in kefir today.",
+   "shot": "medium",
+   "focus": "fu",
+   "stat": null,
+   "actors": [
+    {
+     "id": "fu",
+     "expr": "happy",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "Fermenting milk removes most of the lactose. So people who couldn't digest milk could still eat it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "fu",
+     "remove": true
+    },
+    {
+     "id": "mummy",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "eat"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "So for three and a half thousand years, these people kept their cheese with them. Forever.",
+   "shot": "close",
+   "focus": "mummy",
+   "pause": 0.2
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "TARIM BASIN, 3,600 YEARS AGO",
+    "text": "CHEESE FOREVER",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "id": "173_oldest_trousers",
+ "style": "history_shorts",
+ "title": "The Oldest Trousers Were Made for Riding Horses #shorts",
+ "description": "The oldest known trousers were found on a man buried at the Yanghai cemetery near Turfan, in the Tarim Basin of north-west China, about 3,000-3,200 years ago. The dry desert preserved his clothes. A 2022 study (Beck, Wagner et al., Archaeological Research in Asia) of the wool trousers found they were woven, not sewn from cut pieces, from three pieces of cloth made to fit, using several weaving techniques: twill for stretchy legs, tapestry weave for reinforced knees, and a wide crotch piece that let the wearer move easily. Buried with him were a bridle, a whip and a horse harness, so he was probably a horseback warrior; trousers likely spread with horse riding. Textile archaeologist Karina Grömer called them \"the Rolls-Royce of trousers\".\n\nSources: Beck, Wagner et al., \"The invention of trousers and its likely affiliation with horseback riding and mobility\", Archaeological Research in Asia (2022); Science News (2022); Archaeology magazine (2022).",
+ "tags": [
+  "oldest trousers",
+  "pants",
+  "tarim basin",
+  "horse riding",
+  "prehistory",
+  "ancient humans",
+  "fashion history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Who invented the most important clothing? 👇",
+ "cast": {
+  "rider": {
+   "skin": "#C8A07A",
+   "hair": "long",
+   "hair_color": "#3A2A1A",
+   "shirt": "#8A6A4A",
+   "pants": "#4A3A5A",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "robed": {
+   "skin": "#C8A07A",
+   "hair": "long",
+   "hair_color": "#3A2A1A",
+   "shirt": "#8A6A4A",
+   "pants": "#8A6A4A",
+   "outfit": "robe",
+   "beard": "beard"
+  },
+  "sci": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "The oldest trousers ever found were made for riding *horses*.",
+   "scene": "outback",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "rider",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "run"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "For most of history, people wore robes, tunics and wraps. Great for walking. Terrible on a horse.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "rider",
+     "remove": true
+    },
+    {
+     "id": "robed",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "About three thousand years ago, a man was buried in a desert in western China. The dry sand kept his clothes.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "robed",
+     "remove": true
+    },
+    {
+     "id": "sci",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "kneel"
+    }
+   ],
+   "lower": "Turfan, China",
+   "stat": {
+    "text": "3,000",
+    "sub": "years ago"
+   }
+  },
+  {
+   "text": "He was wearing wool trousers. With a horse bridle and a whip beside him.",
+   "shot": "close",
+   "focus": "sci",
+   "stat": null,
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "In 2022, scientists studied how they were made. They were woven to fit, not cut and sewn.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "sci",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "point"
+    }
+   ],
+   "stat": {
+    "text": "2022",
+    "sub": "study"
+   }
+  },
+  {
+   "text": "Stretchy weave on the legs. Tough patches on the knees. And a wide crotch for sitting on a horse.",
+   "shot": "close",
+   "focus": "sci",
+   "stat": null,
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "One expert called them the Rolls-Royce of trousers.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "sci",
+     "remove": true
+    },
+    {
+     "id": "rider",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "applause"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "So next time you put on jeans, thank a horseman from three thousand years ago.",
+   "shot": "close",
+   "focus": "rider",
+   "actors": [
+    {
+     "id": "rider",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "TURFAN, 3,000 YEARS AGO",
+    "text": "THE FIRST TROUSERS",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

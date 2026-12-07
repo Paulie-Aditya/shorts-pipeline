@@ -1,0 +1,225 @@
+{
+ "id": "174_cinco_de_mayo_myth",
+ "style": "history_shorts",
+ "title": "Cinco de Mayo Isn't Mexico's Independence Day #shorts",
+ "description": "Cinco de Mayo (5 May) is often mistaken for Mexican Independence Day. Mexico's independence is celebrated on 16 September, marking Father Miguel Hidalgo's call to revolt against Spanish rule in 1810. Cinco de Mayo marks the Battle of Puebla on 5 May 1862, when a smaller, poorly equipped Mexican army under General Ignacio Zaragoza defeated an invading French army sent by Napoleon III. (The French came back and took Mexico City in 1863, and the war went on until 1867.) In Mexico, it's a fairly minor holiday, mostly marked in the state of Puebla. It became much bigger in the United States, where Mexican-American communities began celebrating it in the 1860s, and it grew into a wider celebration of Mexican culture (and, later, a big day for beer sales).\n\nSources: Britannica, \"Is Cinco de Mayo Mexico's Independence Day?\"; National Geographic, \"Why Cinco de Mayo is celebrated more in the U.S. than Mexico\"; Library of Congress Law blog (2011); History.com.",
+ "tags": [
+  "cinco de mayo",
+  "mexico",
+  "battle of puebla",
+  "history myths",
+  "mexican independence",
+  "holidays",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Which holiday surprised you the most? 👇",
+ "cast": {
+  "zaragoza": {
+   "skin": "#C8946A",
+   "hair": "short",
+   "hair_color": "#1A1A1A",
+   "shirt": "#2A4A3A",
+   "pants": "#2A2A3A",
+   "outfit": "uniform",
+   "beard": "beard",
+   "acc": [
+    "glasses"
+   ]
+  },
+  "french": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#2A3A8A",
+   "pants": "#C83A3A",
+   "outfit": "uniform",
+   "beard": "mustache",
+   "acc": [
+    "military_cap"
+   ]
+  },
+  "hidalgo": {
+   "skin": "#F0CFB0",
+   "hair": "balding",
+   "hair_color": "#F2F2F2",
+   "shirt": "#2A2A2A",
+   "pants": "#2A2A2A",
+   "outfit": "robe"
+  },
+  "party": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#8A6A3A",
+   "shirt": "#C85A3A",
+   "pants": "#3A3A4A",
+   "acc": [
+    "party"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Cinco de Mayo is *not* Mexico's Independence Day.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "party",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "dance"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "Mexico's Independence Day is the sixteenth of September. It marks a call to revolt against Spain, in 1810.",
+   "scene": "temple",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "party",
+     "remove": true
+    },
+    {
+     "id": "hidalgo",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "point"
+    }
+   ],
+   "stat": {
+    "text": "16 SEPT",
+    "sub": "1810"
+   }
+  },
+  {
+   "text": "Cinco de Mayo is the fifth of May, 1862. A battle.",
+   "scene": "battlefield",
+   "shot": "wide",
+   "stat": {
+    "text": "5 MAY",
+    "sub": "1862"
+   },
+   "actors": [
+    {
+     "id": "hidalgo",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "France had invaded Mexico. Its army was one of the strongest in the world.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "french",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "At the city of Puebla, a smaller Mexican army beat them.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "french",
+     "x": 0.7,
+     "expr": "terrified",
+     "act": "run"
+    },
+    {
+     "id": "zaragoza",
+     "x": 0.3,
+     "expr": "determined",
+     "act": "cheer",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "applause"
+   ],
+   "shake": true
+  },
+  {
+   "text": "The French came back a year later and took Mexico City. But Puebla became a symbol.",
+   "shot": "close",
+   "focus": "zaragoza",
+   "actors": [
+    {
+     "id": "french",
+     "remove": true
+    },
+    {
+     "id": "zaragoza",
+     "expr": "sad"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Today, it's a fairly small holiday in Mexico. It's much bigger in the United States.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "zaragoza",
+     "remove": true
+    },
+    {
+     "id": "party",
+     "x": 0.5,
+     "expr": "laughing",
+     "act": "dance"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "Send this to the friend who calls Cinco de Mayo Mexico's independence day.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "party",
+     "expr": "shocked",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "PUEBLA, 1862",
+    "text": "NOT INDEPENDENCE DAY",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

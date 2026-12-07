@@ -1,0 +1,182 @@
+{
+ "id": "166_medieval_water_myth",
+ "style": "history_shorts",
+ "title": "Medieval People Did Drink Water #shorts",
+ "description": "A popular claim says people in the Middle Ages drank beer and wine instead of water because water was unsafe. Food historians such as Jim Chevallier have shown this is a myth: medieval writers mention people drinking water all the time, towns built wells, fountains and conduits for clean water, and people avoided water that looked or smelled bad, as they do today. Ale and beer, often weak \"small beer\", were very popular, but mainly as cheap calories, as part of wages, and because people liked them; water was seen as plain or a drink of the poor rather than as dangerous. Some medical writers did warn against certain water, so the picture is mixed, but nobody lived on beer to avoid dying of thirst.\n\nSources: Jim Chevallier, \"The Great Medieval Water Myth\" (2013); Gizmodo, \"No, Medieval People Didn't Drink Booze to Avoid Dirty Water\"; Trinity College Dublin / The Conversation (2024); HowStuffWorks, \"Did Medieval People Drink Beer Instead of Water?\"",
+ "tags": [
+  "middle ages",
+  "medieval",
+  "history myths",
+  "beer",
+  "water",
+  "food history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "What did you believe about the Middle Ages? 👇",
+ "cast": {
+  "peasant": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#6A4A2A",
+   "shirt": "#8A7A5A",
+   "pants": "#5A4A3A",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "monk": {
+   "skin": "#F0CFB0",
+   "hair": "balding",
+   "hair_color": "#8A6A4A",
+   "shirt": "#6A5030",
+   "pants": "#6A5030",
+   "outfit": "robe"
+  },
+  "lady": {
+   "skin": "#F2D3B8",
+   "hair": "long",
+   "hair_color": "#8A5A2A",
+   "shirt": "#5A7A4A",
+   "pants": "#3A4A3A",
+   "outfit": "dress"
+  }
+ },
+ "lines": [
+  {
+   "text": "No, medieval people did *not* drink beer because the water was dirty.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "peasant",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "cheer"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "You've probably heard it. Water was so dangerous, everyone drank beer all day. Even kids.",
+   "shot": "medium",
+   "focus": "peasant",
+   "actors": [
+    {
+     "id": "peasant",
+     "expr": "laughing",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "But historians have looked. Medieval writers mention people drinking water all the time.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "peasant",
+     "remove": true
+    },
+    {
+     "id": "monk",
+     "x": 0.5,
+     "expr": "neutral",
+     "act": "hold",
+     "hold": {
+      "type": "book"
+     }
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Towns built wells, fountains and pipes to bring in clean water.",
+   "scene": "village",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "monk",
+     "remove": true
+    },
+    {
+     "id": "lady",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "walk"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "And if water looked or smelled bad, people just didn't drink it. Same as us.",
+   "shot": "medium",
+   "focus": "lady",
+   "actors": [
+    {
+     "id": "lady",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "They did drink a lot of ale. Weak ale. It was cheap calories, and workers were often paid partly in it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "lady",
+     "remove": true
+    },
+    {
+     "id": "peasant",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "cheer"
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "So beer was food and a treat. Not a survival plan.",
+   "shot": "close",
+   "focus": "peasant",
+   "pause": 0.2
+  },
+  {
+   "text": "Send this to the friend who says everyone in the Middle Ages was drunk all the time.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "peasant",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "THE MIDDLE AGES",
+    "text": "PASS THE WATER",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

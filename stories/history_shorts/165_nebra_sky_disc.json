@@ -1,0 +1,246 @@
+{
+ "id": "165_nebra_sky_disc",
+ "style": "history_shorts",
+ "title": "The Oldest Map of the Sky Was Recovered in a Police Sting #shorts",
+ "description": "The Nebra sky disc is a bronze disc about 32 cm across, inlaid with gold symbols usually read as the Sun or full Moon, a crescent Moon and stars, including a cluster thought to be the Pleiades. It was dug up illegally in 1999 by two treasure hunters with a metal detector, Henry Westphal and Mario Renner, on the Mittelberg hill near Nebra, Germany, along with bronze swords, axes and armbands; they damaged it while digging it out. It passed through dealers on the black market, and in February 2002 Swiss police and Saxony-Anhalt's state archaeologist Harald Meller recovered it in a sting at a hotel in Basel, where it was being offered for 700,000 Deutschmarks. It's dated to roughly 1800-1600 BC (about 3,600 years ago) and is often called the oldest known concrete depiction of the cosmos. A 2020 claim that it is younger (Iron Age) has been disputed by the excavators.\n\nSources: State Office for Heritage Management and Archaeology Saxony-Anhalt / State Museum of Prehistory, Halle; World History Encyclopedia, \"The Nebra Sky Disc\"; Live Science (2023); UNESCO Memory of the World register (2013).",
+ "tags": [
+  "nebra sky disc",
+  "bronze age",
+  "astronomy",
+  "archaeology",
+  "prehistory",
+  "germany",
+  "history facts",
+  "history",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Would you have handed it in? 👇",
+ "cast": {
+  "looter": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#4A4A3A",
+   "pants": "#2A2A2A",
+   "outfit": "hoodie"
+  },
+  "meller": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A4A3A",
+   "shirt": "#3A3A4A",
+   "pants": "#2A2A2A",
+   "outfit": "suit",
+   "beard": "beard",
+   "acc": [
+    "glasses"
+   ]
+  },
+  "cop": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#2A3A5A",
+   "pants": "#2A3A5A",
+   "outfit": "police",
+   "acc": [
+    "military_cap"
+   ]
+  },
+  "sky": {
+   "skin": "#C8A07A",
+   "hair": "long",
+   "hair_color": "#3A2A1A",
+   "shirt": "#6A5A3A",
+   "pants": "#4A3A28",
+   "outfit": "tunic",
+   "beard": "beard"
+  }
+ },
+ "lines": [
+  {
+   "text": "The oldest known picture of the night sky was rescued in a *police sting*.",
+   "scene": "mountain",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "sky",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1999, two treasure hunters with a metal detector dug it out of a German hilltop. Illegally.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "sky",
+     "remove": true
+    },
+    {
+     "id": "looter",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "kneel"
+    }
+   ],
+   "lower": "Nebra, Germany",
+   "stat": {
+    "text": "1999",
+    "sub": "illegal dig"
+   },
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "A bronze disc, with a gold sun, a moon, and stars.",
+   "shot": "close",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "looter",
+     "x": 0.3,
+     "expr": "starstruck",
+     "act": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "id": "d",
+     "x": 0.62,
+     "y": -300,
+     "scale": 0.7
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "They sold it on the black market. It passed from dealer to dealer.",
+   "shot": "medium",
+   "focus": "looter",
+   "props": [
+    {
+     "id": "d",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "In 2002, an archaeologist posed as a buyer at a hotel in Switzerland. Price: seven hundred thousand marks.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "looter",
+     "remove": true
+    },
+    {
+     "id": "meller",
+     "x": 0.5,
+     "expr": "suspicious"
+    }
+   ],
+   "stat": {
+    "text": "700,000",
+    "sub": "Deutschmarks"
+   },
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "When the disc came out, the police burst in.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "meller",
+     "x": 0.3,
+     "expr": "smug"
+    },
+    {
+     "id": "cop",
+     "x": 0.68,
+     "expr": "angry",
+     "act": "point",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "slam",
+    "stinger"
+   ]
+  },
+  {
+   "text": "It's about three thousand six hundred years old. Those stars may be the Pleiades.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "cop",
+     "remove": true
+    },
+    {
+     "id": "meller",
+     "x": 0.35,
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "id": "d",
+     "x": 0.68,
+     "y": -300,
+     "scale": 0.7
+    }
+   ],
+   "stat": {
+    "text": "3,600",
+    "sub": "years old"
+   }
+  },
+  {
+   "text": "Today, it's one of Germany's greatest treasures. And the looters went to prison.",
+   "shot": "close",
+   "focus": "meller",
+   "stat": null,
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "GERMANY, 3,600 YEARS AGO",
+    "text": "THE SKY DISC",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}
