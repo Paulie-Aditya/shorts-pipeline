@@ -1,0 +1,216 @@
+{
+ "id": "233_guest_room",
+ "style": "horror_shorts",
+ "title": "If the Guest Bed Has Been Slept In and Nobody Stayed Over... DON'T CHANGE THE SHEETS #shorts",
+ "description": "Nobody has stayed in our guest room since Christmas. This morning the bed was unmade. Pillow dented. Sheets warm. And a pair of slippers by the bed, in my size.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "you2": {
+   "skin": "#FFFFFF",
+   "hair": null,
+   "shirt": "#FFFFFF",
+   "pants": "#E0E0E0",
+   "shoes": "#CCCCCC"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the guest bed has been slept in and nobody stayed over... don't change the sheets.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.62,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE GUEST BED WAS SLEPT IN",
+    "text": "DON'T CHANGE THE SHEETS",
+    "red": "CHANGE THEM",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Nobody has stayed in our guest room since Christmas.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "This morning, the bed was unmade. The pillow dented. The sheets still warm.",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.55,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "And by the bed, a pair of slippers. My size. Not mine.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: it's practising living here, a night at a time. Change the sheets, and you tell it the room is ready.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Mom put on fresh sheets, and turned down the corner.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.8,
+     "expr": "smug",
+     "act": "reach",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "That night, I heard someone get into the guest bed. With a happy sigh.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "mom",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "slam",
+    "creak"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "In the morning, the slippers were outside my door. Facing in.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Now there's someone at breakfast in my slippers, and Mom calls him the guest. He's been here forever, she says.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "kitchen",
+   "props": [],
+   "actors": [
+    {
+     "id": "you2",
+     "x": 0.6,
+     "expr": "grin",
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "mom",
+     "x": 0.85,
+     "expr": "happy"
+    },
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the guest bed was slept in and nobody stayed over...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.62,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE GUEST BED WAS SLEPT IN",
+    "text": "DON'T CHANGE THE SHEETS",
+    "red": "CHANGE THEM",
+    "pos": "top"
+   }
+  }
+ ]
+}

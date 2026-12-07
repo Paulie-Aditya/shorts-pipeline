@@ -1,0 +1,189 @@
+{
+ "id": "231_curtains_open",
+ "style": "horror_shorts",
+ "title": "If Your Curtains Are Open Every Morning When You Closed Them... DON'T CLOSE THEM AGAIN #shorts",
+ "description": "I close my curtains every night. Every morning, they're open. Wide open. Tied back neatly. Last week I started taping them shut. The tape was cut from the outside.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If your curtains are open every morning when you closed them... don't close them again.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF YOUR CURTAINS ARE OPEN",
+    "text": "DON'T CLOSE THEM",
+    "red": "CLOSE THEM",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "I close my curtains every night.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Every morning, they're wide open. Tied back neatly.",
+   "shot": "close",
+   "focus": 0.55,
+   "dark": 0.55,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "So I taped them shut. In the morning, the tape had been cut. From the outside.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: something outside likes to watch you sleep. Shut it out, and it has to come in to see you.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "My room is on the second floor. There's nothing to stand on out there.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "Last night, I pinned them to the wall, and lay awake.",
+   "shot": "medium",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "determined"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "At three AM, my bedroom door opened. Slowly. Something whispered: you know I like to see you.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "red": 0.2,
+   "sfx": [
+    "creak",
+    "whisper"
+   ]
+  },
+  {
+   "text": "Now I leave them open. Every night, a face presses against the glass. At least it stays out there.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.6,
+     "act": "float",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if your curtains are open every morning...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF YOUR CURTAINS ARE OPEN",
+    "text": "DON'T CLOSE THEM",
+    "red": "CLOSE THEM",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "id": "234_birthday_card_self",
+ "style": "horror_shorts",
+ "title": "If You Get a Birthday Card Signed by You... DON'T READ THE LAST LINE #shorts",
+ "description": "A birthday card came in the mail. My birthday is months away. Inside, in my own handwriting: Happy birthday, Sam. Love, Sam. The postmark was from our own house.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "you2": {
+   "skin": "#FFFFFF",
+   "hair": null,
+   "shirt": "#FFFFFF",
+   "pants": "#E0E0E0",
+   "shoes": "#CCCCCC"
+  }
+ },
+ "lines": [
+  {
+   "text": "If you get a birthday card signed by you... don't read the last line.",
+   "scene": "front_door",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "confused",
+     "act": "hold",
+     "hold": {
+      "type": "letter"
+     }
+    }
+   ],
+   "card": {
+    "top": "IF A CARD IS SIGNED BY YOU",
+    "text": "DON'T READ THE LAST LINE",
+    "red": "READ IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "A birthday card came in the mail. My birthday is months away.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Inside, in my own handwriting: Happy birthday, Sam. Love, Sam.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "cd",
+     "x": 0.5,
+     "y": -420,
+     "scale": 0.42,
+     "text": "HAPPY BIRTHDAY SAM\nLOVE, SAM",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "The postmark was from our own address.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: it counts down to the day it takes over. Read the last line, and you'll know the date.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "There was a P.S. folded under the flap. I didn't want to read it. I read it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "props": [
+    {
+     "id": "cd",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "P.S. Our birthday is tonight. I've been looking forward to it.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.7,
+   "props": [
+    {
+     "type": "screen",
+     "id": "cd",
+     "x": 0.5,
+     "y": -420,
+     "scale": 0.42,
+     "text": "P.S. OUR BIRTHDAY\nIS TONIGHT",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "At midnight, the house went dark. Then candles lit up in the kitchen. One by one.",
+   "scene": "kitchen",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.7,
+   "props": [],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "hold": null
+    }
+   ],
+   "sfx": [
+    "whoosh",
+    "ding"
+   ]
+  },
+  {
+   "text": "Someone with my face was sitting at the table, behind a cake. And it whispered: make a wish. Just one of us can blow them out.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "cake",
+     "id": "ck",
+     "x": 0.62,
+     "scale": 0.6,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you2",
+     "x": 0.62,
+     "expr": "grin",
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if you get a birthday card signed by you...",
+   "scene": "front_door",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "confused",
+     "act": "hold",
+     "hold": {
+      "type": "letter"
+     },
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF A CARD IS SIGNED BY YOU",
+    "text": "DON'T READ THE LAST LINE",
+    "red": "READ IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

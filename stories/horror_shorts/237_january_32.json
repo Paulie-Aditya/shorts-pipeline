@@ -1,0 +1,259 @@
+{
+ "id": "237_january_32",
+ "style": "horror_shorts",
+ "title": "If the Calendar Says January 32nd... DON'T TURN THE PAGE #shorts",
+ "description": "Last night was January 31st. This morning, the kitchen calendar had a new square, drawn in by hand. January 32nd. My phone said the same. And everyone in the family was acting like it was normal.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the calendar says January 32nd... don't turn the page.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "cl",
+     "x": 0.7,
+     "y": -460,
+     "scale": 0.45,
+     "text": "JAN\n31",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF IT'S JANUARY 32ND",
+    "text": "DON'T TURN THE PAGE",
+    "red": "TURN THE PAGE",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Last night was January thirty-first.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "This morning, the calendar had a new square, drawn by hand. January thirty-second.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "cl",
+     "x": 0.7,
+     "y": -460,
+     "scale": 0.45,
+     "text": "JAN\n{n}",
+     "count_from": 31,
+     "count_to": 32,
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "My phone said the same. Mom and Dad acted like it was normal.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared",
+     "act": "hold",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ],
+   "sfx": [
+    "phone_buzz",
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: an extra day is a day that belongs to something else. Turn the page, and you let it keep the month.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "At dinner, Mom set five plates. One for a name I'd never heard.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "props": [
+    {
+     "id": "cl",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "happy",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.82,
+     "expr": "happy",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "hold": null
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Something sat in the fifth chair. Everyone smiled at it. Except me.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.7,
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "At midnight, I tore January off the calendar. February, finally.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "determined",
+     "act": "reach"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "cl",
+     "x": 0.7,
+     "y": -460,
+     "scale": 0.45,
+     "text": "FEB\n1",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "But every day in February was crossed out. And in each one, in red: still January.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "screen",
+     "id": "cl",
+     "x": 0.7,
+     "y": -460,
+     "scale": 0.45,
+     "text": "STILL\nJANUARY",
+     "screen": "#111111"
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.45,
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "mom",
+     "x": 0.68,
+     "expr": "grin"
+    },
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the calendar says January 32nd...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "cl",
+     "x": 0.7,
+     "y": -460,
+     "scale": 0.45,
+     "text": "JAN\n31",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF IT'S JANUARY 32ND",
+    "text": "DON'T TURN THE PAGE",
+    "red": "TURN THE PAGE",
+    "pos": "top"
+   }
+  }
+ ]
+}

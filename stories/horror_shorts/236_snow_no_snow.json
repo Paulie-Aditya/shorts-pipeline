@@ -1,0 +1,220 @@
+{
+ "id": "236_snow_no_snow",
+ "style": "horror_shorts",
+ "title": "If Dad Comes Home Covered in Snow on a Day It Didn't Snow... DON'T BRUSH IT OFF #shorts",
+ "description": "It was clear and sunny all day. No snow anywhere. Then Dad came home from work covered in it. Snow on his coat, in his hair, packed into his boots. He said: what snow?",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "dad2": {
+   "skin": "#FFFFFF",
+   "hair": "short",
+   "hair_color": "#9E9E9E",
+   "shirt": "#E6E6E6",
+   "pants": "#D0D0D0",
+   "voice": "am_michael"
+  }
+ },
+ "lines": [
+  {
+   "text": "If Dad comes home covered in snow on a day it didn't snow... don't brush it off.",
+   "scene": "front_door",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "happy"
+    },
+    {
+     "id": "mom",
+     "x": 0.75,
+     "expr": "happy"
+    }
+   ],
+   "card": {
+    "top": "IF DAD IS COVERED IN SNOW",
+    "text": "DON'T BRUSH IT OFF",
+    "red": "BRUSH IT OFF",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "It was clear and sunny all day. Not a single flake.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "Then Dad came home covered in snow. In his hair. In his boots.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "mom",
+     "remove": true
+    },
+    {
+     "id": "dad",
+     "x": 0.7,
+     "expr": "smug",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "slam",
+    "stinger"
+   ]
+  },
+  {
+   "text": "What snow?",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ],
+   "who": "dad"
+  },
+  {
+   "text": "Rule: it carries a bit of wherever it really came from. Brush it off, and it forgets to pretend.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I brushed his shoulders. The snow wouldn't melt. It was colder than snow should be.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.45,
+     "expr": "nervous",
+     "act": "reach"
+    }
+   ],
+   "sfx": [
+    "whoosh",
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Under it, his coat was soaked. And smelled like deep, dark woods.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then my phone buzzed. A text from Dad: stuck at work late, sorry. Save me some dinner.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "act": "hold",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "The Dad in the doorway smiled, still dripping snow. He said: I'll take his dinner, then.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    },
+    {
+     "id": "dad2",
+     "x": 0.68,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if someone comes home covered in snow on a clear day...",
+   "scene": "front_door",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "happy",
+     "silent_enter": true
+    },
+    {
+     "id": "mom",
+     "x": 0.75,
+     "expr": "happy",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF DAD IS COVERED IN SNOW",
+    "text": "DON'T BRUSH IT OFF",
+    "red": "BRUSH IT OFF",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "id": "235_sled_tracks_up",
+ "style": "horror_shorts",
+ "title": "If Sled Tracks Go Up the Hill but None Come Down... DON'T FOLLOW THEM #shorts",
+ "description": "Fresh snow on the hill behind our house. One set of sled tracks going up to the top. None coming down. And Lily's sled was gone from the porch.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "dad2": {
+   "skin": "#FFFFFF",
+   "hair": "short",
+   "hair_color": "#9E9E9E",
+   "shirt": "#E6E6E6",
+   "pants": "#D0D0D0",
+   "voice": "am_michael"
+  }
+ },
+ "lines": [
+  {
+   "text": "If sled tracks go up the hill but none come down... don't follow them.",
+   "scene": "outside",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "card": {
+    "top": "IF THE TRACKS ONLY GO UP",
+    "text": "DON'T FOLLOW THEM",
+    "red": "FOLLOW THEM",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Fresh snow on the hill behind our house this morning.",
+   "shot": "wide",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "One set of sled tracks, going up to the top. None coming down.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.55,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "And Lily's sled was gone from the porch.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: the hill gives rides that only go one way. Follow the tracks, and you get a turn.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily was in bed, asleep. Her boots were soaking wet.",
+   "scene": "bedroom",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.55,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.55,
+     "expr": "sleepy",
+     "act": "sit",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "Dad followed the tracks up the hill to get the sled back.",
+   "scene": "outside",
+   "shot": "wide",
+   "focus": 0.5,
+   "dark": 0.65,
+   "props": [],
+   "actors": [
+    {
+     "id": "sis",
+     "remove": true
+    },
+    {
+     "id": "dad",
+     "x": 0.6,
+     "expr": "determined",
+     "act": "walk",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "At the top, the tracks just stopped. He called down: there's nothing up here. Then he went quiet.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "blank"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Dad came back down an hour later. On Lily's sled. Smiling. And this morning, there's a second set of tracks going up.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "dad2",
+     "x": 0.6,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if sled tracks go up the hill and none come down...",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE TRACKS ONLY GO UP",
+    "text": "DON'T FOLLOW THEM",
+    "red": "FOLLOW THEM",
+    "pos": "top"
+   }
+  }
+ ]
+}

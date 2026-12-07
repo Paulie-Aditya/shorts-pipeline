@@ -1,0 +1,247 @@
+{
+ "id": "232_skipping_rhyme",
+ "style": "horror_shorts",
+ "title": "If Your Little Sister's Counting Rhyme Has an Extra Number... DON'T ASK WHO TAUGHT HER #shorts",
+ "description": "Lily sings a counting rhyme when she jumps rope. One, two, three, four, Mommy, Daddy, me, and more. This week it changed. Five is waiting at the door.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "sis2": {
+   "skin": "#FFFFFF",
+   "hair": "ponytail",
+   "hair_color": "#C8C8C8",
+   "shirt": "#F0F0F0",
+   "pants": "#DADADA",
+   "size": 0.8,
+   "voice": "af_sky"
+  }
+ },
+ "lines": [
+  {
+   "text": "If your little sister's counting rhyme has an extra number... don't ask who taught her.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "happy"
+    },
+    {
+     "id": "sis",
+     "x": 0.62,
+     "expr": "happy",
+     "act": "jump"
+    }
+   ],
+   "card": {
+    "top": "IF THE RHYME HAS AN EXTRA NUMBER",
+    "text": "DON'T ASK WHO TAUGHT HER",
+    "red": "ASK WHO",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Lily sings a counting rhyme when she jumps rope. Same one, every day.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "text": "One, two, three, four. Mommy, Daddy, me, and more.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "rh",
+     "x": 0.62,
+     "y": -500,
+     "scale": 0.38,
+     "text": "COUNT: {n}",
+     "count_from": 1,
+     "count_to": 4,
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "boing",
+    "boing"
+   ],
+   "who": "sis"
+  },
+  {
+   "text": "Five is waiting at the door.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "screen",
+     "id": "rh",
+     "x": 0.62,
+     "y": -500,
+     "scale": 0.38,
+     "text": "COUNT: {n}",
+     "count_from": 4,
+     "count_to": 5,
+     "screen": "#111111"
+    }
+   ],
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "blank",
+     "act": "idle"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "who": "sis"
+  },
+  {
+   "text": "Rule: the rhyme calls things in by number. Ask who taught her, and you'll get to meet them.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Who taught you that?",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "rh",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous"
+    }
+   ],
+   "who": "you"
+  },
+  {
+   "text": "Lily pointed at the back door. And smiled. The handle was turning.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "grin",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "creak",
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "We all stood very still. Then, from outside, a small voice sang: six is sleeping on the floor.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "red": 0.2,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Now Lily jumps rope in the hallway at night. And something counts along with her. It's up to six.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "hallway",
+   "props": [],
+   "actors": [
+    {
+     "id": "sis2",
+     "x": 0.5,
+     "expr": "grin",
+     "act": "jump",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "it",
+     "x": 0.8,
+     "act": "lurk"
+    },
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the counting rhyme has an extra number...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "happy",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.62,
+     "expr": "happy",
+     "act": "jump",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE RHYME HAS AN EXTRA NUMBER",
+    "text": "DON'T ASK WHO TAUGHT HER",
+    "red": "ASK WHO",
+    "pos": "top"
+   }
+  }
+ ]
+}

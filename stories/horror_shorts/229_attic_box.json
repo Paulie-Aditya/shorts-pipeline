@@ -1,0 +1,231 @@
+{
+ "id": "229_attic_box",
+ "style": "horror_shorts",
+ "title": "If There's a Box in the Attic With Your Name and Next Year's Date... DON'T OPEN IT #shorts",
+ "description": "Dad sent me up to the attic for the Christmas lights. Behind them was a box I'd never seen. My name on it, in Mom's handwriting. And a date. Next year.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "you2": {
+   "skin": "#FFFFFF",
+   "hair": null,
+   "shirt": "#FFFFFF",
+   "pants": "#E0E0E0",
+   "shoes": "#CCCCCC"
+  }
+ },
+ "lines": [
+  {
+   "text": "If there's a box in the attic with your name and next year's date... don't open it.",
+   "scene": "basement",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "id": "bx",
+     "x": 0.66,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF A BOX HAS YOUR NAME ON IT",
+    "text": "DON'T OPEN IT",
+    "red": "OPEN IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Dad sent me up to the attic to put the Christmas lights away.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "Behind the old boxes was one I'd never seen. My name on it, in Mom's handwriting.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "box",
+     "id": "bx",
+     "x": 0.66,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "lb",
+     "x": 0.66,
+     "y": -420,
+     "scale": 0.42,
+     "text": "SAM\nNEXT JANUARY",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "And a date. Next January.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: the attic packs away what the house is finished with. Open the box, and you see what's left of you.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Mom swore she never wrote it. She looked at the box like she was afraid of it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "box",
+     "id": "bx",
+     "x": 0.66,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.85,
+     "expr": "terrified",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "That night, I went back up. I opened it.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "mom",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "act": "reach"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "My hoodie. My phone. My school photo, with my face scratched out. All folded neatly, like I'd been put away.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.7,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "And under it all, a note in my own handwriting: don't worry. The new one is much quieter.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you2",
+     "x": 0.62,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if you find a box with your name and next year's date...",
+   "scene": "basement",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "id": "bx",
+     "x": 0.66,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF A BOX HAS YOUR NAME ON IT",
+    "text": "DON'T OPEN IT",
+    "red": "OPEN IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

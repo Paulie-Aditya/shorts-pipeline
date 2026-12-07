@@ -1,0 +1,241 @@
+{
+ "id": "230_home_video",
+ "style": "horror_shorts",
+ "title": "If Someone in Your Old Home Video Gets Closer Every Time You Watch... DON'T PRESS PLAY AGAIN #shorts",
+ "description": "We were watching my third birthday on an old tape. In the background, by the kitchen door, someone was standing. Nobody knew who. Every time we rewound it, they were a step closer to the camera.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If someone in your old home video gets closer every time you watch... don't press play again.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "happy",
+     "act": "sit"
+    },
+    {
+     "id": "dad",
+     "x": 0.78,
+     "expr": "happy",
+     "act": "sit"
+    }
+   ],
+   "card": {
+    "top": "IF SOMEONE IN THE VIDEO MOVES",
+    "text": "DON'T PRESS PLAY",
+    "red": "PRESS PLAY",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "We were watching my third birthday on an old video tape.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "screen",
+     "id": "tv",
+     "x": 0.5,
+     "y": -400,
+     "scale": 0.45,
+     "text": "PLAY ▶",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "In the background, someone was standing. Nobody knew who.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "tv",
+     "x": 0.5,
+     "y": -400,
+     "scale": 0.45,
+     "text": "WHO IS THAT?",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Dad rewound it. They were a step closer to the camera.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "static",
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: it walks through your memories one viewing at a time. Let it reach the camera, and it's in the room.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Rewind. Closer. Rewind. Right behind three-year-old me.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "screen",
+     "id": "tv",
+     "x": 0.5,
+     "y": -400,
+     "scale": 0.45,
+     "text": "◀◀ REWIND",
+     "screen": "#111111"
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "static",
+    "static"
+   ]
+  },
+  {
+   "text": "I grabbed the remote and stopped it. Dad pressed play anyway.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "The screen was just a face. Right against the lens. Smiling at us.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.7,
+   "props": [
+    {
+     "type": "screen",
+     "id": "tv",
+     "x": 0.5,
+     "y": -400,
+     "scale": 0.45,
+     "text": "● REC",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Then the TV went black. And in the reflection, someone was standing behind the couch. One step away.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "props": [],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "terrified",
+     "act": "sit"
+    },
+    {
+     "id": "dad",
+     "x": 0.78,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if someone in an old home video is getting closer...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "happy",
+     "act": "sit",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.78,
+     "expr": "happy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF SOMEONE IN THE VIDEO MOVES",
+    "text": "DON'T PRESS PLAY",
+    "red": "PRESS PLAY",
+    "pos": "top"
+   }
+  }
+ ]
+}
