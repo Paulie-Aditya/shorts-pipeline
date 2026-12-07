@@ -1,0 +1,236 @@
+{
+ "id": "98_gladiators_survived",
+ "style": "history_shorts",
+ "title": "Most Gladiators Didn't Fight to the Death #shorts",
+ "description": "Gladiators were expensive to buy, train, feed and house, and the sponsor of a show had to compensate a gladiator's owner (the lanista) for one who was killed, so most bouts ended without a death. Estimates vary by period: researcher Alfonso Mañas, using records from Pompeii, suggests about one fight in five ended in a death in the 1st century AD, with deaths becoming more common in the 3rd century. A beaten gladiator could appeal for mercy (missio), and it was often granted. Which thumb gesture meant death is unclear; the familiar thumbs-down image owes a lot to Jean-Léon Gérôme's 1872 painting Pollice Verso.\n\nSources: National Geographic, \"Two gladiators enter, only one leaves alive, right? Think again\"; Live Science, \"Did Roman gladiators really fight to the death?\" (Alfonso Mañas); Smithsonian Magazine; History Hit.",
+ "tags": [
+  "gladiators",
+  "ancient rome",
+  "colosseum",
+  "history myths",
+  "roman empire",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Which movie made you believe this one? 👇",
+ "cast": {
+  "glad": {
+   "skin": "#D8B090",
+   "hair": "short",
+   "hair_color": "#2A1A12",
+   "shirt": "#8A6A4A",
+   "pants": "#5A3A2A",
+   "outfit": "tunic",
+   "acc": [
+    "helmet"
+   ]
+  },
+  "glad2": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#6A6A6A",
+   "pants": "#3A3A3A",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "lanista": {
+   "skin": "#F0CFB0",
+   "hair": "balding",
+   "hair_color": "#5A5A5A",
+   "shirt": "#F2EEE6",
+   "pants": "#F2EEE6",
+   "outfit": "robe",
+   "trim": "#8A1A2A"
+  }
+ },
+ "lines": [
+  {
+   "text": "Most gladiator fights did *not* end in death.",
+   "scene": "temple",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "glad",
+     "x": 0.38,
+     "expr": "determined",
+     "act": "hold",
+     "hold": {
+      "type": "sword"
+     }
+    },
+    {
+     "id": "glad2",
+     "x": 0.65,
+     "expr": "angry",
+     "act": "hold",
+     "hold": {
+      "type": "shield"
+     }
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "Gladiators were expensive. Buying, training, feeding and housing them cost a fortune.",
+   "scene": "treasury",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "lanista",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "props": [
+    {
+     "type": "cash",
+     "id": "c",
+     "x": 0.75,
+     "y": -200,
+     "scale": 0.6
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "If one was killed, the man paying for the show had to pay his owner. Sometimes a lot.",
+   "shot": "close",
+   "focus": "lanista",
+   "props": [
+    {
+     "id": "c",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "lanista",
+     "expr": "angry"
+    }
+   ]
+  },
+  {
+   "text": "Records from Pompeii suggest about one fight in five ended in a death, in the first century.",
+   "scene": "temple",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "lanista",
+     "remove": true
+    }
+   ],
+   "stat": {
+    "text": "1 IN 5",
+    "sub": "fights ended in death"
+   }
+  },
+  {
+   "text": "A beaten gladiator could ask for mercy. Often, he got it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "glad",
+     "x": 0.38,
+     "expr": "smug",
+     "hold": {
+      "type": "sword"
+     }
+    },
+    {
+     "id": "glad2",
+     "x": 0.65,
+     "expr": "nervous",
+     "act": "kneel",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "And thumbs down for death? Historians don't even agree which way the thumb pointed.",
+   "shot": "close",
+   "focus": "glad",
+   "actors": [
+    {
+     "id": "glad",
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "The famous image comes largely from a painting made in 1872.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "glad",
+     "remove": true
+    },
+    {
+     "id": "glad2",
+     "remove": true
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "id": "pv",
+     "x": 0.5,
+     "y": -320,
+     "scale": 0.75,
+     "text": "POLLICE VERSO\n1872"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Send this to the friend who thinks Gladiator is a documentary.",
+   "scene": "temple",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "pv",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "glad",
+     "x": 0.4,
+     "expr": "laughing"
+    },
+    {
+     "id": "glad2",
+     "x": 0.62,
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ANCIENT ROME",
+    "text": "MERCY WAS NORMAL",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

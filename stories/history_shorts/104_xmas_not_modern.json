@@ -1,0 +1,204 @@
+{
+ "id": "104_xmas_not_modern",
+ "style": "history_shorts",
+ "title": "Xmas Isn't a Modern Way to Cross Out Christ #shorts",
+ "description": "The X in Xmas is the Greek letter chi, the first letter of Christos (Christ). Christians have used chi, and the chi-rho monogram, as symbols of Christ since the early church, and medieval scribes, including in Anglo-Saxon England, abbreviated Christ with Greek letters such as \"Xp\". The OED and Etymonline date a written \"X'temmas\" to 1551, and \"Xmas\" itself was in use by the 18th century. Shakespeare was born in 1564.\n\nSources: Etymonline, \"Xmas\"; Dictionary.com, \"Why Is Christmas Abbreviated as Xmas?\"; Merriam-Webster; Cambridge Dictionary blog, \"Merry Xmas\".",
+ "tags": [
+  "xmas",
+  "christmas",
+  "etymology",
+  "history myths",
+  "words",
+  "greek",
+  "christmas history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Do you write Xmas or Christmas? 👇",
+ "cast": {
+  "monk": {
+   "skin": "#F0CFB0",
+   "hair": "bald",
+   "hair_color": "#5A3A22",
+   "shirt": "#5A4A3A",
+   "pants": "#5A4A3A",
+   "outfit": "robe"
+  },
+  "angry": {
+   "skin": "#F2D3B8",
+   "hair": "bun",
+   "hair_color": "#8A8A8A",
+   "shirt": "#3A5A3A",
+   "pants": "#2A3A2A",
+   "outfit": "dress",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Writing Xmas is *not* a modern way to take Christ out of Christmas.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "angry",
+     "x": 0.5,
+     "expr": "angry",
+     "act": "point"
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "id": "x",
+     "x": 0.75,
+     "y": -300,
+     "scale": 0.6,
+     "text": "MERRY XMAS"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "That X isn't an English X. It's the Greek letter chi.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "X = CHI",
+    "sub": "Greek letter"
+   }
+  },
+  {
+   "text": "The first letter of Christ, in Greek. Christos.",
+   "shot": "close",
+   "focus": 0.72,
+   "stat": null,
+   "props": [
+    {
+     "type": "sign",
+     "id": "x",
+     "text": "CHRISTOS"
+    }
+   ]
+  },
+  {
+   "text": "Christians have used it as a symbol of Christ for almost two thousand years.",
+   "scene": "temple",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "x",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "angry",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "Medieval monks, writing by hand, shortened Christ to Greek letters to save time.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "monk",
+   "actors": [
+    {
+     "id": "monk",
+     "x": 0.32,
+     "expr": "neutral",
+     "act": "think"
+    }
+   ],
+   "props": [
+    {
+     "type": "scroll",
+     "id": "sc",
+     "x": 0.72,
+     "y": -300,
+     "scale": 0.6
+    }
+   ]
+  },
+  {
+   "text": "And a version of Xmas shows up in a letter written in 1551.",
+   "shot": "close",
+   "focus": 0.72,
+   "props": [
+    {
+     "id": "sc",
+     "remove": true
+    },
+    {
+     "type": "letter",
+     "id": "l",
+     "x": 0.72,
+     "y": -300,
+     "scale": 0.7,
+     "text": "X'TEMMAS, 1551"
+    }
+   ],
+   "stat": {
+    "text": "1551",
+    "sub": "written"
+   }
+  },
+  {
+   "text": "That's before Shakespeare was even born.",
+   "shot": "close",
+   "focus": "monk",
+   "stat": null,
+   "actors": [
+    {
+     "id": "monk",
+     "expr": "smug"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Send this to the friend who gets angry about Xmas cards.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "l",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "monk",
+     "remove": true
+    },
+    {
+     "id": "angry",
+     "x": 0.5,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "GREEK X = CHI",
+    "text": "XMAS IS OLD",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "id": "102_christmas_banned",
+ "style": "history_shorts",
+ "title": "Christmas Was Once Illegal in Massachusetts #shorts",
+ "description": "In 1659 the General Court of the Massachusetts Bay Colony fined anyone found observing \"any such day as Christmas or the like, either by forbearing of labour, feasting, or any other way\" five shillings. The Puritans saw no basis for the holiday in the Bible and disliked the drinking and rowdiness that often went with it. The law was repealed in 1681, under pressure from England during Charles II's reign, but Christmas stayed unpopular in New England for a long time; Boston public schools held classes on 25 December into the 1870s, and Christmas became a federal holiday in the US in 1870.\n\nSources: Mass Moments, \"Christmas Celebration Outlawed\"; History.com, \"When Massachusetts Banned Christmas\"; American Heritage, \"When Christmas Was Banned in Boston\"; Snopes.",
+ "tags": [
+  "christmas ban",
+  "puritans",
+  "massachusetts",
+  "colonial america",
+  "boston",
+  "weird history",
+  "christmas",
+  "christmas history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Would you have obeyed the ban? 👇",
+ "cast": {
+  "puritan": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#1E1E24",
+   "pants": "#1E1E24",
+   "outfit": "coat",
+   "acc": [
+    "tophat"
+   ]
+  },
+  "colonist": {
+   "skin": "#F2D3B8",
+   "hair": "bun",
+   "hair_color": "#8A5A2A",
+   "shirt": "#6A3A3A",
+   "pants": "#3A2A2A",
+   "outfit": "dress"
+  }
+ },
+ "lines": [
+  {
+   "text": "Celebrating Christmas was once *illegal* in Massachusetts.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "puritan",
+     "x": 0.5,
+     "expr": "angry",
+     "act": "point"
+    }
+   ],
+   "stat": {
+    "text": "1659",
+    "sub": "Massachusetts"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1659, the Puritans running the colony banned it.",
+   "shot": "medium",
+   "focus": "puritan",
+   "stat": null
+  },
+  {
+   "text": "Feasting, taking the day off, anything. The fine was five shillings.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "colonist",
+     "x": 0.7,
+     "expr": "shocked",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "id": "c",
+     "x": 0.5,
+     "y": -250,
+     "scale": 0.6
+    }
+   ],
+   "stat": {
+    "text": "5",
+    "sub": "shillings fine"
+   },
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "To them, Christmas wasn't in the Bible. And it had become an excuse for drinking and rowdiness.",
+   "scene": "office_old",
+   "shot": "close",
+   "focus": "puritan",
+   "stat": null,
+   "props": [
+    {
+     "id": "c",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "puritan",
+     "x": 0.5,
+     "expr": "angry"
+    },
+    {
+     "id": "colonist",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "So December twenty-fifth was just a normal working day.",
+   "scene": "wheat_field",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "colonist",
+     "x": 0.5,
+     "expr": "bored",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "In 1681, under pressure from England, the ban was dropped.",
+   "scene": "palace",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "puritan",
+     "x": 0.5,
+     "expr": "angry"
+    }
+   ],
+   "stat": {
+    "text": "1681",
+    "sub": "ban dropped"
+   }
+  },
+  {
+   "text": "But many New Englanders kept ignoring Christmas. Boston schools held classes on Christmas Day into the eighteen seventies.",
+   "scene": "village",
+   "shot": "wide",
+   "stat": null,
+   "actors": [
+    {
+     "id": "puritan",
+     "x": 0.4,
+     "expr": "smug"
+    },
+    {
+     "id": "colonist",
+     "x": 0.65,
+     "expr": "sad"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Christmas only became a federal holiday in the US in 1870.",
+   "shot": "wide",
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "cheer"
+   },
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "MASSACHUSETTS, 1659",
+    "text": "NO CHRISTMAS ALLOWED",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

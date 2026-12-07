@@ -1,0 +1,187 @@
+{
+ "id": "99_newgrange_solstice",
+ "style": "history_shorts",
+ "title": "A 5,000-Year-Old Tomb Lights Up on the Shortest Day #shorts",
+ "description": "Newgrange, in the Boyne Valley in Ireland, is a passage tomb built around 3200 BC, before the Great Pyramid of Giza and before the big stones of Stonehenge were raised. Above its entrance is a small opening, the roof box. On mornings around the winter solstice (about 19-23 December), the rising sun shines through the roof box and up the 19 m passage, lighting the chamber floor for up to about 17 minutes. Excavator Michael O'Kelly recorded the effect in 1967. Places inside on the solstice mornings are given out by lottery by the Office of Public Works.\n\nSources: Office of Public Works (Ireland), Brú na Bóinne; Ray, \"The winter solstice phenomenon at Newgrange, Ireland: accident or design?\", Nature 337 (1989); National Geographic; UNESCO World Heritage, \"Brú na Bóinne\".",
+ "tags": [
+  "newgrange",
+  "winter solstice",
+  "ireland",
+  "prehistory",
+  "neolithic",
+  "ancient humans",
+  "archaeology",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Would you enter the lottery to see it? 👇",
+ "cast": {
+  "builder": {
+   "skin": "#F0CFB0",
+   "hair": "long",
+   "hair_color": "#8A5A2A",
+   "shirt": "#6A5A3A",
+   "pants": "#4A3A2A",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "builder2": {
+   "skin": "#F2D3B8",
+   "hair": "long",
+   "hair_color": "#5A3A22",
+   "shirt": "#7A6A4A",
+   "pants": "#4A3A2A",
+   "outfit": "tunic"
+  }
+ },
+ "lines": [
+  {
+   "text": "Five thousand years ago, people built a tomb that lights up on the darkest day of the *year*.",
+   "scene": "mountain",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "builder",
+     "x": 0.4,
+     "expr": "happy"
+    },
+    {
+     "id": "builder2",
+     "x": 0.65,
+     "expr": "happy"
+    }
+   ],
+   "stat": {
+    "text": "~3200 BC",
+    "sub": "built"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "It's Newgrange, in Ireland. Older than the Great Pyramid.",
+   "scene": "map",
+   "label": "@generic:Ireland",
+   "stat": null,
+   "props": [
+    {
+     "type": "pin",
+     "id": "p",
+     "x": 0.5,
+     "y": -420
+    }
+   ]
+  },
+  {
+   "text": "Above its entrance is a small stone window. The roof box.",
+   "scene": "mountain",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "p",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "builder",
+     "x": 0.35,
+     "expr": "smug",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "On mornings around the winter solstice, the rising sun shines straight through it.",
+   "shot": "wide",
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "A beam of light creeps up a long, dark passage, and lights up the chamber at the end.",
+   "scene": "cave",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "builder",
+     "x": 0.4,
+     "expr": "starstruck"
+    },
+    {
+     "id": "builder2",
+     "x": 0.62,
+     "expr": "starstruck"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "For about seventeen minutes. Then it's gone, until next year.",
+   "shot": "close",
+   "focus": 0.5,
+   "stat": {
+    "text": "17 MIN",
+    "sub": "of light"
+   },
+   "pause": 0.3
+  },
+  {
+   "text": "Its builders had no writing, and no metal tools. They lined it up anyway.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "builder",
+     "expr": "smug"
+    },
+    {
+     "id": "builder2",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Today, so many people want to stand inside that there's a lottery for a place.",
+   "scene": "mountain",
+   "shot": "wide",
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "cheer"
+   },
+   "actors": [
+    {
+     "id": "builder",
+     "remove": true
+    },
+    {
+     "id": "builder2",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "NEWGRANGE, IRELAND",
+    "text": "THE SOLSTICE BEAM",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

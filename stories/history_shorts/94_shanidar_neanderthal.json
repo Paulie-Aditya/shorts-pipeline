@@ -1,0 +1,203 @@
+{
+ "id": "94_shanidar_neanderthal",
+ "style": "history_shorts",
+ "title": "Neanderthals Took Care of Their Injured #shorts",
+ "description": "Shanidar 1 is the skeleton of an adult male Neanderthal found by Ralph Solecki's team in Shanidar Cave, in Iraqi Kurdistan, in 1957. He had a crushing blow to the left side of his face that probably blinded that eye, a withered right arm (possibly amputated below the elbow), injuries to his right leg and foot, and, according to a 2017 study by Erik Trinkaus and Sébastien Villotte, bony growths in his ear canals that would have made him profoundly deaf. All of his injuries had healed, and estimates put his age at death between about 30 and 50. Researchers conclude he must have had help from others to survive.\n\nSources: Trinkaus & Villotte, PLOS ONE (2017); Washington University in St. Louis (2017); Smithsonian National Museum of Natural History, \"Shanidar 1\"; Britannica, \"Shanidar\".",
+ "tags": [
+  "neanderthal",
+  "shanidar",
+  "prehistory",
+  "ancient humans",
+  "human evolution",
+  "archaeology",
+  "iraq",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Does this change how you picture Neanderthals? 👇",
+ "cast": {
+  "nean": {
+   "skin": "#D8B090",
+   "hair": "long",
+   "hair_color": "#5A3A22",
+   "shirt": "#7A5A3A",
+   "pants": "#5A4A3A",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "friend": {
+   "skin": "#D8B090",
+   "hair": "long",
+   "hair_color": "#3A2A1A",
+   "shirt": "#8A6A4A",
+   "pants": "#5A4A3A",
+   "outfit": "tunic"
+  },
+  "solecki": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#C8B890",
+   "pants": "#5A5A4A",
+   "outfit": "vest",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Tens of thousands of years ago, a Neanderthal survived injuries that should have *killed* him.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "nean",
+     "x": 0.5,
+     "expr": "sad"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "His skeleton was found in Shanidar Cave, in Iraq, in 1957.",
+   "scene": "dig_site",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "solecki",
+     "x": 0.4,
+     "expr": "shocked"
+    }
+   ],
+   "props": [
+    {
+     "type": "skull",
+     "id": "sk",
+     "x": 0.7,
+     "y": -80,
+     "scale": 0.6
+    }
+   ],
+   "stat": {
+    "text": "1957",
+    "sub": "found"
+   }
+  },
+  {
+   "text": "A blow to the head had crushed the side of his face. He was probably blind in one eye.",
+   "scene": "cave",
+   "shot": "close",
+   "focus": "nean",
+   "stat": null,
+   "props": [
+    {
+     "id": "sk",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "solecki",
+     "remove": true
+    },
+    {
+     "id": "nean",
+     "x": 0.5,
+     "expr": "dazed"
+    }
+   ]
+  },
+  {
+   "text": "His right arm was withered and useless. His leg was injured. And he was probably deaf.",
+   "shot": "medium",
+   "focus": "nean",
+   "actors": [
+    {
+     "id": "nean",
+     "expr": "sad",
+     "act": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "But every one of those injuries had healed. He lived with them for years.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "nean",
+     "expr": "neutral"
+    }
+   ]
+  },
+  {
+   "text": "He reached his thirties or forties. Old, for a Neanderthal.",
+   "shot": "close",
+   "focus": "nean",
+   "stat": {
+    "text": "30-50",
+    "sub": "years old"
+   }
+  },
+  {
+   "text": "He couldn't have hunted much. Someone shared food with him. Someone looked after him.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "nean",
+     "x": 0.38,
+     "expr": "happy",
+     "act": "sit"
+    },
+    {
+     "id": "friend",
+     "x": 0.65,
+     "expr": "happy",
+     "act": "show",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "meat",
+     "id": "m",
+     "x": 0.52,
+     "y": -140,
+     "scale": 0.5
+    }
+   ]
+  },
+  {
+   "text": "We call Neanderthals brutes. This one was kept alive by people who cared.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "m",
+     "remove": true
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "SHANIDAR CAVE, IRAQ",
+    "text": "CARED FOR",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

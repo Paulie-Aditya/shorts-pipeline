@@ -1,0 +1,194 @@
+{
+ "id": "93_mary_toft_rabbits",
+ "style": "history_shorts",
+ "title": "A Woman Convinced Doctors She Gave Birth to Rabbits #shorts",
+ "description": "In 1726, Mary Toft of Godalming, Surrey, appeared to give birth to parts of rabbits and other animals. Local surgeon John Howard sent word to London, and King George I's household surgeon Nathaniel St André examined her and declared the case genuine. She was brought to London, where crowds and doctors came to see her. After a porter admitted he had been asked to buy a rabbit for her, and under threat of a painful operation, she confessed on 7 December 1726 that animal parts had been inserted into her body. St André's reputation was ruined, and William Hogarth mocked the doctors in his print Cunicularii.\n\nSources: Wikipedia, \"Mary Toft\"; The Public Domain Review, \"Mary Toft and Her Extraordinary Delivery of Rabbits\"; Linda Hall Library; S. A. Seligman, \"Mary Toft, the rabbit breeder\", Medical History (1961).",
+ "tags": [
+  "mary toft",
+  "rabbit hoax",
+  "1726",
+  "georgian england",
+  "medical history",
+  "weird history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What's the most ridiculous thing experts ever fell for? 👇",
+ "cast": {
+  "mary": {
+   "skin": "#F2D3B8",
+   "hair": "bun",
+   "hair_color": "#5A3A22",
+   "shirt": "#8A6A5A",
+   "pants": "#4A3A3A",
+   "outfit": "dress"
+  },
+  "standre": {
+   "skin": "#F0CFB0",
+   "hair": "curly",
+   "hair_color": "#F2F2F2",
+   "shirt": "#3A2A4A",
+   "pants": "#2A2A3A",
+   "outfit": "coat",
+   "acc": [
+    "tophat"
+   ]
+  },
+  "king": {
+   "skin": "#F2D3B8",
+   "hair": "curly",
+   "hair_color": "#F2F2F2",
+   "shirt": "#8A1A2A",
+   "pants": "#3A2A2A",
+   "outfit": "robe",
+   "acc": [
+    "crown"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1726, a woman convinced England's top doctors that she was giving birth to *rabbits*.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "mary",
+     "x": 0.5,
+     "expr": "nervous"
+    }
+   ],
+   "stat": {
+    "text": "1726",
+    "sub": "England"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Mary Toft, from a town in Surrey, said a rabbit had frightened her while she was pregnant.",
+   "shot": "medium",
+   "focus": "mary",
+   "stat": null,
+   "lower": "Mary Toft"
+  },
+  {
+   "text": "Then, in front of a local surgeon, she began to deliver rabbit parts.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "mary",
+     "x": 0.35,
+     "expr": "sad"
+    },
+    {
+     "id": "standre",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "The news reached King George the First. He sent his own surgeon to look.",
+   "scene": "throne_room",
+   "shot": "medium",
+   "focus": "king",
+   "actors": [
+    {
+     "id": "king",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "Nathaniel St André examined her, and declared it genuine.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.6,
+   "actors": [
+    {
+     "id": "mary",
+     "x": 0.35,
+     "expr": "nervous"
+    },
+    {
+     "id": "standre",
+     "x": 0.65,
+     "expr": "smug",
+     "act": "point",
+     "silent_enter": true
+    }
+   ],
+   "lower": "Nathaniel St André, royal surgeon"
+  },
+  {
+   "text": "She was brought to London. Doctors and crowds came to see her.",
+   "scene": "newspaper",
+   "label": "RABBIT WOMAN!",
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Then a porter admitted he'd been asked to buy a rabbit for her.",
+   "scene": "office_old",
+   "shot": "close",
+   "focus": "mary",
+   "actors": [
+    {
+     "id": "mary",
+     "x": 0.4,
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Threatened with a painful operation, Mary confessed. It was a hoax.",
+   "shot": "close",
+   "focus": "mary",
+   "actors": [
+    {
+     "id": "mary",
+     "expr": "sad"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "St André lost his place at court. And the cartoonists never let it go.",
+   "shot": "medium",
+   "focus": "standre",
+   "actors": [
+    {
+     "id": "standre",
+     "x": 0.6,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "SURREY, 1726",
+    "text": "THE RABBIT HOAX",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

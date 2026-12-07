@@ -1,0 +1,173 @@
+{
+ "id": "101_coca_cola_santa",
+ "style": "history_shorts",
+ "title": "Coca-Cola Didn't Make Santa Wear Red #shorts",
+ "description": "A popular story says Santa wore green until Coca-Cola's ads made him red. In fact Thomas Nast's drawings for Harper's Weekly from the 1860s onward helped fix the image of a plump Santa, and red-suited Santas were common on magazine covers, cards and ads by the early 1900s, though he also appeared in green, blue and brown. Coca-Cola's Santa ads by Haddon Sundblom, which began in 1931 and ran until 1964, painted a warm, life-like, red-and-white Santa so widely that his version became the standard one. Coca-Cola itself says Santa wore red before Sundblom.\n\nSources: Coca-Cola Company, \"Haddon Sundblom and the Coca-Cola Santas\"; Snopes, \"Did Coca-Cola Invent Santa Claus?\"; The Public Domain Review, \"A Pictorial History of Santa Claus\"; Wikipedia, \"Santa suit\".",
+ "tags": [
+  "santa claus",
+  "coca cola",
+  "thomas nast",
+  "history myths",
+  "advertising history",
+  "christmas",
+  "christmas history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "What did you always believe about Santa? 👇",
+ "cast": {
+  "santa": {
+   "skin": "#F2D3B8",
+   "hair": "short",
+   "hair_color": "#F2F2F2",
+   "shirt": "#C8282E",
+   "pants": "#C8282E",
+   "outfit": "coat",
+   "trim": "#F2F2F2",
+   "beard": "beard"
+  },
+  "nast": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#3A3A4A",
+   "pants": "#2A2A3A",
+   "outfit": "suit",
+   "beard": "mustache"
+  }
+ },
+ "lines": [
+  {
+   "text": "Coca-Cola did *not* make Santa wear red.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "santa",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "wave"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "The story says Santa was green, until a Coke ad in 1931 turned him red.",
+   "shot": "medium",
+   "focus": "santa",
+   "actors": [
+    {
+     "id": "santa",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "But in the 1860s, the cartoonist Thomas Nast was already drawing a plump, jolly Santa.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "santa",
+     "remove": true
+    },
+    {
+     "id": "nast",
+     "x": 0.4,
+     "expr": "happy",
+     "act": "think"
+    }
+   ],
+   "props": [
+    {
+     "type": "book",
+     "id": "b",
+     "x": 0.7,
+     "y": -200,
+     "scale": 0.7,
+     "text": "HARPER'S"
+    }
+   ],
+   "lower": "Thomas Nast, cartoonist"
+  },
+  {
+   "text": "And by the early nineteen hundreds, red Santas were everywhere. Cards, covers, ads.",
+   "scene": "newspaper",
+   "label": "SANTA IN RED, 1900s",
+   "props": [
+    {
+     "id": "b",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "He also showed up in green, blue and brown. Nobody had settled it yet.",
+   "scene": "village",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "nast",
+     "remove": true
+    },
+    {
+     "id": "santa",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "What Coca-Cola's artist did was paint Santa, warm and life-like, every Christmas for over thirty years.",
+   "shot": "medium",
+   "focus": "santa",
+   "stat": {
+    "text": "1931-64",
+    "sub": "Coke Santa ads"
+   }
+  },
+  {
+   "text": "His Santa became the one everyone pictures. But the red was already there.",
+   "shot": "close",
+   "focus": "santa",
+   "stat": null,
+   "actors": [
+    {
+     "id": "santa",
+     "expr": "happy"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Send this to the friend who says Santa is just a Coke ad.",
+   "shot": "medium",
+   "focus": "santa",
+   "actors": [
+    {
+     "id": "santa",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "1860s-1931",
+    "text": "SANTA WAS ALREADY RED",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

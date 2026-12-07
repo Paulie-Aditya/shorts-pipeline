@@ -1,0 +1,213 @@
+{
+ "id": "103_stonehenge_feasts",
+ "style": "history_shorts",
+ "title": "Stonehenge's Builders Threw Huge Midwinter Feasts #shorts",
+ "description": "Durrington Walls, a huge Late Neolithic settlement and henge about 3 km from Stonehenge, was used around 2500 BC, probably by the people who built Stonehenge. Excavations found tens of thousands of animal bones, mostly pigs. Studies of their teeth suggest many were about nine months old, born in spring and killed around midwinter, when Stonehenge's main axis points to the midwinter sunset. A 2019 isotope study led by Richard Madgwick (Cardiff University) of 131 pigs from four Late Neolithic sites found most were not raised locally; some came from areas such as West Wales and North East England, and some Durrington values suggest places as far away as Scotland.\n\nSources: Madgwick et al., \"Multi-isotope analysis reveals that feasts in the Stonehenge environs and across Wessex drew people and animals from throughout Britain\", Science Advances (2019); Cardiff University (2019); English Heritage, \"Stonehenge Midwinter Feasts\"; National Geographic.",
+ "tags": [
+  "stonehenge",
+  "durrington walls",
+  "neolithic",
+  "prehistory",
+  "ancient humans",
+  "winter solstice",
+  "britain",
+  "christmas",
+  "christmas history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Would you walk across Britain for this party? 👇",
+ "cast": {
+  "farmer": {
+   "skin": "#F0CFB0",
+   "hair": "long",
+   "hair_color": "#5A3A22",
+   "shirt": "#7A5A3A",
+   "pants": "#4A3A2A",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "farmer2": {
+   "skin": "#F2D3B8",
+   "hair": "long",
+   "hair_color": "#8A5A2A",
+   "shirt": "#7A6A4A",
+   "pants": "#4A3A2A",
+   "outfit": "tunic"
+  },
+  "pig": {
+   "type": "dog",
+   "skin": "#F0A8A8"
+  }
+ },
+ "lines": [
+  {
+   "text": "Four and a half thousand years ago, Stonehenge's builders threw giant *midwinter* feasts.",
+   "scene": "wheat_field",
+   "shot": "wide",
+   "move": "push",
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "cheer"
+   },
+   "stat": {
+    "text": "~2500 BC",
+    "sub": "Britain"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Close to Stonehenge is Durrington Walls, a huge settlement. Archaeologists found mountains of pig bones there.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": 0.5,
+   "crowd": null,
+   "stat": null,
+   "props": [
+    {
+     "type": "skull",
+     "id": "sk",
+     "x": 0.5,
+     "y": -100,
+     "scale": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Many pigs were about nine months old. Born in spring. Killed in midwinter.",
+   "shot": "close",
+   "focus": 0.5,
+   "stat": {
+    "text": "9 MONTHS",
+    "sub": "old"
+   }
+  },
+  {
+   "text": "That's when Stonehenge lines up with the setting sun.",
+   "scene": "mountain",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "sk",
+     "remove": true
+    }
+   ],
+   "stat": null,
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "And chemicals in pig bones from sites like this show most weren't raised nearby.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "sign",
+     "id": "s",
+     "x": 0.5,
+     "y": -300,
+     "scale": 0.7,
+     "text": "ISOTOPES:\nNOT LOCAL"
+    }
+   ]
+  },
+  {
+   "text": "Some came from Wales and northern England. Maybe even Scotland. Hundreds of miles away.",
+   "scene": "map",
+   "label": "@generic:Britain",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    },
+    {
+     "type": "pin",
+     "id": "p",
+     "x": 0.5,
+     "y": -420
+    }
+   ]
+  },
+  {
+   "text": "People walked their pigs across Britain, just to share them at the feast.",
+   "scene": "river",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "p",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.35,
+     "expr": "determined",
+     "act": "walk"
+    },
+    {
+     "id": "pig",
+     "x": 0.6,
+     "act": "walk"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "So one of Britain's oldest midwinter dinners was probably roast pork.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.38,
+     "expr": "happy",
+     "act": "eat"
+    },
+    {
+     "id": "farmer2",
+     "x": 0.65,
+     "expr": "happy",
+     "act": "eat"
+    },
+    {
+     "id": "pig",
+     "remove": true
+    }
+   ],
+   "props": [
+    {
+     "type": "meat",
+     "id": "m",
+     "x": 0.52,
+     "y": -150,
+     "scale": 0.6
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "NEAR STONEHENGE",
+    "text": "THE MIDWINTER FEAST",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

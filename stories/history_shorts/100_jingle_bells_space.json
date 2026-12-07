@@ -1,0 +1,201 @@
+{
+ "id": "100_jingle_bells_space",
+ "style": "history_shorts",
+ "title": "The First Song Played in Space Was Jingle Bells #shorts",
+ "description": "On 16 December 1965, during the Gemini 6A mission, astronauts Wally Schirra and Tom Stafford, who had just carried out the first crewed space rendezvous with Gemini 7, radioed Mission Control that they had spotted an unidentified object in a polar orbit, apparently with a pilot in a red suit. Then they played \"Jingle Bells\" on a small Hohner \"Little Lady\" harmonica and a set of sleigh bells they had smuggled aboard. Guinness World Records lists it as the first song played in space. The harmonica and bells are in the Smithsonian's National Air and Space Museum.\n\nSources: Smithsonian National Air and Space Museum, \"Harmonica, Gemini 6\" and \"Tom Stafford's Jingle Bells and Wally Schirra's Harmonica\" (2014); Guinness World Records, \"First song played in space\"; NASA.",
+ "tags": [
+  "gemini 6",
+  "jingle bells",
+  "nasa",
+  "space history",
+  "1965",
+  "christmas",
+  "christmas history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What song would you take to space? 👇",
+ "cast": {
+  "schirra": {
+   "skin": "#F2D3B8",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#F2F2F2",
+   "pants": "#E8E8E8",
+   "outfit": "uniform",
+   "trim": "#3A5A9A"
+  },
+  "stafford": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#C89A50",
+   "shirt": "#F2F2F2",
+   "pants": "#E8E8E8",
+   "outfit": "uniform",
+   "trim": "#3A5A9A"
+  },
+  "control": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "suit",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "The first song ever played in space was *Jingle Bells*.",
+   "scene": "title",
+   "label": " ",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "schirra",
+     "x": 0.38,
+     "expr": "happy",
+     "act": "float"
+    },
+    {
+     "id": "stafford",
+     "x": 0.62,
+     "expr": "happy",
+     "act": "float"
+    }
+   ],
+   "stat": {
+    "text": "1965",
+    "sub": "Gemini 6A"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "December 1965. Two astronauts on Gemini 6 had just flown right up close to another spacecraft.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "lower": "Wally Schirra and Tom Stafford"
+  },
+  {
+   "text": "Then they radioed Mission Control. They'd spotted an unknown object.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "control",
+     "x": 0.33,
+     "expr": "confused"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "sc",
+     "x": 0.72,
+     "y": -420,
+     "scale": 0.45,
+     "text": "GEMINI 6",
+     "screen": "#1A2A3A"
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "Flying north to south. In a polar orbit. And the pilot seemed to be wearing a red suit.",
+   "shot": "close",
+   "focus": "control",
+   "actors": [
+    {
+     "id": "control",
+     "expr": "shocked"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Then Wally Schirra pulled out a tiny harmonica. Tom Stafford shook a string of bells.",
+   "scene": "title",
+   "label": " ",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "schirra",
+     "x": 0.38,
+     "expr": "happy",
+     "act": "float"
+    },
+    {
+     "id": "stafford",
+     "x": 0.62,
+     "expr": "happy",
+     "act": "float"
+    }
+   ],
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "text": "They'd smuggled them on board. And they played Jingle Bells, live, from orbit.",
+   "shot": "wide",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "text": "Mission Control got the joke.",
+   "scene": "office_old",
+   "shot": "close",
+   "focus": "control",
+   "actors": [
+    {
+     "id": "control",
+     "x": 0.5,
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "The harmonica and bells are now in the Smithsonian.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "trophy",
+     "id": "t",
+     "x": 0.5,
+     "y": -150,
+     "scale": 0.7
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "GEMINI 6A, 1965",
+    "text": "JINGLE BELLS IN ORBIT",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

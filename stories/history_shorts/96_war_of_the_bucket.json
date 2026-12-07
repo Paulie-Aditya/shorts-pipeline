@@ -1,0 +1,229 @@
+{
+ "id": "96_war_of_the_bucket",
+ "style": "history_shorts",
+ "title": "Two Cities Went to War and the Winner Got a Bucket #shorts",
+ "description": "Modena and Bologna were long-standing rivals. Legend says that in 1325 Modenese soldiers raided Bologna and carried off a wooden bucket from a city well, and that the war followed. At the Battle of Zappolino (15 November 1325) a much smaller Modenese army defeated Bologna; estimates of the killed and wounded run from roughly 2,000 to 3,000. Historians think the real trigger was Modena's capture of the Bolognese fortress of Monteveglio that September, but the bucket story stuck. A wooden bucket is still kept in Modena (the original in the Palazzo Comunale, a copy in the Ghirlandina tower), and the episode inspired Alessandro Tassoni's 1622 mock-epic poem La secchia rapita (The Stolen Bucket).\n\nSources: HistoryNet, \"What We Learned from the Battle of Zappolino, 1325\"; Wikipedia, \"War of the Bucket\" and \"Battle of Zappolino\"; Comune di Modena.",
+ "tags": [
+  "war of the bucket",
+  "zappolino",
+  "modena",
+  "bologna",
+  "medieval italy",
+  "weird history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What's the dumbest thing a war was ever fought over? 👇",
+ "cast": {
+  "knight": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#8A8A8A",
+   "pants": "#5A5A5A",
+   "outfit": "uniform",
+   "trim": "#E5D24A",
+   "acc": [
+    "helmet"
+   ]
+  },
+  "knight2": {
+   "skin": "#F2D3B8",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#8A8A8A",
+   "pants": "#5A5A5A",
+   "outfit": "uniform",
+   "trim": "#C83A3A",
+   "acc": [
+    "helmet"
+   ],
+   "beard": "mustache"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1325, two Italian cities went to war. And the winner took home a *bucket*.",
+   "scene": "battlefield",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "knight",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "hold",
+     "hold": {
+      "type": "trash"
+     }
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Modena and Bologna had been enemies for years.",
+   "scene": "map",
+   "label": "@generic:Italy",
+   "props": [
+    {
+     "type": "pin",
+     "id": "p",
+     "x": 0.4,
+     "y": -420
+    },
+    {
+     "type": "pin",
+     "id": "p2",
+     "x": 0.62,
+     "y": -330
+    }
+   ]
+  },
+  {
+   "text": "The story goes that Modenese soldiers raided Bologna, and stole a wooden bucket from the town well.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "p",
+     "remove": true
+    },
+    {
+     "id": "p2",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "knight",
+     "x": 0.5,
+     "expr": "evil",
+     "act": "sneak",
+     "hold": {
+      "type": "trash"
+     }
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The armies met at Zappolino. Bologna had far more soldiers.",
+   "scene": "battlefield",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "knight",
+     "x": 0.3,
+     "expr": "determined",
+     "hold": null
+    },
+    {
+     "id": "knight2",
+     "x": 0.7,
+     "expr": "angry",
+     "act": "point"
+    }
+   ],
+   "crowd": {
+    "n": 4,
+    "expr": "angry",
+    "act": "idle"
+   }
+  },
+  {
+   "text": "Modena won anyway. Thousands were killed or wounded.",
+   "shot": "medium",
+   "focus": 0.5,
+   "crowd": null,
+   "actors": [
+    {
+     "id": "knight2",
+     "expr": "terrified"
+    }
+   ],
+   "stat": {
+    "text": "2,000+",
+    "sub": "killed or wounded"
+   },
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "Historians say the real cause was probably a captured castle. Not a bucket.",
+   "scene": "palace",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "knight2",
+     "remove": true
+    },
+    {
+     "id": "knight",
+     "x": 0.5,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "But Modena kept the bucket anyway.",
+   "shot": "close",
+   "focus": "knight",
+   "actors": [
+    {
+     "id": "knight",
+     "expr": "smug",
+     "act": "hold",
+     "hold": {
+      "type": "trash"
+     }
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Almost seven hundred years later, it's still in the city. You can go and see it.",
+   "scene": "museum",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "knight",
+     "remove": true
+    }
+   ],
+   "props": [
+    {
+     "type": "trash",
+     "id": "b",
+     "x": 0.5,
+     "y": -100,
+     "scale": 0.8
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ITALY, 1325",
+    "text": "THE STOLEN BUCKET",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

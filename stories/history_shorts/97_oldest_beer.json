@@ -1,0 +1,181 @@
+{
+ "id": "97_oldest_beer",
+ "style": "history_shorts",
+ "title": "Humans Were Brewing Beer Before They Were Farming #shorts",
+ "description": "In 2018, a team led by Li Liu of Stanford University reported residues in stone mortars cut into the floor of Raqefet Cave, near Haifa in Israel, used by Natufian hunter-gatherers about 13,700-11,700 years ago. Starch granules showed signs of malting, mashing and fermenting, and plant traces included wheat or barley, oats, legumes and flax fibres. The team calls it the earliest archaeological evidence of cereal-based beer, a thin gruel-like brew, made thousands of years before domesticated grain in the region. Raqefet was a burial site, so the beer may have been for feasts honouring the dead. Other researchers have questioned the evidence, and the team has responded.\n\nSources: Liu et al., \"Fermented beverage and food storage in 13,000 y-old stone mortars at Raqefet Cave, Israel\", Journal of Archaeological Science: Reports (2018); Stanford News (2018); Smithsonian Magazine; Archaeology magazine.",
+ "tags": [
+  "oldest beer",
+  "raqefet cave",
+  "natufian",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "israel",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Beer or bread, which do you think came first? 👇",
+ "cast": {
+  "brewer": {
+   "skin": "#C8A080",
+   "hair": "long",
+   "hair_color": "#2A1A12",
+   "shirt": "#7A5A3A",
+   "pants": "#5A4A3A",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "brewer2": {
+   "skin": "#C8A080",
+   "hair": "long",
+   "hair_color": "#2A1A12",
+   "shirt": "#8A6A4A",
+   "pants": "#5A4A3A",
+   "outfit": "tunic"
+  }
+ },
+ "lines": [
+  {
+   "text": "People were brewing beer thirteen thousand years ago. Before anyone was *farming*.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "brewer",
+     "x": 0.4,
+     "expr": "happy",
+     "act": "cheer"
+    },
+    {
+     "id": "brewer2",
+     "x": 0.65,
+     "expr": "happy"
+    }
+   ],
+   "stat": {
+    "text": "13,000",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In Raqefet Cave, in Israel, scientists studied stone bowls carved right into the cave floor.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null
+  },
+  {
+   "text": "Inside were tiny traces of starch. Wheat or barley, oats, and other wild plants.",
+   "shot": "close",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "sign",
+     "id": "s",
+     "x": 0.5,
+     "y": -300,
+     "scale": 0.7,
+     "text": "WHEAT/BARLEY\nOATS\nLEGUMES"
+    }
+   ]
+  },
+  {
+   "text": "The grain had been sprouted, mashed and fermented. A thin, porridge-like beer.",
+   "scene": "cave",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "brewer",
+     "x": 0.4,
+     "expr": "determined",
+     "act": "reach"
+    },
+    {
+     "id": "brewer2",
+     "x": 0.65,
+     "expr": "happy"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "That's thousands of years before people in the region grew crops.",
+   "shot": "wide",
+   "stat": {
+    "text": "~4,000",
+    "sub": "years before farming"
+   }
+  },
+  {
+   "text": "The cave was a graveyard. The beer may have been for feasts honouring the dead.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "brewer",
+     "expr": "sad"
+    },
+    {
+     "id": "brewer2",
+     "expr": "sad"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Not every scientist agrees with the evidence. But if it holds up, it's the oldest beer we know of.",
+   "shot": "close",
+   "focus": "brewer",
+   "actors": [
+    {
+     "id": "brewer",
+     "expr": "smug",
+     "act": "eat"
+    }
+   ]
+  },
+  {
+   "text": "Some even wonder if wanting beer helped push people into farming.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "brewer",
+     "expr": "laughing"
+    },
+    {
+     "id": "brewer2",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "RAQEFET CAVE, ISRAEL",
+    "text": "13,000-YEAR-OLD BEER",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

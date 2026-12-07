@@ -1,0 +1,168 @@
+{
+ "id": "95_viking_hygiene",
+ "style": "history_shorts",
+ "title": "Vikings Were Cleaner Than You Think #shorts",
+ "description": "Viking-age graves and settlements across Scandinavia and the British Isles have turned up large numbers of combs (often of antler or bone), plus tweezers, razors and small ear spoons for cleaning out earwax. Saturday was the washing day: the Old Norse laugardagr means \"bath day\", and Icelandic still calls Saturday laugardagur. A later English chronicle attributed to John of Wallingford complained that Danes won the favour of English women because they combed their hair, bathed on Saturdays and changed their clothes often.\n\nSources: World History Encyclopedia, \"Viking Hygiene, Clothing, & Jewelry\"; National Museum of Denmark; Medievalists.net, \"Medieval Grooming Tools\"; Judith Jesch, \"Women in the Viking Age\" (1991).",
+ "tags": [
+  "vikings",
+  "viking hygiene",
+  "norse",
+  "history myths",
+  "medieval",
+  "scandinavia",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Which history myth did movies teach you? 👇",
+ "cast": {
+  "viking": {
+   "skin": "#F2D3B8",
+   "hair": "long",
+   "hair_color": "#C89A50",
+   "shirt": "#4A5A6A",
+   "pants": "#4A3A2A",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "monk": {
+   "skin": "#F0CFB0",
+   "hair": "bald",
+   "hair_color": "#5A3A22",
+   "shirt": "#5A4A3A",
+   "pants": "#5A4A3A",
+   "outfit": "robe"
+  }
+ },
+ "lines": [
+  {
+   "text": "Vikings were a lot *cleaner* than you think.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "viking",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "Movies show them filthy, with greasy, matted hair. Archaeologists keep finding something else.",
+   "shot": "medium",
+   "focus": "viking"
+  },
+  {
+   "text": "Combs. Tweezers. Razors. Even tiny spoons for cleaning out your ears.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "sign",
+     "id": "s",
+     "x": 0.5,
+     "y": -300,
+     "scale": 0.7,
+     "text": "COMB\nTWEEZERS\nEAR SPOON"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Combs turn up so often that many Vikings seem to have carried one everywhere.",
+   "shot": "close",
+   "focus": 0.5
+  },
+  {
+   "text": "And Saturday was bath day. In Iceland, Saturday is still called laugardagur. Washing day.",
+   "scene": "river",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "viking",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "wave"
+    }
+   ],
+   "stat": {
+    "text": "LAUGARDAGUR",
+    "sub": "Saturday = washing day"
+   }
+  },
+  {
+   "text": "A later English chronicle even complained about it.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "monk",
+   "stat": null,
+   "actors": [
+    {
+     "id": "viking",
+     "remove": true
+    },
+    {
+     "id": "monk",
+     "x": 0.5,
+     "expr": "angry"
+    }
+   ]
+  },
+  {
+   "text": "Danish men, it said, won over English women by combing their hair and bathing every Saturday.",
+   "shot": "close",
+   "focus": "monk",
+   "actors": [
+    {
+     "id": "monk",
+     "expr": "angry"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Send this to the friend who thinks a Viking would be the smelliest person in the room.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": "viking",
+   "actors": [
+    {
+     "id": "monk",
+     "remove": true
+    },
+    {
+     "id": "viking",
+     "x": 0.5,
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "SCANDINAVIA",
+    "text": "SATURDAY IS BATH DAY",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}
