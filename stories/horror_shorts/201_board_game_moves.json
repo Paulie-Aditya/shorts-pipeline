@@ -1,0 +1,209 @@
+{
+ "id": "201_board_game_moves",
+ "style": "horror_shorts",
+ "title": "If the Board Game Pieces Move Overnight... DON'T TAKE YOUR TURN #shorts",
+ "description": "We left our game of checkers half finished on the kitchen table. In the morning, one piece had moved. A black piece. Nobody played black. And it was our turn.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the board game pieces move overnight... don't take your turn.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit"
+    },
+    {
+     "id": "sis",
+     "x": 0.65,
+     "expr": "confused",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "id": "tb",
+     "x": 0.5,
+     "scale": 0.9,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE GAME MOVES OVERNIGHT",
+    "text": "DON'T PLAY BACK",
+    "red": "PLAY BACK",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Lily and I left a game of checkers half finished on the kitchen table.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "In the morning, one piece had moved. A black piece. We were both playing red.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.55,
+   "sfx": [
+    "tick",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it plays to win. Take your turn, and the stakes are whatever it's playing for.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily thought it was funny. She moved a red piece, and jumped one of its black ones.",
+   "shot": "medium",
+   "focus": "sis",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "smug",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "The next morning, black had jumped two of ours. And Lily's goldfish was floating.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Every move it took, something in the house went missing. Or died.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Last night, there were only two red pieces left. Lily's, and mine.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.7,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "And this morning, there was only one. Lily's chair was empty. And something was sitting in it, waiting for my move.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "sis",
+     "remove": true
+    },
+    {
+     "id": "it",
+     "x": 0.65,
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if the board game moves overnight...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.65,
+     "expr": "confused",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "id": "tb",
+     "x": 0.5,
+     "scale": 0.9,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE GAME MOVES OVERNIGHT",
+    "text": "DON'T PLAY BACK",
+    "red": "PLAY BACK",
+    "pos": "top"
+   }
+  }
+ ]
+}

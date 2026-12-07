@@ -1,0 +1,234 @@
+{
+ "id": "199_motion_light",
+ "style": "horror_shorts",
+ "title": "If the Motion Light Turns On at the Same Time Every Night... DON'T LOOK OUT THE WINDOW #shorts",
+ "description": "The motion light over our garage clicks on every night at 2:14 AM. Nobody's ever there. Last night I counted how long it stayed on. Long enough for someone to walk from the street to our front door.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the motion light turns on at the same time every night... don't look out the window.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared",
+     "act": "sit",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE LIGHT TURNS ON AT 2:14",
+    "text": "DON'T LOOK OUT",
+    "red": "LOOK OUT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "The motion light over our garage turns on every night at two fourteen AM.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "cl",
+     "x": 0.7,
+     "y": -470,
+     "scale": 0.4,
+     "text": "2:14 AM",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "Nobody's ever out there. No cats. No wind. Just the light.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule: it's checking if you're awake. The light is for you. If you look, it knows which window is yours.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Last night, I looked. The driveway was empty. But there were footprints in the snow.",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.65,
+   "props": [],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Coming from the street. Stopping right under my window.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Tonight, the light came on at two fourteen. Then the light in the hallway came on.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "Then the bathroom light. Then the one right outside my door.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "sfx": [
+    "footsteps",
+    "whisper"
+   ]
+  },
+  {
+   "text": "Then my bedside lamp clicked on. And it was already sitting on the end of my bed.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "bedroom",
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.45,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.62,
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if the motion light turns on every night...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared",
+     "act": "sit",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE LIGHT TURNS ON AT 2:14",
+    "text": "DON'T LOOK OUT",
+    "red": "LOOK OUT",
+    "pos": "top"
+   }
+  }
+ ]
+}

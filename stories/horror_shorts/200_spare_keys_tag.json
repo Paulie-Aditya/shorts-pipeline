@@ -1,0 +1,226 @@
+{
+ "id": "200_spare_keys_tag",
+ "style": "horror_shorts",
+ "title": "If You Find Spare Keys Labeled 'For When They're Gone'... DON'T USE THEM #shorts",
+ "description": "In the back of Mom's drawer I found a set of keys I'd never seen. The tag said: for when they're gone. They didn't open our front door. They opened the basement door that's always locked.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If you find spare keys labeled 'for when they're gone'... don't use them.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "kt",
+     "x": 0.66,
+     "y": -440,
+     "scale": 0.42,
+     "text": "FOR WHEN\nTHEY'RE GONE",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE KEYS SAY 'WHEN THEY'RE GONE'",
+    "text": "DON'T USE THEM",
+    "red": "USE THEM",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "At the back of Mom's kitchen drawer, I found keys I'd never seen.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "rattle"
+   ]
+  },
+  {
+   "text": "The tag said: for when they're gone.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.55,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Who's they? Mom and Dad? Me and Lily?",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "kt",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule: these keys are for whoever is left. Use them while everyone is still here, and the house has to make room.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "They opened the basement storage room. The one that's always locked.",
+   "scene": "basement",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "nervous",
+     "act": "reach"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "Inside were four beds. Made up neatly. Each with a name card. Ours.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.7,
+   "props": [
+    {
+     "type": "screen",
+     "id": "nc",
+     "x": 0.62,
+     "y": -440,
+     "scale": 0.42,
+     "text": "MOM  DAD\nSAM  LILY",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Behind me, Mom said quietly: you weren't supposed to find those yet.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.7,
+   "props": [
+    {
+     "id": "nc",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.75,
+     "expr": "blank",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Then she locked the door. From the outside. And one of the beds wasn't empty anymore.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "mom",
+     "remove": true
+    },
+    {
+     "id": "it",
+     "x": 0.68,
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if you find keys for when they're gone...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "kt",
+     "x": 0.66,
+     "y": -440,
+     "scale": 0.42,
+     "text": "FOR WHEN\nTHEY'RE GONE",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE KEYS SAY 'WHEN THEY'RE GONE'",
+    "text": "DON'T USE THEM",
+    "red": "USE THEM",
+    "pos": "top"
+   }
+  }
+ ]
+}

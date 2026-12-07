@@ -1,0 +1,272 @@
+{
+ "id": "202_delivery_extra_order",
+ "style": "horror_shorts",
+ "title": "If the Delivery Driver Asks About the Order for Upstairs... DON'T TAKE IT UP #shorts",
+ "description": "We ordered pizza. The driver handed Dad two boxes and said: and this one's for the girl upstairs. She ordered it herself. Lily was at the table. And nobody else was home.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "driver": {
+   "skin": "#FFFFFF",
+   "hair": "cap",
+   "hair_color": "#BDBDBD",
+   "shirt": "#E0E0E0",
+   "pants": "#C8C8C8",
+   "voice": "am_echo"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the delivery driver asks about the order for upstairs... don't take it up.",
+   "scene": "front_door",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.4,
+     "expr": "happy"
+    },
+    {
+     "id": "driver",
+     "x": 0.75,
+     "expr": "happy",
+     "act": "hold",
+     "hold": {
+      "type": "pizza"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.62,
+     "scale": 1.65,
+     "open": 1,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "card": {
+    "top": "IF THERE'S AN ORDER FOR UPSTAIRS",
+    "text": "DON'T TAKE IT UP",
+    "red": "TAKE IT UP",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "We ordered pizza. The driver handed Dad our box. Then a second one.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "doorbell"
+   ]
+  },
+  {
+   "text": "And this one's for the girl upstairs. She ordered it herself. Paid in coins.",
+   "shot": "close",
+   "focus": "driver",
+   "dark": 0.55,
+   "sfx": [
+    "cash"
+   ],
+   "who": "driver"
+  },
+  {
+   "text": "Lily was at the kitchen table. Nobody else was home.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it lives in the rooms nobody uses. Feed it once, and it starts ordering for itself.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad laughed it off, and carried the box up to the spare room.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "props": [],
+   "actors": [
+    {
+     "id": "driver",
+     "remove": true
+    },
+    {
+     "id": "dad",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "hold",
+     "hold": {
+      "type": "pizza"
+     }
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "When he came back down, the box was empty. And coins covered the spare room floor.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "terrified",
+     "act": "idle",
+     "hold": null
+    }
+   ],
+   "sfx": [
+    "cash",
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Now there's a delivery every night. Always for the girl upstairs.",
+   "scene": "front_door",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.62,
+     "scale": 1.65,
+     "open": 1,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "doorbell"
+   ]
+  },
+  {
+   "text": "Last night, the order said: one for me, and one for my new sister. Lily's bed was empty.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "bedroom",
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.4,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.68,
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the driver has an order for upstairs...",
+   "scene": "front_door",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.4,
+     "expr": "happy",
+     "silent_enter": true
+    },
+    {
+     "id": "driver",
+     "x": 0.75,
+     "expr": "happy",
+     "act": "hold",
+     "hold": {
+      "type": "pizza"
+     },
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.62,
+     "scale": 1.65,
+     "open": 1,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE'S AN ORDER FOR UPSTAIRS",
+    "text": "DON'T TAKE IT UP",
+    "red": "TAKE IT UP",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "id": "204_kitchen_timer",
+ "style": "horror_shorts",
+ "title": "If the Kitchen Timer Starts Counting Down on Its Own... DON'T RESET IT #shorts",
+ "description": "The old wind-up timer on our kitchen counter started ticking at midnight. Nobody touched it. It was set to 60 minutes. Mom said whatever you do, don't reset it.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the kitchen timer starts counting down on its own... don't reset it.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "tm",
+     "x": 0.66,
+     "y": -440,
+     "scale": 0.45,
+     "text": "60:00",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE TIMER STARTS ON ITS OWN",
+    "text": "DON'T RESET IT",
+    "red": "RESET IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "The old timer on our kitchen counter started ticking at midnight. Nobody touched it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "sfx": [
+    "tick",
+    "tick"
+   ]
+  },
+  {
+   "text": "It was set to sixty minutes.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.55,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it's counting how long something has to wait. Reset it, and it doesn't wait. It just comes.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Mom ran downstairs, white-faced. Her grandmother's house had a timer like this one.",
+   "shot": "medium",
+   "focus": "mom",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.68,
+     "expr": "terrified",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Leave it alone. When it rings, we'll be ready. Don't touch it.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.65,
+   "who": "mom"
+  },
+  {
+   "text": "But Dad was half asleep. He thought the ticking was annoying. He reached over and turned it back to zero.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.45,
+     "expr": "sleepy",
+     "act": "reach",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "tm",
+     "x": 0.66,
+     "y": -440,
+     "scale": 0.45,
+     "text": "0:00",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "It rang. Once. Then the whole house went quiet.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.7,
+   "props": [
+    {
+     "id": "tm",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "bell",
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "And someone knocked on the kitchen window. Fifty-nine minutes early.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.78,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.45,
+     "expr": "terrified",
+     "act": "idle"
+    },
+    {
+     "id": "mom",
+     "x": 0.68,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the kitchen timer starts on its own...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "tm",
+     "x": 0.66,
+     "y": -440,
+     "scale": 0.45,
+     "text": "60:00",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE TIMER STARTS ON ITS OWN",
+    "text": "DON'T RESET IT",
+    "red": "RESET IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

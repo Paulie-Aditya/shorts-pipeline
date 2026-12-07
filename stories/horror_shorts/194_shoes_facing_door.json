@@ -1,0 +1,236 @@
+{
+ "id": "194_shoes_facing_door",
+ "style": "horror_shorts",
+ "title": "If All the Shoes Are Facing the Door in the Morning... DON'T PUT YOURS ON #shorts",
+ "description": "We kick our shoes off in a pile by the door. This morning, every pair was lined up neatly. Toes pointing at the door. Like they were ready to leave. And one pair was still warm.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "dad2": {
+   "skin": "#FFFFFF",
+   "hair": "short",
+   "hair_color": "#9E9E9E",
+   "shirt": "#E6E6E6",
+   "pants": "#D0D0D0",
+   "voice": "am_michael"
+  }
+ },
+ "lines": [
+  {
+   "text": "If all the shoes are facing the door in the morning... don't put yours on.",
+   "scene": "front_door",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.75,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "card": {
+    "top": "IF THE SHOES FACE THE DOOR",
+    "text": "DON'T PUT THEM ON",
+    "red": "PUT THEM ON",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "We kick our shoes off in a big pile by the door. Every night.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "This morning, every pair was lined up neatly. Toes pointing at the door.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.55,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Like they were ready to leave. And one pair was still warm.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: something walks the family out at night, one at a time. The warm shoes belong to whoever it's taking next.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "They were Dad's shoes. He laughed, and put them on for work.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.55,
+     "expr": "happy",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "He didn't come home that night. His car was in the driveway. Engine still running.",
+   "scene": "outside",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "props": [],
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "rattle"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "The next morning, the shoes were lined up again. Facing the door. Another pair, warm.",
+   "scene": "front_door",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.7,
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.75,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Mine. And Dad was standing outside, holding the door open for me.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.75,
+     "scale": 1.65,
+     "open": 1,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad2",
+     "x": 0.78,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if every shoe is facing the door...",
+   "scene": "front_door",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.75,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE SHOES FACE THE DOOR",
+    "text": "DON'T PUT THEM ON",
+    "red": "PUT THEM ON",
+    "pos": "top"
+   }
+  }
+ ]
+}

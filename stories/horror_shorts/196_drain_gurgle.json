@@ -1,0 +1,200 @@
+{
+ "id": "196_drain_gurgle",
+ "style": "horror_shorts",
+ "title": "If the Bathtub Drain Gurgles Your Name... DON'T ANSWER IT #shorts",
+ "description": "Our bathtub drains really slowly. Last night, as the water went down, the gurgling sounded like words. It sounded like my name. Sam. Sam. Come down.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the bathtub drain gurgles your name... don't answer it.",
+   "scene": "bathroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "card": {
+    "top": "IF THE DRAIN SAYS YOUR NAME",
+    "text": "DON'T ANSWER",
+    "red": "ANSWER",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Our bathtub drains really slowly. It gurgles the whole time.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Last night, the gurgling sounded like words. Like my name.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "whisper",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Sam. Sam. Come down.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.7,
+   "red": 0.2,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Rule: it lives in the pipes, and it learns names from the house. Answer it, and it knows which pipe leads to you.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily thought I was making it up. So she leaned over the drain and said: who's there?",
+   "shot": "medium",
+   "focus": "sis",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.6,
+     "expr": "smug",
+     "act": "kneel",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The gurgling stopped. Then the water started coming back up. Black and cold.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Now every drain in the house gurgles at night. The kitchen sink. The shower. Lily's room has none.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "sis",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "So it came up through the radiator instead. And it's still saying her name.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "bedroom",
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.4,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.72,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.4,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if the drain gurgles your name...",
+   "scene": "bathroom",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE DRAIN SAYS YOUR NAME",
+    "text": "DON'T ANSWER",
+    "red": "ANSWER",
+    "pos": "top"
+   }
+  }
+ ]
+}

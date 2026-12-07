@@ -1,0 +1,251 @@
+{
+ "id": "193_ice_cream_truck_winter",
+ "style": "horror_shorts",
+ "title": "If You Hear the Ice Cream Truck in January... DON'T GO OUTSIDE #shorts",
+ "description": "It was minus ten, with snow up to the fence. At midnight, we heard the ice cream truck song. Slow. Coming down our street. Ice cream trucks don't come in January.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If you hear the ice cream truck in January... don't go outside.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE ICE CREAM TRUCK COMES IN JANUARY",
+    "text": "DON'T GO OUT",
+    "red": "GO OUT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "It was minus ten outside. Snow up to the fence.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "At midnight, I heard the ice cream truck song. Slow. Coming down our street.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "bell",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it only comes in winter, when nobody should be out. It doesn't sell anything. It collects.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "It stopped right outside our house. The song kept playing. Slower and slower.",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.65,
+   "props": [],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "bell",
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Then Lily's bedroom door opened. I heard her feet on the stairs.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "It's okay. He said I can have any flavour.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.7,
+   "red": 0.2,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.7,
+     "expr": "blank",
+     "look": "camera",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ],
+   "who": "sis"
+  },
+  {
+   "text": "I grabbed her arm before she reached the door. The song stopped.",
+   "scene": "front_door",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.78,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    },
+    {
+     "id": "sis",
+     "x": 0.55,
+     "expr": "sleepy"
+    }
+   ],
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "And the ice cream man knocked. Three times. He said: I'll take the other one, then.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.78,
+     "scale": 1.65,
+     "open": 1,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.82,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.55,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if you hear the ice cream truck in January...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE ICE CREAM TRUCK COMES IN JANUARY",
+    "text": "DON'T GO OUT",
+    "red": "GO OUT",
+    "pos": "top"
+   }
+  }
+ ]
+}

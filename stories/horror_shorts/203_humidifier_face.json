@@ -1,0 +1,230 @@
+{
+ "id": "203_humidifier_face",
+ "style": "horror_shorts",
+ "title": "If the Humidifier Mist Makes a Face at Night... DON'T BREATHE IT IN #shorts",
+ "description": "In winter, Mom puts a humidifier in my room. The mist rises in a soft white column. Last night, it twisted into a face. It opened its mouth. And breathed out.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "mom2": {
+   "skin": "#FFFFFF",
+   "hair": "bob",
+   "hair_color": "#BDBDBD",
+   "shirt": "#EEEEEE",
+   "outfit": "dress",
+   "pants": "#E0E0E0",
+   "voice": "af_nicole"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the humidifier mist makes a face at night... don't breathe it in.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "lamp",
+     "id": "hm",
+     "x": 0.72,
+     "scale": 0.55,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE MIST MAKES A FACE",
+    "text": "DON'T BREATHE IT",
+    "red": "BREATHE IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "In winter, Mom puts a humidifier in my room. It makes a soft white mist all night.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Last night, the mist twisted into a face. It opened its mouth.",
+   "shot": "close",
+   "focus": 0.72,
+   "dark": 0.6,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "And breathed out. Toward me.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "whisper",
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: it's made of breath. Breathe it in, and it gets to breathe out of you.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I held my breath, pulled the covers over my head, and waited.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "act": "lie"
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "In the morning, Mom came in to wake me. She'd turned the humidifier up to high. The room was white with mist.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "happy",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "She took a deep breath, and smiled. And for a second, her breath was a different face.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "blank",
+     "look": "camera"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Mom said: good morning, sweetheart. In a voice I'd heard coming out of the mist.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "mom",
+     "remove": true
+    },
+    {
+     "id": "mom2",
+     "x": 0.62,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if the humidifier mist makes a face...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "lamp",
+     "id": "hm",
+     "x": 0.72,
+     "scale": 0.55,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE MIST MAKES A FACE",
+    "text": "DON'T BREATHE IT",
+    "red": "BREATHE IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "id": "195_door_scratches_inside",
+ "style": "horror_shorts",
+ "title": "If There Are New Scratches on the Inside of Your Bedroom Door... DON'T LOCK IT AT NIGHT #shorts",
+ "description": "My bedroom door has scratches on the inside. Low down, like a small kid or a dog. We don't have a dog. Every morning there are more. And I lock my door at night.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If there are new scratches on the inside of your bedroom door... don't lock it at night.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "kneel"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.65,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF YOUR DOOR IS SCRATCHED INSIDE",
+    "text": "DON'T LOCK IT",
+    "red": "LOCK IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "My bedroom door has scratches on the inside. Low down. Like a small kid made them.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "Every morning, there are more. And I lock my door at night.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared",
+     "act": "idle"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "So whatever made them was locked in here. With me.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: it isn't trying to get in. It's trying to get out. Lock it in, and it stops trying the door.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I set up my phone to record all night. And locked the door like always.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.65,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "rc",
+     "x": 0.8,
+     "y": -480,
+     "scale": 0.35,
+     "text": "REC",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "Three AM. Something crawled out from under my bed, and went to the door.",
+   "shot": "close",
+   "focus": 0.65,
+   "dark": 0.7,
+   "sfx": [
+    "scratch",
+    "scratch"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "It scratched for an hour. Then it gave up. Turned around. And looked at the bed.",
+   "shot": "close",
+   "focus": 0.65,
+   "dark": 0.75,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "The video ends with it climbing into bed next to me. And me, asleep, moving over to make room.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.65,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "id": "rc",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.65,
+     "expr": "sleepy",
+     "act": "lie"
+    },
+    {
+     "id": "it",
+     "x": 0.4,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "So if your door is scratched on the inside...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "kneel",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.65,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF YOUR DOOR IS SCRATCHED INSIDE",
+    "text": "DON'T LOCK IT",
+    "red": "LOCK IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

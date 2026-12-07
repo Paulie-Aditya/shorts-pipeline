@@ -1,0 +1,219 @@
+{
+ "id": "198_dinner_chewing",
+ "style": "horror_shorts",
+ "title": "If You Hear Chewing Under the Table at Dinner... DON'T DROP ANY FOOD #shorts",
+ "description": "At dinner, I heard chewing under the table. Wet, slow chewing. Our dog was asleep in the other room. Everyone's mouths were empty.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If you hear chewing under the table at dinner... don't drop any food.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.65,
+     "expr": "happy",
+     "act": "sit"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "happy",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "id": "tb",
+     "x": 0.5,
+     "scale": 0.9,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF SOMETHING CHEWS UNDER THE TABLE",
+    "text": "DON'T DROP FOOD",
+    "red": "DROP FOOD",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "At dinner last night, I heard chewing under the table. Wet. Slow.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "splat"
+   ]
+  },
+  {
+   "text": "Our dog was asleep in the other room. Everyone's mouths were empty.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it eats what falls. Feed it, and it remembers whose hand the food came from.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad laughed, and dropped a piece of chicken under the table. On purpose.",
+   "shot": "medium",
+   "focus": "dad",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "Something took it. Fast. And then the chewing got louder.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "splat",
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Now, every night, Dad's plate is empty before he's touched it. And he keeps getting thinner.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "sad"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Last night I looked under the table. Dad's feet were there. And something was holding his ankle.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.7,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "It looked up at me and smiled with Dad's face. It said: he's almost finished.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.72,
+     "expr": "sleepy",
+     "act": "sit"
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if something is chewing under the table...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.65,
+     "expr": "happy",
+     "act": "sit",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "happy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "id": "tb",
+     "x": 0.5,
+     "scale": 0.9,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF SOMETHING CHEWS UNDER THE TABLE",
+    "text": "DON'T DROP FOOD",
+    "red": "DROP FOOD",
+    "pos": "top"
+   }
+  }
+ ]
+}

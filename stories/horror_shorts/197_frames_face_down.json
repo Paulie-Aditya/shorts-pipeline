@@ -1,0 +1,234 @@
+{
+ "id": "197_frames_face_down",
+ "style": "horror_shorts",
+ "title": "If Every Family Photo Is Face Down in the Morning... DON'T TURN THEM BACK UP #shorts",
+ "description": "This morning every family photo in our house was lying face down. The hallway, the mantel, my nightstand. All of them. Except one. A photo of a family I've never seen.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "mom2": {
+   "skin": "#FFFFFF",
+   "hair": "bob",
+   "hair_color": "#BDBDBD",
+   "shirt": "#EEEEEE",
+   "outfit": "dress",
+   "pants": "#E0E0E0",
+   "voice": "af_nicole"
+  }
+ },
+ "lines": [
+  {
+   "text": "If every family photo is face down in the morning... don't turn them back up.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "card": {
+    "top": "IF THE PHOTOS ARE FACE DOWN",
+    "text": "DON'T TURN THEM UP",
+    "red": "TURN THEM UP",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "This morning, every family photo in our house was face down.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "The hallway. The mantel. My nightstand. All of them.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Except one, on the mantel. A family I'd never seen. Standing in our living room.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "screen",
+     "id": "fr",
+     "x": 0.62,
+     "y": -440,
+     "scale": 0.42,
+     "text": "[NEW FAMILY]\nOUR HOUSE",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: they're turned down so the house can't see us. It's choosing who lives here now.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Mom turned every photo back up. She said we're not scared of a prank.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "fr",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.65,
+     "expr": "angry",
+     "act": "reach",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "That night, the new family's photo had moved. To the hallway. Closer to our rooms.",
+   "scene": "hallway",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.7,
+   "props": [
+    {
+     "type": "screen",
+     "id": "fr",
+     "x": 0.5,
+     "y": -440,
+     "scale": 0.42,
+     "text": "[NEW FAMILY]\nOUR HALLWAY",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "The next morning, it was on my nightstand. They were standing in my room.",
+   "scene": "bedroom",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.7,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "fr",
+     "x": 0.62,
+     "y": -440,
+     "scale": 0.42,
+     "text": "[NEW FAMILY]\nMY ROOM",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "And in the photo of our family, there's a gap where I used to stand.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "scene": "living_room",
+   "props": [
+    {
+     "id": "fr",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom2",
+     "x": 0.62,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if all the family photos are face down...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE PHOTOS ARE FACE DOWN",
+    "text": "DON'T TURN THEM UP",
+    "red": "TURN THEM UP",
+    "pos": "top"
+   }
+  }
+ ]
+}
