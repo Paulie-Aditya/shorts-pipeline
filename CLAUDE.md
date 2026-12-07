@@ -89,6 +89,9 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   mean ~860 vs ~740, median ~980 vs ~830, likes/view 2.2% vs 2.0%. So 61-72 all open on the scene. 45 third name
   (3,350 views) is the channel's best; 61 is its sequel. 61-72 = family acting wrong at night plus counts off by one
   (calendar, dollhouse, chore chart, family chat, location app, doorbell camera). 53/54/57 dipped to ~200-300.
+  **7 Dec:** the queue ran dry on 2 Dec (and the token had expired), so 73-237 were written in one go to fill 3 a day
+  until 31 Jan 2027 (all on the `horror-videos` release): Christmas, New Year, then winter in the family home. Write the
+  next batch (238+) before ~30 Jan; check `ls stories/horror_shorts/` so a premise isn't repeated.
 - **horror long-form / Rules After Dark** (user, 14 Nov: shorts pull people in, long-form earns). **PAUSED 20 Nov** (user):
   the long-forms got 4-39 views, so no schedule or timer job until a Short breaks out; the workflows run by hand only. Was: one 8-12 min video a
   week, Saturday 19:00 IST (`publish-horror-long.yml`, `--channel horror_long`, same sign-in as the shorts). Must run
@@ -138,6 +141,16 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   footprints), myth (iron maiden, Salem burnings, Franklin's turkey) and classic (Timothy Dexter, Pig War,
   Tambora/Frankenstein). Cher Ami was dropped: the Lost Battalion link is disputed. Myths used now also include
   the iron maiden, Salem burnings and Franklin's turkey.
+  **7 Dec:** 57-221 were written in one go to fill 3 a day until 31 Jan 2027 (all on `history-videos`), still split
+  prehistory / myth / classic. Myths used now also include Viking hygiene and skull cups, gladiators (survival,
+  thumbs down), Coca-Cola Santa, Xmas, candy canes, Boxing Day, lemmings, Cleopatra, ninjas, Marco Polo's pasta,
+  Crapper, the Great Wall from space, Shackleton's ad, Salieri, Auld Lang Syne, Y2K, pyramid slaves, frozen Disney,
+  Mussolini's trains, painted Greek statues, Vikings before Columbus, Galileo's dungeon, Edison's bulb, buried
+  treasure, Ford's car, medieval water, Mozart's Twinkle, Cinco de Mayo, Betsy Ross, knights and cranes, fortune
+  cookies, plague doctors, Victorian post-mortem photos, chastity belts, Pilgrim buckles, the cherry tree, the
+  Sphinx's nose, Franklin's kite, Spartan babies, et tu Brute and the Gettysburg envelope. Write 222+ before ~30 Jan.
+  More gotchas: a `bird` renders as a big ostrich-like bird (no eagles), there is no rabbit (the `cat` breed reads
+  as a cat), dark beards on dark skin read as masks, and `act="lie"` gets cropped (use `sit`).
 - Profile pictures: `assets/branding/*_profile.png` (made by `assets/branding/pfp.py`); uploaded by hand in
   YouTube Studio (the API can't set them).
 - Vary every episode (premise, scenes, structure) because YouTube demonetises near-identical
