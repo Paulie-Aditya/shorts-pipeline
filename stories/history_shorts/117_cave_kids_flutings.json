@@ -1,0 +1,190 @@
+{
+ "id": "117_cave_kids_flutings",
+ "style": "history_shorts",
+ "title": "Ice Age Kids Drew on Cave Ceilings #shorts",
+ "description": "In Rouffignac Cave in the Dordogne, France, known for its 13,000-year-old drawings of mammoths, the soft clay walls and ceilings are covered in \"finger flutings\", lines traced with the fingers. By measuring the widths of the flutings and comparing them with flutings made by people today, Kevin Sharpe and Leslie Van Gelder (2006) and later Jessica Cooney (Cambridge, 2011) concluded that many were made by young children, roughly 2 to 7 years old, some high up on the ceiling, so an adult must have lifted them up. One of the most prolific seems to have been a child of about five.\n\nSources: Sharpe & Van Gelder, \"Evidence for cave marking by Palaeolithic children\", Antiquity (2006); University of Cambridge, \"Prehistoric pre-school\" (2011); NPR (2011); History.com.",
+ "tags": [
+  "rouffignac",
+  "cave art",
+  "ice age",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "france",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "What did you draw on that you weren't supposed to? 👇",
+ "cast": {
+  "kid": {
+   "skin": "#E8C4A0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#8A6A4A",
+   "pants": "#5A4A3A",
+   "outfit": "tunic",
+   "size": 0.6
+  },
+  "dad": {
+   "skin": "#E8C4A0",
+   "hair": "long",
+   "hair_color": "#5A3A22",
+   "shirt": "#7A5A3A",
+   "pants": "#4A3A2A",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "sci": {
+   "skin": "#F2D3B8",
+   "hair": "ponytail",
+   "hair_color": "#8A5A2A",
+   "shirt": "#C8B890",
+   "pants": "#5A5A4A",
+   "outfit": "vest",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Ice Age kids drew all over a cave *ceiling*. And grown-ups lifted them up to do it.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.45,
+     "expr": "happy",
+     "act": "cheer"
+    },
+    {
+     "id": "kid",
+     "x": 0.6,
+     "expr": "laughing",
+     "act": "reach"
+    }
+   ],
+   "stat": {
+    "text": "13,000",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In Rouffignac Cave, in France, the soft clay walls are covered in lines drawn with fingers.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    },
+    {
+     "id": "kid",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "Scientists measured how wide the lines were. Many were made by very small fingers.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": "sci",
+   "actors": [
+    {
+     "id": "sci",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "Kids. Roughly two to seven years old.",
+   "shot": "close",
+   "focus": "sci",
+   "stat": {
+    "text": "2-7",
+    "sub": "years old"
+   },
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Some of the lines are high up on the ceiling. Way too high for a toddler to reach.",
+   "scene": "cave",
+   "shot": "wide",
+   "stat": null,
+   "actors": [
+    {
+     "id": "sci",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "So someone held them up. A mum or dad, lifting their kid to draw.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.45,
+     "expr": "happy",
+     "act": "cheer"
+    },
+    {
+     "id": "kid",
+     "x": 0.55,
+     "expr": "laughing",
+     "act": "reach"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "One of the busiest artists was about five years old.",
+   "shot": "close",
+   "focus": "kid",
+   "actors": [
+    {
+     "id": "kid",
+     "expr": "smug"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Thirteen thousand years later, kids still draw where they're not supposed to.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "kid",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ROUFFIGNAC CAVE, FRANCE",
+    "text": "ICE AGE KIDS' ART",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

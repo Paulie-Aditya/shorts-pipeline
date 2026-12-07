@@ -1,0 +1,191 @@
+{
+ "id": "121_oldest_boat",
+ "style": "history_shorts",
+ "title": "The Oldest Boat Ever Found Is 10,000 Years Old #shorts",
+ "description": "The Pesse canoe was found in 1955 in a peat bog near the village of Pesse in the Netherlands, during construction of the A28 motorway. It is a dugout canoe hollowed from a single Scots pine trunk, about 3 m long and 44 cm wide, and radiocarbon dating places it between about 8040 and 7510 BC (some sources give slightly older ranges), making it the oldest known boat in the world. Its makers were Mesolithic hunter-gatherers, who probably shaped it with flint tools and fire. It is now in the Drents Museum in Assen.\n\nSources: Drents Museum, Assen; Wikipedia, \"Pesse canoe\"; Live Science, \"When were boats invented?\"; Guinness World Records, \"First vessel\".",
+ "tags": [
+  "pesse canoe",
+  "oldest boat",
+  "mesolithic",
+  "netherlands",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Would you paddle a 10,000-year-old boat? 👇",
+ "cast": {
+  "maker": {
+   "skin": "#F0CFB0",
+   "hair": "long",
+   "hair_color": "#8A5A2A",
+   "shirt": "#7A5A3A",
+   "pants": "#4A3A2A",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "worker": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#F2C030",
+   "pants": "#2A3A4A",
+   "outfit": "coat",
+   "acc": [
+    "helmet"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "The oldest boat ever found is about *ten thousand* years old.",
+   "scene": "river",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "maker",
+     "x": 0.5,
+     "expr": "happy"
+    }
+   ],
+   "stat": {
+    "text": "~10,000",
+    "sub": "years old"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1955, workers were building a motorway in the Netherlands. They dug into a peat bog.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "maker",
+     "remove": true
+    },
+    {
+     "id": "worker",
+     "x": 0.5,
+     "expr": "neutral"
+    }
+   ],
+   "stat": {
+    "text": "1955",
+    "sub": "found"
+   }
+  },
+  {
+   "text": "And found a log. A hollowed-out log.",
+   "shot": "close",
+   "focus": "worker",
+   "actors": [
+    {
+     "id": "worker",
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "A canoe. Carved from a single pine trunk, three metres long.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "3 M",
+    "sub": "long"
+   }
+  },
+  {
+   "text": "Radiocarbon dating put it at roughly eight thousand BC. The Stone Age.",
+   "shot": "close",
+   "focus": 0.5,
+   "stat": {
+    "text": "~8000 BC",
+    "sub": "carbon-dated"
+   }
+  },
+  {
+   "text": "Its makers had no metal. They probably shaped it with flint tools, and fire.",
+   "scene": "river",
+   "shot": "medium",
+   "focus": "maker",
+   "stat": null,
+   "actors": [
+    {
+     "id": "worker",
+     "remove": true
+    },
+    {
+     "id": "maker",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "hold",
+     "hold": {
+      "type": "torch"
+     }
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The peat bog kept out the air, so the wood never rotted.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "maker",
+     "act": "walk",
+     "hold": null
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "It's in a museum in the Netherlands now. Still the oldest boat anyone has found.",
+   "scene": "museum",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "maker",
+     "remove": true
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "id": "s",
+     "x": 0.5,
+     "y": -300,
+     "scale": 0.7,
+     "text": "PESSE CANOE\n~8000 BC"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "PESSE, NETHERLANDS",
+    "text": "THE OLDEST BOAT",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

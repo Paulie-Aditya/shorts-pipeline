@@ -1,0 +1,179 @@
+{
+ "id": "123_times_square_ball",
+ "style": "history_shorts",
+ "title": "The New Year's Ball Drop Started Because of a Fireworks Ban #shorts",
+ "description": "New York's New Year's Eve celebrations moved to Times Square after the New York Times opened its new headquarters there, at One Times Square, and its publisher Adolph Ochs held a rooftop party with fireworks on 31 December 1904. After the city banned the fireworks, Ochs had a ball lowered from the flagpole instead. The first ball dropped on 31 December 1907: about 5 ft across, roughly 700 lb, made of iron and wood and lit by 100 light bulbs. It was based on time balls used to signal the time to ships. The drop has happened every year since, except 1942 and 1943, during wartime blackouts.\n\nSources: Times Square Alliance, \"History of New Year's Eve & the Times Square Ball\"; Smithsonian Magazine (2024); History.com; NPR (2024).",
+ "tags": [
+  "times square",
+  "ball drop",
+  "new years eve",
+  "new york",
+  "1907",
+  "new year",
+  "new years eve history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Have you ever watched the ball drop live? 👇",
+ "cast": {
+  "ochs": {
+   "skin": "#F0CFB0",
+   "hair": "balding",
+   "hair_color": "#5A5A5A",
+   "shirt": "#2A2A3A",
+   "pants": "#2A2A3A",
+   "outfit": "suit",
+   "beard": "mustache"
+  }
+ },
+ "lines": [
+  {
+   "text": "The New Year's ball drop in Times Square started because of a *fireworks ban*.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "cheer"
+   },
+   "stat": {
+    "text": "1907",
+    "sub": "New York"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1904, the New York Times opened a new skyscraper. Its owner threw a New Year's party on the roof, with fireworks.",
+   "shot": "medium",
+   "focus": "ochs",
+   "crowd": null,
+   "stat": null,
+   "actors": [
+    {
+     "id": "ochs",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "cheer"
+    }
+   ],
+   "lower": "Adolph Ochs, New York Times"
+  },
+  {
+   "text": "Then the city banned the fireworks.",
+   "shot": "close",
+   "focus": "ochs",
+   "actors": [
+    {
+     "id": "ochs",
+     "expr": "sad"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "So Ochs needed a new trick. He borrowed an idea from the harbour, where balls were dropped to tell ships the time.",
+   "scene": "sea",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "ochs",
+     "remove": true
+    }
+   ],
+   "props": [
+    {
+     "type": "ball",
+     "id": "tb",
+     "x": 0.5,
+     "y": -420,
+     "scale": 0.6
+    }
+   ]
+  },
+  {
+   "text": "On New Year's Eve 1907, a ball was lowered down the flagpole at midnight.",
+   "scene": "village",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "tb",
+     "remove": true
+    },
+    {
+     "type": "ball",
+     "id": "b",
+     "x": 0.5,
+     "y": -500,
+     "scale": 0.6,
+     "color": "#F2D34D"
+    }
+   ],
+   "crowd": {
+    "n": 5,
+    "expr": "starstruck",
+    "act": "idle"
+   },
+   "sfx": [
+    "clock"
+   ]
+  },
+  {
+   "text": "It was iron and wood, about seven hundred pounds, and lit by a hundred light bulbs.",
+   "shot": "close",
+   "focus": 0.5,
+   "crowd": null,
+   "stat": {
+    "text": "~700 LB",
+    "sub": "100 bulbs"
+   },
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "It's dropped every year since. Except during the Second World War, when the lights had to be dimmed.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "pause": 0.2
+  },
+  {
+   "text": "And the fireworks? They're back too.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "b",
+     "remove": true
+    }
+   ],
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "cheer"
+   },
+   "sfx": [
+    "pop",
+    "applause"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "NEW YORK, 1907",
+    "text": "THE FIRST BALL DROP",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

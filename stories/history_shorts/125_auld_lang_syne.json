@@ -1,0 +1,184 @@
+{
+ "id": "125_auld_lang_syne",
+ "style": "history_shorts",
+ "title": "Robert Burns Didn't Write All of Auld Lang Syne #shorts",
+ "description": "\"Auld Lang Syne\", sung at New Year around the world, is usually credited to Robert Burns. In 1788 Burns sent it to James Johnson's Scots Musical Museum, saying he had taken it down from an old man's singing and that it had never been in print; versions with a similar refrain had in fact been printed earlier, including one in James Watson's 1711 collection. Burns probably added and reworked verses. The title means roughly \"old long since\", or \"for old times' sake\". The tune now used was set to it later, and it became a New Year song through Scottish Hogmanay and, in North America, bandleader Guy Lombardo's broadcasts from 1929.\n\nSources: Robert Burns Birthplace Museum (National Trust for Scotland); Library of Congress; Smithsonian Magazine; BBC.",
+ "tags": [
+  "auld lang syne",
+  "robert burns",
+  "hogmanay",
+  "new year",
+  "scotland",
+  "history myths",
+  "music history",
+  "new years eve history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Do you actually know the words? 👇",
+ "cast": {
+  "burns": {
+   "skin": "#F2D3B8",
+   "hair": "short",
+   "hair_color": "#3A2218",
+   "shirt": "#2A3A5A",
+   "pants": "#F2EEE6",
+   "outfit": "coat",
+   "trim": "#F2F2F2"
+  },
+  "oldman": {
+   "skin": "#F0CFB0",
+   "hair": "balding",
+   "hair_color": "#F2F2F2",
+   "shirt": "#5A4A3A",
+   "pants": "#3A3A3A",
+   "outfit": "coat",
+   "beard": "beard"
+  }
+ },
+ "lines": [
+  {
+   "text": "Robert Burns did *not* write all of Auld Lang Syne.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "burns",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "In 1788, Burns sent the song to a music collector. He even admitted it wasn't all his.",
+   "shot": "medium",
+   "focus": "burns",
+   "lower": "Robert Burns, poet",
+   "stat": {
+    "text": "1788",
+    "sub": "Scotland"
+   }
+  },
+  {
+   "text": "He said he'd written it down from an old man's singing.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "burns",
+     "x": 0.38,
+     "expr": "happy",
+     "act": "think"
+    },
+    {
+     "id": "oldman",
+     "x": 0.65,
+     "expr": "happy",
+     "act": "talk",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "text": "Songs with that same chorus had already been printed decades earlier.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "oldman",
+     "remove": true
+    },
+    {
+     "id": "burns",
+     "remove": true
+    }
+   ],
+   "props": [
+    {
+     "type": "book",
+     "id": "b",
+     "x": 0.5,
+     "y": -220,
+     "scale": 0.8,
+     "text": "1711"
+    }
+   ]
+  },
+  {
+   "text": "Burns probably reworked it, and added verses of his own.",
+   "shot": "close",
+   "focus": "burns",
+   "props": [
+    {
+     "id": "b",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "burns",
+     "x": 0.5,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Auld lang syne means old long since. Basically, for old times' sake.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "OLD LONG SINCE",
+    "sub": "auld lang syne"
+   }
+  },
+  {
+   "text": "It became the New Year song in Scotland, then everywhere. Most people still don't know the words.",
+   "scene": "village",
+   "shot": "wide",
+   "stat": null,
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "dance"
+   },
+   "pause": 0.2
+  },
+  {
+   "text": "Send this to the friend who just mumbles through it at midnight.",
+   "shot": "medium",
+   "focus": "burns",
+   "crowd": null,
+   "actors": [
+    {
+     "id": "burns",
+     "x": 0.5,
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "SCOTLAND, 1788",
+    "text": "OLD LONG SINCE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "id": "128_y2k_myth",
+ "style": "history_shorts",
+ "title": "Y2K Wasn't a Hoax. It Was Fixed #shorts",
+ "description": "Many older computer systems stored years as two digits, so the year 2000 (\"00\") could be read as 1900, threatening errors in banking, utilities, transport and other systems. Governments and companies spent years and, by common estimates, hundreds of billions of dollars worldwide (figures vary; around $100 billion in the US alone) checking and fixing code. When 1 January 2000 arrived there were only scattered, mostly minor failures. Because so little went wrong, many people later decided the threat had been exaggerated; most engineers involved say the quiet New Year was the result of the work.\n\nSources: Britannica, \"Y2K bug\"; Smithsonian National Museum of American History; Time (2019), \"Looking Back at Y2K\"; US Senate Special Committee on the Year 2000 Technology Problem (2000).",
+ "tags": [
+  "y2k",
+  "millennium bug",
+  "computer history",
+  "history myths",
+  "2000",
+  "technology",
+  "new year",
+  "new years eve history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Where were you when 2000 started? 👇",
+ "cast": {
+  "coder": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#4A6A8A",
+   "pants": "#2A2A3A",
+   "outfit": "hoodie",
+   "acc": [
+    "glasses"
+   ]
+  },
+  "coder2": {
+   "skin": "#C8A080",
+   "hair": "ponytail",
+   "hair_color": "#1A1210",
+   "shirt": "#8A4A6A",
+   "pants": "#2A2A3A",
+   "outfit": "hoodie"
+  }
+ },
+ "lines": [
+  {
+   "text": "The Y2K bug was *not* a hoax. It was real, and people fixed it.",
+   "scene": "office_old",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "coder",
+     "x": 0.5,
+     "expr": "determined"
+    }
+   ],
+   "props": [
+    {
+     "type": "laptop",
+     "id": "lp",
+     "x": 0.72,
+     "y": -150,
+     "scale": 0.6
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "Old computers saved years as two digits. Ninety-nine for 1999.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "coder",
+     "x": 0.3
+    }
+   ],
+   "props": [
+    {
+     "id": "lp",
+     "remove": true
+    },
+    {
+     "type": "screen",
+     "id": "sc",
+     "x": 0.7,
+     "y": -420,
+     "scale": 0.5,
+     "text": "YEAR: 99",
+     "screen": "#1A2A3A"
+    }
+   ]
+  },
+  {
+   "text": "So in 2000, zero zero could be read as nineteen hundred.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "screen",
+     "id": "sc",
+     "text": "00 = 1900?"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "Banks, power grids, airlines. Some of their systems could have got dates badly wrong.",
+   "scene": "newspaper",
+   "label": "MILLENNIUM BUG!",
+   "props": [
+    {
+     "id": "sc",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "So for years, programmers went through billions of lines of code, fixing them one by one.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "coder",
+     "x": 0.35,
+     "expr": "sleepy",
+     "act": "think"
+    },
+    {
+     "id": "coder2",
+     "x": 0.65,
+     "expr": "determined",
+     "act": "think",
+     "silent_enter": true
+    }
+   ],
+   "stat": {
+    "text": "$100s BN",
+    "sub": "spent worldwide"
+   }
+  },
+  {
+   "text": "Then midnight came. And almost nothing happened. A few small glitches.",
+   "shot": "wide",
+   "stat": null,
+   "sfx": [
+    "clock",
+    "applause"
+   ]
+  },
+  {
+   "text": "So people decided it was all hype. But the reason nothing broke was all that work.",
+   "shot": "close",
+   "focus": "coder2",
+   "actors": [
+    {
+     "id": "coder2",
+     "expr": "angry"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Send this to the friend who says Y2K was a scam.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "coder",
+     "expr": "laughing"
+    },
+    {
+     "id": "coder2",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "1 JANUARY 2000",
+    "text": "Y2K WAS FIXED",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "id": "120_niagara_barrel",
+ "style": "history_shorts",
+ "title": "A 63-Year-Old Teacher Was the First to Survive Niagara Falls in a Barrel #shorts",
+ "description": "On 24 October 1901, her 63rd birthday, Annie Edson Taylor, a widowed schoolteacher from Michigan who needed money, became the first person to go over Niagara Falls in a barrel and survive. The custom oak and iron barrel, padded with a mattress, was first sent over with her cat (which survived, by most accounts). She went over the Horseshoe Falls and was found with only a cut on her head, saying nobody should ever do it again. She hoped to get rich from lectures, but her manager ran off with the barrel and she died poor in 1921.\n\nSources: Britannica, \"Annie Edson Taylor\"; Niagara Parks; Smithsonian Magazine; Library of Congress.",
+ "tags": [
+  "annie edson taylor",
+  "niagara falls",
+  "barrel",
+  "1901",
+  "weird history",
+  "daredevil",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Would you have done it for money? 👇",
+ "cast": {
+  "annie": {
+   "skin": "#F2D3B8",
+   "hair": "bun",
+   "hair_color": "#8A8A8A",
+   "shirt": "#3A2A3A",
+   "pants": "#2A2A2A",
+   "outfit": "dress",
+   "acc": [
+    "glasses"
+   ]
+  },
+  "cat": {
+   "type": "dog",
+   "skin": "#E8A050",
+   "size": 0.45
+  }
+ },
+ "lines": [
+  {
+   "text": "The first person to survive Niagara Falls in a barrel was a sixty-three-year-old *teacher*.",
+   "scene": "river",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "annie",
+     "x": 0.5,
+     "expr": "determined"
+    }
+   ],
+   "stat": {
+    "text": "63",
+    "sub": "years old"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1901, Annie Edson Taylor was a widow, and nearly broke.",
+   "shot": "medium",
+   "focus": "annie",
+   "stat": null,
+   "lower": "Annie Edson Taylor"
+  },
+  {
+   "text": "Her plan: go over the falls, survive, and get rich telling people about it.",
+   "shot": "close",
+   "focus": "annie",
+   "actors": [
+    {
+     "id": "annie",
+     "expr": "smug"
+    }
+   ],
+   "props": [
+    {
+     "type": "cash",
+     "id": "c",
+     "x": 0.78,
+     "y": -250,
+     "scale": 0.5
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "She had a barrel built from oak and iron, padded with a mattress. First, they sent her cat over in it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "c",
+     "remove": true
+    },
+    {
+     "type": "sign",
+     "id": "br",
+     "x": 0.78,
+     "y": -260,
+     "scale": 0.6,
+     "text": "OAK + IRON\nBARREL"
+    }
+   ]
+  },
+  {
+   "text": "The cat survived. So on her birthday, Annie climbed in.",
+   "shot": "close",
+   "focus": "annie",
+   "props": [
+    {
+     "id": "br",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "annie",
+     "expr": "nervous"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "Over the Horseshoe Falls. About fifty metres down.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "annie",
+     "remove": true
+    }
+   ],
+   "shake": true,
+   "sfx": [
+    "bass_drop"
+   ],
+   "stat": {
+    "text": "~50 M",
+    "sub": "drop"
+   }
+  },
+  {
+   "text": "They pulled her out with a cut on her head. Her first words: nobody should ever do that again.",
+   "shot": "close",
+   "focus": "annie",
+   "stat": null,
+   "actors": [
+    {
+     "id": "annie",
+     "x": 0.5,
+     "expr": "dazed"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "She never got rich. Her manager even ran off with the barrel.",
+   "scene": "newspaper",
+   "label": "BARREL STOLEN!",
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "NIAGARA FALLS, 1901",
+    "text": "OVER THE FALLS",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "id": "124_oldest_calendar",
+ "style": "history_shorts",
+ "title": "The Oldest Calendar Might Be a Row of Holes in Scotland #shorts",
+ "description": "At Warren Field, near Crathes Castle in Aberdeenshire, Scotland, a row of 12 pits about 50 m long, first spotted from the air in 1976 and excavated in 2004-2006, was dated to around 8000 BC. In 2013 a team led by Vince Gaffney (University of Birmingham) argued the pits mimic the phases of the Moon and track lunar months, and that the row is aligned on the midwinter sunrise, which would let its users correct the lunar calendar against the solar year. If so, it is thousands of years older than the next-oldest known calendars in Mesopotamia. Not every archaeologist accepts the calendar interpretation.\n\nSources: Gaffney et al., \"Time and a Place: A luni-solar 'time-reckoner' from 8th millennium BC Scotland\", Internet Archaeology 34 (2013); University of Birmingham (2013); Current Archaeology.",
+ "tags": [
+  "warren field",
+  "oldest calendar",
+  "mesolithic",
+  "scotland",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "How would you keep track of time with no clocks? 👇",
+ "cast": {
+  "hunter": {
+   "skin": "#F0CFB0",
+   "hair": "long",
+   "hair_color": "#8A5A2A",
+   "shirt": "#7A5A3A",
+   "pants": "#4A3A2A",
+   "outfit": "tunic",
+   "beard": "beard"
+  }
+ },
+ "lines": [
+  {
+   "text": "The world's oldest calendar might be a row of holes in a field in *Scotland*.",
+   "scene": "wheat_field",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "hunter",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "point"
+    }
+   ],
+   "stat": {
+    "text": "~8000 BC",
+    "sub": "dug"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "At Warren Field, archaeologists found twelve pits in a long curve.",
+   "scene": "dig_site",
+   "shot": "wide",
+   "stat": null,
+   "props": [
+    {
+     "type": "sign",
+     "id": "s",
+     "x": 0.5,
+     "y": -300,
+     "scale": 0.7,
+     "text": "12 PITS\n50 METRES"
+    }
+   ]
+  },
+  {
+   "text": "They were dug about ten thousand years ago. By hunter-gatherers.",
+   "shot": "close",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 10000,
+    "sub": "years ago"
+   }
+  },
+  {
+   "text": "In 2013, scientists noticed the pits seem to follow the phases of the Moon. Twelve months.",
+   "scene": "mountain",
+   "shot": "wide",
+   "stat": null,
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "And the row lines up with the sunrise on the shortest day of the year.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "hunter",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "point"
+    }
+   ]
+  },
+  {
+   "text": "So every midwinter, they could reset the count. A new year.",
+   "shot": "close",
+   "focus": "hunter",
+   "actors": [
+    {
+     "id": "hunter",
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "If that's right, it's thousands of years older than any other calendar we know of.",
+   "shot": "wide",
+   "pause": 0.2
+  },
+  {
+   "text": "Not every archaeologist is convinced. But whoever dug it knew exactly where the sun would rise.",
+   "shot": "medium",
+   "focus": "hunter",
+   "actors": [
+    {
+     "id": "hunter",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ABERDEENSHIRE, SCOTLAND",
+    "text": "THE OLDEST CALENDAR?",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

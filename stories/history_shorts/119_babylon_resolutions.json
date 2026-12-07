@@ -1,0 +1,192 @@
+{
+ "id": "119_babylon_resolutions",
+ "style": "history_shorts",
+ "title": "New Year's Resolutions Are 4,000 Years Old #shorts",
+ "description": "The ancient Babylonians are often credited with the first recorded New Year's resolutions, about 4,000 years ago. Their new year began in spring, around the planting of crops, with a 12-day festival called Akitu, during which they crowned a new king or renewed their loyalty to the reigning one and made promises to the gods to pay their debts and return borrowed objects. Keeping the promises was thought to win the gods' favour for the coming year. The Romans later made similar promises to the god Janus, after whom January is named.\n\nSources: History.com, \"The History of New Year's Resolutions\"; Britannica, \"Akitu\"; Smithsonian Magazine.",
+ "tags": [
+  "new years resolutions",
+  "babylon",
+  "ancient history",
+  "mesopotamia",
+  "akitu",
+  "new year",
+  "new years eve history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What's your resolution this year? 👇",
+ "cast": {
+  "bab": {
+   "skin": "#C8A080",
+   "hair": "curly",
+   "hair_color": "#1A1210",
+   "shirt": "#2A4A8A",
+   "pants": "#C9A227",
+   "outfit": "robe",
+   "beard": "beard"
+  },
+  "king": {
+   "skin": "#C8A080",
+   "hair": "curly",
+   "hair_color": "#1A1210",
+   "shirt": "#8A1A2A",
+   "pants": "#C9A227",
+   "outfit": "robe",
+   "beard": "beard",
+   "acc": [
+    "crown"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "People were making New Year's resolutions four thousand years ago. In *Babylon*.",
+   "scene": "temple",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "bab",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "pray"
+    }
+   ],
+   "stat": {
+    "text": "4,000",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Their new year started in spring, when crops were planted. With a twelve-day festival.",
+   "scene": "wheat_field",
+   "shot": "wide",
+   "stat": null,
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "dance"
+   },
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "They crowned a king, or swore loyalty to the one they had.",
+   "scene": "throne_room",
+   "shot": "medium",
+   "focus": "king",
+   "crowd": null,
+   "actors": [
+    {
+     "id": "king",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "And they made promises to the gods. To pay off their debts.",
+   "scene": "temple",
+   "shot": "close",
+   "focus": "bab",
+   "actors": [
+    {
+     "id": "bab",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "pray"
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "id": "c",
+     "x": 0.75,
+     "y": -250,
+     "scale": 0.5
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "And to give back the things they'd borrowed.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "c",
+     "remove": true
+    },
+    {
+     "type": "box",
+     "id": "bx",
+     "x": 0.72,
+     "y": -100,
+     "scale": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Keep your promise, and the gods would be good to you all year. Break it, and they wouldn't.",
+   "shot": "close",
+   "focus": "bab",
+   "props": [
+    {
+     "id": "bx",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "bab",
+     "expr": "scared"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "The Romans did something similar, for the god Janus. That's where January gets its name.",
+   "scene": "palace",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "JANUS",
+    "sub": "→ January"
+   }
+  },
+  {
+   "text": "So if you've already broken your resolution, at least the gods won't punish you now.",
+   "scene": "temple",
+   "shot": "medium",
+   "focus": "bab",
+   "stat": null,
+   "actors": [
+    {
+     "id": "bab",
+     "x": 0.5,
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "BABYLON, ~2000 BC",
+    "text": "THE FIRST RESOLUTIONS",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

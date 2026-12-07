@@ -1,0 +1,202 @@
+{
+ "id": "127_ishango_bone",
+ "style": "history_shorts",
+ "title": "This 20,000-Year-Old Bone Might Be the Oldest Maths Tool #shorts",
+ "description": "The Ishango bone is a baboon fibula with a piece of quartz fixed at one end, found in 1950 by Belgian geologist Jean de Heinzelin at Ishango, near Lake Edward in what is now the Democratic Republic of the Congo. It is usually dated to about 20,000 years ago (estimates vary). Its notches are arranged in three columns; on one, the groups are 11, 13, 17 and 19, the prime numbers between 10 and 20, and another reads 9, 19, 21, 11. Some researchers think it was a tally stick, a lunar calendar or a counting aid; whether the prime numbers are deliberate is strongly debated. It is kept at the Royal Belgian Institute of Natural Sciences in Brussels.\n\nSources: Royal Belgian Institute of Natural Sciences; Wikipedia, \"Ishango bone\"; de Heinzelin, \"Ishango\", Scientific American (1962); Pletser & Huylebrouck, arXiv (2012).",
+ "tags": [
+  "ishango bone",
+  "oldest math",
+  "prehistory",
+  "ancient humans",
+  "africa",
+  "congo",
+  "archaeology",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Coincidence or ancient maths? 👇",
+ "cast": {
+  "counter": {
+   "skin": "#7A4A30",
+   "hair": "short",
+   "hair_color": "#1A1210",
+   "shirt": "#6A5A3A",
+   "pants": "#4A3A2A",
+   "outfit": "tunic"
+  },
+  "geo": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#C8B890",
+   "pants": "#5A5A4A",
+   "outfit": "vest",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "This bone might be one of the oldest maths tools ever *found*.",
+   "scene": "river",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "counter",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "think"
+    }
+   ],
+   "stat": {
+    "text": "~20,000",
+    "sub": "years old"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1950, a geologist found it by a lake in Central Africa, at a place called Ishango.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": "geo",
+   "stat": null,
+   "actors": [
+    {
+     "id": "counter",
+     "remove": true
+    },
+    {
+     "id": "geo",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ],
+   "lower": "Ishango, Congo, 1950"
+  },
+  {
+   "text": "It's a baboon bone, with a piece of quartz stuck in one end. And it's covered in notches.",
+   "shot": "close",
+   "focus": 0.5,
+   "stat": {
+    "text": "BONE",
+    "sub": "+ quartz tip"
+   },
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "The notches are in groups. On one side, eleven, thirteen, seventeen, nineteen.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "geo",
+     "x": 0.3
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "id": "n",
+     "x": 0.72,
+     "y": -300,
+     "scale": 0.7,
+     "text": "11 · 13\n17 · 19"
+    }
+   ]
+  },
+  {
+   "text": "Those are all the prime numbers between ten and twenty.",
+   "shot": "close",
+   "focus": "geo",
+   "actors": [
+    {
+     "id": "geo",
+     "expr": "starstruck"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Coincidence? Many scientists think so. It could be a tally, or a way of tracking the Moon.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "n",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "geo",
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "But either way, someone twenty thousand years ago was carefully counting something.",
+   "scene": "river",
+   "shot": "medium",
+   "focus": "counter",
+   "actors": [
+    {
+     "id": "geo",
+     "remove": true
+    },
+    {
+     "id": "counter",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "think"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "The bone is now in a museum in Brussels. Still arguing with mathematicians.",
+   "scene": "museum",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "counter",
+     "remove": true
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "id": "s",
+     "x": 0.5,
+     "y": -300,
+     "scale": 0.7,
+     "text": "ISHANGO\nBONE"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ISHANGO, CONGO",
+    "text": "THE COUNTING BONE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "id": "126_year_of_confusion",
+ "style": "history_shorts",
+ "title": "The Longest Year in History Lasted 445 Days #shorts",
+ "description": "The old Roman calendar had drifted badly out of step with the seasons. To fix it, Julius Caesar, advised by the astronomer Sosigenes, introduced the Julian calendar, with 365 days and a leap day every four years, starting on 1 January 45 BC. To realign the calendar first, the year 46 BC was stretched to about 445 days with extra months, and became known as the \"year of confusion\". January 1 had already been the start of the Roman consuls' year since 153 BC; the Julian reform kept it as New Year's Day.\n\nSources: Britannica, \"Julian calendar\"; Royal Museums Greenwich; Macrobius, Saturnalia 1.14; Censorinus, De Die Natali.",
+ "tags": [
+  "julius caesar",
+  "julian calendar",
+  "ancient rome",
+  "new year",
+  "calendar history",
+  "weird history",
+  "new years eve history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Would you survive a 445-day year? 👇",
+ "cast": {
+  "caesar": {
+   "skin": "#E8C4A0",
+   "hair": "balding",
+   "hair_color": "#3A2A1A",
+   "shirt": "#F2EEE6",
+   "pants": "#F2EEE6",
+   "outfit": "robe",
+   "trim": "#8A1A2A",
+   "acc": [
+    "crown"
+   ]
+  },
+  "sosi": {
+   "skin": "#C8A080",
+   "hair": "short",
+   "hair_color": "#3A3A3A",
+   "shirt": "#2A4A6A",
+   "pants": "#2A4A6A",
+   "outfit": "robe",
+   "beard": "beard"
+  }
+ },
+ "lines": [
+  {
+   "text": "The longest year in history lasted four hundred and forty-five *days*.",
+   "scene": "palace",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "caesar",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "stat": {
+    "text": "445",
+    "sub": "days"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "By Julius Caesar's time, the Roman calendar was a mess. Months were drifting away from their seasons.",
+   "shot": "medium",
+   "focus": "caesar",
+   "stat": null,
+   "lower": "Julius Caesar"
+  },
+  {
+   "text": "Harvest festivals were landing in the wrong time of year.",
+   "scene": "wheat_field",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "caesar",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "So Caesar asked an astronomer for help. Three hundred and sixty-five days, plus a leap day every four years.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "sosi",
+     "x": 0.38,
+     "expr": "smug",
+     "act": "point"
+    },
+    {
+     "id": "caesar",
+     "x": 0.65,
+     "expr": "happy",
+     "silent_enter": true
+    }
+   ],
+   "stat": {
+    "text": "365¼",
+    "sub": "days"
+   }
+  },
+  {
+   "text": "But first, the calendar had to catch up with the seasons.",
+   "shot": "close",
+   "focus": "caesar",
+   "stat": null,
+   "actors": [
+    {
+     "id": "caesar",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "So the year 46 BC got extra months stuffed in. It went on, and on.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "{n}",
+    "count_from": 355,
+    "count_to": 445,
+    "sub": "days in 46 BC"
+   },
+   "sfx": [
+    "clock"
+   ]
+  },
+  {
+   "text": "Romans called it the year of confusion.",
+   "scene": "village",
+   "shot": "wide",
+   "stat": null,
+   "crowd": {
+    "n": 5,
+    "expr": "confused",
+    "act": "shrug"
+   },
+   "pause": 0.2
+  },
+  {
+   "text": "The new calendar started on the first of January, 45 BC. That's why New Year is when it is.",
+   "scene": "palace",
+   "shot": "medium",
+   "focus": "caesar",
+   "crowd": null,
+   "actors": [
+    {
+     "id": "caesar",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ROME, 46 BC",
+    "text": "THE YEAR OF CONFUSION",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

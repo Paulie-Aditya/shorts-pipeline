@@ -1,0 +1,156 @@
+{
+ "id": "118_shackleton_ad_myth",
+ "style": "history_shorts",
+ "title": "Shackleton's Famous Job Ad Probably Never Existed #shorts",
+ "description": "A famous \"advertisement\" said to have been placed by polar explorer Ernest Shackleton reads: \"Men wanted for hazardous journey. Low wages, bitter cold, long hours of complete darkness. Safe return doubtful. Honour and recognition in event of success.\" No copy has ever been found in any newspaper, despite searches and a reward offered by the Antarctic Circle website. Its earliest known appearance is a 1944 book by Carl Hopkins Elmore, and it was popularised by Julian Watkins' 1949 book \"The 100 Greatest Advertisements\". Shackleton's real expeditions did attract thousands of applicants.\n\nSources: Smithsonian Magazine, \"Shackleton Probably Never Took Out an Ad Seeking Men for a Hazardous Journey\"; Antarctic Circle (antarctic-circle.org); Carl Hopkins Elmore, \"Quit You Like Men\" (1944); Julian Watkins, \"The 100 Greatest Advertisements\" (1949).",
+ "tags": [
+  "shackleton",
+  "antarctica",
+  "exploration",
+  "history myths",
+  "advertising",
+  "endurance",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Would you have answered that ad anyway? 👇",
+ "cast": {
+  "shack": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#4A4A3A",
+   "pants": "#3A3A3A",
+   "outfit": "coat",
+   "acc": [
+    "beanie"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Shackleton's famous job advert probably *never existed*.",
+   "scene": "mountain",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "shack",
+     "x": 0.5,
+     "expr": "determined"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "You've seen it. Men wanted for hazardous journey. Low wages. Bitter cold. Safe return doubtful.",
+   "scene": "newspaper",
+   "label": "MEN WANTED"
+  },
+  {
+   "text": "It's called one of the greatest adverts ever written.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "But nobody has ever found it in any newspaper. Researchers even offered a reward for a copy.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "sign",
+     "id": "s",
+     "x": 0.5,
+     "y": -320,
+     "scale": 0.65,
+     "text": "REWARD:\nFIND THE AD"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "The earliest version anyone has found is in a book from 1944. Decades after his expeditions.",
+   "shot": "close",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "stat": {
+    "text": "1944",
+    "sub": "first known"
+   }
+  },
+  {
+   "text": "A few years later, a bestselling book about advertising made it famous.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "props": [
+    {
+     "type": "book",
+     "id": "b",
+     "x": 0.5,
+     "y": -220,
+     "scale": 0.8,
+     "text": "100 GREATEST ADS"
+    }
+   ]
+  },
+  {
+   "text": "Shackleton didn't need it anyway. Thousands of people volunteered to go with him.",
+   "scene": "mountain",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "b",
+     "remove": true
+    }
+   ],
+   "crowd": {
+    "n": 5,
+    "expr": "determined",
+    "act": "cheer"
+   },
+   "pause": 0.2
+  },
+  {
+   "text": "Send this to the friend who has that ad framed on their wall.",
+   "shot": "medium",
+   "focus": "shack",
+   "crowd": null,
+   "actors": [
+    {
+     "id": "shack",
+     "x": 0.5,
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ANTARCTICA",
+    "text": "THE AD THAT WASN'T",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}
