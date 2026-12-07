@@ -1,0 +1,239 @@
+{
+ "id": "172_grandma_stairlift",
+ "style": "horror_shorts",
+ "title": "If Grandma's Stairlift Goes Up on Its Own at Night... DON'T CALL IT BACK DOWN #shorts",
+ "description": "We're staying at Grandma's. She can't do stairs, so she has a stairlift. At 3 AM I heard it humming. Going up. Grandma was asleep in her chair downstairs.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "grandma": {
+   "skin": "#FFFFFF",
+   "hair": "bun",
+   "hair_color": "#F0F0F0",
+   "shirt": "#E0E0E0",
+   "outfit": "dress",
+   "pants": "#D0D0D0",
+   "voice": "bf_isabella"
+  }
+ },
+ "lines": [
+  {
+   "text": "If Grandma's stairlift goes up on its own at night... don't call it back down.",
+   "scene": "staircase",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "scared",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "chair",
+     "id": "sl",
+     "x": 0.6,
+     "scale": 0.6,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE STAIRLIFT MOVES AT NIGHT",
+    "text": "DON'T CALL IT BACK",
+    "red": "CALL IT BACK",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "We're staying at Grandma's. She can't do stairs anymore, so she has a stairlift.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5
+  },
+  {
+   "text": "At three AM, I heard it humming. Slowly going up.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.6,
+   "sfx": [
+    "rattle"
+   ]
+  },
+  {
+   "text": "Grandma was asleep in her armchair. Downstairs. Right beside me.",
+   "scene": "living_room",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "props": [],
+   "actors": [
+    {
+     "id": "grandma",
+     "x": 0.62,
+     "expr": "sleepy",
+     "act": "sit"
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it only rides up. If you bring it back down, it brings whatever it was carrying.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily found the remote, and pressed the button to call it back.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.45,
+     "expr": "smug",
+     "act": "hold",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "The humming started again. Coming down. Very slowly.",
+   "scene": "staircase",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.7,
+   "props": [
+    {
+     "type": "chair",
+     "id": "sl",
+     "x": 0.6,
+     "scale": 0.6,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "grandma",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    },
+    {
+     "id": "sis",
+     "x": 0.42,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "rattle",
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Turn off the lights, children. It doesn't like to be looked at.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.75,
+   "sfx": [
+    "whisper"
+   ],
+   "who": "grandma"
+  },
+  {
+   "text": "The lights stayed on. And the stairlift reached the bottom.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.62,
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.42,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if Grandma's stairlift moves on its own...",
+   "scene": "staircase",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "scared",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "chair",
+     "id": "sl",
+     "x": 0.6,
+     "scale": 0.6,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE STAIRLIFT MOVES AT NIGHT",
+    "text": "DON'T CALL IT BACK",
+    "red": "CALL IT BACK",
+    "pos": "top"
+   }
+  }
+ ]
+}

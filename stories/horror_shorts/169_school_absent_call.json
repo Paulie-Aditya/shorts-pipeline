@@ -1,0 +1,227 @@
+{
+ "id": "169_school_absent_call",
+ "style": "horror_shorts",
+ "title": "If the School Calls to Say Your Sister Never Showed Up... DON'T ASK WHO CAME HOME #shorts",
+ "description": "At 3 PM the school called. Lily had been marked absent all day. But I'd walked her to the gate myself this morning. And she'd just walked through our front door.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "sis2": {
+   "skin": "#FFFFFF",
+   "hair": "ponytail",
+   "hair_color": "#C8C8C8",
+   "shirt": "#F0F0F0",
+   "pants": "#DADADA",
+   "size": 0.8,
+   "voice": "af_sky"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the school calls to say your sister never showed up... don't ask who came home.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "confused",
+     "act": "hold",
+     "hold": {
+      "type": "phone"
+     }
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused"
+    }
+   ],
+   "card": {
+    "top": "IF SCHOOL SAYS SHE WASN'T THERE",
+    "text": "DON'T ASK HER",
+    "red": "ASK HER",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "At three o'clock, the school called. Lily had been marked absent. All day.",
+   "shot": "medium",
+   "focus": "mom",
+   "dark": 0.4,
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "But I'd walked her to the gate myself. I watched her go in.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "And she'd just walked through our front door. Backpack on. Smiling.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.85,
+     "expr": "happy",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "slam",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it walks home with the kids it borrowed. Ask where it's been, and it has to tell you the truth.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily, sweetie. Where were you today?",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "nervous",
+     "act": "idle",
+     "hold": null
+    }
+   ],
+   "who": "mom"
+  },
+  {
+   "text": "With the others. Under the school.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.65,
+   "red": 0.2,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "blank",
+     "look": "camera"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.3,
+   "who": "sis"
+  },
+  {
+   "text": "Then the phone rang again. The school. They'd found Lily. Asleep, in the basement boiler room.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "phone_buzz",
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "The girl at our table kept smiling. And said: so which of us are you keeping?",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis",
+     "remove": true
+    },
+    {
+     "id": "sis2",
+     "x": 0.82,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "mom",
+     "x": 0.6,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the school says she was never there...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "confused",
+     "act": "hold",
+     "hold": {
+      "type": "phone"
+     },
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF SCHOOL SAYS SHE WASN'T THERE",
+    "text": "DON'T ASK HER",
+    "red": "ASK HER",
+    "pos": "top"
+   }
+  }
+ ]
+}

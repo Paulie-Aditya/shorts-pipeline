@@ -1,0 +1,224 @@
+{
+ "id": "180_dashcam_night",
+ "style": "horror_shorts",
+ "title": "If the Dashcam Recorded Someone Getting Into Your Car at Night... DON'T CHECK THE BACK SEAT #shorts",
+ "description": "Dad's dashcam turns on if anything moves near the car. This morning there was a new video. 3:12 AM. The back door opening. Nobody getting out.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "mom2": {
+   "skin": "#FFFFFF",
+   "hair": "bob",
+   "hair_color": "#BDBDBD",
+   "shirt": "#EEEEEE",
+   "outfit": "dress",
+   "pants": "#E0E0E0",
+   "voice": "af_nicole"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the dashcam recorded someone getting into your car at night... don't check the back seat.",
+   "scene": "car",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.62,
+     "expr": "confused",
+     "act": "sit"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "dc",
+     "x": 0.5,
+     "y": -470,
+     "scale": 0.4,
+     "text": "3:12 AM\nREC",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE DASHCAM SAW SOMEONE GET IN",
+    "text": "DON'T LOOK BACK",
+    "red": "LOOK BACK",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Dad's dashcam turns on whenever something moves near the car.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "This morning there was a new video. Three twelve AM. The back door opened.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.55,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Something got in. The door closed. Nothing got out.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "Rule: it rides in the back until you look at it. Then it gets to choose who sits up front.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "We were already driving. Lily was in the back.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "dc",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Lily. Sweetheart. Is anyone sitting next to you?",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.65,
+   "sfx": [
+    "whisper"
+   ],
+   "who": "dad"
+  },
+  {
+   "text": "Yes. She says not to tell you.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.7,
+   "red": 0.2,
+   "sfx": [
+    "whisper",
+    "heartbeat"
+   ],
+   "pause": 0.3,
+   "who": "sis"
+  },
+  {
+   "text": "Dad looked in the mirror. And the woman behind Lily smiled at him, and put a finger to her lips.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "mom2",
+     "x": 0.85,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.62,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the dashcam saw someone get in...",
+   "scene": "car",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.62,
+     "expr": "confused",
+     "act": "sit",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "dc",
+     "x": 0.5,
+     "y": -470,
+     "scale": 0.4,
+     "text": "3:12 AM\nREC",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE DASHCAM SAW SOMEONE GET IN",
+    "text": "DON'T LOOK BACK",
+    "red": "LOOK BACK",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "id": "173_dad_badge_photo",
+ "style": "horror_shorts",
+ "title": "If the Photo on Dad's Work Badge Isn't Dad... DON'T TELL HIM #shorts",
+ "description": "Dad left his work badge on the kitchen counter. The name said Dad's name. The photo was of a man I'd never seen in my life.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "dad2": {
+   "skin": "#FFFFFF",
+   "hair": "short",
+   "hair_color": "#9E9E9E",
+   "shirt": "#E6E6E6",
+   "pants": "#D0D0D0",
+   "voice": "am_michael"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the photo on Dad's work badge isn't Dad... don't tell him.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "bg",
+     "x": 0.66,
+     "y": -420,
+     "scale": 0.45,
+     "text": "ID: DAD\n[PHOTO]",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF DAD'S BADGE ISN'T HIM",
+    "text": "DON'T TELL HIM",
+    "red": "TELL HIM",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Dad left his work badge on the kitchen counter.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4
+  },
+  {
+   "text": "It had Dad's name. Dad's job. But the photo was a man I'd never seen.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.5,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "I found his old badges in a drawer. Same name. A different face on every one.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "bg",
+     "x": 0.66,
+     "y": -420,
+     "scale": 0.45,
+     "text": "2019: ?\n2021: ?\n2024: ?",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Rule: it updates its face every few years. It only needs a new one if someone notices.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "At dinner, Lily held up the badge. Dad, this isn't you.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "props": [
+    {
+     "id": "bg",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.45,
+     "expr": "confused",
+     "act": "point",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.72,
+     "expr": "happy",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "Dad looked at the photo for a long time. Then he smiled at Lily.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "blank",
+     "look": "camera"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "You're right. I'll need a new one.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.65,
+   "red": 0.2,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "grin"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ],
+   "who": "dad"
+  },
+  {
+   "text": "The next morning, Dad's new badge was on the counter. With Lily's face on it.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis",
+     "remove": true
+    },
+    {
+     "id": "dad",
+     "remove": true
+    },
+    {
+     "id": "dad2",
+     "x": 0.68,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the photo on Dad's badge isn't him...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "bg",
+     "x": 0.66,
+     "y": -420,
+     "scale": 0.45,
+     "text": "ID: DAD\n[PHOTO]",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF DAD'S BADGE ISN'T HIM",
+    "text": "DON'T TELL HIM",
+    "red": "TELL HIM",
+    "pos": "top"
+   }
+  }
+ ]
+}

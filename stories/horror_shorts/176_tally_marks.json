@@ -1,0 +1,209 @@
+{
+ "id": "176_tally_marks",
+ "style": "horror_shorts",
+ "title": "If There Are Tally Marks Under Your Bed... DON'T COUNT THEM #shorts",
+ "description": "I dropped my phone under my bed and found tally marks scratched into the floorboards. Hundreds of them. I counted. One for every night I've slept in this room.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If there are tally marks under your bed... don't count them.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "kneel"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.55,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THERE ARE MARKS UNDER YOUR BED",
+    "text": "DON'T COUNT THEM",
+    "red": "COUNT THEM",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "I dropped my phone under my bed. And found tally marks, scratched into the floor.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "Hundreds of them. I counted.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "tm",
+     "x": 0.6,
+     "y": -470,
+     "scale": 0.4,
+     "text": "MARKS: {n}",
+     "count_from": 1,
+     "count_to": 2190,
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "Two thousand, one hundred and ninety. Six years. Every night since we moved in.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.6,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it keeps count from under there. Once you know the number, it doesn't need to stay hidden.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "That night, I lay perfectly still. And heard it. A slow scratch, right under me.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "props": [
+    {
+     "id": "tm",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "lie"
+    }
+   ],
+   "sfx": [
+    "scratch",
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Two thousand, one hundred and ninety-one.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.75,
+   "red": 0.2,
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Then the scratching stopped. And something under the bed took a breath.",
+   "shot": "close",
+   "focus": 0.55,
+   "dark": 0.75,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "It didn't scratch a new mark. It crawled out, and lay down next to me.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.62,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "lie"
+    }
+   ]
+  },
+  {
+   "text": "So if there are tally marks under your bed...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "kneel",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.55,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE ARE MARKS UNDER YOUR BED",
+    "text": "DON'T COUNT THEM",
+    "red": "COUNT THEM",
+    "pos": "top"
+   }
+  }
+ ]
+}

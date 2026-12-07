@@ -1,0 +1,224 @@
+{
+ "id": "177_wet_towels",
+ "style": "horror_shorts",
+ "title": "If There's One More Wet Towel Than People in the House... DON'T USE THE SHOWER #shorts",
+ "description": "Every morning there are four wet towels on the bathroom rack. One for each of us. This morning there were five. And the shower was still running.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "sis2": {
+   "skin": "#FFFFFF",
+   "hair": "ponytail",
+   "hair_color": "#C8C8C8",
+   "shirt": "#F0F0F0",
+   "pants": "#DADADA",
+   "size": 0.8,
+   "voice": "af_sky"
+  }
+ },
+ "lines": [
+  {
+   "text": "If there's one more wet towel than people in the house... don't use the shower.",
+   "scene": "bathroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "tw",
+     "x": 0.66,
+     "y": -430,
+     "scale": 0.45,
+     "text": "TOWELS: 5",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THERE'S ONE TOWEL TOO MANY",
+    "text": "DON'T SHOWER",
+    "red": "SHOWER",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every morning, there are four wet towels on the rack. One for each of us.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "This morning, there were five. And the shower was still running.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.5,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Everyone else was downstairs eating breakfast.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule: it washes off where it's been. Use the shower after it, and you'll smell like where it's going.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "The water stopped. The curtain stayed closed. I backed out, and shut the door.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "props": [
+    {
+     "id": "tw",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "creak",
+    "slam"
+   ]
+  },
+  {
+   "text": "Lily went up to shower anyway. I heard the water start.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "When she came down, her hair was wet. And she smelled like soil. Like something buried.",
+   "scene": "kitchen",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.55,
+     "expr": "blank",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "And now every morning, there are four towels. And she's the one who's always dry.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis",
+     "remove": true
+    },
+    {
+     "id": "sis2",
+     "x": 0.6,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if there's one more wet towel than people...",
+   "scene": "bathroom",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "tw",
+     "x": 0.66,
+     "y": -430,
+     "scale": 0.45,
+     "text": "TOWELS: 5",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE'S ONE TOWEL TOO MANY",
+    "text": "DON'T SHOWER",
+    "red": "SHOWER",
+    "pos": "top"
+   }
+  }
+ ]
+}

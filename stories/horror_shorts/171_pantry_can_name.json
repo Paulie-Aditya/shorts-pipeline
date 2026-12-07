@@ -1,0 +1,224 @@
+{
+ "id": "171_pantry_can_name",
+ "style": "horror_shorts",
+ "title": "If There's a Can in the Pantry With Your Name On It... DON'T OPEN IT #shorts",
+ "description": "At the back of the pantry, behind the soup, there was a can with no brand. Just a label with my name, SAM, and a best-before date: tomorrow.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If there's a can in the pantry with your name on it... don't open it.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "cn",
+     "x": 0.66,
+     "y": -420,
+     "scale": 0.45,
+     "text": "SAM\nBEST BEFORE:\nTOMORROW",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF A CAN HAS YOUR NAME ON IT",
+    "text": "DON'T OPEN IT",
+    "red": "OPEN IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "At the back of the pantry, behind the soup, there was a can with no brand.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "Just my name. And a best-before date. Tomorrow.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.5,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Mom said she'd never bought it. Then she found more. One for each of us. Different dates.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "scared",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "cn",
+     "x": 0.82,
+     "y": -470,
+     "scale": 0.4,
+     "text": "MOM: MARCH\nDAD: JUNE\nLILY: MAY",
+     "screen": "#111111"
+    }
+   ]
+  },
+  {
+   "text": "Rule: it keeps a pantry. When your date comes, it collects. Opening the can doesn't stop it. It just moves the date.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad laughed, grabbed the can opener, and opened mine.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.45,
+     "expr": "smug",
+     "act": "hold",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "It was empty. Except for a smell. Like my room.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "The next morning, there was a new can at the back of the pantry.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "screen",
+     "id": "cn",
+     "x": 0.66,
+     "y": -420,
+     "scale": 0.45,
+     "text": "SAM\nBEST BEFORE:\nTONIGHT",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "And something in the pantry was opening the door. From the inside.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "props": [
+    {
+     "id": "cn",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.72,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if there's a can with your name on it...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "cn",
+     "x": 0.66,
+     "y": -420,
+     "scale": 0.45,
+     "text": "SAM\nBEST BEFORE:\nTOMORROW",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF A CAN HAS YOUR NAME ON IT",
+    "text": "DON'T OPEN IT",
+    "red": "OPEN IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

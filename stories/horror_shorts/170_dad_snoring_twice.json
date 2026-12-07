@@ -1,0 +1,195 @@
+{
+ "id": "170_dad_snoring_twice",
+ "style": "horror_shorts",
+ "title": "If You Hear Dad Snoring in Two Rooms at Once... DON'T WAKE EITHER ONE #shorts",
+ "description": "Dad snores so loudly we can hear it through the whole house. Last night I heard him in his bedroom. And at the same time, from the couch downstairs.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "dad2": {
+   "skin": "#FFFFFF",
+   "hair": "short",
+   "hair_color": "#9E9E9E",
+   "shirt": "#E6E6E6",
+   "pants": "#D0D0D0",
+   "voice": "am_michael"
+  }
+ },
+ "lines": [
+  {
+   "text": "If you hear Dad snoring in two rooms at once... don't wake either one.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.45,
+     "expr": "sleepy",
+     "look": "left"
+    }
+   ],
+   "card": {
+    "top": "IF DAD SNORES IN TWO ROOMS",
+    "text": "DON'T WAKE EITHER",
+    "red": "WAKE EITHER",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Dad snores so loud you can hear it through the whole house.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "sfx": [
+    "rattle"
+   ]
+  },
+  {
+   "text": "Last night, I heard him in his bedroom. Same as always.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6
+  },
+  {
+   "text": "And at the same time, from the couch downstairs. The exact same snore.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "rattle",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: one of them is copying. Wake the wrong one, and the real one doesn't wake up again.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I crept downstairs. A shape on the couch, under Dad's blanket.",
+   "scene": "living_room",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.62,
+     "expr": "sleepy",
+     "act": "sleep"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "Then, upstairs, the snoring stopped. And the couch snoring stopped too.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Both at once. Like they'd both heard me.",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.7,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Footsteps came down the stairs. And the thing on the couch sat up, and said: Sam. Which one did you pick?",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    },
+    {
+     "id": "dad2",
+     "x": 0.62,
+     "expr": "grin",
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "it",
+     "x": 0.88,
+     "act": "lurk",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if Dad is snoring in two rooms at once...",
+   "scene": "hallway",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.45,
+     "expr": "sleepy",
+     "look": "left",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF DAD SNORES IN TWO ROOMS",
+    "text": "DON'T WAKE EITHER",
+    "red": "WAKE EITHER",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "id": "175_house_plans_room",
+ "style": "horror_shorts",
+ "title": "If the House Plans Show a Room You've Never Seen... DON'T LOOK FOR THE DOOR #shorts",
+ "description": "Dad found the original plans for our house in the attic. I counted the rooms on the plan: nine. I've lived here my whole life. Our house has eight.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the house plans show a room you've never seen... don't look for the door.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.6,
+     "expr": "confused",
+     "act": "hold"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "pl",
+     "x": 0.84,
+     "y": -480,
+     "scale": 0.4,
+     "text": "ROOMS: 9",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE PLANS SHOW AN EXTRA ROOM",
+    "text": "DON'T FIND THE DOOR",
+    "red": "FIND THE DOOR",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Dad found the original plans for our house, rolled up in the attic.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "I counted the rooms. Nine. Our house has eight.",
+   "shot": "close",
+   "focus": 0.8,
+   "dark": 0.5,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "The ninth was right between my room and Lily's. Where there's only a wall.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule: the room is still there. It's just been closed. Find the door, and you open it for whatever's living there.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad knocked on the wall between our rooms. It sounded hollow.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "props": [],
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.55,
+     "expr": "suspicious",
+     "act": "reach"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "knock"
+   ]
+  },
+  {
+   "text": "Then something knocked back. Exactly the same rhythm.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "knock",
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Dad went to get a hammer. While he was gone, a line appeared in the wallpaper. Then another. A doorway.",
+   "shot": "close",
+   "focus": 0.55,
+   "dark": 0.7,
+   "props": [
+    {
+     "type": "door",
+     "id": "nd",
+     "x": 0.55,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "And the handle was turning.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "door",
+     "id": "nd",
+     "x": 0.55,
+     "scale": 1.65,
+     "open": 1,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    },
+    {
+     "id": "it",
+     "x": 0.6,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if your house plans show an extra room...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.6,
+     "expr": "confused",
+     "act": "hold",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "pl",
+     "x": 0.84,
+     "y": -480,
+     "scale": 0.4,
+     "text": "ROOMS: 9",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE PLANS SHOW AN EXTRA ROOM",
+    "text": "DON'T FIND THE DOOR",
+    "red": "FIND THE DOOR",
+    "pos": "top"
+   }
+  }
+ ]
+}

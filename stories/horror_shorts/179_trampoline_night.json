@@ -1,0 +1,204 @@
+{
+ "id": "179_trampoline_night",
+ "style": "horror_shorts",
+ "title": "If You Hear the Trampoline Creaking at Night... DON'T COUNT THE JUMPS #shorts",
+ "description": "The trampoline in our backyard is covered in snow. Nobody's used it since summer. But every night at 2 AM, I hear it creak. Bounce, bounce, bounce. And something laughing.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If you hear the trampoline creaking at night... don't count the jumps.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared",
+     "act": "sit",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE TRAMPOLINE CREAKS AT NIGHT",
+    "text": "DON'T COUNT JUMPS",
+    "red": "COUNT JUMPS",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "The trampoline in our yard is covered in snow. Nobody's touched it since summer.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "But every night at two AM, I hear it creak. Bounce. Bounce. Bounce.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "sfx": [
+    "creak",
+    "creak"
+   ]
+  },
+  {
+   "text": "And something laughing. Higher every time.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "whisper",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it's jumping to see in the windows. Count the jumps, and it counts how high it needs to go.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Last night I counted. It took one more jump every night. Getting higher.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "screen",
+     "id": "jp",
+     "x": 0.68,
+     "y": -470,
+     "scale": 0.4,
+     "text": "JUMPS: {n}",
+     "count_from": 1,
+     "count_to": 12,
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "My room is on the second floor.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.7,
+   "props": [
+    {
+     "id": "jp",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Tonight, the creaking stopped at the twelfth jump. And something tapped on my window.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.75,
+   "sfx": [
+    "knock"
+   ]
+  },
+  {
+   "text": "It wasn't laughing anymore. It was smiling. Upside down. Right at the glass.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.7,
+     "act": "float",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if the trampoline creaks at night...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared",
+     "act": "sit",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE TRAMPOLINE CREAKS AT NIGHT",
+    "text": "DON'T COUNT JUMPS",
+    "red": "COUNT JUMPS",
+    "pos": "top"
+   }
+  }
+ ]
+}

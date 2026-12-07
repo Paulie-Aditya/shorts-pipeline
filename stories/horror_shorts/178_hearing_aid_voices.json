@@ -1,0 +1,204 @@
+{
+ "id": "178_hearing_aid_voices",
+ "style": "horror_shorts",
+ "title": "If Grandpa's Hearing Aid Picks Up Voices From the Walls... DON'T ANSWER THEM #shorts",
+ "description": "Grandpa got new hearing aids for Christmas. Now he says he can hear people talking inside the walls of our house. Counting. And they just reached our names.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "grandpa": {
+   "skin": "#FFFFFF",
+   "hair": "balding",
+   "hair_color": "#F0F0F0",
+   "shirt": "#D8D8D8",
+   "pants": "#C8C8C8",
+   "beard": "mustache",
+   "acc": [
+    "glasses"
+   ],
+   "voice": "bm_lewis"
+  }
+ },
+ "lines": [
+  {
+   "text": "If Grandpa's hearing aid picks up voices from the walls... don't answer them.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "grandpa",
+     "x": 0.6,
+     "expr": "confused",
+     "act": "sit",
+     "look": "left"
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused"
+    }
+   ],
+   "card": {
+    "top": "IF GRANDPA HEARS THE WALLS",
+    "text": "DON'T ANSWER",
+    "red": "ANSWER",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Grandpa got new hearing aids for Christmas. He says they're too good.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "There are people talking in your walls, Sam. Quietly. All night.",
+   "shot": "close",
+   "focus": "grandpa",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "grandpa",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ],
+   "who": "grandpa"
+  },
+  {
+   "text": "He took one out and held it to the wall, so I could listen.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "grandpa",
+     "act": "reach"
+    }
+   ]
+  },
+  {
+   "text": "Tiny voices. Counting. And then, our names.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "whisper",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: they're counting who lives here. If you answer to your name, they know which one is you.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Then the voice said: Lily? Are you there, Lily?",
+   "shot": "close",
+   "focus": "grandpa",
+   "dark": 0.65,
+   "red": 0.2,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "And from her room, Lily called back, sleepily: yeah?",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Grandpa dropped the hearing aid. Because now the voices were laughing. And one of them was Lily's.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.85,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "grandpa",
+     "x": 0.6,
+     "expr": "terrified",
+     "act": "sit"
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if Grandpa's hearing aids pick up the walls...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "grandpa",
+     "x": 0.6,
+     "expr": "confused",
+     "act": "sit",
+     "look": "left",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF GRANDPA HEARS THE WALLS",
+    "text": "DON'T ANSWER",
+    "red": "ANSWER",
+    "pos": "top"
+   }
+  }
+ ]
+}

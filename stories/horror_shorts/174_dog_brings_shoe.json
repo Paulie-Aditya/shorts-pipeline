@@ -1,0 +1,229 @@
+{
+ "id": "174_dog_brings_shoe",
+ "style": "horror_shorts",
+ "title": "If the Dog Brings Back a Shoe You're Still Wearing... DON'T FOLLOW HIM #shorts",
+ "description": "Max ran into the woods behind our house and came back with a muddy sneaker. My sneaker. Same size, same scuff on the toe. I was wearing both of mine.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "you2": {
+   "skin": "#FFFFFF",
+   "hair": null,
+   "shirt": "#FFFFFF",
+   "pants": "#E0E0E0",
+   "shoes": "#CCCCCC"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the dog brings back a shoe you're still wearing... don't follow him.",
+   "scene": "outside",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    },
+    {
+     "id": "dog",
+     "x": 0.65,
+     "act": "sit"
+    }
+   ],
+   "card": {
+    "top": "IF THE DOG BRINGS YOUR SHOE",
+    "text": "DON'T FOLLOW HIM",
+    "red": "FOLLOW HIM",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Max ran into the woods behind our house. He came back with a muddy sneaker.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "My sneaker. Same size. Same scuff on the toe.",
+   "shot": "close",
+   "focus": "dog",
+   "dark": 0.5,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "I looked down. I was wearing both of mine.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule: there's another one of you out there. The dog knows. If you follow him, only one of you comes back.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "The next day, he brought back my jacket. Then my backpack. All covered in mud.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "dog",
+     "act": "walk"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "Today, Max barked at the woods, and wouldn't stop. Like he wanted me to come.",
+   "shot": "close",
+   "focus": "dog",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dog",
+     "act": "bark"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "I didn't go. I stayed in my room, with the door locked.",
+   "scene": "bedroom",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.4,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "dog",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Max came home at dark. Following a boy who looked exactly like me. Mom let him in.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "scene": "front_door",
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.75,
+     "scale": 1.65,
+     "open": 1,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "you2",
+     "x": 0.62,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "dog",
+     "x": 0.82,
+     "act": "sit",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "terrified",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "So if the dog brings back a shoe you're wearing...",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    },
+    {
+     "id": "dog",
+     "x": 0.65,
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE DOG BRINGS YOUR SHOE",
+    "text": "DON'T FOLLOW HIM",
+    "red": "FOLLOW HIM",
+    "pos": "top"
+   }
+  }
+ ]
+}
