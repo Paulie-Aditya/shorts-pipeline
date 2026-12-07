@@ -1,0 +1,231 @@
+{
+ "id": "76_smart_speaker",
+ "style": "horror_shorts",
+ "title": "If the Smart Speaker Answers a Question Nobody Asked... DON'T ASK IT WHO #shorts",
+ "description": "Midnight. The kitchen speaker lit up. \"The person in your closet is five foot ten.\" Nobody had asked it anything.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the smart speaker answers a question nobody asked... don't ask it who.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "sp",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.45,
+     "text": "...",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE SPEAKER ANSWERS NOBODY",
+    "text": "DON'T ASK IT WHO",
+    "red": "ASK IT WHO",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Midnight. The speaker lit up blue. Nobody had said a word.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.55,
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Sure. The tallest person in this house is six foot two.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "sp",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.45,
+     "text": "TALLEST: 6'2\"",
+     "screen": "#111111"
+    }
+   ],
+   "voice": "af_alloy",
+   "who": "narrator"
+  },
+  {
+   "text": "Dad's five ten. Mom's five six. Nobody in my house is six foot two.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Then it lit up again.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.6,
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Sure. The quietest room is the attic.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "screen",
+     "id": "sp",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.45,
+     "text": "QUIETEST: ATTIC",
+     "screen": "#111111"
+    }
+   ],
+   "voice": "af_alloy",
+   "who": "narrator"
+  },
+  {
+   "text": "Rule: someone else is asking it questions. Don't let them know you're listening.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I couldn't help it. I whispered: who's asking?",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "Sure. The one who's awake right now is on the couch.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.65,
+   "red": 0.2,
+   "props": [
+    {
+     "type": "screen",
+     "id": "sp",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.45,
+     "text": "AWAKE: COUCH",
+     "screen": "#111111"
+    }
+   ],
+   "voice": "af_alloy",
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3,
+   "who": "narrator"
+  },
+  {
+   "text": "Above me, the attic hatch creaked open.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true,
+     "y": -520
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if the speaker answers a question nobody asked...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "sp",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.45,
+     "text": "...",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE SPEAKER ANSWERS NOBODY",
+    "text": "DON'T ASK IT WHO",
+    "red": "ASK IT WHO",
+    "pos": "top"
+   }
+  }
+ ]
+}

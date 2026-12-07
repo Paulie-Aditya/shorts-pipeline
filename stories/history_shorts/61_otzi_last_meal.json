@@ -1,0 +1,208 @@
+{
+ "id": "61_otzi_last_meal",
+ "style": "history_shorts",
+ "title": "Scientists Know What This 5,300-Year-Old Man Ate for Lunch #shorts",
+ "description": "On 19 September 1991, hikers Helmut and Erika Simon found a body in the Ötztal Alps on the Austria-Italy border. It was first thought to be a modern climber, but Ötzi turned out to be about 5,300 years old. In 2001 an X-ray found a flint arrowhead in his left shoulder; he probably bled to death within minutes. His stomach held his last meal, eaten shortly before he died: mostly ibex meat and fat, with einkorn wheat and bracken (2018 study). He carried a copper axe and had 61 tattoos. He's in the South Tyrol Museum of Archaeology in Bolzano.\n\nSources: South Tyrol Museum of Archaeology (iceman.it); Maixner et al., Current Biology 2018; Britannica, \"Ötzi\"; Smithsonian Magazine.",
+ "tags": [
+  "otzi",
+  "iceman",
+  "copper age",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "mummy",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "What would you want them to find on you? 👇",
+ "cast": {
+  "otzi": {
+   "skin": "#D8B090",
+   "hair": "long",
+   "hair_color": "#3A2A1A",
+   "shirt": "#7A5A3A",
+   "pants": "#5A4A3A",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "hiker": {
+   "skin": "#F0CFB0",
+   "hair": "beanie",
+   "hair_color": "#8A6A4A",
+   "shirt": "#C04A3A",
+   "pants": "#3A3A5A",
+   "outfit": "coat"
+  }
+ },
+ "lines": [
+  {
+   "text": "We know exactly what this man ate for lunch. Five thousand three hundred *years* ago.",
+   "scene": "mountain",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "otzi",
+     "x": 0.62,
+     "expr": "blank",
+     "act": "lie"
+    }
+   ],
+   "stat": {
+    "text": "5,300",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1991, two hikers in the Alps found a body in the ice. Police thought he was a lost climber.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "hiker",
+     "x": 0.3,
+     "expr": "shocked"
+    }
+   ],
+   "stat": null,
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "He was from the Copper Age. They called him Ötzi.",
+   "shot": "medium",
+   "focus": "otzi",
+   "lower": "Ötzi the Iceman, about 3300 BC",
+   "actors": [
+    {
+     "id": "hiker",
+     "remove": true
+    },
+    {
+     "id": "otzi",
+     "x": 0.5,
+     "expr": "neutral",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "He had a copper axe, a bow, and sixty-one tattoos.",
+   "shot": "close",
+   "focus": "otzi",
+   "actors": [
+    {
+     "id": "otzi",
+     "hold": {
+      "type": "hammer"
+     }
+    }
+   ],
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 61,
+    "sub": "tattoos"
+   }
+  },
+  {
+   "text": "His last meal was ibex meat and fat, with some ancient wheat.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "meat",
+     "id": "m",
+     "x": 0.5,
+     "y": -250,
+     "scale": 0.8
+    }
+   ],
+   "stat": null,
+   "actors": [
+    {
+     "id": "otzi",
+     "x": 0.3,
+     "expr": "happy",
+     "act": "eat",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "Shortly after, someone shot him in the back. With an arrow.",
+   "shot": "close",
+   "focus": "otzi",
+   "props": [
+    {
+     "id": "m",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "otzi",
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "whoosh",
+    "thud"
+   ]
+  },
+  {
+   "text": "Nobody spotted the arrowhead in his shoulder until an X-ray in 2001.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "screen",
+     "id": "x",
+     "x": 0.5,
+     "y": -350,
+     "scale": 0.6,
+     "text": "X-RAY: ARROWHEAD"
+    }
+   ],
+   "actors": [
+    {
+     "id": "otzi",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Five thousand years later, it's the oldest cold case on Earth.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "x",
+     "remove": true
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ÖTZTAL ALPS, 1991",
+    "text": "ÖTZI THE ICEMAN",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

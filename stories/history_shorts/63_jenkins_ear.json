@@ -1,0 +1,209 @@
+{
+ "id": "63_jenkins_ear",
+ "style": "history_shorts",
+ "title": "Britain Went to War Over a Sailor's Ear #shorts",
+ "description": "In 1731, Spanish coast guards boarded the British brig Rebecca off Cuba, searching for contraband, and cut off part of Captain Robert Jenkins's ear (Spanish commander Julio León Fandiño is usually named; one 1731 report names a lieutenant). In 1738, with anger over Spanish searches of British ships running high, Jenkins appeared before a committee of the House of Commons, and he is said to have shown them his ear, preserved in a jar; there's no hard evidence of that dramatic scene. Britain declared war on Spain in October 1739. The fighting merged into the War of the Austrian Succession and dragged on until 1748. The name \"War of Jenkins' Ear\" was coined by Thomas Carlyle in 1858.\n\nSources: Britannica, \"War of Jenkins' Ear\"; Georgia Encyclopedia; World History Encyclopedia; Wikipedia, \"Robert Jenkins (master mariner)\".",
+ "tags": [
+  "war of jenkins ear",
+  "1739",
+  "british history",
+  "spain",
+  "weird history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What's the pettiest reason for a fight you've seen? 👇",
+ "cast": {
+  "jenkins": {
+   "skin": "#F0CFB0",
+   "hair": "bandana",
+   "hair_color": "#5A3A22",
+   "shirt": "#3A4A6A",
+   "pants": "#3A2E28",
+   "outfit": "coat",
+   "beard": "beard"
+  },
+  "spaniard": {
+   "skin": "#E8C4A0",
+   "hair": "short",
+   "hair_color": "#1A1210",
+   "shirt": "#C9A227",
+   "pants": "#F2EEE6",
+   "outfit": "uniform",
+   "trim": "#B22A2A",
+   "acc": [
+    "military_cap"
+   ],
+   "beard": "mustache"
+  },
+  "mp": {
+   "skin": "#F2D3B8",
+   "hair": "short",
+   "hair_color": "#E8E8E8",
+   "shirt": "#3A2A4A",
+   "pants": "#2A2A2A",
+   "outfit": "coat"
+  }
+ },
+ "lines": [
+  {
+   "text": "Britain once went to war over a sailor's *ear*.",
+   "scene": "sea",
+   "shot": "wide",
+   "move": "push",
+   "props": [
+    {
+     "type": "ship",
+     "id": "sh",
+     "x": 0.5,
+     "y": 40,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "stat": {
+    "text": "1 EAR",
+    "sub": "1 war"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1731, Spanish coast guards boarded Captain Robert Jenkins's ship near Cuba.",
+   "scene": "village",
+   "shot": "wide",
+   "stat": null,
+   "actors": [
+    {
+     "id": "jenkins",
+     "x": 0.35,
+     "expr": "nervous"
+    },
+    {
+     "id": "spaniard",
+     "x": 0.68,
+     "expr": "angry",
+     "act": "point"
+    }
+   ],
+   "lower": "Captain Robert Jenkins"
+  },
+  {
+   "text": "They were looking for smuggled goods. They cut off part of his ear instead.",
+   "shot": "close",
+   "focus": "jenkins",
+   "actors": [
+    {
+     "id": "jenkins",
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "swoosh_down"
+   ]
+  },
+  {
+   "text": "Seven years later, Jenkins was called before Parliament.",
+   "scene": "palace",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "jenkins",
+     "x": 0.35,
+     "expr": "determined"
+    },
+    {
+     "id": "mp",
+     "x": 0.68,
+     "expr": "neutral"
+    }
+   ],
+   "stat": {
+    "text": "1738",
+    "sub": "Parliament"
+   }
+  },
+  {
+   "text": "Legend says he held up his ear. Pickled. In a jar.",
+   "shot": "close",
+   "focus": "jenkins",
+   "stat": null,
+   "actors": [
+    {
+     "id": "jenkins",
+     "expr": "smug",
+     "act": "show",
+     "hold": {
+      "type": "potion"
+     }
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "Historians aren't sure that part happened. But Britain was furious.",
+   "shot": "medium",
+   "focus": "mp",
+   "actors": [
+    {
+     "id": "mp",
+     "expr": "angry"
+    }
+   ]
+  },
+  {
+   "text": "In 1739, Britain declared war on Spain.",
+   "scene": "battlefield",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "jenkins",
+     "remove": true
+    },
+    {
+     "id": "mp",
+     "remove": true
+    }
+   ],
+   "props": [
+    {
+     "type": "cannon",
+     "id": "c",
+     "x": 0.5,
+     "scale": 0.8,
+     "firing": true
+    }
+   ],
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "It really was about trade. But the name stuck: the War of Jenkins' Ear.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "9 YEARS",
+    "sub": "1739 to 1748"
+   },
+   "pause": 0.3
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "BRITAIN VS SPAIN, 1739",
+    "text": "THE WAR OF JENKINS' EAR",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

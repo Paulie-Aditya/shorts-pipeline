@@ -1,0 +1,282 @@
+{
+ "id": "77_wet_coat",
+ "style": "horror_shorts",
+ "title": "If There's One More Wet Coat on the Hooks Than People Who Went Out... DON'T CHECK THE POCKETS #shorts",
+ "description": "Three of us came in from the rain. There were four wet coats on the hooks. The fourth one had our house key in the pocket.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If there's one more wet coat on the hooks than people who went out... don't check the pockets.",
+   "scene": "front_door",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "ct",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.45,
+     "text": "COATS: {n}",
+     "screen": "#111111",
+     "count_from": 3,
+     "count_to": 4
+    }
+   ],
+   "card": {
+    "top": "IF THERE'S AN EXTRA WET COAT",
+    "text": "DON'T CHECK THE POCKETS",
+    "red": "CHECK THE POCKETS",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Three of us came in from the rain. Me, Mom and Lily.",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.55,
+     "expr": "neutral"
+    },
+    {
+     "id": "sis",
+     "x": 0.75,
+     "expr": "neutral"
+    }
+   ],
+   "clear": true
+  },
+  {
+   "text": "Three coats went on the hooks. I counted.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "screen",
+     "id": "ct",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.45,
+     "text": "COATS: 3",
+     "screen": "#111111"
+    }
+   ]
+  },
+  {
+   "text": "After dinner there were four. The fourth one was still dripping.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "screen",
+     "id": "ct",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.45,
+     "text": "COATS: 4",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Puddles led from it. Down the hall. Up the stairs.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "mom",
+     "remove": true
+    },
+    {
+     "id": "sis",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Rule: it came in with us. If you check its pockets, it knows you've seen it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I checked them anyway.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "nervous",
+     "act": "reach"
+    }
+   ]
+  },
+  {
+   "text": "Inside was our house key. And a note: Thanks for holding the door.",
+   "shot": "close",
+   "focus": 0.72,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "id": "n",
+     "x": 0.72,
+     "y": -330,
+     "scale": 0.75,
+     "text": "THANKS FOR HOLDING THE DOOR"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Upstairs, the puddles stopped at my bedroom.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "door",
+     "id": "bd",
+     "x": 0.7,
+     "scale": 1.65,
+     "open": 0.2,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "And something wet was sitting on my bed. Waiting for its coat.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.55,
+   "scene": "bedroom",
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.6,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.6,
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "terrified",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "So if there's an extra wet coat by the door...",
+   "scene": "front_door",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "ct",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.45,
+     "text": "COATS: {n}",
+     "screen": "#111111",
+     "count_from": 3,
+     "count_to": 4,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE'S AN EXTRA WET COAT",
+    "text": "DON'T CHECK THE POCKETS",
+    "red": "CHECK THE POCKETS",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "id": "67_oldest_story_painting",
+ "style": "history_shorts",
+ "title": "The Oldest Story Ever Painted Is About a Pig #shorts",
+ "description": "In 2024, researchers dated a painting in Leang Karampuang cave on Sulawesi, Indonesia, to at least 51,200 years ago, using laser uranium-series dating of the mineral crust that formed over it. It shows three human-like figures with a wild pig, and the team (Oktaviana, Aubert, Brumm and others, in Nature) calls it the oldest known art that tells a story. The previous record, a warty pig painted in nearby Leang Tedongnge at least 45,500 years ago, was set in 2021. Some archaeologists accept the date but say calling it a story is a leap.\n\nSources: Oktaviana et al., \"Narrative cave art in Indonesia by 51,200 years ago\", Nature 631 (2024); Brumm et al., Science Advances 2021; CNN; NBC News.",
+ "tags": [
+  "sulawesi",
+  "cave painting",
+  "oldest art",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "indonesia",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "What would the oldest story be about? 👇",
+ "cast": {
+  "painter": {
+   "skin": "#8A5A3A",
+   "hair": "curly",
+   "hair_color": "#1A1210",
+   "shirt": "#7A5A3A",
+   "pants": "#5A4A3A",
+   "outfit": "tunic"
+  }
+ },
+ "lines": [
+  {
+   "text": "The oldest story humans ever painted is about a *pig*.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "painter",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "reach"
+    }
+   ],
+   "stat": {
+    "text": "51,200",
+    "sub": "years old"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "It's in a cave on Sulawesi, an island in Indonesia.",
+   "scene": "map",
+   "label": "@generic:Sulawesi",
+   "stat": null,
+   "props": [
+    {
+     "type": "pin",
+     "id": "p",
+     "x": 0.5,
+     "y": -420
+    }
+   ]
+  },
+  {
+   "text": "Three human-like figures, around a wild pig. Painted in red.",
+   "scene": "cave",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "painter",
+     "x": 0.3,
+     "expr": "determined",
+     "act": "reach"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Scientists dated the mineral crust that grew over it. At least fifty-one thousand years.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "screen",
+     "id": "d",
+     "x": 0.5,
+     "y": -350,
+     "scale": 0.6,
+     "text": "51,200+ YEARS"
+    }
+   ]
+  },
+  {
+   "text": "That's older than any cave art in Europe that we know of.",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "d",
+     "remove": true
+    }
+   ],
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 51200,
+    "sub": "years old"
+   }
+  },
+  {
+   "text": "Some experts aren't sure it's a story. But the people in it are clearly doing something with that pig.",
+   "scene": "cave",
+   "shot": "close",
+   "focus": "painter",
+   "stat": null,
+   "actors": [
+    {
+     "id": "painter",
+     "x": 0.5,
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "Before writing, before farming, someone wanted to tell what happened.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "painter",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "point"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "SULAWESI, INDONESIA",
+    "text": "51,200 YEARS OLD",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

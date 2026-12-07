@@ -1,0 +1,203 @@
+{
+ "id": "66_phineas_gage",
+ "style": "history_shorts",
+ "title": "An Iron Rod Went Through His Head. He Walked Away. #shorts",
+ "description": "On 13 September 1848, railway foreman Phineas Gage was blasting rock near Cavendish, Vermont, when his tamping iron (about 3 ft 7 in long, 1.25 in wide and 13.25 lb) sparked the powder. The rod shot up through his left cheek, behind his left eye and out the top of his skull, landing some 25 yards away. Gage was conscious, spoke within minutes and sat upright in an ox cart to the doctor, John Harlow. He lived another 11 and a half years, dying in 1860. Harlow wrote that his personality changed (friends said he was \"no longer Gage\"), though historians think he later recovered much of his social ability. His skull and the iron are at Harvard's Warren Anatomical Museum.\n\nSources: Harvard Warren Anatomical Museum; Malcolm Macmillan, \"An Odd Kind of Fame\" (2000); Smithsonian Magazine; Britannica, \"Phineas Gage\".",
+ "tags": [
+  "phineas gage",
+  "1848",
+  "neuroscience history",
+  "medical history",
+  "weird history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Could you have survived that? 👇",
+ "cast": {
+  "gage": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#7A5A3A",
+   "pants": "#3A3A4A",
+   "outfit": "vest"
+  },
+  "harlow": {
+   "skin": "#F2D3B8",
+   "hair": "short",
+   "hair_color": "#5A4A3A",
+   "shirt": "#2A2A2A",
+   "pants": "#2A2A2A",
+   "outfit": "coat",
+   "beard": "beard"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1848, an iron rod went straight through this man's *head*. He sat up and talked.",
+   "scene": "mountain",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "gage",
+     "x": 0.5,
+     "expr": "dazed"
+    }
+   ],
+   "stat": {
+    "text": "1848",
+    "sub": "Vermont"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Phineas Gage was blasting rock for a new railway.",
+   "shot": "medium",
+   "focus": "gage",
+   "lower": "Phineas Gage, railway foreman",
+   "stat": null,
+   "actors": [
+    {
+     "id": "gage",
+     "x": 0.4,
+     "expr": "determined",
+     "act": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "spear",
+     "id": "rod",
+     "x": 0.7,
+     "y": -150,
+     "scale": 0.9
+    }
+   ]
+  },
+  {
+   "text": "His iron rod sparked the gunpowder.",
+   "shot": "close",
+   "focus": "gage",
+   "flash": true,
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "The rod shot up through his cheek, behind his eye, and out the top of his skull.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "rod",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "gage",
+     "expr": "dazed",
+     "act": "fall"
+    }
+   ],
+   "stat": {
+    "text": "6 KG",
+    "sub": "iron rod"
+   }
+  },
+  {
+   "text": "It landed about twenty-five yards away.",
+   "shot": "wide",
+   "stat": {
+    "text": "{n} YARDS",
+    "count_from": 0,
+    "count_to": 25,
+    "sub": "away"
+   }
+  },
+  {
+   "text": "Minutes later, Gage was talking. He rode to the doctor sitting up in a cart.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "gage",
+     "x": 0.35,
+     "expr": "dazed",
+     "act": "sit"
+    },
+    {
+     "id": "harlow",
+     "x": 0.7,
+     "expr": "shocked",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "He lived another eleven years. His friends said his personality changed.",
+   "shot": "close",
+   "focus": "gage",
+   "lower": "Dr John Harlow",
+   "actors": [
+    {
+     "id": "gage",
+     "expr": "angry"
+    }
+   ]
+  },
+  {
+   "text": "His skull and the iron rod are in a Harvard museum today.",
+   "scene": "museum",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "gage",
+     "remove": true
+    },
+    {
+     "id": "harlow",
+     "remove": true
+    }
+   ],
+   "props": [
+    {
+     "type": "skull",
+     "id": "sk",
+     "x": 0.4,
+     "y": -150,
+     "scale": 0.8
+    },
+    {
+     "type": "spear",
+     "id": "sp",
+     "x": 0.65,
+     "y": -150,
+     "scale": 0.9
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "VERMONT, 1848",
+    "text": "PHINEAS GAGE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

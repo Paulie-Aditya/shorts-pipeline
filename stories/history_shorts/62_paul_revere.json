@@ -1,0 +1,189 @@
+{
+ "id": "62_paul_revere",
+ "style": "history_shorts",
+ "title": "Paul Revere Never Yelled \"The British Are Coming!\" #shorts",
+ "description": "On the night of 18 April 1775, Paul Revere rode from Charlestown to Lexington to warn John Hancock and Samuel Adams that British troops were on the move. The ride was meant to be quiet, the countryside was full of British patrols, and most colonists still thought of themselves as British. In his own account, Revere told a guard who complained about the noise, \"The Regulars are coming out!\" Revere was stopped by a British patrol before reaching Concord; Samuel Prescott got through. The shouting version comes from Longfellow's 1860 poem \"Paul Revere's Ride\".\n\nSources: Paul Revere House (paulreverehouse.org), \"The Real Story of Revere's Ride\"; Massachusetts Historical Society, Revere's deposition (1775); Britannica; Library of Congress.",
+ "tags": [
+  "paul revere",
+  "american revolution",
+  "1775",
+  "us history",
+  "history myths",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Did your school teach you the shouting version? 👇",
+ "cast": {
+  "revere": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#3A3A5A",
+   "pants": "#3A2E28",
+   "outfit": "coat",
+   "acc": [
+    "tophat"
+   ]
+  },
+  "guard": {
+   "skin": "#E8C4A0",
+   "hair": "short",
+   "hair_color": "#2A1A12",
+   "shirt": "#5A4A3A",
+   "pants": "#3A3A3A",
+   "outfit": "vest"
+  }
+ },
+ "lines": [
+  {
+   "text": "Paul Revere never yelled, the British are *coming*.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "revere",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "run"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "In 1775, he rode at night to warn rebel leaders that British troops were moving.",
+   "shot": "medium",
+   "focus": "revere",
+   "lower": "Paul Revere, silversmith",
+   "stat": {
+    "text": "1775",
+    "sub": "April 18"
+   }
+  },
+  {
+   "text": "But the ride was secret. British patrols were everywhere.",
+   "shot": "wide",
+   "stat": null,
+   "actors": [
+    {
+     "id": "revere",
+     "x": 0.35,
+     "expr": "nervous",
+     "act": "sneak"
+    }
+   ],
+   "crowd": {
+    "n": 3,
+    "expr": "suspicious",
+    "act": "idle"
+   }
+  },
+  {
+   "text": "And most colonists still thought of themselves as British.",
+   "shot": "medium",
+   "focus": 0.5,
+   "crowd": null,
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "When a guard told him to stop making noise, Revere said, by his own account:",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "guard",
+     "x": 0.7,
+     "expr": "angry",
+     "act": "point",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "The Regulars are coming out!",
+   "shot": "close",
+   "focus": "revere",
+   "actors": [
+    {
+     "id": "revere",
+     "expr": "angry",
+     "act": "talk"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "He didn't even reach Concord. A British patrol caught him first.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "guard",
+     "remove": true
+    }
+   ],
+   "crowd": {
+    "n": 3,
+    "expr": "angry",
+    "act": "point"
+   }
+  },
+  {
+   "text": "The yelling came from a poem, written eighty-five years later.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "crowd": null,
+   "props": [
+    {
+     "type": "book",
+     "id": "b",
+     "x": 0.5,
+     "y": -200,
+     "scale": 0.8,
+     "text": "1860"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Send this to the friend who still says it in a funny accent.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": "revere",
+   "props": [
+    {
+     "id": "b",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "revere",
+     "x": 0.5,
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "LEXINGTON, 1775",
+    "text": "\"THE REGULARS ARE COMING OUT\"",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

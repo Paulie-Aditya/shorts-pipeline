@@ -1,0 +1,164 @@
+{
+ "id": "60_dead_jockey",
+ "style": "history_shorts",
+ "title": "A Jockey Won a Race After He'd Already Died #shorts",
+ "description": "On 4 June 1923 at Belmont Park, New York, jockey Frank Hayes rode Sweet Kiss, a 20-to-1 outsider, in a steeplechase. Hayes, usually a stable hand, had reportedly crash-dieted to make the weight. He suffered a fatal heart attack during the race (exactly when is unclear) but stayed in the saddle, and Sweet Kiss crossed the line first by a head. Officials found him dead when they came to congratulate him. Most sources give his age as 22, though some 1923 papers said 35. The horse was never raced again and was nicknamed \"Sweet Kiss of Death\".\n\nSources: Guinness World Records, \"First deceased jockey to win a race\"; Snopes; CNN (2018); New York Daily News, June 1923.",
+ "tags": [
+  "frank hayes",
+  "sweet kiss",
+  "belmont park",
+  "1923",
+  "horse racing",
+  "weird history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What's the most unlikely win you've seen? 👇",
+ "cast": {
+  "hayes": {
+   "skin": "#F0CFB0",
+   "hair": "cap",
+   "hair_color": "#5A3A22",
+   "shirt": "#2E7A4A",
+   "pants": "#F2EEE6",
+   "outfit": "stripe",
+   "trim": "#F2EEE6",
+   "size": 0.85
+  },
+  "official": {
+   "skin": "#E8C4A0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#3A3A4A",
+   "pants": "#2A2A3A",
+   "outfit": "suit",
+   "acc": [
+    "tophat"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1923, a jockey won a horse race. He'd already *died*.",
+   "scene": "wheat_field",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "hayes",
+     "x": 0.5,
+     "expr": "blank",
+     "act": "sit"
+    }
+   ],
+   "stat": {
+    "text": "1923",
+    "sub": "Belmont Park"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Frank Hayes wasn't even a real jockey. He looked after the horses.",
+   "shot": "medium",
+   "focus": "hayes",
+   "lower": "Frank Hayes, stable hand",
+   "actors": [
+    {
+     "id": "hayes",
+     "expr": "happy",
+     "act": "idle"
+    }
+   ],
+   "stat": null
+  },
+  {
+   "text": "He got his first race, on Sweet Kiss. A twenty to one outsider.",
+   "shot": "close",
+   "focus": "hayes",
+   "stat": {
+    "text": "20-1",
+    "sub": "odds"
+   }
+  },
+  {
+   "text": "To make the weight, he reportedly starved himself for days.",
+   "shot": "close",
+   "focus": "hayes",
+   "actors": [
+    {
+     "id": "hayes",
+     "expr": "dazed"
+    }
+   ],
+   "stat": null
+  },
+  {
+   "text": "Somewhere in the race, his heart stopped. He stayed in the saddle.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "hayes",
+     "x": 0.5,
+     "expr": "blank",
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Sweet Kiss crossed the line first. By a head.",
+   "shot": "medium",
+   "focus": 0.5,
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "cheer"
+   },
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "Officials came to congratulate him. That's when they found out.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "official",
+     "x": 0.72,
+     "expr": "shocked",
+     "silent_enter": true
+    }
+   ],
+   "crowd": null,
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "Sweet Kiss never raced again. People called her Sweet Kiss of Death.",
+   "scene": "newspaper",
+   "label": "DEAD MAN WINS RACE",
+   "pause": 0.3
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "BELMONT PARK, 1923",
+    "text": "THE DEAD JOCKEY",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

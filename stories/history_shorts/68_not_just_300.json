@@ -1,0 +1,170 @@
+{
+ "id": "68_not_just_300",
+ "style": "history_shorts",
+ "title": "The 300 Spartans Weren't Alone #shorts",
+ "description": "At Thermopylae in 480 BC, King Leonidas brought 300 Spartans, but according to Herodotus the Greek force at the pass numbered several thousand (modern estimates around 7,000), from many cities, plus Spartan helots. On the final day, after the Persians found a mountain path around the pass, Leonidas sent most allies away; the 300 Spartans stayed with about 700 Thespians and 400 Thebans. Herodotus said the Persian army ran into millions, which modern historians reject; most estimates are in the low hundreds of thousands or less.\n\nSources: Herodotus, Histories, Book 7; Britannica, \"Battle of Thermopylae\"; Paul Cartledge, \"Thermopylae: The Battle That Changed the World\" (2006); World History Encyclopedia.",
+ "tags": [
+  "thermopylae",
+  "300 spartans",
+  "ancient greece",
+  "leonidas",
+  "history myths",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Did you know about the Thespians? 👇",
+ "cast": {
+  "leonidas": {
+   "skin": "#E0B890",
+   "hair": "short",
+   "hair_color": "#2A1A12",
+   "shirt": "#B22A2A",
+   "pants": "#8A6A3A",
+   "outfit": "armor",
+   "acc": [
+    "helmet"
+   ],
+   "beard": "beard"
+  },
+  "thespian": {
+   "skin": "#E8C4A0",
+   "hair": "curly",
+   "hair_color": "#3A2A1A",
+   "shirt": "#4A6A9A",
+   "pants": "#8A6A3A",
+   "outfit": "armor",
+   "acc": [
+    "helmet"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "The three hundred Spartans did *not* fight alone.",
+   "scene": "mountain",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "leonidas",
+     "x": 0.5,
+     "expr": "determined",
+     "hold": {
+      "type": "shield"
+     }
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "At Thermopylae in 480 BC, King Leonidas brought three hundred Spartans.",
+   "shot": "medium",
+   "focus": "leonidas",
+   "lower": "Leonidas, King of Sparta",
+   "stat": {
+    "text": "300",
+    "sub": "Spartans"
+   }
+  },
+  {
+   "text": "But the Greeks holding the pass numbered about seven thousand. From all over Greece.",
+   "shot": "wide",
+   "crowd": {
+    "n": 6,
+    "expr": "determined",
+    "act": "idle"
+   },
+   "stat": {
+    "text": "{n}",
+    "count_from": 300,
+    "count_to": 7000,
+    "sub": "Greeks"
+   }
+  },
+  {
+   "text": "On the last day, the Persians found a way around. Leonidas sent most of them home.",
+   "shot": "medium",
+   "focus": "leonidas",
+   "crowd": null,
+   "actors": [
+    {
+     "id": "leonidas",
+     "expr": "sad",
+     "act": "point"
+    }
+   ],
+   "stat": null
+  },
+  {
+   "text": "But seven hundred men from Thespiae refused to leave.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "thespian",
+     "x": 0.72,
+     "expr": "determined",
+     "silent_enter": true,
+     "hold": {
+      "type": "shield"
+     }
+    }
+   ],
+   "stat": {
+    "text": "700",
+    "sub": "Thespians"
+   },
+   "sfx": [
+    "drumroll"
+   ]
+  },
+  {
+   "text": "And four hundred Thebans stayed too.",
+   "shot": "wide",
+   "crowd": {
+    "n": 3,
+    "expr": "determined",
+    "act": "idle"
+   },
+   "stat": {
+    "text": "400",
+    "sub": "Thebans"
+   }
+  },
+  {
+   "text": "They all died in the pass. Only the Spartans got the movie.",
+   "shot": "medium",
+   "focus": 0.5,
+   "crowd": null,
+   "stat": null,
+   "pause": 0.3
+  },
+  {
+   "text": "Send this to the friend who's watched 300 too many times.",
+   "shot": "medium",
+   "focus": "leonidas",
+   "actors": [
+    {
+     "id": "leonidas",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "THERMOPYLAE, 480 BC",
+    "text": "THE 7,000",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

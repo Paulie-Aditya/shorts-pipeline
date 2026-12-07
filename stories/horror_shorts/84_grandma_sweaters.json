@@ -1,0 +1,234 @@
+{
+ "id": "84_grandma_sweaters",
+ "style": "horror_shorts",
+ "title": "If Grandma Knits One More Christmas Sweater Than Grandkids... DON'T TRY IT ON #shorts",
+ "description": "Grandma knits a sweater for every grandkid. This year there were four. There are three of us. The fourth one had a hood with no face hole.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If Grandma knits one more Christmas sweater than grandkids... don't try it on.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "gift",
+     "id": "g",
+     "x": 0.66,
+     "y": -60,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "sw",
+     "x": 0.66,
+     "y": -420,
+     "scale": 0.45,
+     "text": "SWEATERS: {n}",
+     "screen": "#111111",
+     "count_from": 3,
+     "count_to": 4
+    }
+   ],
+   "card": {
+    "top": "IF THERE'S AN EXTRA SWEATER",
+    "text": "DON'T TRY IT ON",
+    "red": "TRY IT ON",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every Christmas, Grandma knits a sweater for each grandkid. There are three of us.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4
+  },
+  {
+   "text": "This year, she sent four.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.45,
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "The fourth one was bigger. Much bigger. The sleeves were longer than my legs.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "She just got confused. Try it on, Sam, it'll be funny.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.65,
+     "expr": "laughing",
+     "act": "talk",
+     "silent_enter": true
+    }
+   ],
+   "who": "dad"
+  },
+  {
+   "text": "Rule: Grandma doesn't get confused. She knits for everyone she sees in the house.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I called Grandma. She said she'd been knitting it for months.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous",
+     "act": "hold",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "It's for the tall one who stands behind you in all your pictures, dear.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "glitch": true,
+   "voice": "af_nicole",
+   "pause": 0.3,
+   "who": "narrator"
+  },
+  {
+   "text": "Dad looked at our Christmas photo on the wall. And went pale.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "The sweater was gone. Someone had finally tried it on.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.5,
+   "props": [
+    {
+     "id": "g",
+     "remove": true
+    },
+    {
+     "id": "sw",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true,
+     "size": 1.15
+    }
+   ]
+  },
+  {
+   "text": "So if Grandma knits one sweater too many...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "gift",
+     "id": "g",
+     "x": 0.66,
+     "y": -60,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "sw",
+     "x": 0.66,
+     "y": -420,
+     "scale": 0.45,
+     "text": "SWEATERS: {n}",
+     "screen": "#111111",
+     "count_from": 3,
+     "count_to": 4,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE'S AN EXTRA SWEATER",
+    "text": "DON'T TRY IT ON",
+    "red": "TRY IT ON",
+    "pos": "top"
+   }
+  }
+ ]
+}

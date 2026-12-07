@@ -1,0 +1,177 @@
+{
+ "id": "64_oldest_bread",
+ "style": "history_shorts",
+ "title": "Humans Baked Bread 4,000 Years Before Farming Existed #shorts",
+ "description": "In a 14,400-year-old fireplace at Shubayqa 1, in Jordan's Black Desert, archaeologists found 24 charred crumbs of flatbread. Hunter-gatherers of the Natufian culture made it from wild cereals such as einkorn and from ground tubers of club-rush, a plant that grows by water. That's about 4,000 years before the first farming in the region, and some researchers think the effort of making bread may have pushed people toward growing cereals. The study, led by Amaia Arranz-Otaegui, was published in PNAS in 2018.\n\nSources: Arranz-Otaegui et al., \"Archaeobotanical evidence reveals the origins of bread 14,400 years ago in northeastern Jordan\", PNAS 2018; University of Copenhagen press release; BBC News.",
+ "tags": [
+  "oldest bread",
+  "natufian",
+  "jordan",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "food history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "What food would you bring back to the Stone Age? 👇",
+ "cast": {
+  "baker": {
+   "skin": "#C89A70",
+   "hair": "long",
+   "hair_color": "#2A1A12",
+   "shirt": "#8A6A4A",
+   "pants": "#6A4A2A",
+   "outfit": "tunic"
+  },
+  "hunter": {
+   "skin": "#B88A60",
+   "hair": "curly",
+   "hair_color": "#1A1210",
+   "shirt": "#7A5A3A",
+   "pants": "#5A4A3A",
+   "outfit": "tunic",
+   "beard": "beard"
+  }
+ },
+ "lines": [
+  {
+   "text": "Humans were baking bread four thousand years before anyone *farmed*.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "baker",
+     "x": 0.4,
+     "expr": "happy",
+     "act": "hold"
+    },
+    {
+     "id": "hunter",
+     "x": 0.68,
+     "expr": "starstruck"
+    }
+   ],
+   "stat": {
+    "text": "14,400",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In the desert of Jordan, archaeologists dug up an old stone fireplace.",
+   "scene": "dig_site",
+   "shot": "wide",
+   "stat": null,
+   "actors": []
+  },
+  {
+   "text": "Inside were burnt crumbs. Twenty-four of them.",
+   "shot": "close",
+   "focus": 0.5,
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 24,
+    "sub": "crumbs"
+   }
+  },
+  {
+   "text": "Under the microscope, they were flatbread. Fourteen thousand four hundred years old.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "props": [
+    {
+     "type": "screen",
+     "id": "m",
+     "x": 0.5,
+     "y": -350,
+     "scale": 0.6,
+     "text": "FLATBREAD"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Hunter-gatherers made it from wild wheat, and roots from water plants.",
+   "scene": "cave",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "m",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "baker",
+     "x": 0.4,
+     "expr": "determined",
+     "act": "kneel"
+    },
+    {
+     "id": "hunter",
+     "x": 0.68,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Grinding wild grain took hours. For a few bites.",
+   "shot": "close",
+   "focus": "baker",
+   "actors": [
+    {
+     "id": "baker",
+     "expr": "dazed"
+    }
+   ]
+  },
+  {
+   "text": "Some scientists think that craving is why humans started farming.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "baker",
+     "x": 0.4,
+     "expr": "happy",
+     "act": "eat"
+    },
+    {
+     "id": "hunter",
+     "x": 0.68,
+     "expr": "happy",
+     "act": "eat"
+    }
+   ]
+  },
+  {
+   "text": "Civilization might have started with a sandwich problem.",
+   "shot": "medium",
+   "focus": 0.5,
+   "pause": 0.3
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "JORDAN, 14,400 YEARS AGO",
+    "text": "THE FIRST BREAD",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

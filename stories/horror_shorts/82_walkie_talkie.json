@@ -1,0 +1,208 @@
+{
+ "id": "82_walkie_talkie",
+ "style": "horror_shorts",
+ "title": "If the Walkie-Talkie Says Goodnight After Your Sister's Asleep... DON'T PRESS TALK #shorts",
+ "description": "Lily and I say goodnight on walkie-talkies. She fell asleep with hers on her pillow. Then mine crackled: \"Goodnight, Sam.\" In her voice.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the walkie-talkie says goodnight after your sister's asleep... don't press talk.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "sleepy",
+     "act": "sit",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.4,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE WALKIE-TALKIE SAYS GOODNIGHT",
+    "text": "DON'T PRESS TALK",
+    "red": "PRESS TALK",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Lily and I say goodnight on walkie-talkies. She's across the hall.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6
+  },
+  {
+   "text": "Tonight she fell asleep first. I heard her snoring through the wall.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Goodnight, Sam.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "glitch": true,
+   "sfx": [
+    "static"
+   ],
+   "who": "sis"
+  },
+  {
+   "text": "Her voice. From my walkie. While she snored.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: channel two isn't empty at night. Answer it, and it knows which room you're in.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Sam? Say goodnight back. Please.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "glitch": true,
+   "sfx": [
+    "static"
+   ],
+   "who": "sis"
+  },
+  {
+   "text": "I didn't. I slid the walkie under my pillow.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "Then I heard Lily's walkie across the hall. In my voice. Goodnight, Lily.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.7,
+   "red": 0.2,
+   "sfx": [
+    "static"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "And Lily said goodnight back.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "scene": "hallway",
+   "props": [
+    {
+     "type": "door",
+     "id": "ld",
+     "x": 0.65,
+     "scale": 1.65,
+     "silent": true,
+     "open": 1,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.65,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "So if the walkie-talkie says goodnight...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "sleepy",
+     "act": "sit",
+     "hold": {
+      "type": "phone"
+     },
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.4,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE WALKIE-TALKIE SAYS GOODNIGHT",
+    "text": "DON'T PRESS TALK",
+    "red": "PRESS TALK",
+    "pos": "top"
+   }
+  }
+ ]
+}

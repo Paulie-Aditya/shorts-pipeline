@@ -1,0 +1,246 @@
+{
+ "id": "80_vacuum_map",
+ "style": "horror_shorts",
+ "title": "If the Robot Vacuum Maps a Room You Don't Have... DON'T SEND IT THERE #shorts",
+ "description": "Our robot vacuum's map had a new room. Behind the hallway wall. Lily pressed CLEAN ROOM 7. It came back with hair on it. Long grey hair.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the robot vacuum maps a room you don't have... don't send it there.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "map",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.5,
+     "text": "ROOMS: {n}",
+     "screen": "#111111",
+     "count_from": 6,
+     "count_to": 7
+    }
+   ],
+   "card": {
+    "top": "IF THE VACUUM FINDS A NEW ROOM",
+    "text": "DON'T SEND IT THERE",
+    "red": "SEND IT THERE",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "We have six rooms. The vacuum's map said seven.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.4
+  },
+  {
+   "text": "Room seven was behind the hallway wall. There's nothing behind that wall.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "screen",
+     "id": "map",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.5,
+     "text": "ROOM 7: HALLWAY WALL",
+     "screen": "#111111"
+    }
+   ]
+  },
+  {
+   "text": "Lily grabbed my phone and pressed clean room seven.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25
+    },
+    {
+     "id": "sis",
+     "x": 0.75,
+     "expr": "happy",
+     "act": "reach",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "The vacuum rolled up to the wall. And kept going. Through it.",
+   "actors": [
+    {
+     "id": "sis",
+     "remove": true
+    }
+   ],
+   "shot": "close",
+   "focus": 0.75,
+   "dark": 0.55,
+   "sfx": [
+    "whoosh"
+   ],
+   "flicker": true
+  },
+  {
+   "text": "Rule: the room is real. Whatever lives there doesn't like being cleaned.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "An hour later it came back. Full of long grey hair.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.5,
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "Nobody in our family has grey hair.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "The app pinged again. Room seven, now cleaning room one.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "screen",
+     "id": "map",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.5,
+     "text": "ROOM 7 IS CLEANING: YOUR ROOM",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "phone_buzz",
+    "stinger"
+   ]
+  },
+  {
+   "text": "My room is room one.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.55,
+   "scene": "bedroom",
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.5,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "terrified",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "So if the robot vacuum finds a new room...",
+   "scene": "hallway",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "hold": {
+      "type": "phone"
+     },
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "map",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.5,
+     "text": "ROOMS: {n}",
+     "screen": "#111111",
+     "count_from": 6,
+     "count_to": 7,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE VACUUM FINDS A NEW ROOM",
+    "text": "DON'T SEND IT THERE",
+    "red": "SEND IT THERE",
+    "pos": "top"
+   }
+  }
+ ]
+}

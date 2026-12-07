@@ -1,0 +1,248 @@
+{
+ "id": "75_two_coins",
+ "style": "horror_shorts",
+ "title": "If the Tooth Fairy Leaves Two Coins Instead of One... DON'T SPEND THE SECOND #shorts",
+ "description": "Lily lost a tooth. In the morning, there were two coins under her pillow. One was cold. She spent it anyway.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the tooth fairy leaves two coins instead of one... don't spend the second.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.55,
+     "expr": "happy",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.55,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "c",
+     "x": 0.3,
+     "y": -330,
+     "scale": 0.5,
+     "text": "COINS: {n}",
+     "screen": "#111111",
+     "count_from": 1,
+     "count_to": 2
+    }
+   ],
+   "card": {
+    "top": "IF THERE ARE TWO COINS",
+    "text": "DON'T SPEND THE SECOND",
+    "red": "SPEND THE SECOND",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Lily lost her first tooth. Mom left one coin under her pillow. I watched her do it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45
+  },
+  {
+   "text": "In the morning, there were two.",
+   "shot": "close",
+   "focus": 0.3,
+   "dark": 0.4,
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "This one's cold. Like it came out of the fridge.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "confused",
+     "act": "show"
+    }
+   ],
+   "who": "sis"
+  },
+  {
+   "text": "Mom swore she only left one.",
+   "scene": "kitchen",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.6,
+     "expr": "confused",
+     "act": "shrug"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Rule: the first coin pays for the tooth. The second one is a deposit. Spend it, and the deal is done.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily spent it on candy that afternoon.",
+   "scene": "living_room",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "eat"
+    }
+   ]
+  },
+  {
+   "text": "That night, I heard something under her bed. Counting her teeth.",
+   "scene": "bedroom",
+   "shot": "close",
+   "focus": 0.55,
+   "dark": 0.7,
+   "sfx": [
+    "tick"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Sam? It says it paid for all of them.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.55,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "who": "sis"
+  },
+  {
+   "text": "Under the pillow, there was a whole pile of cold coins.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "screen",
+     "id": "c",
+     "x": 0.3,
+     "y": -330,
+     "scale": 0.5,
+     "text": "COINS: {n}",
+     "screen": "#111111",
+     "count_from": 2,
+     "count_to": 20
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.8,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.55,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if the tooth fairy leaves two coins...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.55,
+     "expr": "happy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.55,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "c",
+     "x": 0.3,
+     "y": -330,
+     "scale": 0.5,
+     "text": "COINS: {n}",
+     "screen": "#111111",
+     "count_from": 1,
+     "count_to": 2,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE ARE TWO COINS",
+    "text": "DON'T SPEND THE SECOND",
+    "red": "SPEND THE SECOND",
+    "pos": "top"
+   }
+  }
+ ]
+}

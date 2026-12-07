@@ -1,0 +1,198 @@
+{
+ "id": "57_headless_chicken",
+ "style": "history_shorts",
+ "title": "A Chicken Lived for 18 Months Without a Head #shorts",
+ "description": "On 10 September 1945, farmer Lloyd Olsen of Fruita, Colorado, beheaded a rooster for dinner. The axe missed the jugular vein and left most of the brain stem, so the bird kept walking, preening and even trying to crow. Olsen fed \"Miracle Mike\" milk and water with an eyedropper, and the chicken toured the US sideshow circuit, featured in Time and Life magazines. Mike died in a Phoenix motel in March 1947, choking at night when the feeding syringe had been left behind. Guinness counts it as 18 months; Fruita still holds a Mike the Headless Chicken festival.\n\nSources: Guinness World Records, \"Longest surviving headless chicken\"; Smithsonian Magazine; Britannica, \"How Mike the Chicken Survived Without a Head\"; Scientific American blogs.",
+ "tags": [
+  "mike the headless chicken",
+  "fruita colorado",
+  "1945",
+  "weird history",
+  "animal history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Would you have kept Mike? 👇",
+ "cast": {
+  "olsen": {
+   "skin": "#F0CFB0",
+   "hair": "cap",
+   "hair_color": "#6A4A2A",
+   "shirt": "#5A7A9A",
+   "pants": "#4A4A5A",
+   "outfit": "vest"
+  },
+  "clara": {
+   "skin": "#F2D3B8",
+   "hair": "bun",
+   "hair_color": "#7A5A3A",
+   "shirt": "#9A5A5A",
+   "pants": "#4A3A4A",
+   "outfit": "apron"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1945, a chicken lived for eighteen *months*. Without a head.",
+   "scene": "wheat_field",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "olsen",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ],
+   "stat": {
+    "text": "18 MONTHS",
+    "sub": "no head"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Farmer Lloyd Olsen chopped off a rooster's head for dinner.",
+   "shot": "medium",
+   "focus": "olsen",
+   "lower": "Lloyd Olsen, farmer",
+   "actors": [
+    {
+     "id": "olsen",
+     "expr": "determined",
+     "act": "attack"
+    }
+   ],
+   "stat": null,
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "text": "The rooster got up, and walked away.",
+   "shot": "close",
+   "focus": "olsen",
+   "actors": [
+    {
+     "id": "olsen",
+     "expr": "shocked",
+     "act": "tremble"
+    }
+   ],
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "text": "The axe had missed the brain stem. Mike could still walk, balance, and even try to crow.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "clara",
+     "x": 0.7,
+     "expr": "scared",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "So they fed him milk and water with an eyedropper. Straight down his neck.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "olsen",
+     "x": 0.4,
+     "expr": "happy",
+     "act": "hold"
+    }
+   ],
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 18,
+    "sub": "months alive"
+   }
+  },
+  {
+   "text": "Miracle Mike went on tour. People paid a quarter to see him.",
+   "scene": "newspaper",
+   "label": "HEADLESS CHICKEN LIVES",
+   "stat": null,
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "He made it to Life magazine and the Guinness record book.",
+   "scene": "museum",
+   "shot": "wide",
+   "props": [
+    {
+     "type": "trophy",
+     "id": "t",
+     "x": 0.5,
+     "y": -120,
+     "scale": 0.8
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "In 1947 he choked in a motel room. They'd left his feeding syringe behind.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "olsen",
+     "x": 0.5,
+     "expr": "sad",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "id": "t",
+     "remove": true
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "His hometown still throws him a festival every year.",
+   "scene": "village",
+   "shot": "wide",
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "cheer"
+   },
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "FRUITA, COLORADO, 1945",
+    "text": "MIRACLE MIKE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

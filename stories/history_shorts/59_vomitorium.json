@@ -1,0 +1,177 @@
+{
+ "id": "59_vomitorium",
+ "style": "history_shorts",
+ "title": "Romans Didn't Have Rooms for Throwing Up #shorts",
+ "description": "A vomitorium (plural vomitoria) was a passageway in a Roman amphitheatre or theatre that let crowds pour in and out quickly. The 5th-century writer Macrobius used the word for the exits that \"spew forth\" people (from the Latin vomere). Roman sources mention people vomiting at feasts, as a medical habit or a satirical insult, but no Roman source describes a special room for it. The \"room for vomiting\" meaning is a 20th-century misunderstanding; Aldous Huxley's 1923 novel Antic Hay is often cited as an early example.\n\nSources: Oxford Classical Dictionary; Merriam-Webster, \"vomitorium\"; Smithsonian Magazine; Macrobius, Saturnalia 6.4.3; Mary Beard (Cambridge).",
+ "tags": [
+  "vomitorium",
+  "ancient rome",
+  "roman myths",
+  "history myths",
+  "colosseum",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "What other Rome 'fact' have you heard? 👇",
+ "cast": {
+  "senator": {
+   "skin": "#E8C4A0",
+   "hair": "short",
+   "hair_color": "#2A1A12",
+   "shirt": "#F2EEE6",
+   "pants": "#F2EEE6",
+   "outfit": "toga",
+   "trim": "#8A2A6A",
+   "acc": [
+    "laurel"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Romans did *not* have special rooms for throwing up at feasts.",
+   "scene": "palace",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "senator",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "eat"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "id": "t",
+     "x": 0.5,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "The story says they'd eat, vomit in a vomitorium, and keep eating.",
+   "shot": "medium",
+   "focus": "senator",
+   "actors": [
+    {
+     "id": "senator",
+     "expr": "dazed"
+    }
+   ]
+  },
+  {
+   "text": "But a vomitorium was a hallway. In a stadium.",
+   "scene": "temple",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "t",
+     "remove": true
+    }
+   ],
+   "stat": {
+    "text": "EXIT",
+    "sub": "vomitorium"
+   },
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "From the Latin vomere, to spew out. Because it spewed out crowds.",
+   "shot": "medium",
+   "focus": 0.5,
+   "crowd": {
+    "n": 6,
+    "expr": "happy",
+    "act": "walk"
+   }
+  },
+  {
+   "text": "A big amphitheatre could empty its crowd fast, through dozens of them.",
+   "shot": "wide",
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 50000,
+    "sub": "fans, out in minutes"
+   }
+  },
+  {
+   "text": "No Roman source ever describes a puking room.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "crowd": null,
+   "stat": null,
+   "props": [
+    {
+     "type": "scroll",
+     "id": "sc",
+     "x": 0.5,
+     "y": -200,
+     "scale": 0.9
+    }
+   ]
+  },
+  {
+   "text": "The puke meaning only shows up in the nineteen hundreds.",
+   "shot": "close",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "book",
+     "id": "b",
+     "x": 0.5,
+     "y": -200,
+     "scale": 0.8
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Send this to the friend who thinks Romans ate till they threw up.",
+   "scene": "palace",
+   "shot": "medium",
+   "focus": "senator",
+   "props": [
+    {
+     "id": "sc",
+     "remove": true
+    },
+    {
+     "id": "b",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "senator",
+     "x": 0.5,
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ANCIENT ROME",
+    "text": "VOMITORIUMS WERE EXITS",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

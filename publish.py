@@ -97,7 +97,8 @@ def now():
 def episodes():
     """Story dicts in episode order (file name order: 01_, 02_, ...)."""
     out = []
-    for f in sorted(STORIES.glob("[0-9]*.json")):
+    # numeric order, so 100_ comes after 99_ (plain name order would put it before 11_)
+    for f in sorted(STORIES.glob("[0-9]*.json"), key=lambda f: (int(re.match(r"\d+", f.name).group()), f.name)):
         if f.name.startswith("00_"):  # 00_test.json etc. are engine tests, never posted
             continue
         d = json.loads(f.read_text())

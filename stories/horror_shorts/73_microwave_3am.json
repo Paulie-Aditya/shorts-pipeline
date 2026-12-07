@@ -1,0 +1,233 @@
+{
+ "id": "73_microwave_3am",
+ "style": "horror_shorts",
+ "title": "If the Microwave Beeps at 3 AM and Nobody Started It... DON'T OPEN IT #shorts",
+ "description": "3 AM. The microwave beeped. Everyone was asleep. The display said DONE. Something inside knocked back.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the microwave beeps at three A.M. and nobody started it... don't open it.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "mw",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.55,
+     "text": "DONE",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE MICROWAVE BEEPS AT 3 AM",
+    "text": "DON'T OPEN IT",
+    "red": "OPEN IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Three A.M. Beep. Beep. Beep.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.6,
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Everyone was asleep. Nobody had started it.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "The little window was fogged up from the inside. Like something was breathing in there.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.65,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "I reached for the handle. Then it knocked back. Twice.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.45,
+     "expr": "terrified",
+     "act": "reach"
+    }
+   ],
+   "sfx": [
+    "knock"
+   ]
+  },
+  {
+   "text": "Rule: it only opens from the outside. Don't be the one who opens it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I went back to bed. I kept my door locked.",
+   "scene": "bedroom",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "expr": "scared",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.5,
+     "scale": 0.8,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "At seven, Dad made his coffee. I heard the microwave door click open.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "sfx": [
+    "creak"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Dad doesn't drink coffee.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Dad was still asleep down the hall. Something else had made the coffee.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.5,
+   "scene": "kitchen",
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.62,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "terrified",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "mw",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.55,
+     "text": "DONE",
+     "silent": true,
+     "screen": "#111111"
+    }
+   ]
+  },
+  {
+   "text": "So if the microwave beeps at three A.M....",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "mw",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.55,
+     "text": "DONE",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE MICROWAVE BEEPS AT 3 AM",
+    "text": "DON'T OPEN IT",
+    "red": "OPEN IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

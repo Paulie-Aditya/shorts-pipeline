@@ -1,0 +1,246 @@
+{
+ "id": "83_thermostat_13",
+ "style": "horror_shorts",
+ "title": "If the Thermostat Keeps Turning Itself Down to 13... DON'T TURN IT BACK UP #shorts",
+ "description": "Every night, the thermostat drops to 13 degrees. Dad keeps turning it up. Last night it dropped to 13 again, and I could see my breath. And someone else's.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the thermostat keeps turning itself down to thirteen... don't turn it back up.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.35,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "th",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.45,
+     "text": "{n}°",
+     "screen": "#111111",
+     "count_from": 21,
+     "count_to": 13
+    }
+   ],
+   "card": {
+    "top": "IF THE HEAT DROPS TO 13",
+    "text": "DON'T TURN IT BACK UP",
+    "red": "TURN IT BACK UP",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every night at midnight, the heat drops to thirteen degrees.",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "screen",
+     "id": "th",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.45,
+     "text": "13°",
+     "screen": "#111111"
+    }
+   ]
+  },
+  {
+   "text": "Dad thinks it's broken. He turns it back up. Every night.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.45,
+     "expr": "angry",
+     "act": "reach"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Last night I couldn't sleep. I could see my breath.",
+   "scene": "bedroom",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "scared",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.4,
+     "scale": 0.8,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "And another breath next to mine. Coming from under the bed.",
+   "shot": "close",
+   "focus": 0.45,
+   "dark": 0.7,
+   "flicker": true,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: the cold keeps it slow. It likes the house warm.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I heard Dad's footsteps. Down the hall. To the thermostat.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Beep. Beep. Twenty-one degrees.",
+   "scene": "hallway",
+   "shot": "close",
+   "focus": 0.7,
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "screen",
+     "id": "th",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.45,
+     "text": "{n}°",
+     "screen": "#111111",
+     "count_from": 13,
+     "count_to": 21
+    }
+   ],
+   "sfx": [
+    "ding"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Under my bed, something stretched. And it wasn't slow anymore.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "scene": "bedroom",
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.6,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.4,
+     "scale": 0.8,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "text": "So if the thermostat drops to thirteen...",
+   "scene": "hallway",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.35,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "th",
+     "x": 0.7,
+     "y": -330,
+     "scale": 0.45,
+     "text": "{n}°",
+     "screen": "#111111",
+     "count_from": 21,
+     "count_to": 13,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE HEAT DROPS TO 13",
+    "text": "DON'T TURN IT BACK UP",
+    "red": "TURN IT BACK UP",
+    "pos": "top"
+   }
+  }
+ ]
+}

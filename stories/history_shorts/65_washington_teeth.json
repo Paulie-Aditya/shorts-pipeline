@@ -1,0 +1,179 @@
+{
+ "id": "65_washington_teeth",
+ "style": "history_shorts",
+ "title": "George Washington's Teeth Weren't Made of Wood #shorts",
+ "description": "George Washington lost his teeth over decades, and by his inauguration in 1789 he had only one of his own left. His dentures, several sets made by dentists such as John Greenwood, used human teeth, cow or horse teeth, hippopotamus ivory, lead and metal springs. None used wood. Mount Vernon's records show that in 1784 he paid for nine teeth from people listed as \"Negroes\", which historians believe were teeth of enslaved people, possibly for his dentures. Old ivory stains and cracks, which may have given it a wood-like look.\n\nSources: George Washington's Mount Vernon, \"The Trouble with Teeth\" and \"Wooden teeth myth\"; Smithsonian National Museum of American History; Britannica.",
+ "tags": [
+  "george washington",
+  "dentures",
+  "us history",
+  "history myths",
+  "founding fathers",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "What else were you taught that turned out wrong? 👇",
+ "cast": {
+  "washington": {
+   "skin": "#F2D3B8",
+   "hair": "short",
+   "hair_color": "#E8E8E8",
+   "shirt": "#2E3A6A",
+   "pants": "#F2EEE6",
+   "outfit": "uniform",
+   "trim": "#C9A227"
+  },
+  "dentist": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#3A3A3A",
+   "pants": "#2A2A2A",
+   "outfit": "coat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "George Washington's false teeth were *never* made of wood.",
+   "scene": "palace",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "washington",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "By the time he became president, he had exactly one tooth of his own left.",
+   "shot": "close",
+   "focus": "washington",
+   "actors": [
+    {
+     "id": "washington",
+     "expr": "sad"
+    }
+   ],
+   "stat": {
+    "text": "1",
+    "sub": "real tooth"
+   }
+  },
+  {
+   "text": "So dentists built him new sets.",
+   "scene": "office_old",
+   "shot": "wide",
+   "stat": null,
+   "actors": [
+    {
+     "id": "washington",
+     "x": 0.35,
+     "expr": "nervous",
+     "act": "sit"
+    },
+    {
+     "id": "dentist",
+     "x": 0.68,
+     "expr": "determined",
+     "act": "show"
+    }
+   ]
+  },
+  {
+   "text": "They used hippo ivory, lead, metal springs, cow and horse teeth.",
+   "shot": "medium",
+   "focus": "dentist",
+   "stat": {
+    "text": "0",
+    "sub": "wood"
+   },
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "And human teeth. Records show he bought nine teeth from enslaved people.",
+   "shot": "close",
+   "focus": 0.5,
+   "stat": null,
+   "props": [
+    {
+     "type": "letter",
+     "id": "r",
+     "x": 0.5,
+     "y": -330,
+     "scale": 0.8,
+     "text": "1784: 9 TEETH"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Old ivory stains and cracks. Which might be why it looked like wood.",
+   "shot": "medium",
+   "focus": "washington",
+   "props": [
+    {
+     "id": "r",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "washington",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "His dentures were so stiff, they pushed his lips out. You can see it in his portraits.",
+   "scene": "museum",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "dentist",
+     "remove": true
+    },
+    {
+     "id": "washington",
+     "x": 0.5,
+     "expr": "neutral"
+    }
+   ]
+  },
+  {
+   "text": "Send this to the friend who still thinks he had wooden teeth.",
+   "shot": "medium",
+   "focus": "washington",
+   "actors": [
+    {
+     "id": "washington",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "MOUNT VERNON",
+    "text": "NO WOODEN TEETH",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

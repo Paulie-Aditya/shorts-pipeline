@@ -1,0 +1,219 @@
+{
+ "id": "79_dog_leash",
+ "style": "horror_shorts",
+ "title": "If Your Dog Brings You His Leash at 3 AM... DON'T TAKE HIM OUT #shorts",
+ "description": "3 AM. Max dropped his leash on my bed and whined at the door. Then I heard Max bark. From the backyard.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If your dog brings you his leash at three A.M.... don't take him out.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "sleepy",
+     "act": "sit"
+    },
+    {
+     "id": "dog",
+     "x": 0.7,
+     "act": "wag"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF THE DOG WANTS A 3 AM WALK",
+    "text": "DON'T TAKE HIM OUT",
+    "red": "TAKE HIM OUT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Three A.M. Something dropped on my bed. Max's leash.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "He sat by the door. Wagging. Too slowly.",
+   "shot": "close",
+   "focus": "dog",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dog",
+     "act": "sit",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "text": "I grabbed my shoes. Then I heard barking. Outside.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "Max was in the backyard. Barking at my window.",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "dog",
+     "x": 0.5,
+     "act": "bark",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: if the dog wants a walk at three A.M., it isn't your dog. And it isn't a walk.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I turned back to my room. The thing by my door was still wagging.",
+   "scene": "bedroom",
+   "shot": "close",
+   "focus": "dog",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "dog",
+     "x": 0.7,
+     "act": "wag",
+     "look": "camera"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "I said: sit. It didn't sit. It stood up.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "On two legs.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dog",
+     "remove": true
+    },
+    {
+     "id": "it",
+     "x": 0.7,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if your dog brings you his leash at three A.M....",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "sleepy",
+     "act": "sit",
+     "silent_enter": true
+    },
+    {
+     "id": "dog",
+     "x": 0.7,
+     "act": "wag",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE DOG WANTS A 3 AM WALK",
+    "text": "DON'T TAKE HIM OUT",
+    "red": "TAKE HIM OUT",
+    "pos": "top"
+   }
+  }
+ ]
+}

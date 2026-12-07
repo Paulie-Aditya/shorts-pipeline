@@ -1,0 +1,245 @@
+{
+ "id": "81_extra_plate_dishwasher",
+ "style": "horror_shorts",
+ "title": "If the Dishwasher Has One More Plate Than Dinner Had... DON'T PUT IT AWAY #shorts",
+ "description": "Four of us ate dinner. Four plates went in. Five came out. The fifth had my name scratched on the bottom.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the dishwasher has one more plate than dinner had... don't put it away.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "pl",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.45,
+     "text": "PLATES: {n}",
+     "screen": "#111111",
+     "count_from": 4,
+     "count_to": 5
+    }
+   ],
+   "card": {
+    "top": "IF THERE'S AN EXTRA PLATE",
+    "text": "DON'T PUT IT AWAY",
+    "red": "PUT IT AWAY",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Four of us ate dinner. I loaded four plates. I always count.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "props": [
+    {
+     "type": "screen",
+     "id": "pl",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.45,
+     "text": "PLATES: 4",
+     "screen": "#111111"
+    }
+   ]
+  },
+  {
+   "text": "When I unloaded it, there were five.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "screen",
+     "id": "pl",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.45,
+     "text": "PLATES: 5",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "The fifth one was still warm. And somebody had eaten off it.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule: put it in the cupboard, and you've set a place for it. For good.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I left it on the counter. Mom put it away.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "happy",
+     "act": "hold",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "The next night, Mom set the table. Five plates.",
+   "shot": "wide",
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "table",
+     "id": "t",
+     "x": 0.5,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Five? No, there's always been five of us. Sit down, Sam.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.75,
+     "expr": "happy",
+     "act": "talk",
+     "silent_enter": true
+    }
+   ],
+   "who": "mom"
+  },
+  {
+   "text": "Everybody sat. One chair was still empty. Next to mine.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then the chair pulled itself out.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.58,
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "So if there's one more plate than dinner had...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "pl",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.45,
+     "text": "PLATES: {n}",
+     "screen": "#111111",
+     "count_from": 4,
+     "count_to": 5,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE'S AN EXTRA PLATE",
+    "text": "DON'T PUT IT AWAY",
+    "red": "PUT IT AWAY",
+    "pos": "top"
+   }
+  }
+ ]
+}

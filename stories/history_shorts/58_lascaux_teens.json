@@ -1,0 +1,197 @@
+{
+ "id": "58_lascaux_teens",
+ "style": "history_shorts",
+ "title": "Teenagers Chasing a Dog Found 17,000-Year-Old Paintings #shorts",
+ "description": "In September 1940, 18-year-old Marcel Ravidat and three friends (Jacques Marsal, Georges Agnel and Simon Coencas) squeezed down a hole near Montignac, France; in the most-told version Ravidat's dog Robot had found it. Inside was Lascaux: about 600 paintings and 1,500 engravings of horses, aurochs, deer and more, made roughly 17,000 years ago. Opened to the public in 1948, it drew so many visitors that their breath fed mould and lichen on the walls, and the cave was closed in 1963. Visitors now see replicas (Lascaux II, IV).\n\nSources: Ministère de la Culture, Lascaux site; UNESCO World Heritage, Prehistoric Sites and Decorated Caves of the Vézère Valley; Britannica, \"Lascaux\"; Smithsonian Magazine.",
+ "tags": [
+  "lascaux",
+  "cave paintings",
+  "prehistory",
+  "ice age",
+  "france",
+  "ancient humans",
+  "archaeology",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Would you have climbed down the hole? 👇",
+ "cast": {
+  "marcel": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#4A3A2A",
+   "shirt": "#6A7A5A",
+   "pants": "#4A4A5A",
+   "size": 0.85
+  },
+  "jacques": {
+   "skin": "#F2D3B8",
+   "hair": "curly",
+   "hair_color": "#2A1A12",
+   "shirt": "#8A5A4A",
+   "pants": "#3A3A4A",
+   "size": 0.75
+  },
+  "robot": {
+   "type": "dog",
+   "skin": "#C8A070"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1940, four teenagers in France climbed down a hole, and found seventeen thousand year old *art*.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "marcel",
+     "x": 0.4,
+     "expr": "starstruck",
+     "act": "hold",
+     "hold": {
+      "type": "torch"
+     }
+    },
+    {
+     "id": "jacques",
+     "x": 0.65,
+     "expr": "shocked"
+    }
+   ],
+   "stat": {
+    "text": "17,000",
+    "sub": "years old"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "By the most famous account, it started with a dog named Robot, sniffing at a hole in the woods.",
+   "scene": "garden",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "robot",
+     "x": 0.5,
+     "act": "stare"
+    }
+   ],
+   "stat": null
+  },
+  {
+   "text": "Eighteen-year-old Marcel Ravidat came back with his friends, and a lamp.",
+   "shot": "wide",
+   "lower": "Marcel Ravidat, 18",
+   "actors": [
+    {
+     "id": "marcel",
+     "x": 0.35,
+     "expr": "determined"
+    },
+    {
+     "id": "jacques",
+     "x": 0.65,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "At the bottom, the walls were covered. Horses. Bulls. Deer.",
+   "scene": "cave",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "marcel",
+     "x": 0.3,
+     "expr": "starstruck",
+     "act": "hold",
+     "hold": {
+      "type": "torch"
+     }
+    },
+    {
+     "id": "jacques",
+     "x": 0.7,
+     "expr": "starstruck"
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "About six hundred paintings, and fifteen hundred engravings.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 600,
+    "sub": "paintings"
+   }
+  },
+  {
+   "text": "After the war, so many tourists came that their breath grew mould on the walls.",
+   "scene": "museum",
+   "shot": "wide",
+   "crowd": {
+    "n": 6,
+    "expr": "happy",
+    "act": "idle"
+   },
+   "stat": null,
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "In 1963, France closed the cave for good.",
+   "shot": "medium",
+   "focus": 0.5,
+   "crowd": null,
+   "props": [
+    {
+     "type": "sign",
+     "id": "s",
+     "x": 0.5,
+     "y": -300,
+     "scale": 0.6,
+     "text": "CLOSED"
+    }
+   ],
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "Today you visit a perfect copy. The real one stays dark.",
+   "scene": "cave",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "LASCAUX, FRANCE, 1940",
+    "text": "17,000-YEAR-OLD ART",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

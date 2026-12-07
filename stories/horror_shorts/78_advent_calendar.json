@@ -1,0 +1,237 @@
+{
+ "id": "78_advent_calendar",
+ "style": "horror_shorts",
+ "title": "If Your Advent Calendar Has a 25th Door Already Open... DON'T EAT WHAT'S INSIDE #shorts",
+ "description": "December 8th. Door 25 of my advent calendar was already open. The chocolate was gone. In its place: a tooth.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If your advent calendar has the twenty-fifth door already open... don't eat what's inside.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "id": "ad",
+     "x": 0.66,
+     "y": -330,
+     "scale": 0.8,
+     "text": "1 2 3 4 5 6 7 8\n... 25: OPEN"
+    }
+   ],
+   "card": {
+    "top": "IF DOOR 25 IS ALREADY OPEN",
+    "text": "DON'T EAT WHAT'S INSIDE",
+    "red": "EAT WHAT'S INSIDE",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "It was December eighth. I opened door eight. Like every morning.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.4
+  },
+  {
+   "text": "Door twenty-five was already open. Nobody else touches my calendar.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "Behind it, the chocolate was gone. Someone had left a candy wrapped in black paper.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.45,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Ooh. Can I have it?",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25
+    },
+    {
+     "id": "sis",
+     "x": 0.75,
+     "expr": "happy",
+     "act": "reach",
+     "silent_enter": true
+    }
+   ],
+   "who": "sis"
+  },
+  {
+   "text": "Rule: day twenty-five is Christmas. Whatever's behind it early isn't from Santa.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I threw it in the trash. Lily cried all morning.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "crying"
+    },
+    {
+     "id": "you",
+     "expr": "nervous"
+    }
+   ],
+   "props": [
+    {
+     "type": "trash",
+     "id": "tr",
+     "x": 0.8,
+     "scale": 0.8
+    }
+   ]
+  },
+  {
+   "text": "That night, my calendar had a new door. Twenty-six.",
+   "scene": "bedroom",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "letter",
+     "id": "ad2",
+     "x": 0.6,
+     "y": -330,
+     "scale": 0.8,
+     "text": "26: FOR SAM"
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "I didn't open it. I didn't have to. It was opening by itself.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Something tiny climbed out. It wanted its candy back.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.62,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true,
+     "size": 0.5
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "So if door twenty-five is already open...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "id": "ad",
+     "x": 0.66,
+     "y": -330,
+     "scale": 0.8,
+     "text": "1 2 3 4 5 6 7 8\n... 25: OPEN",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF DOOR 25 IS ALREADY OPEN",
+    "text": "DON'T EAT WHAT'S INSIDE",
+    "red": "EAT WHAT'S INSIDE",
+    "pos": "top"
+   }
+  }
+ ]
+}

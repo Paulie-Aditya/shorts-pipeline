@@ -1,0 +1,251 @@
+{
+ "id": "74_garage_door",
+ "style": "horror_shorts",
+ "title": "If You Hear the Garage Door Open at 2 AM... DON'T CHECK THE CAR #shorts",
+ "description": "2 AM. The garage door rolled up. Dad's car was still there. The engine was running. Somebody was in the back seat.",
+ "tags": [
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If you hear the garage door open at two A.M.... don't check the car.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "gd",
+     "x": 0.75,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "card": {
+    "top": "IF THE GARAGE OPENS AT 2 AM",
+    "text": "DON'T CHECK THE CAR",
+    "red": "CHECK THE CAR",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Two A.M. The garage door rumbled up. All the way.",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.6,
+   "sfx": [
+    "rattle"
+   ]
+  },
+  {
+   "text": "Nobody had the remote. Dad keeps it on his keychain. His keys were on the hook.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Then the car started. The engine just sat there, running.",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "car",
+     "id": "c",
+     "x": 0.5,
+     "scale": 0.7,
+     "color": "#777777"
+    }
+   ],
+   "sfx": [
+    "honk"
+   ]
+  },
+  {
+   "text": "Through the back window, I could see someone. In my seat.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.7,
+   "flicker": true,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: the car is waiting for one more passenger. Don't go and see who it's waiting for.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I went back to bed. The engine ran all night.",
+   "scene": "bedroom",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.5,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "expr": "scared",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "In the morning, Dad said the car had a full tank. But he'd left it empty.",
+   "scene": "kitchen",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.6,
+     "expr": "confused",
+     "act": "talk"
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "And on the back seat, my seatbelt was buckled.",
+   "scene": "outside",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "car",
+     "id": "c",
+     "x": 0.5,
+     "scale": 0.7,
+     "silent": true,
+     "color": "#777777"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then the garage door started coming up again. In daylight.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.5,
+   "scene": "hallway",
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.72,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "gd",
+     "x": 0.75,
+     "scale": 1.65,
+     "silent": true,
+     "open": 1,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ]
+  },
+  {
+   "text": "So if the garage door opens at two A.M....",
+   "scene": "hallway",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "gd",
+     "x": 0.75,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE GARAGE OPENS AT 2 AM",
+    "text": "DON'T CHECK THE CAR",
+    "red": "CHECK THE CAR",
+    "pos": "top"
+   }
+  }
+ ]
+}
