@@ -1,0 +1,196 @@
+{
+ "id": "152_alexander_selkirk",
+ "style": "history_shorts",
+ "title": "The Real Robinson Crusoe Asked to Be Left on the Island #shorts",
+ "description": "Alexander Selkirk was a Scottish sailor on the privateer ship Cinque Ports. In 1704, convinced the leaky ship would sink, he argued with the captain and asked to be put ashore on the uninhabited island of Más a Tierra, off Chile. He immediately regretted it, but the ship left. (He was right: the Cinque Ports later sank and most of the crew were captured.) He lived alone for four years and four months, hunting feral goats, taming feral cats to keep rats from gnawing his feet while he slept, and reading his Bible. In February 1709 he was rescued by Woodes Rogers' expedition, dressed in goatskins. His story is thought to have helped inspire Daniel Defoe's Robinson Crusoe (1719). In 1966 Chile renamed the island Robinson Crusoe Island.\n\nSources: Britannica, \"Alexander Selkirk\"; World History Encyclopedia, \"Alexander Selkirk\"; National Geographic; Woodes Rogers, \"A Cruising Voyage Round the World\" (1712).",
+ "tags": [
+  "alexander selkirk",
+  "robinson crusoe",
+  "castaway",
+  "pirates",
+  "chile",
+  "weird history",
+  "sailors",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Would you have stayed on the ship? 👇",
+ "cast": {
+  "sel": {
+   "skin": "#F0CFB0",
+   "hair": "long",
+   "hair_color": "#5A3A22",
+   "shirt": "#6A5A3A",
+   "pants": "#3A3A3A",
+   "outfit": "coat",
+   "beard": "beard"
+  },
+  "capt": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#2A1A10",
+   "shirt": "#1A2A4A",
+   "pants": "#1A1A2A",
+   "outfit": "coat",
+   "trim": "#C9A227",
+   "acc": [
+    "tophat"
+   ]
+  },
+  "goat": {
+   "type": "dog",
+   "skin": "#E8E0D0",
+   "size": 0.8
+  }
+ },
+ "lines": [
+  {
+   "text": "The real Robinson Crusoe *asked* to be left on the island.",
+   "scene": "sea",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "sel",
+     "x": 0.5,
+     "expr": "angry"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1704, sailor Alexander Selkirk was sure his ship was too leaky to survive.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "sel",
+     "x": 0.35,
+     "expr": "angry",
+     "act": "point"
+    },
+    {
+     "id": "capt",
+     "x": 0.68,
+     "expr": "smug",
+     "silent_enter": true
+    }
+   ],
+   "lower": "Alexander Selkirk",
+   "stat": {
+    "text": "1704",
+    "sub": "Pacific"
+   }
+  },
+  {
+   "text": "So he told the captain to drop him on the next island. The captain said: fine.",
+   "shot": "close",
+   "focus": "capt",
+   "stat": null,
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "He changed his mind instantly. Too late. The ship sailed away.",
+   "scene": "river",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "capt",
+     "remove": true
+    },
+    {
+     "id": "sel",
+     "x": 0.5,
+     "expr": "terrified",
+     "act": "reach"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "He lived alone for over four years. Hunting wild goats. Wearing their skins.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "sel",
+     "x": 0.35,
+     "expr": "determined",
+     "act": "run"
+    },
+    {
+     "id": "goat",
+     "x": 0.68,
+     "act": "run",
+     "silent_enter": true
+    }
+   ],
+   "stat": {
+    "text": "4 YRS 4 MOS",
+    "sub": "alone"
+   }
+  },
+  {
+   "text": "Rats chewed his feet while he slept. So he tamed wild cats to keep them away.",
+   "shot": "close",
+   "focus": "sel",
+   "stat": null,
+   "actors": [
+    {
+     "id": "goat",
+     "remove": true
+    },
+    {
+     "id": "sel",
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "boing"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "And his old ship? It sank, just like he said it would.",
+   "scene": "sea",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "sel",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "His story helped inspire Robinson Crusoe. Today, his island is named after the fictional version.",
+   "scene": "map",
+   "label": "Crusoe Island",
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "MAS A TIERRA, 1704",
+    "text": "THE REAL CRUSOE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

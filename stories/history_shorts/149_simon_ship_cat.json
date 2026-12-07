@@ -1,0 +1,203 @@
+{
+ "id": "149_simon_ship_cat",
+ "style": "history_shorts",
+ "title": "A Cat Won a War Medal #shorts",
+ "description": "Simon was a stray black-and-white cat found in Hong Kong in 1948 by a sailor from the Royal Navy frigate HMS Amethyst. In April 1949, during the Chinese Civil War, the Amethyst was shelled by Communist forces on the Yangtze River and trapped there for over three months; the captain and more than 20 crew were killed. Simon was wounded by shrapnel and burned, but recovered and kept hunting the rats that were threatening the ship's food, and visited wounded sailors. He was awarded the PDSA Dickin Medal (the animal equivalent of the Victoria Cross) and given the rank of \"Able Seacat\". He died in quarantine in November 1949, before the medal could be presented, and was buried with naval honours in Ilford, London. He is still the only cat to receive the Dickin Medal.\n\nSources: PDSA, \"Simon - PDSA Dickin Medal 54\"; Veterans Affairs Canada, \"Cat Aids Crew of the HMS Amethyst\"; Time (2018); Guinness World Records, \"First cat to receive the Dickin Medal\".",
+ "tags": [
+  "simon the cat",
+  "hms amethyst",
+  "dickin medal",
+  "royal navy",
+  "animal history",
+  "cats",
+  "yangtze incident",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What's the bravest thing your pet has done? 👇",
+ "cast": {
+  "simon": {
+   "type": "dog",
+   "breed": "cat",
+   "skin": "#2A2A2A",
+   "size": 0.55
+  },
+  "sailor": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#F2F2F2",
+   "pants": "#1A2A4A",
+   "outfit": "uniform",
+   "acc": [
+    "military_cap"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "A cat was awarded a *war medal*.",
+   "scene": "river",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "simon",
+     "x": 0.5,
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Simon was a stray, found in Hong Kong by a sailor from a British warship, HMS Amethyst.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "sailor",
+     "x": 0.35,
+     "expr": "happy",
+     "silent_enter": true
+    },
+    {
+     "id": "simon",
+     "x": 0.62,
+     "act": "sit"
+    }
+   ],
+   "lower": "Simon, ship's cat"
+  },
+  {
+   "text": "In 1949, the ship was shelled on a river in China, and trapped there for months.",
+   "shot": "wide",
+   "shake": true,
+   "actors": [
+    {
+     "id": "sailor",
+     "remove": true
+    }
+   ],
+   "stat": {
+    "text": "1949",
+    "sub": "Yangtze River"
+   },
+   "sfx": [
+    "bass_drop",
+    "zap"
+   ]
+  },
+  {
+   "text": "Simon was hit by shrapnel and badly burned. Nobody expected him to live.",
+   "shot": "close",
+   "focus": "simon",
+   "stat": null,
+   "actors": [
+    {
+     "id": "simon",
+     "act": "lie"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "But he recovered. And went straight back to work, hunting the rats that were eating the crew's food.",
+   "shot": "medium",
+   "focus": "simon",
+   "actors": [
+    {
+     "id": "simon",
+     "act": "run"
+    }
+   ],
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "text": "He also sat with the wounded sailors. They said it helped.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "sailor",
+     "x": 0.4,
+     "expr": "sad",
+     "act": "sit",
+     "silent_enter": true
+    },
+    {
+     "id": "simon",
+     "x": 0.62,
+     "act": "sit"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "He was awarded the Dickin Medal, for animals at war. And given the rank Able Seacat.",
+   "scene": "army_camp",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "sailor",
+     "remove": true
+    },
+    {
+     "id": "simon",
+     "x": 0.5,
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "trophy",
+     "id": "md",
+     "x": 0.72,
+     "y": -200,
+     "scale": 0.5
+    }
+   ],
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "He's still the only cat ever to win it.",
+   "shot": "close",
+   "focus": "simon",
+   "props": [
+    {
+     "id": "md",
+     "remove": true
+    }
+   ],
+   "stat": {
+    "text": "1",
+    "sub": "cat ever"
+   },
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "YANGTZE RIVER, 1949",
+    "text": "ABLE SEACAT SIMON",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

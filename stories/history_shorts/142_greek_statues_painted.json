@@ -1,0 +1,191 @@
+{
+ "id": "142_greek_statues_painted",
+ "style": "history_shorts",
+ "title": "Greek Statues Weren't White #shorts",
+ "description": "Ancient Greek and Roman marble statues are usually imagined as pure white, but many were originally painted in bright colours: skin tones, coloured clothing with patterns, painted eyes, lips and hair, and sometimes gilding. Most of the paint has worn away over 2,000+ years, and some was cleaned off by later collectors. Researchers such as Vinzenz Brinkmann have found traces of the pigments using ultraviolet light, raking light and X-ray fluorescence, and made full-colour reconstructions (the \"Gods in Color\" exhibition, first shown in Munich in 2003). Renaissance and neoclassical artists, who only saw the white remains, made white marble the ideal.\n\nSources: Smithsonian Magazine, \"True Colors\" (2008); Harvard Gazette (2007); The Metropolitan Museum of Art, \"Chroma: Ancient Sculpture in Color\" (2022); Brinkmann & Wünsche, \"Gods in Color\".",
+ "tags": [
+  "greek statues",
+  "ancient greece",
+  "polychromy",
+  "history myths",
+  "art history",
+  "ancient rome",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Painted or white: which looks better? 👇",
+ "cast": {
+  "statue": {
+   "skin": "#F2F2F2",
+   "hair": "curly",
+   "hair_color": "#F2F2F2",
+   "shirt": "#F2F2F2",
+   "pants": "#F2F2F2",
+   "outfit": "toga",
+   "beard": "beard"
+  },
+  "painted": {
+   "skin": "#D8A882",
+   "hair": "curly",
+   "hair_color": "#3A2218",
+   "shirt": "#2A5AAA",
+   "pants": "#C9A227",
+   "outfit": "toga",
+   "trim": "#C83A3A",
+   "beard": "beard"
+  },
+  "sci": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Ancient Greek statues were *not* white.",
+   "scene": "temple",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "statue",
+     "x": 0.5,
+     "expr": "neutral",
+     "act": "still"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "We picture them as pure, gleaming marble. But most of them were painted. Brightly.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "statue",
+     "remove": true
+    },
+    {
+     "id": "painted",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "still"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Skin tones. Coloured clothes with patterns. Painted eyes, lips and hair. Sometimes even gold.",
+   "shot": "close",
+   "focus": "painted"
+  },
+  {
+   "text": "So where did the colour go? Two thousand years of sun, rain and dirt wore most of it away.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "painted",
+     "remove": true
+    },
+    {
+     "id": "statue",
+     "x": 0.5,
+     "expr": "neutral",
+     "act": "still"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "And some collectors scrubbed off what was left, because they thought white looked classier.",
+   "shot": "close",
+   "focus": "statue",
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "Scientists shine ultraviolet light on statues today, and the ghosts of old paint show up.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "statue",
+     "remove": true
+    },
+    {
+     "id": "sci",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "zap"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "They've even made full colour copies. Lots of people find them shocking.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "sci",
+     "x": 0.3,
+     "expr": "happy"
+    },
+    {
+     "id": "painted",
+     "x": 0.65,
+     "expr": "smug",
+     "act": "still",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "Send this to the friend who thinks white marble is how the Greeks wanted it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "sci",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ANCIENT GREECE",
+    "text": "GODS IN COLOUR",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

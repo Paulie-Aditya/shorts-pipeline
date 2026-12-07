@@ -824,13 +824,13 @@ def draw_dog(cv, pen, spec, pose, t=0.0, act="idle", talk=0.0, facing=1):
     bark = act == "bark"
     stare = act in ("stare", "still")
     sitting = act == "sit" or stare
-    breed = spec.get("breed")  # None (dog) | "bear" | "pig"
+    breed = spec.get("breed")  # None (dog) | "bear" | "pig" | "cat"
     # legs
     for x in (-70, -45, 45, 70):
         if sitting and x < 0:
             continue
         sw = math.sin(t * 12 + x) * 10 if act in ("walk", "run") else 0
-        shape(cv, pen, capsule(x, -70 + bob, x + sw, -6, 30 if breed == "bear" else 22), c)
+        shape(cv, pen, capsule(x, -70 + bob, x + sw, -6, {"bear": 30, "cat": 16}.get(breed, 22)), c)
     if sitting:
         shape(cv, pen, oval_path(-60, -40, 50, 38), c)
     tail_a = math.sin(t * (14 if act in ("wag", "happy") else 3)) * 25
@@ -840,6 +840,12 @@ def draw_dog(cv, pen, spec, pose, t=0.0, act="idle", talk=0.0, facing=1):
         tp.cubicTo(-150, -110 + bob, -140, -150 + bob, -120, -135 + bob)
         cv.drawPath(tp, paint(pen.ink, stroke=14))
         cv.drawPath(tp, paint(pen.col(c), stroke=6))
+    elif breed == "cat":  # long tail curling up
+        tp = skia.Path()
+        tp.moveTo(-95, -95 + bob)
+        tp.cubicTo(-160, -105 + bob, -120, -200 + bob, -160 + tail_a * 0.4, -235 + bob)
+        cv.drawPath(tp, paint(pen.ink, stroke=18))
+        cv.drawPath(tp, paint(pen.col(c), stroke=8))
     elif breed != "bear":
         tp = skia.Path()
         tp.moveTo(-95, -95 + bob)
@@ -856,6 +862,9 @@ def draw_dog(cv, pen, spec, pose, t=0.0, act="idle", talk=0.0, facing=1):
     if breed == "bear":
         for ex in (-28, 18):
             shape(cv, pen, oval_path(hx + ex, hy - 46, 18, 18), c)
+    elif breed == "cat":
+        for ex in (-32, 14):
+            shape(cv, pen, poly_path([(hx + ex - 16, hy - 30), (hx + ex + 2, hy - 86), (hx + ex + 22, hy - 34)]), c)
     elif breed == "pig":
         for ex in (-30, 10):
             shape(cv, pen, poly_path([(hx + ex - 16, hy - 36), (hx + ex + 4, hy - 78), (hx + ex + 22, hy - 32)]), shade(pen.col(c), 0.85))
@@ -866,6 +875,10 @@ def draw_dog(cv, pen, spec, pose, t=0.0, act="idle", talk=0.0, facing=1):
         shape(cv, pen, oval_path(hx + 58, hy + 10, 20, 26), shade(pen.col(c), 1.1))
         for dy in (2, 18):
             cv.drawCircle(hx + 62, hy + dy, 4, paint(pen.ink))
+    elif breed == "cat":
+        shape(cv, pen, poly_path([(hx + 40, hy + 4), (hx + 56, hy + 4), (hx + 48, hy + 14)]), "#E89AA8")
+        for dy in (8, 20):
+            cv.drawLine(hx + 52, hy + dy, hx + 92, hy + dy - 6 + (dy - 8), pen.line(0.4))
     else:
         sw_ = 48 if breed == "bear" else 70
         snout = rrect_path(hx + 20, hy - 2 + (6 if bark else 0), sw_, 42, 20)

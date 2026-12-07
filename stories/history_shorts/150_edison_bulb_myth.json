@@ -1,0 +1,218 @@
+{
+ "id": "150_edison_bulb_myth",
+ "style": "history_shorts",
+ "title": "Edison Didn't Invent the Light Bulb #shorts",
+ "description": "Electric light bulbs existed decades before Thomas Edison's famous 1879 lamp. Warren de la Rue made a platinum-filament lamp in 1840, and in England Joseph Swan was working on carbon-filament bulbs from the 1850s and demonstrated a working lamp in 1878-79; Swan's house in Gateshead is often called the first lit by electric light. Edison's team tested thousands of filament materials and made a long-lasting carbon-filament bulb (later using carbonised bamboo), and, crucially, built a whole practical system around it: generators, wiring, meters and power stations. Swan sued Edison for patent infringement in Britain, and the two formed a joint company, Ediswan, in 1883. Historians still debate how much credit each deserves.\n\nSources: Britannica, \"Who invented the light bulb?\"; Science Focus (BBC), \"Who really invented the light bulb?\"; Live Science; US Department of Energy, \"The History of the Light Bulb\".",
+ "tags": [
+  "edison",
+  "light bulb",
+  "joseph swan",
+  "inventions",
+  "history myths",
+  "science history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Who else gets credit for something they didn't invent? 👇",
+ "cast": {
+  "edison": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#E8E8E8",
+   "shirt": "#2A2A3A",
+   "pants": "#2A2A3A",
+   "outfit": "suit"
+  },
+  "swan": {
+   "skin": "#F0CFB0",
+   "hair": "balding",
+   "hair_color": "#8A8A8A",
+   "shirt": "#3A2A2A",
+   "pants": "#2A2A2A",
+   "outfit": "coat",
+   "beard": "long_beard"
+  }
+ },
+ "lines": [
+  {
+   "text": "Thomas Edison did *not* invent the light bulb.",
+   "scene": "office_old",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "edison",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "props": [
+    {
+     "type": "lamp",
+     "id": "lp",
+     "x": 0.72,
+     "y": -150,
+     "scale": 0.6
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "Electric bulbs had been around for decades. One inventor made a platinum one in 1840.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "edison",
+     "remove": true
+    }
+   ],
+   "stat": {
+    "text": "1840",
+    "sub": "early bulb"
+   }
+  },
+  {
+   "text": "In England, Joseph Swan had a working bulb before Edison's. His house was the first lit by electric light.",
+   "shot": "medium",
+   "focus": "swan",
+   "stat": null,
+   "actors": [
+    {
+     "id": "swan",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "lower": "Joseph Swan",
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "What Edison did was make a bulb that lasted much longer. His team tested thousands of materials.",
+   "shot": "medium",
+   "focus": "edison",
+   "actors": [
+    {
+     "id": "swan",
+     "remove": true
+    },
+    {
+     "id": "edison",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "think"
+    }
+   ],
+   "stat": {
+    "text": "1,000s",
+    "sub": "materials tested"
+   }
+  },
+  {
+   "text": "And he built everything around it. Power stations, wires, meters. A system to light whole cities.",
+   "scene": "village",
+   "shot": "wide",
+   "stat": null,
+   "props": [
+    {
+     "id": "lp",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "text": "Swan sued Edison in Britain. So they teamed up instead.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "edison",
+     "x": 0.35,
+     "expr": "nervous"
+    },
+    {
+     "id": "swan",
+     "x": 0.65,
+     "expr": "angry",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "slam"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "They named their company Ediswan.",
+   "shot": "close",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "edison",
+     "expr": "happy"
+    },
+    {
+     "id": "swan",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "id": "s",
+     "x": 0.5,
+     "y": -380,
+     "scale": 0.6,
+     "text": "EDISWAN"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Send this to the friend who thinks Edison invented the light bulb.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "edison",
+     "expr": "laughing"
+    },
+    {
+     "id": "swan",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "MENLO PARK, 1879",
+    "text": "THE BULB BEFORE EDISON",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

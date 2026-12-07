@@ -1,0 +1,207 @@
+{
+ "id": "145_happisburgh_footprints",
+ "style": "history_shorts",
+ "title": "The Oldest Footprints Outside Africa Lasted Two Weeks #shorts",
+ "description": "In May 2013, scientists working on the beach at Happisburgh, Norfolk, England, saw that rough seas had stripped away sand to expose ancient estuary mud with dozens of footprints in it. They were dated to roughly 850,000-950,000 years ago (some estimates range from 780,000 to 1 million), making them the oldest known human footprints outside Africa. At least five people seem to have walked there together, adults and children, perhaps a family group of an early human species such as Homo antecessor. Working in the rain at low tide, the team recorded them with photographs and 3D scans; within about two weeks the sea had washed the footprints away. The findings were published in PLOS ONE in 2014.\n\nSources: Ashton et al., \"Hominin Footprints from Early Pleistocene Deposits at Happisburgh, UK\", PLOS ONE (2014); Natural History Museum, London, \"The oldest human footprints in Europe\"; NPR (2014).",
+ "tags": [
+  "happisburgh",
+  "footprints",
+  "homo antecessor",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "england",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "What would you have done to save them? 👇",
+ "cast": {
+  "early": {
+   "skin": "#E8C4A0",
+   "hair": "long",
+   "hair_color": "#4A3220",
+   "shirt": "#7A5A3A",
+   "pants": "#4A3A2A",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "kid": {
+   "skin": "#E8C4A0",
+   "hair": "short",
+   "hair_color": "#4A3220",
+   "shirt": "#7A5A3A",
+   "pants": "#4A3A2A",
+   "outfit": "tunic",
+   "size": 0.6
+  },
+  "nick": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#8A8A8A",
+   "shirt": "#3A5A8A",
+   "pants": "#3A3A3A",
+   "outfit": "coat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "The oldest human footprints outside Africa survived for about *two weeks*.",
+   "scene": "river",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "nick",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ],
+   "stat": {
+    "text": "~850,000",
+    "sub": "years old"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 2013, a storm stripped the sand off a beach in England. Underneath was ancient mud.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "lower": "Happisburgh, England",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Scientists saw dents in it. Dozens of them. Footprints.",
+   "shot": "close",
+   "focus": "nick",
+   "actors": [
+    {
+     "id": "nick",
+     "expr": "starstruck"
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "Around eight hundred and fifty thousand years old. Older than our own species.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 850000,
+    "sub": "years ago"
+   }
+  },
+  {
+   "text": "At least five people, adults and children, had walked along a river there. Maybe a family.",
+   "scene": "river",
+   "shot": "wide",
+   "stat": null,
+   "actors": [
+    {
+     "id": "nick",
+     "remove": true
+    },
+    {
+     "id": "early",
+     "x": 0.4,
+     "expr": "happy",
+     "act": "walk"
+    },
+    {
+     "id": "kid",
+     "x": 0.62,
+     "expr": "happy",
+     "act": "walk"
+    }
+   ],
+   "sfx": [
+    "step"
+   ]
+  },
+  {
+   "text": "But the tide was coming back. The team worked in the rain, scanning every print.",
+   "scene": "river",
+   "shot": "medium",
+   "focus": "nick",
+   "actors": [
+    {
+     "id": "early",
+     "remove": true
+    },
+    {
+     "id": "kid",
+     "remove": true
+    },
+    {
+     "id": "nick",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "kneel"
+    }
+   ],
+   "sfx": [
+    "rattle"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Within about two weeks, the sea had washed them away. Forever.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "nick",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "whoosh",
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "All that's left are the photos, and the 3D scans. Just in time.",
+   "scene": "museum",
+   "shot": "wide",
+   "props": [
+    {
+     "type": "screen",
+     "id": "sc",
+     "x": 0.5,
+     "y": -400,
+     "scale": 0.6,
+     "text": "3D SCAN",
+     "screen": "#1A2A3A"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "HAPPISBURGH, ENGLAND",
+    "text": "FOOTPRINTS IN THE MUD",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

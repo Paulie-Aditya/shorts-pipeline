@@ -1,0 +1,241 @@
+{
+ "id": "143_mary_anning",
+ "style": "history_shorts",
+ "title": "A 12-Year-Old Girl Found a Sea Monster #shorts",
+ "description": "Mary Anning (1799-1847) grew up poor in Lyme Regis, Dorset, selling fossils from the crumbling cliffs to tourists. In 1811, when she was 12, her brother Joseph found the skull of a strange animal, and Mary later dug out the rest of the skeleton: one of the first ichthyosaurs to be scientifically recognised. In 1823 she found the first nearly complete plesiosaur, and in 1828 the first pterosaur found in Britain. Her finds helped show that species could go extinct. Because she was a woman (and not wealthy), she couldn't join the Geological Society of London, which didn't admit women until 1904, and scientists who published her finds often didn't name her. She is the person often said to have inspired the tongue-twister \"She sells seashells\" (an unproven link).\n\nSources: Natural History Museum, London, \"Mary Anning: the unsung hero of fossil discovery\"; Geological Society of London, \"Mary Anning and the Geological Society\"; Lyme Regis Museum.",
+ "tags": [
+  "mary anning",
+  "fossils",
+  "ichthyosaur",
+  "plesiosaur",
+  "women in science",
+  "paleontology",
+  "lyme regis",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "Who's a scientist that deserves more credit? 👇",
+ "cast": {
+  "mary": {
+   "skin": "#F6D8C4",
+   "hair": "bun",
+   "hair_color": "#5A3A22",
+   "shirt": "#5A4A6A",
+   "pants": "#3A3A4A",
+   "outfit": "dress",
+   "size": 0.85
+  },
+  "joe": {
+   "skin": "#F6D8C4",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#6A5A3A",
+   "pants": "#3A3A3A",
+   "outfit": "coat",
+   "size": 0.9
+  },
+  "gent": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#8A8A8A",
+   "shirt": "#1A1A1A",
+   "pants": "#1A1A1A",
+   "outfit": "suit",
+   "acc": [
+    "tophat"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "A twelve-year-old girl helped discover a *sea monster*.",
+   "scene": "sea",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "mary",
+     "x": 0.5,
+     "expr": "determined"
+    }
+   ],
+   "stat": {
+    "text": "AGE 12",
+    "sub": "1811"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Mary Anning was poor. She sold fossils from the cliffs of Lyme Regis to tourists.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": "mary",
+   "stat": null,
+   "lower": "Mary Anning",
+   "props": [
+    {
+     "type": "box",
+     "id": "bx",
+     "x": 0.72,
+     "y": -150,
+     "scale": 0.5
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "In 1811, her brother found a huge skull in the cliff. Mary dug out the rest.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "bx",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "joe",
+     "x": 0.32,
+     "expr": "shocked",
+     "silent_enter": true
+    },
+    {
+     "id": "mary",
+     "x": 0.62,
+     "expr": "determined",
+     "act": "kneel"
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "Five metres long. A giant reptile with a fish-shaped body. An ichthyosaur.",
+   "shot": "close",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "skull",
+     "id": "sk",
+     "x": 0.5,
+     "y": -180,
+     "scale": 0.8
+    }
+   ],
+   "stat": {
+    "text": "~5 M",
+    "sub": "ichthyosaur"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "She kept going. She found the first complete plesiosaur. Britain's first pterosaur.",
+   "shot": "medium",
+   "focus": "mary",
+   "stat": null,
+   "props": [
+    {
+     "id": "sk",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "joe",
+     "remove": true
+    },
+    {
+     "id": "mary",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "stand"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Famous scientists bought her fossils, and wrote about them. Often without her name.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "gent",
+   "actors": [
+    {
+     "id": "mary",
+     "remove": true
+    },
+    {
+     "id": "gent",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "hold",
+     "hold": {
+      "type": "scroll"
+     }
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "The Geological Society wouldn't let her join. It didn't take women until 1904.",
+   "shot": "close",
+   "focus": "gent",
+   "stat": {
+    "text": "1904",
+    "sub": "women let in"
+   },
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "Today her fossils are in the Natural History Museum. With her name on them.",
+   "scene": "museum",
+   "shot": "wide",
+   "stat": null,
+   "actors": [
+    {
+     "id": "gent",
+     "remove": true
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "id": "s",
+     "x": 0.5,
+     "y": -300,
+     "scale": 0.7,
+     "text": "FOUND BY\nMARY ANNING"
+    }
+   ],
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "LYME REGIS, 1811",
+    "text": "THE FOSSIL HUNTER",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

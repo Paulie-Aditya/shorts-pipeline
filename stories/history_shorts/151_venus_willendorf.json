@@ -1,0 +1,188 @@
+{
+ "id": "151_venus_willendorf",
+ "style": "history_shorts",
+ "title": "This 30,000-Year-Old Figure Was Made From Italian Stone #shorts",
+ "description": "The Venus of Willendorf is an 11 cm limestone figurine of a woman, about 29,500-30,000 years old, found in 1908 at Willendorf in Austria and now in the Natural History Museum Vienna. It is made of oolite, a stone that doesn't occur near Willendorf. In 2022, Gerhard Weber and colleagues (University of Vienna) scanned it with micro-CT and compared its grains with stone samples from across Europe; the closest match was from near Lake Garda in northern Italy, over 700 km away (a site in eastern Ukraine was a less likely alternative). If the stone did come from Italy, it or the people carrying it crossed the Alps, or went around them. What the figure meant to its makers is unknown.\n\nSources: Weber et al., \"The microstructure and the origin of the Venus from Willendorf\", Scientific Reports (2022); Natural History Museum Vienna (2022); Archaeology Magazine (2022).",
+ "tags": [
+  "venus of willendorf",
+  "ice age art",
+  "prehistory",
+  "ancient humans",
+  "austria",
+  "archaeology",
+  "museum",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Why do you think they carried it so far? 👇",
+ "cast": {
+  "carrier": {
+   "skin": "#E8C4A0",
+   "hair": "long",
+   "hair_color": "#4A3220",
+   "shirt": "#7A5A3A",
+   "pants": "#4A3A2A",
+   "outfit": "tunic"
+  },
+  "weber": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#8A8A8A",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A3A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "This thirty-thousand-year-old figure may have been carried over the *Alps*.",
+   "scene": "mountain",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "carrier",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "walk"
+    }
+   ],
+   "stat": {
+    "text": "~30,000",
+    "sub": "years old"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "The Venus of Willendorf was found in Austria in 1908. It's eleven centimetres tall.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "carrier",
+     "remove": true
+    }
+   ],
+   "stat": {
+    "text": "11 CM",
+    "sub": "tall"
+   },
+   "lower": "Venus of Willendorf"
+  },
+  {
+   "text": "It's carved from a kind of stone that isn't found anywhere near where it was dug up.",
+   "shot": "close",
+   "focus": 0.5,
+   "stat": null,
+   "props": [
+    {
+     "type": "sign",
+     "id": "s",
+     "x": 0.5,
+     "y": -300,
+     "scale": 0.7,
+     "text": "VENUS OF\nWILLENDORF"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "In 2022, scientists scanned inside it, grain by grain, without a scratch.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "weber",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "weber",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "think"
+    }
+   ]
+  },
+  {
+   "text": "Then they compared it with stone from all over Europe.",
+   "shot": "close",
+   "focus": "weber",
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "The best match was near Lake Garda. In northern Italy. Over seven hundred kilometres away.",
+   "scene": "map",
+   "label": "Lake Garda",
+   "actors": [
+    {
+     "id": "weber",
+     "remove": true
+    }
+   ],
+   "stat": {
+    "text": "700+ KM",
+    "sub": "away"
+   },
+   "sfx": [
+    "gasp"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "So someone may have carried it, or its stone, across or around the Alps. During the Ice Age.",
+   "scene": "mountain",
+   "shot": "wide",
+   "stat": null,
+   "actors": [
+    {
+     "id": "carrier",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "walk"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "What it meant to them, we'll probably never know.",
+   "shot": "close",
+   "focus": "carrier",
+   "actors": [
+    {
+     "id": "carrier",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "WILLENDORF, AUSTRIA",
+    "text": "A LONG JOURNEY",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

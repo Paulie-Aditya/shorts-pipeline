@@ -1,0 +1,177 @@
+{
+ "id": "148_denisovan_finger",
+ "style": "history_shorts",
+ "title": "A Whole Human Species Was Found From One Finger Bone #shorts",
+ "description": "In 2008, Russian archaeologists in Denisova Cave in the Altai Mountains of Siberia found a tiny fragment of a finger bone from a young girl, tens of thousands of years old (estimates vary widely). Svante Pääbo's lab at the Max Planck Institute in Leipzig extracted its DNA; it was unusually well preserved. In 2010 they reported that it belonged to neither modern humans nor Neanderthals, but to a previously unknown group of humans, named Denisovans after the cave. Few Denisovan fossils have been found since (some teeth, part of a jaw from Tibet, a skull from Harbin), but their DNA lives on in many people today, especially in Papua New Guinea and Australia, and in Tibetans, whose gene for coping with high altitude seems to come from Denisovans. Pääbo won the 2022 Nobel Prize in medicine.\n\nSources: Reich et al., \"Genetic history of an archaic hominin group from Denisova Cave in Siberia\", Nature (2010); Natural History Museum; Nobel Prize (2022); National Geographic.",
+ "tags": [
+  "denisovans",
+  "denisova cave",
+  "ancient dna",
+  "human evolution",
+  "prehistory",
+  "ancient humans",
+  "siberia",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "How much Neanderthal or Denisovan do you think you have? 👇",
+ "cast": {
+  "svante": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#8A8A8A",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A3A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  },
+  "girl": {
+   "skin": "#D8A882",
+   "hair": "long",
+   "hair_color": "#2A1A10",
+   "shirt": "#7A5A3A",
+   "pants": "#4A3A2A",
+   "outfit": "tunic",
+   "size": 0.7
+  }
+ },
+ "lines": [
+  {
+   "text": "A whole new kind of human was discovered from one tiny *finger bone*.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "girl",
+     "x": 0.5,
+     "expr": "happy"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 2008, in a cave in Siberia, archaeologists found a scrap of bone. The tip of a little girl's finger.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "2008",
+    "sub": "Siberia"
+   },
+   "lower": "Denisova Cave"
+  },
+  {
+   "text": "It was sent to a lab in Germany, to read the DNA inside.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "svante",
+   "stat": null,
+   "actors": [
+    {
+     "id": "girl",
+     "remove": true
+    },
+    {
+     "id": "svante",
+     "x": 0.5,
+     "expr": "neutral",
+     "act": "think"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "It wasn't human like us. It wasn't Neanderthal either.",
+   "shot": "close",
+   "focus": "svante",
+   "actors": [
+    {
+     "id": "svante",
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "It was a new group of humans that nobody knew existed. They named them Denisovans, after the cave.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "NEW",
+    "sub": "human group"
+   },
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "We still have only a handful of their bones. We don't really know what they looked like.",
+   "scene": "cave",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "svante",
+     "remove": true
+    },
+    {
+     "id": "girl",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "But their DNA is still around. Inside millions of people alive today.",
+   "scene": "village",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "girl",
+     "remove": true
+    }
+   ],
+   "crowd": {
+    "n": 5,
+    "expr": "shocked",
+    "act": "idle"
+   }
+  },
+  {
+   "text": "Tibetans may even owe their ability to live high in the mountains to them.",
+   "scene": "mountain",
+   "shot": "wide",
+   "crowd": {
+    "n": 4,
+    "expr": "happy",
+    "act": "wave"
+   }
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "DENISOVA CAVE, SIBERIA",
+    "text": "THE FINGER BONE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "id": "144_vikings_before_columbus",
+ "style": "history_shorts",
+ "title": "Columbus Wasn't First. The Vikings Were. #shorts",
+ "description": "Norse sagas told of Leif Erikson sailing west from Greenland around 1000 AD to a land called Vinland. In 1960 Helge and Anne Stine Ingstad found the remains of Norse buildings at L'Anse aux Meadows in Newfoundland, Canada, the only confirmed Norse site in the Americas. In 2021 a study in Nature (Kuitems et al.) used a spike in radiocarbon from a solar storm in 993 AD, preserved in tree rings, to show that wood at the site was cut with metal tools in exactly 1021 AD, 471 years before Columbus's first voyage in 1492. The Norse did not stay long. (People had of course been living in the Americas for at least 15,000 years before either.)\n\nSources: Kuitems et al., \"Evidence for European presence in the Americas in AD 1021\", Nature (2021); NPR (2021); Parks Canada, L'Anse aux Meadows National Historic Site.",
+ "tags": [
+  "vikings",
+  "lanse aux meadows",
+  "leif erikson",
+  "columbus",
+  "history myths",
+  "newfoundland",
+  "norse",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Who should get credit for 'discovering' America? 👇",
+ "cast": {
+  "leif": {
+   "skin": "#F2D3B8",
+   "hair": "long",
+   "hair_color": "#C9A227",
+   "shirt": "#5A3A22",
+   "pants": "#3A3A3A",
+   "outfit": "tunic",
+   "beard": "long_beard"
+  },
+  "anne": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#8A6A4A",
+   "shirt": "#C8B890",
+   "pants": "#5A5A4A",
+   "outfit": "vest"
+  }
+ },
+ "lines": [
+  {
+   "text": "Columbus was *not* the first European to reach America.",
+   "scene": "sea",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "leif",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "Old Viking stories said a man called Leif Erikson sailed west from Greenland, to a place he called Vinland.",
+   "scene": "map",
+   "label": "Vinland",
+   "actors": [
+    {
+     "id": "leif",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "For centuries, people thought it was just a legend.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "book",
+     "id": "b",
+     "x": 0.5,
+     "y": -220,
+     "scale": 0.8,
+     "text": "SAGAS"
+    }
+   ]
+  },
+  {
+   "text": "Then in 1960, two Norwegians found the remains of Viking houses in Newfoundland, Canada.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": "anne",
+   "props": [
+    {
+     "id": "b",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "anne",
+     "x": 0.5,
+     "expr": "starstruck"
+    }
+   ],
+   "stat": {
+    "text": "1960",
+    "sub": "found"
+   },
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "In 2021, scientists dated the wood there, using tree rings and an ancient solar storm.",
+   "shot": "close",
+   "focus": "anne",
+   "stat": null,
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "The trees were cut down with metal tools in 1021. Exactly.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "1021",
+    "sub": "trees cut"
+   },
+   "sfx": [
+    "ding"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "That's four hundred and seventy-one years before Columbus. And people already lived there, of course.",
+   "scene": "village",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "anne",
+     "remove": true
+    },
+    {
+     "id": "leif",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "stat": {
+    "text": "471",
+    "sub": "years earlier"
+   }
+  },
+  {
+   "text": "Send this to the friend who says Columbus got there first.",
+   "shot": "medium",
+   "focus": "leif",
+   "stat": null,
+   "actors": [
+    {
+     "id": "leif",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "NEWFOUNDLAND, 1021",
+    "text": "VIKINGS GOT THERE FIRST",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

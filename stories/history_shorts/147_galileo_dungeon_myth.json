@@ -1,0 +1,193 @@
+{
+ "id": "147_galileo_dungeon_myth",
+ "style": "history_shorts",
+ "title": "Galileo Wasn't Thrown in a Dungeon #shorts",
+ "description": "In 1633 the Roman Inquisition tried Galileo Galilei for teaching that the Earth moves around the Sun, found him \"vehemently suspected of heresy\" and made him recant. He was threatened with torture, as was standard, but there is no evidence he was tortured, and he was never in a dungeon: during the trial he mostly stayed at the Tuscan ambassador's residence in Rome and briefly in an apartment in the Inquisition's building. He was sentenced to house arrest, which he served from 1634 until his death in 1642 at his villa, Il Gioiello, in Arcetri near Florence, where he kept working and wrote his last major book, Two New Sciences (1638). The story that he muttered \"Eppur si muove\" (\"and yet it moves\") after recanting first appears over a century later and is probably apocryphal.\n\nSources: Britannica, \"Galileo\"; PBS NewsHour, \"How Galileo's groundbreaking works got banned\"; Museo Galileo, Florence; Maurice Finocchiaro, \"The Galileo Affair\" (1989).",
+ "tags": [
+  "galileo",
+  "inquisition",
+  "science history",
+  "history myths",
+  "astronomy",
+  "italy",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "What else does everyone get wrong about Galileo? 👇",
+ "cast": {
+  "gal": {
+   "skin": "#F0CFB0",
+   "hair": "balding",
+   "hair_color": "#E8E8E8",
+   "shirt": "#3A2A2A",
+   "pants": "#2A2A2A",
+   "outfit": "robe",
+   "beard": "long_beard"
+  },
+  "card": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A5A5A",
+   "shirt": "#B02A2A",
+   "pants": "#B02A2A",
+   "outfit": "robe"
+  }
+ },
+ "lines": [
+  {
+   "text": "Galileo was *not* thrown in a dungeon.",
+   "scene": "palace",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "gal",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "In 1633, the Church put him on trial for saying the Earth moves around the Sun.",
+   "scene": "throne_room",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "gal",
+     "x": 0.32,
+     "expr": "nervous"
+    },
+    {
+     "id": "card",
+     "x": 0.68,
+     "expr": "angry",
+     "act": "point",
+     "silent_enter": true
+    }
+   ],
+   "stat": {
+    "text": "1633",
+    "sub": "trial"
+   },
+   "lower": "Galileo Galilei"
+  },
+  {
+   "text": "They threatened him with torture. But there's no evidence they ever did it.",
+   "shot": "close",
+   "focus": "card",
+   "stat": null,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "During the trial, he mostly stayed in an ambassador's palace in Rome.",
+   "scene": "palace",
+   "shot": "medium",
+   "focus": "gal",
+   "actors": [
+    {
+     "id": "card",
+     "remove": true
+    },
+    {
+     "id": "gal",
+     "x": 0.5,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "He was forced to take it back. Then sentenced to house arrest. At his own villa near Florence.",
+   "scene": "garden",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "gal",
+     "x": 0.5,
+     "expr": "sad"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "He kept working there, and wrote one of his most important books.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "gal",
+   "actors": [
+    {
+     "id": "gal",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "think"
+    }
+   ],
+   "props": [
+    {
+     "type": "book",
+     "id": "b",
+     "x": 0.72,
+     "y": -200,
+     "scale": 0.7,
+     "text": "TWO NEW\nSCIENCES"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "And the famous line, and yet it moves? It first shows up over a hundred years later.",
+   "shot": "close",
+   "focus": "gal",
+   "props": [
+    {
+     "id": "b",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "gal",
+     "expr": "smug"
+    }
+   ],
+   "stat": {
+    "text": "1757",
+    "sub": "first written"
+   }
+  },
+  {
+   "text": "Send this to the friend who thinks Galileo died in a dungeon.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "gal",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ROME, 1633",
+    "text": "HOUSE ARREST",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

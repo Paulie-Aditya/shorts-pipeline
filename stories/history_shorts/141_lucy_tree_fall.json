@@ -1,0 +1,211 @@
+{
+ "id": "141_lucy_tree_fall",
+ "style": "history_shorts",
+ "title": "Lucy Might Have Died Falling Out of a Tree #shorts",
+ "description": "Lucy is a 3.2-million-year-old partial skeleton of Australopithecus afarensis, found in Ethiopia in 1974 by Donald Johanson's team and named after the Beatles song playing in their camp. In 2016 John Kappelman and colleagues (University of Texas at Austin) published CT scans in Nature arguing that some of her fractures, including compressive breaks in her upper arms, happened at or around the time of death and match a fall from a height of more than about 12 m, perhaps from a tree where she had been sleeping or foraging. Other researchers, including Johanson and Tim White, argue the breaks could have happened after death during fossilisation, so how she died remains debated.\n\nSources: Kappelman et al., \"Perimortem fractures in Lucy suggest mortality from fall out of tall tree\", Nature 537 (2016); NPR (2016), \"Scientists Divided Over How Lucy Died\"; National Geographic (2016).",
+ "tags": [
+  "lucy",
+  "australopithecus",
+  "human evolution",
+  "prehistory",
+  "ancient humans",
+  "ethiopia",
+  "fossils",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Do you buy the tree theory? 👇",
+ "cast": {
+  "lucy": {
+   "skin": "#6A4A30",
+   "hair": "long",
+   "hair_color": "#3A2A1A",
+   "shirt": "#6A4A30",
+   "pants": "#5A3A20",
+   "size": 0.75,
+   "beard": "long_beard"
+  },
+  "john": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#8A6A4A",
+   "shirt": "#C8B890",
+   "pants": "#5A5A4A",
+   "outfit": "vest",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Our most famous ancestor might have died falling out of a *tree*.",
+   "scene": "garden",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "lucy",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "reach"
+    }
+   ],
+   "stat": {
+    "text": "3.2 MILLION",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1974, scientists in Ethiopia found a skeleton. They named her Lucy, after a Beatles song.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "lucy",
+     "remove": true
+    },
+    {
+     "id": "john",
+     "x": 0.5,
+     "expr": "starstruck"
+    }
+   ],
+   "lower": "Lucy, Ethiopia, 1974",
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "She walked on two legs. But she still had long arms, made for climbing.",
+   "scene": "garden",
+   "shot": "medium",
+   "focus": "lucy",
+   "actors": [
+    {
+     "id": "john",
+     "remove": true
+    },
+    {
+     "id": "lucy",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "walk"
+    }
+   ]
+  },
+  {
+   "text": "In 2016, scientists put her bones in a CT scanner. They found breaks.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "john",
+   "actors": [
+    {
+     "id": "lucy",
+     "remove": true
+    },
+    {
+     "id": "john",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "think"
+    }
+   ],
+   "stat": {
+    "text": "2016",
+    "sub": "CT scan"
+   }
+  },
+  {
+   "text": "Her arms were broken in a way you see in people who fall from high up, and throw out their hands.",
+   "shot": "close",
+   "focus": "john",
+   "stat": null,
+   "actors": [
+    {
+     "id": "john",
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "Their theory: she fell more than twelve metres. From a tree.",
+   "scene": "garden",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "john",
+     "remove": true
+    },
+    {
+     "id": "lucy",
+     "x": 0.5,
+     "expr": "terrified",
+     "act": "fall"
+    }
+   ],
+   "stat": {
+    "text": "12+ M",
+    "sub": "fall"
+   },
+   "shake": true,
+   "sfx": [
+    "fall",
+    "thud"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Other scientists disagree. They say the bones could have cracked later, as they turned to fossil.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "lucy",
+     "remove": true
+    },
+    {
+     "id": "john",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "So three million years later, we're still arguing about how Lucy died.",
+   "shot": "close",
+   "focus": "john",
+   "actors": [
+    {
+     "id": "john",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ETHIOPIA, 3.2 MILLION YEARS AGO",
+    "text": "LUCY'S LAST CLIMB",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}
