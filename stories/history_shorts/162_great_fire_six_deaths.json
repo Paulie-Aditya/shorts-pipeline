@@ -1,0 +1,183 @@
+{
+ "id": "162_great_fire_six_deaths",
+ "style": "history_shorts",
+ "title": "The Great Fire of London Officially Killed Six People #shorts",
+ "description": "The Great Fire of London started in Thomas Farriner's bakery on Pudding Lane in the early hours of 2 September 1666 and burned for about four days, destroying roughly 13,200 houses, 87 parish churches and old St Paul's Cathedral, and leaving perhaps 70,000-80,000 people homeless. The traditional official death toll is just six (some official reports list even fewer). Many historians doubt it: the fire was hot enough to melt steel and could have left little trace of bodies, and the deaths of the poor and unregistered, and those who died later of cold, hunger or injury, weren't counted. Neil Hanson argued the real number could be in the hundreds or thousands; other historians think the low figure may be close to right, since burial records don't show many unreported deaths.\n\nSources: Museum of London, \"Three myths you believe about the Great Fire of London\"; Londonist, \"Is it true that only six people died in the Great Fire?\" (2016); Neil Hanson, \"The Dreadful Judgement\" (2001); Adrian Tinniswood, \"By Permission of Heaven\" (2003).",
+ "tags": [
+  "great fire of london",
+  "london",
+  "1666",
+  "pudding lane",
+  "history mysteries",
+  "history facts",
+  "england",
+  "history",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "Six, or thousands? What do you think? 👇",
+ "cast": {
+  "baker": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#F2F2F2",
+   "pants": "#5A4A3A",
+   "outfit": "apron",
+   "acc": [
+    "chef"
+   ]
+  },
+  "clerk": {
+   "skin": "#F0CFB0",
+   "hair": "long",
+   "hair_color": "#2A1A10",
+   "shirt": "#2A2A2A",
+   "pants": "#2A2A2A",
+   "outfit": "coat",
+   "beard": "mustache"
+  },
+  "lady": {
+   "skin": "#F2D3B8",
+   "hair": "bun",
+   "hair_color": "#5A3A22",
+   "shirt": "#6A5A4A",
+   "pants": "#3A3A3A",
+   "outfit": "dress"
+  }
+ },
+ "lines": [
+  {
+   "text": "The Great Fire of London destroyed thirteen thousand homes. And officially, killed just *six* people.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "stat": {
+    "text": "13,200",
+    "sub": "houses burned"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "It started in a bakery on Pudding Lane, in September 1666.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "1666",
+    "sub": "Pudding Lane"
+   },
+   "actors": [
+    {
+     "id": "baker",
+     "x": 0.5,
+     "expr": "terrified",
+     "act": "run"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "For four days it burned. Churches, streets, even St Paul's Cathedral.",
+   "scene": "palace",
+   "shot": "wide",
+   "stat": null,
+   "actors": [
+    {
+     "id": "baker",
+     "remove": true
+    },
+    {
+     "id": "lady",
+     "x": 0.5,
+     "expr": "terrified",
+     "act": "run"
+    }
+   ],
+   "sfx": [
+    "rattle"
+   ],
+   "shake": true
+  },
+  {
+   "text": "Around seventy thousand people lost their homes. The records list only six deaths.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "lady",
+     "remove": true
+    },
+    {
+     "id": "clerk",
+     "x": 0.5,
+     "expr": "neutral",
+     "act": "hold",
+     "hold": {
+      "type": "scroll"
+     }
+    }
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "Many historians don't buy it. The fire got hot enough to melt steel. Bodies could have simply vanished.",
+   "shot": "close",
+   "focus": "clerk",
+   "actors": [
+    {
+     "id": "clerk",
+     "expr": "suspicious"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "And the poorest Londoners were rarely counted at all.",
+   "shot": "close",
+   "focus": "clerk",
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Some think the real toll was in the hundreds. Others say the burial records don't show it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "clerk",
+     "expr": "confused",
+     "act": "shrug",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "So the most famous fire in English history has a death count nobody can agree on.",
+   "shot": "close",
+   "focus": "clerk"
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "LONDON, 1666",
+    "text": "SIX DEATHS?",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

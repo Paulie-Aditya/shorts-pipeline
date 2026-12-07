@@ -1,0 +1,181 @@
+{
+ "id": "159_ivory_boomerang",
+ "style": "history_shorts",
+ "title": "The Oldest Boomerang Was Made From a Mammoth #shorts",
+ "description": "In 1985, archaeologists working in Obłazowa Cave in southern Poland found a curved throwing object carved from a mammoth's tusk, about 72 cm long. A 2025 study (Talamo et al., PLOS ONE) re-dated it with new radiocarbon dates on nearby bones and statistical modelling to about 42,000-39,000 years old, far older than an earlier estimate of ~18,000 years. That makes it potentially the oldest boomerang known in Europe and possibly the world (plain throwing sticks are much older, ~300,000 years). It was probably a non-returning boomerang, used for hunting or perhaps for ritual, since it was found with a human thumb bone and other unusual objects. Reconstructions show the shape flies well.\n\nSources: Talamo et al., \"Boomerang and bones\", PLOS ONE (2025); University of Bologna (2025); Live Science (2025); Smithsonian Magazine (2025).",
+ "tags": [
+  "boomerang",
+  "mammoth",
+  "poland",
+  "stone age",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Could you catch a mammoth-tusk boomerang? 👇",
+ "cast": {
+  "hunter": {
+   "skin": "#C8A07A",
+   "hair": "long",
+   "hair_color": "#2A1A10",
+   "shirt": "#7A5A3A",
+   "pants": "#5A4028",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "sci": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "The oldest boomerang ever found isn't from Australia. It's from *Poland*.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "hunter",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "hold"
+    }
+   ],
+   "sfx": [
+    "swoosh_down"
+   ]
+  },
+  {
+   "text": "And it isn't made of wood. It's carved from a mammoth's tusk.",
+   "shot": "close",
+   "focus": "hunter",
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Archaeologists found it in a Polish cave in 1985. It's about seventy centimetres long.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "hunter",
+     "remove": true
+    },
+    {
+     "id": "sci",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "point"
+    }
+   ],
+   "lower": "Obłazowa Cave, Poland",
+   "stat": {
+    "text": "72 cm",
+    "sub": "mammoth ivory"
+   }
+  },
+  {
+   "text": "At first, they thought it was about eighteen thousand years old.",
+   "shot": "medium",
+   "focus": "sci",
+   "stat": {
+    "text": "18,000?",
+    "sub": "years"
+   },
+   "actors": [
+    {
+     "id": "sci",
+     "expr": "neutral"
+    }
+   ]
+  },
+  {
+   "text": "Then, in 2025, scientists re-dated the bones found around it. More like forty thousand years.",
+   "shot": "close",
+   "focus": "sci",
+   "stat": {
+    "text": "40,000",
+    "sub": "years (2025)"
+   },
+   "actors": [
+    {
+     "id": "sci",
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "It probably didn't fly back. It was a hunting weapon, thrown to spin and hit hard.",
+   "scene": "mountain",
+   "shot": "wide",
+   "stat": null,
+   "actors": [
+    {
+     "id": "sci",
+     "remove": true
+    },
+    {
+     "id": "hunter",
+     "x": 0.4,
+     "expr": "determined",
+     "act": "attack"
+    }
+   ],
+   "sfx": [
+    "whoosh",
+    "thud"
+   ]
+  },
+  {
+   "text": "Modern copies of the shape fly beautifully.",
+   "shot": "medium",
+   "focus": "hunter",
+   "actors": [
+    {
+     "id": "hunter",
+     "expr": "happy",
+     "act": "cheer"
+    }
+   ],
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "So forty thousand years ago, someone took the biggest animal around, and turned its tooth into a boomerang.",
+   "shot": "close",
+   "focus": "hunter",
+   "pause": 0.2
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "POLAND, 40,000 YEARS AGO",
+    "text": "THE IVORY BOOMERANG",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

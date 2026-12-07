@@ -1,0 +1,210 @@
+{
+ "id": "157_buried_treasure_myth",
+ "style": "history_shorts",
+ "title": "Pirates Almost Never Buried Treasure #shorts",
+ "description": "Treasure maps with an X and chests of buried pirate gold are mostly a literary invention. Historians such as David Cordingly have found very few documented cases of pirates burying loot: they generally spent it, split it, or traded it quickly, since many didn't expect to live long. The best-known real case is Captain William Kidd, who in 1699 hid gold, silver and gems on Gardiners Island off Long Island, New York, hoping to use it to bargain for his freedom; it was dug up and used as evidence against him, and he was hanged in London in 1701. The idea took off through fiction: Washington Irving's \"Wolfert Webber\" (1824), Edgar Allan Poe's \"The Gold-Bug\" (1843) and especially Robert Louis Stevenson's \"Treasure Island\" (1883), which made the treasure map with an X famous.\n\nSources: David Cordingly, \"Under the Black Flag\" (1995); History.com, \"Did pirates really bury their treasure?\"; HistoryExtra, \"X marks the spot: did pirates bury their treasure?\"",
+ "tags": [
+  "pirates",
+  "buried treasure",
+  "captain kidd",
+  "treasure island",
+  "history myths",
+  "golden age of piracy",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "What else do movies get wrong about pirates? 👇",
+ "cast": {
+  "pirate": {
+   "skin": "#E0B890",
+   "hair": "long",
+   "hair_color": "#1A1A1A",
+   "shirt": "#8A1A1A",
+   "pants": "#2A2A2A",
+   "outfit": "coat",
+   "beard": "beard",
+   "acc": [
+    "bandana"
+   ]
+  },
+  "kidd": {
+   "skin": "#F0CFB0",
+   "hair": "long",
+   "hair_color": "#5A3A22",
+   "shirt": "#2A3A6A",
+   "pants": "#2A2A2A",
+   "outfit": "coat",
+   "beard": "mustache",
+   "acc": [
+    "tophat"
+   ]
+  },
+  "author": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#5A4A3A",
+   "pants": "#2A2A2A",
+   "outfit": "suit",
+   "beard": "mustache"
+  }
+ },
+ "lines": [
+  {
+   "text": "Pirates almost never buried their *treasure*.",
+   "scene": "sea",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "pirate",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "No chests on desert islands. No maps with an X.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "chest",
+     "id": "ch",
+     "x": 0.75,
+     "scale": 0.6
+    }
+   ],
+   "sfx": [
+    "splat"
+   ]
+  },
+  {
+   "text": "Real pirates spent their loot fast. On drink, gambling and parties. Most didn't expect to live long.",
+   "shot": "medium",
+   "focus": "pirate",
+   "props": [
+    {
+     "id": "ch",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "pirate",
+     "expr": "laughing"
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "Historians know of only one famous pirate who really buried treasure. Captain William Kidd.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "pirate",
+     "remove": true
+    },
+    {
+     "id": "kidd",
+     "x": 0.5,
+     "expr": "nervous"
+    }
+   ],
+   "stat": {
+    "text": "1699",
+    "sub": "Captain Kidd"
+   }
+  },
+  {
+   "text": "He hid gold and silver on an island near New York, hoping to trade it for his freedom.",
+   "scene": "map",
+   "label": "Gardiners Is.",
+   "shot": "wide",
+   "stat": null,
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "It didn't work. They dug it up, used it as evidence, and hanged him.",
+   "scene": "palace",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "kidd",
+     "x": 0.5,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "So where did the X come from? Novels. Above all, Treasure Island, in 1883.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "kidd",
+     "remove": true
+    },
+    {
+     "id": "author",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "hold",
+     "hold": {
+      "type": "book"
+     }
+    }
+   ],
+   "stat": {
+    "text": "1883",
+    "sub": "Treasure Island"
+   },
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Send this to the friend who still thinks a treasure map is out there somewhere.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "author",
+     "expr": "laughing",
+     "act": "idle",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "THE GOLDEN AGE OF PIRACY",
+    "text": "NO X ON THE MAP",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "id": "155_tollund_man",
+ "style": "history_shorts",
+ "title": "Police Were Called to a 2,400-Year-Old Murder #shorts",
+ "description": "On 8 May 1950 (some accounts say 6 May), two brothers cutting peat near Silkeborg, Denmark, found a body so well preserved, with stubble on his chin and a calm face, that they thought he was a recent murder victim and called the police. He turned out to be about 2,400 years old: radiocarbon dating places his death around 405-380 BC (some sources give ~350 BC). A plaited leather noose was still around his neck; he had been hanged and then carefully laid in the bog. A 2021 re-analysis of his gut (Nielsen et al., Antiquity) found his last meal was a porridge of barley, flax and wild seeds, with some fish, eaten 12-24 hours before he died. Researchers think he was most likely a ritual sacrifice.\n\nSources: Nielsen et al., Antiquity (2021); Silkeborg Museum; National Geographic, \"Tollund Man's last meal\" (2021); Live Science (2021).",
+ "tags": [
+  "tollund man",
+  "bog body",
+  "denmark",
+  "iron age",
+  "archaeology",
+  "mummies",
+  "history facts",
+  "history",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "Would you have called the police too? 👇",
+ "cast": {
+  "bro1": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#8A6A3A",
+   "shirt": "#6A5A4A",
+   "pants": "#3A3A3A",
+   "outfit": "coat"
+  },
+  "bro2": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#4A3020",
+   "shirt": "#5A6A4A",
+   "pants": "#3A3A3A",
+   "outfit": "coat",
+   "beard": "mustache"
+  },
+  "cop": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#2A3A5A",
+   "pants": "#2A3A5A",
+   "outfit": "police",
+   "acc": [
+    "military_cap"
+   ]
+  },
+  "tollund": {
+   "skin": "#7A5030",
+   "hair": "short",
+   "hair_color": "#3A2010",
+   "shirt": "#5A4028",
+   "pants": "#4A3020",
+   "outfit": "tunic",
+   "beard": "beard"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1950, two brothers in Denmark found a body, and called the *police*.",
+   "scene": "wheat_field",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "bro1",
+     "x": 0.35,
+     "expr": "terrified"
+    },
+    {
+     "id": "bro2",
+     "x": 0.65,
+     "expr": "shocked"
+    }
+   ],
+   "lower": "Silkeborg, Denmark",
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "They were cutting peat in a bog. The face looked calm. He had stubble on his chin.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "bro1",
+     "remove": true
+    },
+    {
+     "id": "bro2",
+     "remove": true
+    },
+    {
+     "id": "tollund",
+     "x": 0.5,
+     "expr": "sleepy",
+     "act": "lie"
+    }
+   ]
+  },
+  {
+   "text": "They were sure it was a recent murder.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "cop",
+     "x": 0.3,
+     "expr": "suspicious",
+     "act": "think",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "It wasn't recent. He'd died about two thousand four hundred years ago.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "2,400",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "bass_drop"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "The bog had no oxygen, and its acid acted like a pickle jar. It preserved his skin, even his eyelashes.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null
+  },
+  {
+   "text": "And a leather noose was still around his neck. He'd been hanged, then laid down gently.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "cop",
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Scientists even studied his stomach. His last meal was porridge. Barley, flax, wild seeds and a bit of fish.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "cop",
+     "remove": true
+    },
+    {
+     "id": "tollund",
+     "remove": true
+    },
+    {
+     "id": "bro1",
+     "x": 0.5,
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Most experts think he was a sacrifice. So the police were right. It was a killing. Just a very old one.",
+   "shot": "close",
+   "focus": "bro1",
+   "actors": [
+    {
+     "id": "bro1",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "DENMARK, 1950",
+    "text": "THE MAN IN THE BOG",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

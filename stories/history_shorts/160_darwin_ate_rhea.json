@@ -1,0 +1,199 @@
+{
+ "id": "160_darwin_ate_rhea",
+ "style": "history_shorts",
+ "title": "Charles Darwin Ate a New Species by Accident #shorts",
+ "description": "As a student at Cambridge, Charles Darwin was a member of the \"Glutton Club\", which met to eat \"birds and beasts which were before unknown to human palate\" such as hawk and bittern; the club reportedly gave up after a brown owl. On the voyage of HMS Beagle (1831-1836) he ate armadillo, puma (he said it tasted remarkably like veal), giant tortoise and more. In Patagonia he had been hunting for a rare, smaller kind of rhea that locals described. When he finally had one, it was being served for dinner: he realised partway through the meal, and saved the head, neck, legs, wing and much of the skin and feathers. It was sent to England and described by John Gould in 1837 as a new species, Rhea darwinii (now Rhea pennata, the lesser or Darwin's rhea).\n\nSources: Darwin, \"Journal of Researches\" (Voyage of the Beagle, 1839); Darwin Correspondence Project; Britannica, \"What peculiar culinary habit did Charles Darwin have?\"; National Geographic (2009).",
+ "tags": [
+  "charles darwin",
+  "darwin",
+  "rhea",
+  "beagle",
+  "science history",
+  "weird history",
+  "history facts",
+  "history",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "What's the weirdest thing you've ever eaten? 👇",
+ "cast": {
+  "darwin": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#7A5A3A",
+   "shirt": "#3A3A4A",
+   "pants": "#3A3A3A",
+   "outfit": "coat"
+  },
+  "gaucho": {
+   "skin": "#C8946A",
+   "hair": "long",
+   "hair_color": "#1A1A1A",
+   "shirt": "#8A3A2A",
+   "pants": "#3A2A1A",
+   "outfit": "vest",
+   "beard": "mustache"
+  },
+  "rhea": {
+   "type": "bird",
+   "skin": "#9A8A70",
+   "size": 1.4
+  }
+ },
+ "lines": [
+  {
+   "text": "Charles Darwin once ate a new species, before anyone knew it *existed*.",
+   "scene": "outback",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "darwin",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "eat"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "At university, he'd joined a club that ate animals nobody ate. Hawk. Owl.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": "darwin",
+   "actors": [
+    {
+     "id": "darwin",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "On his voyage around the world, he tried armadillo. And puma. He said it tasted like veal.",
+   "scene": "sea",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "1831",
+    "sub": "HMS Beagle"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In Patagonia, he heard of a rare, smaller rhea. A big bird, like an ostrich. He badly wanted one.",
+   "scene": "outback",
+   "shot": "wide",
+   "stat": null,
+   "actors": [
+    {
+     "id": "rhea",
+     "x": 0.7,
+     "act": "run"
+    },
+    {
+     "id": "darwin",
+     "x": 0.3,
+     "expr": "starstruck",
+     "act": "point"
+    }
+   ],
+   "lower": "Patagonia",
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Then, one night, a hunter shot a rhea. And they cooked it for dinner.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "rhea",
+     "remove": true
+    },
+    {
+     "id": "gaucho",
+     "x": 0.7,
+     "expr": "happy"
+    },
+    {
+     "id": "darwin",
+     "x": 0.35,
+     "expr": "happy",
+     "act": "eat"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Halfway through the meal, Darwin realised. This was the bird.",
+   "shot": "close",
+   "focus": "darwin",
+   "actors": [
+    {
+     "id": "darwin",
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "gasp",
+    "stinger"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "He saved the head, the neck, the legs and the feathers, and sent them home to London.",
+   "shot": "medium",
+   "focus": "darwin",
+   "actors": [
+    {
+     "id": "darwin",
+     "expr": "determined",
+     "act": "hold",
+     "hold": {
+      "type": "box"
+     }
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "It was a new species. Today it's called Darwin's rhea. He'd discovered it, and eaten most of it.",
+   "shot": "close",
+   "focus": "darwin",
+   "actors": [
+    {
+     "id": "darwin",
+     "expr": "laughing",
+     "act": "idle",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "PATAGONIA, 1833",
+    "text": "DARWIN'S DINNER",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

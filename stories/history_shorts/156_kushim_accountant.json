@@ -1,0 +1,203 @@
+{
+ "id": "156_kushim_accountant",
+ "style": "history_shorts",
+ "title": "The First Name in History Might Be an Accountant's #shorts",
+ "description": "Clay tablets from the Sumerian city of Uruk (in today's Iraq), from roughly 3400-3000 BC, record deliveries of barley over 37 months. One of them (MS 1717 in the Schøyen Collection) records a large amount of barley, about 29,086 measures by the usual reading, and is signed \"Kushim\". Yuval Noah Harari, in Sapiens, popularised Kushim as the first person in history whose name we know, and noted that the first recorded name belongs to an accountant, not a king or prophet. Scholars aren't sure: \"Kushim\" might be a personal name or an official's title, and other early names (such as the Egyptian ruler Iry-Hor) are also candidates.\n\nSources: Harari, \"Sapiens\" (2014); National Geographic, \"Who's the first person in history whose name we know?\" (2015); Schøyen Collection MS 1717; Guinness World Records, \"First surviving personal name\".",
+ "tags": [
+  "kushim",
+  "sumer",
+  "uruk",
+  "writing",
+  "mesopotamia",
+  "ancient history",
+  "history facts",
+  "history",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "What job would your name be remembered for? 👇",
+ "cast": {
+  "kushim": {
+   "skin": "#C8946A",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#E8D8B0",
+   "pants": "#C8B890",
+   "outfit": "robe",
+   "beard": "long_beard"
+  },
+  "king": {
+   "skin": "#C8946A",
+   "hair": "long",
+   "hair_color": "#1A1A1A",
+   "shirt": "#7A2A6A",
+   "pants": "#C9A227",
+   "outfit": "robe",
+   "beard": "long_beard",
+   "acc": [
+    "crown"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "The first person in history whose name we know might be an *accountant*.",
+   "scene": "office_old",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "kushim",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "hold",
+     "hold": {
+      "type": "scroll"
+     }
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "About five thousand years ago, in the city of Uruk, people started writing on clay.",
+   "scene": "map",
+   "label": "Uruk",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "kushim",
+     "remove": true
+    }
+   ],
+   "stat": {
+    "text": "5,000",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Not poems. Not laws. Receipts.",
+   "scene": "temple",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "kushim",
+     "x": 0.5,
+     "expr": "neutral",
+     "act": "hold",
+     "hold": {
+      "type": "scroll"
+     }
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "One tablet records a huge amount of barley, probably for making beer. And it's signed: Kushim.",
+   "shot": "close",
+   "focus": "kushim",
+   "actors": [
+    {
+     "id": "kushim",
+     "expr": "happy"
+    }
+   ],
+   "stat": {
+    "text": "29,086",
+    "sub": "measures of barley"
+   }
+  },
+  {
+   "text": "You'd expect history's first name to belong to a great king. Or a hero.",
+   "scene": "throne_room",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "kushim",
+     "remove": true
+    },
+    {
+     "id": "king",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "Instead, it might be the guy keeping track of the beer supplies.",
+   "scene": "temple",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "king",
+     "remove": true
+    },
+    {
+     "id": "kushim",
+     "x": 0.5,
+     "expr": "laughing",
+     "act": "hold",
+     "hold": {
+      "type": "scroll"
+     }
+    }
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "To be fair, nobody's sure. Kushim might have been a job title, not a name.",
+   "shot": "close",
+   "focus": "kushim",
+   "actors": [
+    {
+     "id": "kushim",
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "Either way, the oldest writing we have isn't a story. It's paperwork.",
+   "shot": "close",
+   "focus": "kushim",
+   "actors": [
+    {
+     "id": "kushim",
+     "expr": "bored"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "URUK, ABOUT 3100 BC",
+    "text": "THE FIRST NAME?",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

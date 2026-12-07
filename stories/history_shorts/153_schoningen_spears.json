@@ -1,0 +1,209 @@
+{
+ "id": "153_schoningen_spears",
+ "style": "history_shorts",
+ "title": "These Spears Were Found in a Coal Mine #shorts",
+ "description": "In 1994, archaeologist Hartmut Thieme's team, excavating ahead of an open-cast lignite (brown coal) mine at Schöningen in northern Germany, found wooden throwing spears, carefully shaped from spruce and pine, preserved in waterlogged lake sediment, along with the butchered remains of dozens of wild horses (nearly 50 by some counts). They were long dated to about 300,000 years old; a 2025 study (Hutson et al., Science Advances) re-dated them to about 200,000 years, which would make Neanderthals their likely makers. They remain the oldest complete wooden weapons known (the Clacton spear tip in England is older but only a fragment).\n\nSources: Hutson et al., Science Advances (2025); University of Mainz / University of York press releases (May 2025); Leder et al., PNAS (2024); Thieme, Nature 385 (1997).",
+ "tags": [
+  "schoningen spears",
+  "neanderthals",
+  "stone age",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "germany",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Could you throw a spear 2 metres long? 👇",
+ "cast": {
+  "hunter": {
+   "skin": "#C8A07A",
+   "hair": "long",
+   "hair_color": "#2A1A10",
+   "shirt": "#7A5A3A",
+   "pants": "#5A4028",
+   "outfit": "tunic",
+   "beard": "long_beard"
+  },
+  "hunter2": {
+   "skin": "#C8A07A",
+   "hair": "long",
+   "hair_color": "#4A3020",
+   "shirt": "#7A5A3A",
+   "pants": "#5A4028",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "arch": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#8A8A8A",
+   "shirt": "#C8B890",
+   "pants": "#5A5A4A",
+   "outfit": "vest",
+   "beard": "beard"
+  }
+ },
+ "lines": [
+  {
+   "text": "The oldest complete spears ever found were dug up next to a *coal mine*.",
+   "scene": "dig_site",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "arch",
+     "x": 0.5,
+     "expr": "shocked",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1994, archaeologists in Germany were digging ahead of the diggers.",
+   "shot": "medium",
+   "focus": "arch",
+   "lower": "Schöningen, Germany",
+   "stat": {
+    "text": "1994",
+    "sub": "Schöningen"
+   },
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "In old lake mud, they found wooden spears. Two metres long. Carved and balanced for throwing.",
+   "shot": "close",
+   "focus": "arch",
+   "stat": null,
+   "actors": [
+    {
+     "id": "arch",
+     "expr": "starstruck"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "All around them lay the bones of dozens of wild horses. A hunt, frozen in the mud.",
+   "scene": "river",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "arch",
+     "remove": true
+    },
+    {
+     "id": "hunter",
+     "x": 0.32,
+     "expr": "determined",
+     "act": "attack"
+    },
+    {
+     "id": "hunter2",
+     "x": 0.7,
+     "expr": "determined",
+     "act": "run"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "For years, they were dated to about three hundred thousand years old.",
+   "shot": "medium",
+   "focus": 0.4,
+   "actors": [
+    {
+     "id": "hunter2",
+     "x": 0.65,
+     "expr": "determined",
+     "act": "point"
+    }
+   ],
+   "stat": {
+    "text": "300,000?",
+    "sub": "years"
+   }
+  },
+  {
+   "text": "Then, in 2025, a new study said they're younger. About two hundred thousand years.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "hunter",
+     "remove": true
+    },
+    {
+     "id": "hunter2",
+     "remove": true
+    },
+    {
+     "id": "arch",
+     "x": 0.5,
+     "expr": "confused",
+     "act": "think"
+    }
+   ],
+   "stat": {
+    "text": "200,000",
+    "sub": "years (2025)"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Which means the hunters were probably Neanderthals.",
+   "scene": "river",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "arch",
+     "remove": true
+    },
+    {
+     "id": "hunter",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "idle"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Wood almost never survives that long. Without that mud, we'd never know these spears existed.",
+   "shot": "close",
+   "focus": "hunter",
+   "pause": 0.2
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "SCHÖNINGEN, GERMANY",
+    "text": "THE OLDEST SPEARS",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

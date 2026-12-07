@@ -1,0 +1,228 @@
+{
+ "id": "163_football_war",
+ "style": "history_shorts",
+ "title": "Two Countries Went to War After a Football Match #shorts",
+ "description": "In June 1969 Honduras and El Salvador played three World Cup qualifying matches. Riots broke out around the games, and on 26 June, the day El Salvador won the deciding play-off 3-2 after extra time in Mexico City, El Salvador cut diplomatic ties with Honduras. On 14 July El Salvador's army invaded Honduras. The fighting lasted about 100 hours before the Organization of American States arranged a ceasefire (it took effect around 18-20 July), and somewhere between about 2,000 and 6,000 people died, mostly civilians. The football didn't cause the war: the real causes were land reform in Honduras, which was pushing out hundreds of thousands of Salvadoran migrants, along with border and trade disputes. The Polish journalist Ryszard Kapuściński's reporting made the name \"The Soccer War\" famous.\n\nSources: UK National Archives blog, \"World Cup fever at its worst: the 1969 Football War\" (2014); Ryszard Kapuściński, \"The Soccer War\"; Sports Illustrated (2019); EBSCO Research Starters, \"Soccer War\".",
+ "tags": [
+  "football war",
+  "soccer war",
+  "el salvador",
+  "honduras",
+  "world cup",
+  "weird history",
+  "1969",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "Has a match ever made you this angry? 👇",
+ "cast": {
+  "fan1": {
+   "skin": "#C8946A",
+   "hair": "short",
+   "hair_color": "#1A1A1A",
+   "shirt": "#2A5AC8",
+   "pants": "#F2F2F2"
+  },
+  "fan2": {
+   "skin": "#C8946A",
+   "hair": "short",
+   "hair_color": "#1A1A1A",
+   "shirt": "#F2F2F2",
+   "pants": "#2A5AC8",
+   "beard": "mustache"
+  },
+  "general": {
+   "skin": "#C8946A",
+   "hair": "short",
+   "hair_color": "#1A1A1A",
+   "shirt": "#4A5A3A",
+   "pants": "#4A5A3A",
+   "outfit": "uniform",
+   "beard": "mustache",
+   "acc": [
+    "military_cap"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1969, two countries went to war right after a *football* match.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "fan1",
+     "x": 0.35,
+     "expr": "angry",
+     "act": "cheer"
+    },
+    {
+     "id": "fan2",
+     "x": 0.65,
+     "expr": "angry",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "Honduras and El Salvador had to play each other to reach the World Cup.",
+   "scene": "map",
+   "label": "Honduras",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "fan1",
+     "remove": true
+    },
+    {
+     "id": "fan2",
+     "remove": true
+    }
+   ],
+   "stat": {
+    "text": "1969",
+    "sub": "World Cup qualifier"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Three games. Riots around every one.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "fan1",
+     "x": 0.35,
+     "expr": "angry",
+     "act": "shake"
+    },
+    {
+     "id": "fan2",
+     "x": 0.65,
+     "expr": "angry",
+     "act": "shake"
+    }
+   ],
+   "sfx": [
+    "rattle"
+   ],
+   "shake": true
+  },
+  {
+   "text": "El Salvador won the last one, three two. The same day, it cut ties with Honduras.",
+   "shot": "close",
+   "focus": "fan1",
+   "actors": [
+    {
+     "id": "fan1",
+     "expr": "laughing",
+     "act": "cheer"
+    }
+   ],
+   "stat": {
+    "text": "3-2",
+    "sub": "extra time"
+   },
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "text": "Weeks later, its army invaded.",
+   "scene": "battlefield",
+   "shot": "wide",
+   "stat": null,
+   "actors": [
+    {
+     "id": "fan1",
+     "remove": true
+    },
+    {
+     "id": "fan2",
+     "remove": true
+    },
+    {
+     "id": "general",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "thud",
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "The war lasted about a hundred hours. Thousands died, most of them civilians.",
+   "shot": "medium",
+   "focus": "general",
+   "stat": {
+    "text": "~100",
+    "sub": "hours"
+   },
+   "actors": [
+    {
+     "id": "general",
+     "expr": "sad"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "But football wasn't the real cause. Land, migrants and borders had been fuelling anger for years.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "general",
+     "expr": "neutral"
+    }
+   ]
+  },
+  {
+   "text": "The match was just the spark. Yet history still remembers it as the Football War.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "general",
+     "remove": true
+    },
+    {
+     "id": "fan2",
+     "x": 0.5,
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "CENTRAL AMERICA, 1969",
+    "text": "THE 100-HOUR WAR",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

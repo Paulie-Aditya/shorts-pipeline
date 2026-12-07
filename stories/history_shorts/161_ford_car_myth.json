@@ -1,0 +1,210 @@
+{
+ "id": "161_ford_car_myth",
+ "style": "history_shorts",
+ "title": "Henry Ford Didn't Invent the Car #shorts",
+ "description": "Henry Ford didn't invent the automobile. On 29 January 1886 Karl (Carl) Benz filed for a German patent (No. 37435) on his \"vehicle powered by a gas engine\", the three-wheeled Benz Patent-Motorwagen, generally regarded as the first practical petrol-powered car; Gottlieb Daimler and Wilhelm Maybach built motorised vehicles around the same time. In August 1888 Bertha Benz, without telling her husband, drove the car about 106 km (66 miles) with her two teenage sons from Mannheim to her hometown of Pforzheim, the first long-distance car journey, buying fuel from a pharmacy along the way. Ford's first car, the Quadricycle, came in 1896; his real achievement was making cars affordable, with the Model T (1908) and the moving assembly line (1913).\n\nSources: Mercedes-Benz Group, \"1885-1886: The Benz Patent Motor Car\"; German Patent and Trade Mark Office (DPMA), \"Bertha Benz\"; ASME, \"Karl Benz\"; The Henry Ford museum.",
+ "tags": [
+  "henry ford",
+  "karl benz",
+  "bertha benz",
+  "first car",
+  "history myths",
+  "cars",
+  "inventions",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Who else gets credit for something they didn't invent? 👇",
+ "cast": {
+  "ford": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#8A8A8A",
+   "shirt": "#3A3A4A",
+   "pants": "#2A2A2A",
+   "outfit": "suit"
+  },
+  "benz": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#5A4A3A",
+   "pants": "#2A2A2A",
+   "outfit": "suit",
+   "beard": "beard"
+  },
+  "bertha": {
+   "skin": "#F2D3B8",
+   "hair": "bun",
+   "hair_color": "#3A2218",
+   "shirt": "#5A3A5A",
+   "pants": "#3A2A3A",
+   "outfit": "dress"
+  }
+ },
+ "lines": [
+  {
+   "text": "Henry Ford did *not* invent the car.",
+   "scene": "office_old",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "ford",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "In 1886, a German engineer, Karl Benz, patented a three-wheeled car with a petrol engine.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "ford",
+     "remove": true
+    },
+    {
+     "id": "benz",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "hold",
+     "hold": {
+      "type": "scroll"
+     }
+    }
+   ],
+   "stat": {
+    "text": "1886",
+    "sub": "Benz patent"
+   },
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "But nobody wanted to buy it. So his wife, Bertha, took matters into her own hands.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "benz",
+     "x": 0.3,
+     "expr": "sad",
+     "act": "idle",
+     "hold": null
+    },
+    {
+     "id": "bertha",
+     "x": 0.68,
+     "expr": "determined",
+     "silent_enter": true
+    }
+   ],
+   "stat": null
+  },
+  {
+   "text": "In 1888, without telling Karl, she drove it about a hundred kilometres to her hometown. With her two sons.",
+   "scene": "map",
+   "label": "Pforzheim",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "benz",
+     "remove": true
+    },
+    {
+     "id": "bertha",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "She bought fuel at a pharmacy, and fixed the car on the way with a hairpin and a garter.",
+   "scene": "village",
+   "shot": "close",
+   "focus": "bertha",
+   "actors": [
+    {
+     "id": "bertha",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "The news spread. Suddenly, people wanted cars.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "bertha",
+     "expr": "happy",
+     "act": "cheer"
+    }
+   ],
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "Ford built his first car ten years later. What he invented was making cars cheap, for everyone.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "bertha",
+     "remove": true
+    },
+    {
+     "id": "ford",
+     "x": 0.5,
+     "expr": "neutral"
+    }
+   ],
+   "stat": {
+    "text": "1908",
+    "sub": "Model T"
+   }
+  },
+  {
+   "text": "Send this to the friend who thinks Henry Ford invented the car.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "ford",
+     "expr": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "GERMANY, 1886",
+    "text": "THE FIRST CAR",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

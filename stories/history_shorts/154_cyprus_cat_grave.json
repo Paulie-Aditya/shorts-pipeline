@@ -1,0 +1,192 @@
+{
+ "id": "154_cyprus_cat_grave",
+ "style": "history_shorts",
+ "title": "The Oldest Pet Cat Was Buried With Its Human #shorts",
+ "description": "At the Neolithic village of Shillourokambos on Cyprus, Jean-Denis Vigne (CNRS / French National Museum of Natural History) and colleagues found a human grave with a cat buried about 40 cm away, at the same depth, around 9,500 years ago. The remains were unearthed in 2001 and published in Science in 2004. The cat was about eight months old and showed no butchery marks; grave goods included polished stone axes, flint tools, ochre and seashells. Wild cats aren't native to Cyprus, so people must have brought them over by boat. The find is about 4,000 years older than the earliest Egyptian evidence of tame cats. Whether it was a pet or a working mouser, and how it died, is unknown.\n\nSources: Vigne et al., \"Early taming of the cat in Cyprus\", Science 304 (2004); National Geographic (2004); ScienceDaily (2004).",
+ "tags": [
+  "cats",
+  "oldest pet",
+  "cyprus",
+  "neolithic",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Cat person or dog person? 👇",
+ "cast": {
+  "cat": {
+   "type": "dog",
+   "breed": "cat",
+   "skin": "#B08A50",
+   "size": 0.55
+  },
+  "farmer": {
+   "skin": "#C8A07A",
+   "hair": "long",
+   "hair_color": "#2A1A10",
+   "shirt": "#9A7A50",
+   "pants": "#5A4028",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "vigne": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A4030",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ],
+   "beard": "beard"
+  }
+ },
+ "lines": [
+  {
+   "text": "The oldest pet cat we know of was buried right next to its *human*.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.4,
+     "expr": "happy"
+    },
+    {
+     "id": "cat",
+     "x": 0.65,
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 2004, scientists in Cyprus announced a grave about nine and a half thousand years old.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "farmer",
+     "remove": true
+    },
+    {
+     "id": "cat",
+     "remove": true
+    },
+    {
+     "id": "vigne",
+     "x": 0.5,
+     "expr": "starstruck",
+     "act": "point"
+    }
+   ],
+   "stat": {
+    "text": "9,500",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "A person, buried with stone axes and seashells. And forty centimetres away, a young cat.",
+   "shot": "close",
+   "focus": "vigne",
+   "stat": null
+  },
+  {
+   "text": "Same depth. Same direction. No cut marks on its bones. It wasn't dinner.",
+   "shot": "close",
+   "focus": "vigne",
+   "actors": [
+    {
+     "id": "vigne",
+     "expr": "suspicious"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Here's the strange part. Wild cats don't live on Cyprus.",
+   "scene": "map",
+   "label": "Cyprus",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "vigne",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "So someone brought cats across the sea. By boat. On purpose.",
+   "scene": "sea",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "farmer",
+     "x": 0.4,
+     "expr": "determined"
+    },
+    {
+     "id": "cat",
+     "x": 0.62,
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "swoosh_down"
+   ]
+  },
+  {
+   "text": "That's thousands of years before the Egyptians, who usually get the credit for taming cats.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "4,000",
+    "sub": "years before Egypt"
+   }
+  },
+  {
+   "text": "Was it a pet, or just a good mouse catcher? We can't be sure. But someone wanted it close, forever.",
+   "shot": "close",
+   "focus": "cat",
+   "stat": null,
+   "actors": [
+    {
+     "id": "farmer",
+     "expr": "love"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "CYPRUS, 9,500 YEARS AGO",
+    "text": "THE FIRST CAT FRIEND",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

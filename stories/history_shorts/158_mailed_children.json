@@ -1,0 +1,211 @@
+{
+ "id": "158_mailed_children",
+ "style": "history_shorts",
+ "title": "Parents Used to Send Their Kids by Mail #shorts",
+ "description": "When the US Post Office's Parcel Post service began on 1 January 1913, the rules didn't say you couldn't mail a person. In January 1913 Jesse and Mathilda Beagle (also spelled Beauge) of Glen Este, Ohio, sent their baby son a short way to his grandmother by rural mail carrier, paying 15 cents in stamps and insuring him for $50. On 19 February 1914, the parents of Charlotte May Pierstorff, almost six, mailed her about 73 miles from Grangeville to Lewiston, Idaho, to her grandparents, with 53 cents of parcel post stamps on her coat (the rate for chickens); she rode in the train's mail car with a relative who worked for the mail service. In 1915 Edna Neff, six, was sent about 720 miles from Pensacola, Florida, to Christiansburg, Virginia. The Post Office then banned mailing people (sources date the end to 1915 or 1920).\n\nSources: Smithsonian National Postal Museum, \"Precious Packages\"; Smithsonian Magazine, \"A Brief History of Children Sent Through the Mail\" (2016); Smithsonian Libraries, \"Parcel Post: Delivery of Dreams\".",
+ "tags": [
+  "parcel post",
+  "mailed children",
+  "us post office",
+  "weird history",
+  "history facts",
+  "1910s",
+  "history",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "How much postage would you need? 👇",
+ "cast": {
+  "may": {
+   "skin": "#F2D3B8",
+   "hair": "ponytail",
+   "hair_color": "#E8C860",
+   "shirt": "#C85A5A",
+   "pants": "#5A3A4A",
+   "outfit": "dress",
+   "size": 0.7
+  },
+  "mom": {
+   "skin": "#F2D3B8",
+   "hair": "bun",
+   "hair_color": "#5A3A22",
+   "shirt": "#5A6A8A",
+   "pants": "#3A3A4A",
+   "outfit": "dress"
+  },
+  "clerk": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#3A4A6A",
+   "pants": "#2A3A4A",
+   "outfit": "uniform",
+   "beard": "mustache",
+   "acc": [
+    "military_cap"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "In America, parents once sent their children through the *mail*.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "may",
+     "x": 0.5,
+     "expr": "happy"
+    },
+    {
+     "id": "mom",
+     "x": 0.3,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "In 1913, the Post Office started a parcel service. The rules listed what you could send.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "may",
+     "remove": true
+    },
+    {
+     "id": "mom",
+     "remove": true
+    },
+    {
+     "id": "clerk",
+     "x": 0.5,
+     "expr": "neutral",
+     "act": "hold",
+     "hold": {
+      "type": "letter"
+     }
+    }
+   ],
+   "stat": {
+    "text": "1913",
+    "sub": "Parcel Post"
+   }
+  },
+  {
+   "text": "And nothing in them said you couldn't mail a child.",
+   "shot": "close",
+   "focus": "clerk",
+   "stat": null,
+   "actors": [
+    {
+     "id": "clerk",
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "Within weeks, an Ohio couple mailed their baby son to his grandma. Fifteen cents. Insured for fifty dollars.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "15¢",
+    "sub": "postage"
+   },
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "In 1914, a five-year-old girl called May was mailed across Idaho to her grandparents.",
+   "scene": "map",
+   "label": "Idaho",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "clerk",
+     "remove": true
+    }
+   ],
+   "stat": null,
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Stamps stuck on her coat. Fifty-three cents. The same rate as chickens.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": "may",
+   "actors": [
+    {
+     "id": "may",
+     "x": 0.5,
+     "expr": "happy"
+    },
+    {
+     "id": "clerk",
+     "x": 0.75,
+     "expr": "shocked",
+     "silent_enter": true
+    }
+   ],
+   "stat": {
+    "text": "53¢",
+    "sub": "the chicken rate"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "text": "She rode in the train's mail car, looked after by a relative who worked there.",
+   "shot": "close",
+   "focus": "may",
+   "stat": null,
+   "actors": [
+    {
+     "id": "may",
+     "expr": "sleepy"
+    }
+   ]
+  },
+  {
+   "text": "The Post Office soon banned it. Humans were officially no longer parcels.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "clerk",
+     "expr": "angry",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "slam"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "USA, 1913",
+    "text": "SPECIAL DELIVERY",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

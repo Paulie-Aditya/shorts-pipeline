@@ -1,0 +1,187 @@
+{
+ "id": "164_ain_ghazal_statues",
+ "style": "history_shorts",
+ "title": "A Bulldozer Found Some of the Oldest Statues of People #shorts",
+ "description": "In 1983, a road being bulldozed through the Neolithic site of 'Ain Ghazal, in Amman, Jordan, cut through a pit about 2.5 m underground. Inside, archaeologists found large human statues and busts made of lime plaster modelled over bundles of reeds, with eyes outlined in black bitumen. A second cache was found in 1985; about 15 statues and 15 busts in all (counts vary, up to 32). They date to roughly 7200-6250 BC, about 9,000 years ago (estimates vary), making them some of the oldest large-scale statues of the human figure. Some have two heads. Their purpose is unknown: perhaps ancestors, gods or rituals. Most are in the Jordan Museum in Amman; one is on loan to the Louvre.\n\nSources: Kathryn Tubb, \"Ain Ghazal statues\" (UCL, Papers from the Institute of Archaeology); Denise Schmandt-Besserat, \"'Ain Ghazal Monumental Figures\" (University of Texas); World History Encyclopedia; The Jordan Museum.",
+ "tags": [
+  "ain ghazal",
+  "neolithic",
+  "jordan",
+  "oldest statues",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Creepy or beautiful? 👇",
+ "cast": {
+  "statue": {
+   "skin": "#E8E0D0",
+   "hair": "bald",
+   "hair_color": "#E8E0D0",
+   "shirt": "#E8E0D0",
+   "pants": "#E8E0D0",
+   "size": 1.1
+  },
+  "driver": {
+   "skin": "#C8946A",
+   "hair": "short",
+   "hair_color": "#1A1A1A",
+   "shirt": "#E8A030",
+   "pants": "#3A3A4A",
+   "outfit": "vest",
+   "acc": [
+    "helmet"
+   ]
+  },
+  "arch": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#C8B890",
+   "pants": "#5A5A4A",
+   "outfit": "vest"
+  }
+ },
+ "lines": [
+  {
+   "text": "Some of the oldest statues of people ever made were found by a *bulldozer*.",
+   "scene": "dig_site",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "driver",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "In 1983, a road was being built through an old village in Jordan.",
+   "shot": "medium",
+   "focus": 0.5,
+   "lower": "Amman, Jordan",
+   "stat": {
+    "text": "1983",
+    "sub": "Amman, Jordan"
+   }
+  },
+  {
+   "text": "The cut revealed a pit, two and a half metres down. Archaeologists started digging.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "driver",
+     "remove": true
+    },
+    {
+     "id": "arch",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "kneel"
+    }
+   ],
+   "stat": null,
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "Inside were plaster statues. Human figures, buried on purpose, about nine thousand years ago.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "arch",
+     "x": 0.3,
+     "expr": "starstruck",
+     "act": "idle"
+    },
+    {
+     "id": "statue",
+     "x": 0.65,
+     "expr": "blank",
+     "act": "still",
+     "look": "camera",
+     "silent_enter": true
+    }
+   ],
+   "stat": {
+    "text": "9,000",
+    "sub": "years old"
+   },
+   "sfx": [
+    "sparkle",
+    "stinger"
+   ]
+  },
+  {
+   "text": "They were made of lime plaster, shaped over bundles of reeds. Their wide eyes were outlined in black tar.",
+   "shot": "close",
+   "focus": "statue",
+   "stat": null
+  },
+  {
+   "text": "Dozens of them. Some even had two heads.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "Were they gods? Ancestors? Something for a ritual? Nobody knows.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "arch",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "think"
+    },
+    {
+     "id": "statue",
+     "x": 0.65
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Today they stand in a museum in Amman, still staring back at us.",
+   "shot": "close",
+   "focus": "statue",
+   "actors": [
+    {
+     "id": "statue",
+     "look": "camera"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "JORDAN, 9,000 YEARS AGO",
+    "text": "THE PLASTER PEOPLE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}
