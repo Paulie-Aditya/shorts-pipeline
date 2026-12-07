@@ -1,0 +1,229 @@
+{
+ "id": "138_snowed_in_food",
+ "style": "horror_shorts",
+ "title": "If You're Snowed In and the Food Is Running Out Faster Than You're Eating It... DON'T COUNT THE PLATES #shorts",
+ "description": "We've been snowed in for four days. Mom counts the food every night. Four of us should have food for a week. It's almost gone.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If you're snowed in and the food is running out faster than you're eating it... don't count the plates.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "fd",
+     "x": 0.65,
+     "y": -330,
+     "scale": 0.45,
+     "text": "FOOD: {n} DAYS",
+     "count_from": 7,
+     "count_to": 1,
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE FOOD RUNS OUT TOO FAST",
+    "text": "DON'T COUNT THE PLATES",
+    "red": "COUNT THE PLATES",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "We've been snowed in for four days.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Mom counts the food every night. It should last four of us a week. It's nearly gone.",
+   "shot": "close",
+   "focus": 0.65,
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "screen",
+     "id": "fd",
+     "x": 0.65,
+     "y": -330,
+     "scale": 0.45,
+     "text": "FOOD: 1 DAY",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Nobody's sneaking snacks. It's just going.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "Rule: it eats with you. As long as nobody counts the chairs, it's just one more mouth.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "At dinner, Lily counted the plates. Out loud. One, two, three, four. Five.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.62,
+     "expr": "confused",
+     "act": "point",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "id": "fd",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Everyone went quiet. There were only four of us at the table.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "And on the fifth plate, someone had been eating.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.65,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Now that we've counted it, it doesn't hide. It sits at the table, waiting to be served.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65
+  },
+  {
+   "text": "And there's no food left. Only us.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.72,
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.5,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if you're snowed in and the food goes too fast...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "fd",
+     "x": 0.65,
+     "y": -330,
+     "scale": 0.45,
+     "text": "FOOD: {n} DAYS",
+     "count_from": 7,
+     "count_to": 1,
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE FOOD RUNS OUT TOO FAST",
+    "text": "DON'T COUNT THE PLATES",
+    "red": "COUNT THE PLATES",
+    "pos": "top"
+   }
+  }
+ ]
+}

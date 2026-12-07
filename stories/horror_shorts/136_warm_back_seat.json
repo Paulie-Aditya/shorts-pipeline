@@ -1,0 +1,222 @@
+{
+ "id": "136_warm_back_seat",
+ "style": "horror_shorts",
+ "title": "If the Back Seat Is Warm After the Car Sat Out All Night... DON'T LOOK IN THE MIRROR #shorts",
+ "description": "The car sat in the snow all night. Frost on every window. But when I got in the back, the seat was warm. Like someone had just got up from it.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the back seat is warm after the car sat out all night... don't look in the mirror.",
+   "scene": "car",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.62,
+     "expr": "confused",
+     "act": "sit"
+    }
+   ],
+   "card": {
+    "top": "IF THE BACK SEAT IS WARM",
+    "text": "DON'T CHECK THE MIRROR",
+    "red": "CHECK THE MIRROR",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "The car sat out in the snow all night.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "I climbed in the back. The seat was warm.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "And there were small handprints. On the inside of the frost.",
+   "shot": "close",
+   "focus": 0.4,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "hp",
+     "x": 0.35,
+     "y": -470,
+     "scale": 0.4,
+     "text": "HANDPRINTS:\nINSIDE",
+     "screen": "#111111"
+    }
+   ]
+  },
+  {
+   "text": "Rule: it rides in the back. It only gets out when someone sees it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad adjusted the mirror. Then went very quiet.",
+   "shot": "medium",
+   "focus": "dad",
+   "dark": 0.5,
+   "props": [
+    {
+     "id": "hp",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.3,
+     "expr": "blank",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "Sam. Don't look in the mirror.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "scared"
+    }
+   ],
+   "who": "dad"
+  },
+  {
+   "text": "The whole drive, something beside me shifted.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "When we parked, Dad pulled me out without a word.",
+   "scene": "outside",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified"
+    },
+    {
+     "id": "dad",
+     "x": 0.6,
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "Then he looked back at the car. The rear door opened. On its own.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.82,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "terrified"
+    },
+    {
+     "id": "dad",
+     "x": 0.55,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the back seat is warm after a freezing night...",
+   "scene": "car",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.62,
+     "expr": "confused",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE BACK SEAT IS WARM",
+    "text": "DON'T CHECK THE MIRROR",
+    "red": "CHECK THE MIRROR",
+    "pos": "top"
+   }
+  }
+ ]
+}

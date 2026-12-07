@@ -1,0 +1,233 @@
+{
+ "id": "140_snow_fort_inside",
+ "style": "horror_shorts",
+ "title": "If Someone Is Sitting in Your Snow Fort in the Morning... DON'T CRAWL IN #shorts",
+ "description": "Lily and I built a snow fort in the yard. The next morning there were footprints going into it, none coming out. And something inside was humming.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If someone is sitting in your snow fort in the morning... don't crawl in.",
+   "scene": "outside",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "snowman",
+     "id": "sf",
+     "x": 0.72,
+     "scale": 0.55,
+     "silent": true,
+     "dir": -1
+    }
+   ],
+   "card": {
+    "top": "IF YOUR SNOW FORT IS OCCUPIED",
+    "text": "DON'T CRAWL IN",
+    "red": "CRAWL IN",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Lily and I built a snow fort in the yard.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.45,
+     "expr": "happy",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "This morning, bare footprints went into it. None came out.",
+   "shot": "close",
+   "focus": 0.65,
+   "dark": 0.45,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "And from inside, something was humming. A lullaby Mom used to sing us.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Rule: it sounds like home. Whoever crawls in comes out cold, and wrong.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily got down on her knees to look inside.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.55,
+     "expr": "happy",
+     "act": "kneel"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "I pulled her back, just as a hand reached out.",
+   "shot": "close",
+   "focus": 0.55,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified",
+     "act": "reach"
+    },
+    {
+     "id": "sis",
+     "x": 0.6,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "The humming stopped. Then a voice, exactly like Lily's, said: come play.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "red": 0.2,
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "We ran inside, locked the door, and watched it all day.",
+   "scene": "living_room",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "scared"
+    },
+    {
+     "id": "sis",
+     "x": 0.6,
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "When the sun went down, the snow fort was empty. And the back door was open.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.82,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified"
+    },
+    {
+     "id": "sis",
+     "x": 0.6,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if someone's in your snow fort...",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "snowman",
+     "id": "sf",
+     "x": 0.72,
+     "scale": 0.55,
+     "silent": true,
+     "dir": -1
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF YOUR SNOW FORT IS OCCUPIED",
+    "text": "DON'T CRAWL IN",
+    "red": "CRAWL IN",
+    "pos": "top"
+   }
+  }
+ ]
+}

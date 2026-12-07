@@ -1,0 +1,217 @@
+{
+ "id": "133_sleigh_bells_after",
+ "style": "horror_shorts",
+ "title": "If You Hear Sleigh Bells After Christmas Is Over... DON'T LOOK OUTSIDE #shorts",
+ "description": "Three nights after Christmas, I heard sleigh bells on the roof. Then on the porch. Then by the back door. Santa doesn't come back.",
+ "tags": [
+  "christmas horror",
+  "christmas",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If you hear sleigh bells after Christmas is over... don't look outside.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "confused",
+     "act": "sit",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF YOU HEAR BELLS AFTER CHRISTMAS",
+    "text": "DON'T LOOK OUTSIDE",
+    "red": "LOOK OUTSIDE",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Three nights after Christmas, I heard sleigh bells on the roof.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "text": "Santa had already been. The presents were open. The tree was coming down.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "The bells moved. Down to the porch. Then round to the back door.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "sfx": [
+    "bell",
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Rule: Santa doesn't come back. Whatever wears his bells wants whoever forgot to say thank you.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily had never written her thank-you note.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "I heard her window open. She was leaning out, looking for Santa.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "door",
+     "id": "ld",
+     "x": 0.68,
+     "scale": 1.65,
+     "open": 1,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "The bells stopped. Right under her window.",
+   "shot": "close",
+   "focus": 0.65,
+   "dark": 0.65,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Then a deep, cheerful voice said: there you are.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "red": 0.2,
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Her bed is empty. But every night now, I hear bells. And Lily, laughing, on the roof.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.62,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if you hear sleigh bells after Christmas...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "confused",
+     "act": "sit",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF YOU HEAR BELLS AFTER CHRISTMAS",
+    "text": "DON'T LOOK OUTSIDE",
+    "red": "LOOK OUTSIDE",
+    "pos": "top"
+   }
+  }
+ ]
+}

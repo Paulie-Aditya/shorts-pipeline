@@ -1,0 +1,264 @@
+{
+ "id": "144_countdown_wrong_year",
+ "style": "horror_shorts",
+ "title": "If the New Year's Countdown on TV Ends on the Wrong Year... DON'T SAY HAPPY NEW YEAR #shorts",
+ "description": "We watched the countdown on TV. Ten, nine, eight... zero. And the screen said: Happy New Year 1987. The year this house was built.",
+ "tags": [
+  "new year horror",
+  "new years eve",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "you2": {
+   "skin": "#FFFFFF",
+   "hair": null,
+   "shirt": "#FFFFFF",
+   "pants": "#E0E0E0",
+   "shoes": "#CCCCCC"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the New Year's countdown on TV ends on the wrong year... don't say happy new year.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "happy",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "tv",
+     "x": 0.62,
+     "y": -330,
+     "scale": 0.55,
+     "text": "{n}",
+     "count_from": 10,
+     "count_to": 0,
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE COUNTDOWN ENDS WRONG",
+    "text": "DON'T SAY IT",
+    "red": "SAY IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "New Year's Eve. We counted down with the TV.",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.45,
+   "sfx": [
+    "clock"
+   ]
+  },
+  {
+   "text": "Three. Two. One. And the screen said: Happy New Year, 1987.",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "screen",
+     "id": "tv",
+     "x": 0.62,
+     "y": -330,
+     "scale": 0.55,
+     "text": "HAPPY NEW YEAR\n1987",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Nineteen eighty-seven. The year this house was built.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule: the house is starting its own year. Wish it happy, and you belong to that year too.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Mom and Dad shouted happy new year, and hugged. Lily too.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "cheer",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.72,
+     "expr": "happy",
+     "act": "cheer",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "I didn't say it. I just watched them.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Then their faces changed. Younger. Smiling at someone behind me.",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "grin",
+     "look": "camera"
+    },
+    {
+     "id": "dad",
+     "expr": "grin",
+     "look": "camera"
+    }
+   ],
+   "glitch": true,
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "A family I'd never met. Living in nineteen eighty-seven. In our house.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "And the boy who lived here then was sitting in my place.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you2",
+     "x": 0.5,
+     "expr": "grin",
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "terrified",
+     "act": "sit"
+    },
+    {
+     "id": "mom",
+     "remove": true
+    },
+    {
+     "id": "dad",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "So if the New Year's countdown ends on the wrong year...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "happy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "tv",
+     "x": 0.62,
+     "y": -330,
+     "scale": 0.55,
+     "text": "{n}",
+     "count_from": 10,
+     "count_to": 0,
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE COUNTDOWN ENDS WRONG",
+    "text": "DON'T SAY IT",
+    "red": "SAY IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

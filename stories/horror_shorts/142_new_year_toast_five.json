@@ -1,0 +1,226 @@
+{
+ "id": "142_new_year_toast_five",
+ "style": "horror_shorts",
+ "title": "If Dad Raises a New Year's Toast to the Five of Us... DON'T DRINK #shorts",
+ "description": "New Year's Eve. Dad raised his glass and said: to the five of us. There are four of us. Everyone else raised their glasses like that was normal.",
+ "tags": [
+  "new year horror",
+  "new years eve",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If Dad raises a New Year's toast to the five of us... don't drink.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "act": "sit"
+    },
+    {
+     "id": "dad",
+     "x": 0.65,
+     "expr": "happy",
+     "act": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "id": "t",
+     "x": 0.45,
+     "scale": 0.9,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF DAD TOASTS ONE TOO MANY",
+    "text": "DON'T DRINK",
+    "red": "DRINK",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "New Year's Eve. Five minutes to midnight. Dad stood up, and raised his glass.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "text": "To another year. To the five of us.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.4,
+   "who": "dad"
+  },
+  {
+   "text": "There are four of us. There have always been four of us.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "But Mom and Lily raised their glasses, smiling, like he'd said nothing strange.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.42,
+     "expr": "happy",
+     "act": "cheer",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.82,
+     "expr": "happy",
+     "act": "cheer",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "Rule: drink to it, and you welcome it in for the whole year. It needs every glass.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I put my glass down. Everyone turned and looked at me.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Drink, sweetheart. It's rude to leave someone out.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "grin",
+     "look": "camera"
+    }
+   ],
+   "who": "mom"
+  },
+  {
+   "text": "At midnight, the lights flickered. And I counted the chairs at our table. Five.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "text": "And in the fifth chair, someone raised their glass to me.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if Dad's New Year toast counts one too many...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "act": "sit",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.65,
+     "expr": "happy",
+     "act": "cheer",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "id": "t",
+     "x": 0.45,
+     "scale": 0.9,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF DAD TOASTS ONE TOO MANY",
+    "text": "DON'T DRINK",
+    "red": "DRINK",
+    "pos": "top"
+   }
+  }
+ ]
+}

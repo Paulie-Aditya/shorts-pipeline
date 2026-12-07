@@ -1,0 +1,233 @@
+{
+ "id": "135_snow_globe_window",
+ "style": "horror_shorts",
+ "title": "If the Snow Globe Shows Someone in Your Window... DON'T SHAKE IT #shorts",
+ "description": "Grandma gave Lily a snow globe with a tiny copy of our house inside. Tonight there was a tiny figure in my bedroom window. And the light in my real room was on.",
+ "tags": [
+  "christmas horror",
+  "christmas",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the snow globe shows someone in your window... don't shake it.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "house",
+     "id": "g",
+     "x": 0.66,
+     "y": -150,
+     "scale": 0.4,
+     "silent": true,
+     "lit": true
+    }
+   ],
+   "card": {
+    "top": "IF THE SNOW GLOBE SHOWS SOMEONE",
+    "text": "DON'T SHAKE IT",
+    "red": "SHAKE IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Grandma gave Lily a snow globe. Inside is a tiny copy of our house.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.4
+  },
+  {
+   "text": "Tonight, one tiny window was lit. Mine. And there was a tiny figure in it.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.5,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "I ran upstairs. My bedroom light was on. I'd turned it off.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "door",
+     "id": "bd",
+     "x": 0.68,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Rule: the globe shows the house as it really is. Shake it, and everything inside gets shaken too.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily laughed, and shook the globe hard.",
+   "scene": "living_room",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "house",
+     "id": "g",
+     "x": 0.66,
+     "y": -150,
+     "scale": 0.4,
+     "silent": true,
+     "lit": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.45,
+     "expr": "smug",
+     "act": "shake",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "rattle"
+   ]
+  },
+  {
+   "text": "Upstairs, something crashed. Then something heavy fell down the stairs.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "sfx": [
+    "thud",
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "When the snow settled, the figure wasn't in my window anymore.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.6,
+   "pause": 0.3
+  },
+  {
+   "text": "It was in the tiny living room. Right beside two tiny kids.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.65,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "We didn't turn around. We could hear it breathing.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.68,
+     "expr": "terrified"
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the snow globe shows someone in your window...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "house",
+     "id": "g",
+     "x": 0.66,
+     "y": -150,
+     "scale": 0.4,
+     "silent": true,
+     "lit": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE SNOW GLOBE SHOWS SOMEONE",
+    "text": "DON'T SHAKE IT",
+    "red": "SHAKE IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

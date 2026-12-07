@@ -1,0 +1,224 @@
+{
+ "id": "141_space_heater",
+ "style": "horror_shorts",
+ "title": "If the Space Heater Turns On by Itself in an Empty Room... DON'T GO IN TO TURN IT OFF #shorts",
+ "description": "Every night, the space heater in the spare room turns itself on. It's unplugged. Something in there is cold. And it's getting closer to the door.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the space heater turns on by itself in an empty room... don't go in to turn it off.",
+   "scene": "hallway",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "sr",
+     "x": 0.68,
+     "scale": 1.65,
+     "open": 0.2,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "card": {
+    "top": "IF THE HEATER TURNS ON ALONE",
+    "text": "DON'T TURN IT OFF",
+    "red": "TURN IT OFF",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Nobody uses our spare room. It has an old space heater.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55
+  },
+  {
+   "text": "Every night, it turns itself on. Orange glow under the door.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.6,
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "text": "It isn't even plugged in.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: something in there is cold. As long as it's warm, it stays in that room.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad got sick of it. He took the heater out to the trash.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.55,
+     "expr": "angry",
+     "act": "walk",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "That night, the house got colder. I could see my breath.",
+   "scene": "bedroom",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified",
+     "act": "sit"
+    },
+    {
+     "id": "dad",
+     "remove": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.4,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Something walked the halls, trying every door, looking for somewhere warm.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.65,
+   "sfx": [
+    "footsteps",
+    "creak"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "My door handle turned. Frost crept across the floor toward my bed.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "And something very cold lifted my blanket. And climbed in.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.55,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if the space heater turns on in an empty room...",
+   "scene": "hallway",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "sr",
+     "x": 0.68,
+     "scale": 1.65,
+     "open": 0.2,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE HEATER TURNS ON ALONE",
+    "text": "DON'T TURN IT OFF",
+    "red": "TURN IT OFF",
+    "pos": "top"
+   }
+  }
+ ]
+}

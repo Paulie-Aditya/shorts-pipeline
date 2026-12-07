@@ -1,0 +1,245 @@
+{
+ "id": "143_fireworks_flash",
+ "style": "horror_shorts",
+ "title": "If Each Firework Shows One More Person in Your Yard... DON'T LOOK AT THE NEXT ONE #shorts",
+ "description": "Midnight on New Year's. Every time a firework lit up the yard, there was one more person standing in the snow. Facing our house.",
+ "tags": [
+  "new year horror",
+  "new years eve",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If each firework shows one more person in your yard... don't watch the next one.",
+   "scene": "outside",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "fw",
+     "x": 0.68,
+     "y": -470,
+     "scale": 0.42,
+     "text": "IN YARD: {n}",
+     "count_from": 0,
+     "count_to": 4,
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF EACH FIREWORK SHOWS MORE",
+    "text": "DON'T WATCH THE NEXT",
+    "red": "WATCH THE NEXT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Midnight. New Year's. We watched the fireworks from the window.",
+   "scene": "living_room",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "happy"
+    },
+    {
+     "id": "sis",
+     "x": 0.6,
+     "expr": "happy",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "The first big flash lit up the whole yard. Someone was standing in the snow.",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.3,
+   "flicker": true,
+   "crowd": {
+    "n": 1,
+    "expr": "blank",
+    "act": "still"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Next flash, two of them. Then three. All facing our house.",
+   "shot": "wide",
+   "dark": 0.3,
+   "flicker": true,
+   "crowd": {
+    "n": 3,
+    "expr": "blank",
+    "act": "still"
+   },
+   "sfx": [
+    "pop",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: they only move in the light. Every firework you watch lets them take a step.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Between flashes, the yard was dark and empty.",
+   "shot": "wide",
+   "dark": 0.85,
+   "crowd": null
+  },
+  {
+   "text": "Lily counted. Four. Five. Six. The last one was at the window. Right in front of her.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.4,
+   "flicker": true,
+   "crowd": {
+    "n": 5,
+    "expr": "blank",
+    "act": "still"
+   },
+   "sfx": [
+    "pop",
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "I shut the curtains. We sat in the dark, and didn't watch any more.",
+   "scene": "living_room",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.8,
+   "crowd": null,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "terrified",
+     "act": "cower"
+    },
+    {
+     "id": "sis",
+     "x": 0.6,
+     "expr": "terrified",
+     "act": "cower"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "But the fireworks kept going. And through the curtains, the flashes kept coming.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.7,
+   "flicker": true,
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "Inside the room.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.55,
+   "flicker": true,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.82,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "terrified",
+     "act": "cower"
+    },
+    {
+     "id": "sis",
+     "x": 0.6,
+     "expr": "terrified",
+     "act": "cower"
+    }
+   ]
+  },
+  {
+   "text": "So if each firework shows one more in your yard...",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "fw",
+     "x": 0.68,
+     "y": -470,
+     "scale": 0.42,
+     "text": "IN YARD: {n}",
+     "count_from": 0,
+     "count_to": 4,
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF EACH FIREWORK SHOWS MORE",
+    "text": "DON'T WATCH THE NEXT",
+    "red": "WATCH THE NEXT",
+    "pos": "top"
+   }
+  }
+ ]
+}

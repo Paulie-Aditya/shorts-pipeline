@@ -1,0 +1,251 @@
+{
+ "id": "134_flashlight_headcount",
+ "style": "horror_shorts",
+ "title": "If the Power Goes Out and Dad Counts One Too Many Heads... DON'T LET HIM COUNT AGAIN #shorts",
+ "description": "The blizzard knocked the power out. Dad shone the flashlight around the living room to count us. Mom, Lily, me. Then he stopped, and said: four.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "mom2": {
+   "skin": "#FFFFFF",
+   "hair": "bob",
+   "hair_color": "#BDBDBD",
+   "shirt": "#EEEEEE",
+   "outfit": "dress",
+   "pants": "#E0E0E0",
+   "voice": "af_nicole"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the power goes out and Dad counts one too many heads... don't let him count again.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.75,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared"
+    },
+    {
+     "id": "dad",
+     "x": 0.7,
+     "expr": "nervous",
+     "act": "hold",
+     "hold": {
+      "type": "torch"
+     }
+    }
+   ],
+   "card": {
+    "top": "IF DAD COUNTS ONE TOO MANY",
+    "text": "DON'T LET HIM RECOUNT",
+    "red": "RECOUNT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "The blizzard knocked out the power. Total darkness.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.75,
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "text": "Dad clicked on the flashlight and counted us. Mom. Lily. Sam.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.7,
+   "props": [
+    {
+     "type": "screen",
+     "id": "hc",
+     "x": 0.5,
+     "y": -470,
+     "scale": 0.4,
+     "text": "COUNT: {n}",
+     "count_from": 1,
+     "count_to": 3,
+     "screen": "#111111"
+    }
+   ]
+  },
+  {
+   "text": "Then the beam stopped on the corner. And he said: four.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.75,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "scared"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "hc",
+     "x": 0.5,
+     "y": -470,
+     "scale": 0.4,
+     "text": "COUNT: 4",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "I looked. The corner was empty.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.75,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "Rule: in the dark, it can only be counted once. The second count decides who's real.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad laughed nervously, and swung the light back around to count again.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.75,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Mom. Lily. Sam. And this time, he stopped at three.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.75,
+   "props": [
+    {
+     "type": "screen",
+     "id": "hc",
+     "x": 0.5,
+     "y": -470,
+     "scale": 0.4,
+     "text": "COUNT: 3",
+     "screen": "#111111"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "When the power came back, there were three of us on the couch. Me, Lily and Dad.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.5,
+     "expr": "scared",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "id": "hc",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "And someone in the corner, wearing Mom's sweater. Waiting to be counted.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "mom2",
+     "x": 0.85,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    },
+    {
+     "id": "dad",
+     "x": 0.7,
+     "expr": "terrified",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "So if Dad counts one too many in the dark...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.75,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.7,
+     "expr": "nervous",
+     "act": "hold",
+     "hold": {
+      "type": "torch"
+     },
+     "silent_enter": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF DAD COUNTS ONE TOO MANY",
+    "text": "DON'T LET HIM RECOUNT",
+    "red": "RECOUNT",
+    "pos": "top"
+   }
+  }
+ ]
+}

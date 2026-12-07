@@ -1,0 +1,280 @@
+{
+ "id": "137_second_mom_contact",
+ "style": "horror_shorts",
+ "title": "If Your Phone Has a Second Contact Called Mom... DON'T CALL IT #shorts",
+ "description": "I was scrolling my contacts and found two Moms. Same photo. Different number. I never saved a second one. Then it texted me: I'm the real one.",
+ "tags": [
+  "winter horror",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "mom2": {
+   "skin": "#FFFFFF",
+   "hair": "bob",
+   "hair_color": "#BDBDBD",
+   "shirt": "#EEEEEE",
+   "outfit": "dress",
+   "pants": "#E0E0E0",
+   "voice": "af_nicole"
+  }
+ },
+ "lines": [
+  {
+   "text": "If your phone has a second contact called Mom... don't call it.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "ph",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.45,
+     "text": "CONTACTS:\nMOM\nMOM",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THERE ARE TWO MOMS",
+    "text": "DON'T CALL IT",
+    "red": "CALL IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "My contacts had two Moms.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.45,
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Same photo. Different number. I never saved a second one.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "Then the second Mom texted me: I'm the real one. Don't tell her.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "ph",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.45,
+     "text": "MOM: I'M THE\nREAL ONE",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "phone_buzz",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: if you call it, it gets a voice. Then you'll never know which one answers the door.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I went downstairs. Mom was making dinner. Humming.",
+   "scene": "kitchen",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "props": [],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "scared"
+    },
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "happy",
+     "act": "talk",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "Second Mom texted: she can't remember our song, can she?",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "I listened. Mom was humming a tune I'd never heard in my life.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "mom",
+     "expr": "blank",
+     "look": "camera"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then the doorbell rang. And a voice outside said: sweetie, it's me. I lost my keys.",
+   "scene": "front_door",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.68,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "doorbell"
+   ]
+  },
+  {
+   "text": "And Mom, from the kitchen, said: don't you dare open that door.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.5,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "mom2",
+     "x": 0.82,
+     "expr": "grin",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.22,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if there are two Moms in your phone...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "ph",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.45,
+     "text": "CONTACTS:\nMOM\nMOM",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE ARE TWO MOMS",
+    "text": "DON'T CALL IT",
+    "red": "CALL IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

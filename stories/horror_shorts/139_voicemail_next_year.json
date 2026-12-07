@@ -1,0 +1,273 @@
+{
+ "id": "139_voicemail_next_year",
+ "style": "horror_shorts",
+ "title": "If You Get a Voicemail From Yourself Dated Next Year... DON'T DO WHAT IT SAYS #shorts",
+ "description": "A voicemail came in on December 30th. From my own number. Dated next year. It was my voice, whispering: don't let Dad go out on New Year's Eve.",
+ "tags": [
+  "new year horror",
+  "new years eve",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "dad2": {
+   "skin": "#FFFFFF",
+   "hair": "short",
+   "hair_color": "#9E9E9E",
+   "shirt": "#E6E6E6",
+   "pants": "#D0D0D0",
+   "voice": "am_michael"
+  }
+ },
+ "lines": [
+  {
+   "text": "If you get a voicemail from yourself dated next year... don't do what it says.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "vm",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.45,
+     "text": "VOICEMAIL:\nME",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF YOU CALL YOURSELF FROM NEXT YEAR",
+    "text": "DON'T LISTEN",
+    "red": "LISTEN",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "December thirtieth. A voicemail. From my own number.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.45,
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "The date said next year. January first.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "screen",
+     "id": "vm",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.45,
+     "text": "FROM: ME\nJAN 1",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "It was my voice, whispering: keep Dad home on New Year's Eve.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Rule: it isn't you from next year. It's what's waiting there. And it wants Dad home.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "So I faked being sick, and Dad stayed home with me.",
+   "scene": "living_room",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "sleepy",
+     "act": "sit"
+    },
+    {
+     "id": "dad",
+     "x": 0.62,
+     "expr": "happy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "At midnight, the power cut out. The house went silent.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.75,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "zap"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "My phone lit up. A new voicemail. From me. Dated today.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.7,
+   "props": [
+    {
+     "type": "screen",
+     "id": "vm2",
+     "x": 0.6,
+     "y": -420,
+     "scale": 0.45,
+     "text": "FROM: ME\nNOW",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "phone_buzz"
+   ]
+  },
+  {
+   "text": "Thank you. I needed him in the house.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.75,
+   "red": 0.3,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Dad was still in his chair. But he was smiling at me with someone else's face.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.65,
+   "props": [
+    {
+     "id": "vm2",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad2",
+     "x": 0.62,
+     "expr": "grin",
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if you get a voicemail from yourself from next year...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "vm",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.45,
+     "text": "VOICEMAIL:\nME",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF YOU CALL YOURSELF FROM NEXT YEAR",
+    "text": "DON'T LISTEN",
+    "red": "LISTEN",
+    "pos": "top"
+   }
+  }
+ ]
+}
