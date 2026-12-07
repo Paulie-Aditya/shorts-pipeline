@@ -1,0 +1,285 @@
+{
+ "id": "109_shelf_elf_moves",
+ "style": "horror_shorts",
+ "title": "If the Christmas Elf on Your Shelf Moves While Nobody's Home... DON'T PUT IT BACK #shorts",
+ "description": "Mom moves our Christmas elf every night. That's the game. But today we were all out, and when we got home it had moved. Mom swore it wasn't her.",
+ "tags": [
+  "christmas horror",
+  "christmas",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the Christmas elf on your shelf moves while nobody's home... don't put it back.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.78,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star"
+    },
+    {
+     "type": "screen",
+     "id": "e",
+     "x": 0.6,
+     "y": -470,
+     "scale": 0.4,
+     "text": "ELF: SHELF",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE ELF MOVES WHILE YOU'RE OUT",
+    "text": "DON'T PUT IT BACK",
+    "red": "PUT IT BACK",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every night, Mom moves our toy elf somewhere new. That's the Christmas game.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.35
+  },
+  {
+   "text": "Today we all went out. When we got back, it had moved. From the shelf, to the top of the stairs.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.4,
+   "props": [
+    {
+     "type": "screen",
+     "id": "e",
+     "x": 0.6,
+     "y": -470,
+     "scale": 0.4,
+     "text": "ELF: STAIRS",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Don't look at me. I was with you all day.",
+   "shot": "close",
+   "focus": "mom",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.62,
+     "expr": "confused",
+     "act": "shrug",
+     "silent_enter": true
+    }
+   ],
+   "who": "mom"
+  },
+  {
+   "text": "Rule: once it moves on its own, it's not playing Mom's game anymore. It's playing its own.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad laughed and put it back on the shelf.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.45,
+     "expr": "laughing",
+     "act": "reach",
+     "silent_enter": true
+    },
+    {
+     "id": "mom",
+     "remove": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "e",
+     "x": 0.6,
+     "y": -470,
+     "scale": 0.4,
+     "text": "ELF: SHELF",
+     "screen": "#111111"
+    }
+   ]
+  },
+  {
+   "text": "In the morning, it was at the end of Dad's bed. Facing his pillow.",
+   "scene": "bedroom",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.5,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.5,
+     "expr": "sleepy",
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "The next morning, it was closer. On his pillow.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "This morning, Dad didn't come down for breakfast.",
+   "scene": "kitchen",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "expr": "scared"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "The elf was back on the shelf. It was smiling wider. And it was a lot bigger.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.45,
+   "scene": "living_room",
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.78,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star"
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.55,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "So if the Christmas elf moves while you're out...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.78,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star"
+    },
+    {
+     "type": "screen",
+     "id": "e",
+     "x": 0.6,
+     "y": -470,
+     "scale": 0.4,
+     "text": "ELF: SHELF",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE ELF MOVES WHILE YOU'RE OUT",
+    "text": "DON'T PUT IT BACK",
+    "red": "PUT IT BACK",
+    "pos": "top"
+   }
+  }
+ ]
+}

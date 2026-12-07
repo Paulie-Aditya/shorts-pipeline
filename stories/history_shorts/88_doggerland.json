@@ -1,0 +1,172 @@
+{
+ "id": "88_doggerland",
+ "style": "history_shorts",
+ "title": "Britain Used to Be Connected to Europe by Land #shorts",
+ "description": "During and after the last Ice Age, with sea levels much lower, Britain was joined to mainland Europe by a large area of land now under the southern North Sea, named Doggerland. It had hills, rivers, marshes and lakes, and Mesolithic hunter-gatherers lived there. As the ice melted, sea levels rose and the land shrank. Around 8,200 years ago the Storegga Slide, an undersea landslide off Norway, sent a tsunami across the North Sea, and by roughly 6500-6000 BC Britain had become an island. Fishing boats still dredge up mammoth bones and tools; in 1931 the trawler Colinda netted a barbed antler point.\n\nSources: University of Bradford, Europe's Lost Frontiers project; Natural History Museum; Gaffney, Thomson & Fitch, \"Mapping Doggerland\" (2007); Smithsonian Magazine.",
+ "tags": [
+  "doggerland",
+  "north sea",
+  "mesolithic",
+  "prehistory",
+  "britain",
+  "ancient humans",
+  "archaeology",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Would Britain be different if it were still attached? 👇",
+ "cast": {
+  "hunter": {
+   "skin": "#C8A080",
+   "hair": "long",
+   "hair_color": "#3A2A1A",
+   "shirt": "#7A5A3A",
+   "pants": "#5A4A3A",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "fisher": {
+   "skin": "#F0CFB0",
+   "hair": "beanie",
+   "hair_color": "#3A2A1A",
+   "shirt": "#F2C030",
+   "pants": "#2A3A4A",
+   "outfit": "coat"
+  }
+ },
+ "lines": [
+  {
+   "text": "You could once walk from Britain to the rest of *Europe*.",
+   "scene": "river",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "hunter",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "walk"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "The land between them is now under the North Sea. Scientists call it Doggerland.",
+   "scene": "map",
+   "label": "@generic:Doggerland",
+   "props": [
+    {
+     "type": "pin",
+     "id": "p",
+     "x": 0.5,
+     "y": -420
+    }
+   ]
+  },
+  {
+   "text": "At the end of the last Ice Age, so much water was frozen that sea levels were far lower.",
+   "scene": "mountain",
+   "shot": "wide",
+   "stat": {
+    "text": "-120 M",
+    "sub": "sea level, Ice Age peak"
+   }
+  },
+  {
+   "text": "Doggerland had rivers, hills and marshes. People hunted and fished there.",
+   "scene": "river",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "hunter",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "hold",
+     "hold": {
+      "type": "spear"
+     }
+    }
+   ]
+  },
+  {
+   "text": "As the ice melted, the sea crept in. Year after year.",
+   "scene": "sea",
+   "shot": "wide",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Around eight thousand two hundred years ago, a tsunami from an undersea landslide near Norway hit.",
+   "shot": "wide",
+   "shake": true,
+   "stat": {
+    "text": "8,200",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Soon after, Britain became an island.",
+   "scene": "map",
+   "label": "@generic:Britain",
+   "stat": null,
+   "props": [
+    {
+     "type": "pin",
+     "id": "p",
+     "x": 0.5,
+     "y": -420
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Fishermen still pull up mammoth bones and stone age tools in their nets.",
+   "scene": "sea",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "fisher",
+     "x": 0.5,
+     "expr": "shocked",
+     "act": "show"
+    }
+   ],
+   "props": [
+    {
+     "type": "skull",
+     "id": "sk",
+     "x": 0.7,
+     "y": -250,
+     "scale": 0.6
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "THE NORTH SEA",
+    "text": "DOGGERLAND",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

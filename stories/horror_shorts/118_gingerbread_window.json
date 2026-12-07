@@ -1,0 +1,245 @@
+{
+ "id": "118_gingerbread_window",
+ "style": "horror_shorts",
+ "title": "If Your Gingerbread House Has a Face in the Window... DON'T EAT IT #shorts",
+ "description": "We made a gingerbread house with four gingerbread people inside. One for each of us. In the morning there was a fifth, pressed against the icing window.",
+ "tags": [
+  "christmas horror",
+  "christmas",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If your gingerbread house has one more face in the window... don't eat it.",
+   "scene": "kitchen",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "house",
+     "id": "gh",
+     "x": 0.66,
+     "y": -150,
+     "scale": 0.45,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "gp",
+     "x": 0.66,
+     "y": -470,
+     "scale": 0.4,
+     "text": "PEOPLE: {n}",
+     "count_from": 4,
+     "count_to": 5,
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THERE'S AN EXTRA GINGERBREAD FACE",
+    "text": "DON'T EAT IT",
+    "red": "EAT IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "We made a gingerbread house. Four little gingerbread people inside. One for each of us.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.35
+  },
+  {
+   "text": "In the morning there were five. The fifth was pressed against the icing window.",
+   "shot": "close",
+   "focus": 0.66,
+   "dark": 0.4,
+   "props": [
+    {
+     "type": "screen",
+     "id": "gp",
+     "x": 0.66,
+     "y": -470,
+     "scale": 0.4,
+     "text": "PEOPLE: 5",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "It didn't have a smile drawn on. It had teeth. Real ones. Tiny.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "Rule: you are what you eat. And it wants to be one of you.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad bit its head off. For a joke.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.55,
+     "expr": "laughing",
+     "act": "eat",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "It tasted wrong, he said. Like pennies. He went to bed early.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "dazed"
+    }
+   ]
+  },
+  {
+   "text": "In the morning, Dad made breakfast. He was humming. He never hums.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "happy",
+     "act": "talk"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "He smiled at me. A wide, wide smile. With tiny teeth.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "grin",
+     "look": "camera"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "And in the gingerbread house, the Dad cookie was gone. Something had taken his place.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.55,
+     "expr": "grin",
+     "look": "camera"
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if your gingerbread house has an extra face...",
+   "scene": "kitchen",
+   "shot": "wide",
+   "dark": 0.35,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "house",
+     "id": "gh",
+     "x": 0.66,
+     "y": -150,
+     "scale": 0.45,
+     "silent": true
+    },
+    {
+     "type": "screen",
+     "id": "gp",
+     "x": 0.66,
+     "y": -470,
+     "scale": 0.4,
+     "text": "PEOPLE: {n}",
+     "count_from": 4,
+     "count_to": 5,
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE'S AN EXTRA GINGERBREAD FACE",
+    "text": "DON'T EAT IT",
+    "red": "EAT IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

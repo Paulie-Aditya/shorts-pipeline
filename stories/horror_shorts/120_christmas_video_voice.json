@@ -1,0 +1,244 @@
+{
+ "id": "120_christmas_video_voice",
+ "style": "horror_shorts",
+ "title": "If an Old Christmas Video Has One More Voice Singing Than People in the Room... DON'T TURN IT UP #shorts",
+ "description": "Every Christmas we watch the video from when I was a baby. Mom, Dad and Grandma singing. This year I noticed a fourth voice. Right next to the camera.",
+ "tags": [
+  "christmas horror",
+  "christmas",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If an old Christmas video has one more voice singing than people in the room... don't turn it up.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.85,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star"
+    },
+    {
+     "type": "screen",
+     "id": "tv",
+     "x": 0.62,
+     "y": -330,
+     "scale": 0.55,
+     "text": "XMAS 2014",
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THERE'S AN EXTRA VOICE",
+    "text": "DON'T TURN IT UP",
+    "red": "TURN IT UP",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every Christmas, we watch the same old video. Me as a baby, the family singing.",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.5,
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "Mom, Dad, Grandma. Three voices. I've heard it a hundred times.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5
+  },
+  {
+   "text": "This year, I heard a fourth. Low. Off-key. Right next to the camera.",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.55,
+   "sfx": [
+    "whisper",
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it was always there. The louder you play it, the closer it gets to now.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I turned it up. To hear the words.",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "tv",
+     "x": 0.62,
+     "y": -330,
+     "scale": 0.55,
+     "text": "VOLUME: {n}",
+     "count_from": 10,
+     "count_to": 40,
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "It wasn't singing the carol. It was saying my name. Over and over. To baby me.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Then, in the video, the camera turned. Slowly. Toward the voice.",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "screen",
+     "id": "tv",
+     "x": 0.62,
+     "y": -330,
+     "scale": 0.55,
+     "text": "XMAS 2014: CAMERA TURNS",
+     "screen": "#111111"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "The video ended before I saw it. The screen went black.",
+   "shot": "close",
+   "focus": 0.62,
+   "dark": 0.7,
+   "props": [
+    {
+     "type": "screen",
+     "id": "tv",
+     "x": 0.62,
+     "y": -330,
+     "scale": 0.55,
+     "text": "",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "text": "And in the black glass, I could see it. Sitting next to me. Still singing.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.45,
+     "act": "sit",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if there's an extra voice in the Christmas video...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.85,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star"
+    },
+    {
+     "type": "screen",
+     "id": "tv",
+     "x": 0.62,
+     "y": -330,
+     "scale": 0.55,
+     "text": "XMAS 2014",
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE'S AN EXTRA VOICE",
+    "text": "DON'T TURN IT UP",
+    "red": "TURN IT UP",
+    "pos": "top"
+   }
+  }
+ ]
+}

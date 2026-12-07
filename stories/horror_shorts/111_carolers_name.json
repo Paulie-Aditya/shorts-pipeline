@@ -1,0 +1,211 @@
+{
+ "id": "111_carolers_name",
+ "style": "horror_shorts",
+ "title": "If Carolers Sing Your Name at the Door... DON'T OPEN IT #shorts",
+ "description": "Carolers came to our door at midnight. Five of them. Singing Silent Night. But the words were different. They were singing my name.",
+ "tags": [
+  "christmas horror",
+  "christmas",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If carolers sing your name at the door... don't open it.",
+   "scene": "front_door",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.65,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "card": {
+    "top": "IF CAROLERS SING YOUR NAME",
+    "text": "DON'T OPEN THE DOOR",
+    "red": "OPEN THE DOOR",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Midnight. Singing outside our front door. Carolers.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Nobody goes caroling at midnight.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ]
+  },
+  {
+   "text": "Through the window, I counted five of them. Hats. Scarves. Perfectly still.",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.6,
+   "crowd": {
+    "n": 5,
+    "expr": "blank",
+    "act": "still"
+   },
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "The tune was a Christmas carol. But the words weren't. They were singing: Sam, Sam, come out, Sam.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.6,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Rule: they can't come in. They need you to come out. And they'll sing until you do.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I covered my ears. They sang all night. Louder. Closer.",
+   "scene": "front_door",
+   "crowd": null,
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "cower"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "At dawn it stopped. I looked outside. Five sets of footprints in the snow.",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.4,
+   "pause": 0.3
+  },
+  {
+   "text": "Six sets going away.",
+   "shot": "close",
+   "focus": 0.5,
+   "dark": 0.45,
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Because Dad had gone out to tell them to be quiet. Now he was singing with them.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.5,
+   "crowd": {
+    "n": 5,
+    "expr": "blank",
+    "act": "still"
+   },
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.5,
+     "expr": "blank",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "it",
+     "x": 0.8,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "So if carolers sing your name...",
+   "scene": "front_door",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.65,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF CAROLERS SING YOUR NAME",
+    "text": "DON'T OPEN THE DOOR",
+    "red": "OPEN THE DOOR",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,279 @@
+{
+ "id": "110_santa_cookies_early",
+ "style": "horror_shorts",
+ "title": "If the Cookies You Leave Out Get Eaten Before Christmas Eve... DON'T LEAVE MORE #shorts",
+ "description": "Lily left cookies and milk out five nights early, \"for practice\". In the morning, every cookie was gone. The milk had gone sour. And there were scratch marks on the plate.",
+ "tags": [
+  "christmas horror",
+  "christmas",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the cookies you leave out get eaten before Christmas Eve... don't leave more.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.35,
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.78,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star"
+    },
+    {
+     "type": "screen",
+     "id": "ck",
+     "x": 0.6,
+     "y": -330,
+     "scale": 0.4,
+     "text": "COOKIES: {n}",
+     "count_from": 3,
+     "count_to": 0,
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE COOKIES ARE EATEN EARLY",
+    "text": "DON'T LEAVE MORE",
+    "red": "LEAVE MORE",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "December twentieth. Lily left cookies and milk out. For practice, she said.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "screen",
+     "id": "ck",
+     "x": 0.6,
+     "y": -330,
+     "scale": 0.4,
+     "text": "COOKIES: 3",
+     "screen": "#111111"
+    }
+   ]
+  },
+  {
+   "text": "In the morning, every cookie was gone.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "screen",
+     "id": "ck",
+     "x": 0.6,
+     "y": -330,
+     "scale": 0.4,
+     "text": "COOKIES: 0",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "The milk had gone sour. And the plate had long scratches across it.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.5,
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "Mom and Dad hadn't touched them. Our dog can't reach the table.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "suspicious",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "Rule: Santa only comes on Christmas Eve. Whatever comes early comes back for more. Every night.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily left six more that night. Then twelve.",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "ck",
+     "x": 0.6,
+     "y": -330,
+     "scale": 0.4,
+     "text": "COOKIES: {n}",
+     "count_from": 6,
+     "count_to": 12,
+     "screen": "#111111"
+    }
+   ],
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "happy",
+     "act": "reach"
+    }
+   ]
+  },
+  {
+   "text": "By the twenty-third, she'd run out of cookies.",
+   "shot": "close",
+   "focus": "sis",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "sis",
+     "expr": "sad"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "That night, something scratched at her bedroom door. Like it was asking for more.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "door",
+     "id": "sd",
+     "x": 0.65,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "sfx": [
+    "scratch",
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "And it had worked out where the cookies came from.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "door",
+     "id": "sd",
+     "x": 0.65,
+     "scale": 1.65,
+     "silent": true,
+     "open": 1,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.65,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "So if the cookies get eaten before Christmas Eve...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.35,
+     "expr": "happy",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.78,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star"
+    },
+    {
+     "type": "screen",
+     "id": "ck",
+     "x": 0.6,
+     "y": -330,
+     "scale": 0.4,
+     "text": "COOKIES: {n}",
+     "count_from": 3,
+     "count_to": 0,
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE COOKIES ARE EATEN EARLY",
+    "text": "DON'T LEAVE MORE",
+    "red": "LEAVE MORE",
+    "pos": "top"
+   }
+  }
+ ]
+}

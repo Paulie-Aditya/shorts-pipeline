@@ -1,0 +1,186 @@
+{
+ "id": "81_poyais_fake_country",
+ "style": "history_shorts",
+ "title": "A Con Man Sold Land in a Country That Didn't Exist #shorts",
+ "description": "Gregor MacGregor, a Scottish soldier who had fought in South America's wars of independence, arrived in London in 1821-22 calling himself the Cazique (prince) of Poyais, a supposed Central American nation on the Bay of Honduras with a capital, a parliament and fertile land. He sold land certificates and Poyais government bonds (a £200,000 loan in 1822) and printed Poyais banknotes. About 250 settlers sailed in 1822-23 and found only jungle; more than 180 of them died. MacGregor tried the scheme again in France, was tried and acquitted, and died in Caracas in 1845.\n\nSources: David Sinclair, \"The Land That Never Was\" (2003); The Economist (2012), \"The King of Con-Men\"; Britannica; Wikipedia, \"Gregor MacGregor\".",
+ "tags": [
+  "gregor macgregor",
+  "poyais",
+  "con man",
+  "fraud",
+  "british history",
+  "weird history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What's the most obvious scam people still fell for? 👇",
+ "cast": {
+  "macgregor": {
+   "skin": "#F2D3B8",
+   "hair": "curly",
+   "hair_color": "#8A3A1A",
+   "shirt": "#2E3A6A",
+   "pants": "#F2EEE6",
+   "outfit": "uniform",
+   "trim": "#C9A227",
+   "acc": [
+    "military_cap"
+   ]
+  },
+  "settler": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#7A6A4A",
+   "pants": "#4A4A3A",
+   "outfit": "vest"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 1822, a man sold land in a country that didn't *exist*.",
+   "scene": "throne_room",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "macgregor",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "wave"
+    }
+   ],
+   "stat": {
+    "text": "0",
+    "sub": "real countries"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Gregor MacGregor arrived in London calling himself the Prince of Poyais.",
+   "shot": "medium",
+   "focus": "macgregor",
+   "stat": null,
+   "lower": "Gregor MacGregor, \"Prince of Poyais\""
+  },
+  {
+   "text": "A country in Central America, he said. With a capital city, a parliament, and rich farmland.",
+   "scene": "map",
+   "label": "@generic:Poyais",
+   "props": [
+    {
+     "type": "pin",
+     "id": "p",
+     "x": 0.5,
+     "y": -420
+    }
+   ]
+  },
+  {
+   "text": "He sold land, printed money, and raised a government loan of two hundred thousand pounds.",
+   "scene": "treasury",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "macgregor",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "show"
+    }
+   ],
+   "props": [
+    {
+     "type": "cash",
+     "id": "c",
+     "x": 0.5,
+     "y": -200,
+     "scale": 0.7
+    }
+   ],
+   "stat": {
+    "text": "£200,000",
+    "sub": "Poyais loan"
+   },
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "About two hundred and fifty settlers sailed there.",
+   "scene": "sea",
+   "shot": "wide",
+   "stat": null,
+   "props": [
+    {
+     "type": "ship",
+     "id": "sh",
+     "x": 0.5,
+     "y": 40,
+     "scale": 0.8
+    }
+   ]
+  },
+  {
+   "text": "They found jungle. No city. No parliament. No Poyais.",
+   "scene": "garden",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "settler",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "More than a hundred and eighty of them died.",
+   "shot": "medium",
+   "focus": "settler",
+   "actors": [
+    {
+     "id": "settler",
+     "expr": "sad"
+    }
+   ],
+   "stat": {
+    "text": "180+",
+    "sub": "died"
+   },
+   "pause": 0.3
+  },
+  {
+   "text": "MacGregor tried the same trick in France. He was put on trial, and walked free.",
+   "scene": "throne_room",
+   "shot": "medium",
+   "focus": "macgregor",
+   "stat": null,
+   "actors": [
+    {
+     "id": "macgregor",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "LONDON, 1822",
+    "text": "THE PRINCE OF POYAIS",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

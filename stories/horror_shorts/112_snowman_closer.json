@@ -1,0 +1,239 @@
+{
+ "id": "112_snowman_closer",
+ "style": "horror_shorts",
+ "title": "If Your Snowman Is Closer to the House Every Morning... DON'T KNOCK IT DOWN #shorts",
+ "description": "We built our snowman by the fence. Every morning it's a few steps closer to the house. No footprints. Today it was outside my window. Second floor.",
+ "tags": [
+  "christmas horror",
+  "christmas",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If your snowman is closer to the house every morning... don't knock it down.",
+   "scene": "outside",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "snowman",
+     "id": "sm",
+     "x": 0.8,
+     "scale": 0.8,
+     "silent": true,
+     "dir": -1
+    }
+   ],
+   "card": {
+    "top": "IF THE SNOWMAN GETS CLOSER",
+    "text": "DON'T KNOCK IT DOWN",
+    "red": "KNOCK IT DOWN",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "We built our snowman by the back fence. Carrot nose. Two stone eyes.",
+   "shot": "wide",
+   "dark": 0.4
+  },
+  {
+   "text": "Next morning, it was halfway across the yard.",
+   "shot": "wide",
+   "dark": 0.45,
+   "props": [
+    {
+     "id": "sm",
+     "x": 0.62
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "No footprints. No drag marks. Just closer.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ]
+  },
+  {
+   "text": "The morning after, it was at the back door. Facing the house.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "props": [
+    {
+     "id": "sm",
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Rule: it's only snow while it's outside. Break it, and whatever's inside gets out.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Dad laughed, and kicked it over.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.72,
+     "expr": "laughing",
+     "act": "attack",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "id": "sm",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "Inside the snow, there was nothing. Just a hollow space. Shaped like a person.",
+   "shot": "close",
+   "focus": 0.45,
+   "dark": 0.5,
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "That night, wet footprints came up the stairs. They stopped at my door.",
+   "scene": "hallway",
+   "shot": "medium",
+   "focus": 0.6,
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "dad",
+     "remove": true
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "id": "bd",
+     "x": 0.65,
+     "scale": 1.65,
+     "open": 0,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "It isn't a snowman anymore. And it doesn't need to be cold.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "door",
+     "id": "bd",
+     "x": 0.65,
+     "scale": 1.65,
+     "silent": true,
+     "open": 1,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.65,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "terrified",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "So if your snowman gets closer every morning...",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.25,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "snowman",
+     "id": "sm",
+     "x": 0.8,
+     "scale": 0.8,
+     "silent": true,
+     "dir": -1
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE SNOWMAN GETS CLOSER",
+    "text": "DON'T KNOCK IT DOWN",
+    "red": "KNOCK IT DOWN",
+    "pos": "top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "id": "85_flores_hobbits",
+ "style": "history_shorts",
+ "title": "Real Hobbits Lived on an Island in Indonesia #shorts",
+ "description": "In 2003, archaeologists digging in Liang Bua cave on the island of Flores, Indonesia, found the skeleton of a tiny adult human relative, about 1.1 m (3 ft 7 in) tall with a brain around a third the size of ours. It was named Homo floresiensis and nicknamed the hobbit. Dating revised in 2016 puts its bones at about 100,000-60,000 years old and its stone tools up to about 50,000 years old. On Flores it shared the island with pygmy elephants (Stegodon) and Komodo dragons. How it got so small is debated; one idea is island dwarfism.\n\nSources: Brown et al., Nature 2004; Sutikna et al., Nature 2016; Smithsonian National Museum of Natural History, \"Homo floresiensis\"; Australian Museum.",
+ "tags": [
+  "homo floresiensis",
+  "hobbit",
+  "flores",
+  "human evolution",
+  "prehistory",
+  "ancient humans",
+  "indonesia",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Would you have wanted to meet one? 👇",
+ "cast": {
+  "hobbit": {
+   "skin": "#B88A60",
+   "hair": "curly",
+   "hair_color": "#2A1A12",
+   "shirt": "#7A5A3A",
+   "pants": "#5A4A3A",
+   "outfit": "tunic",
+   "size": 0.55
+  },
+  "scientist": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#C8B890",
+   "pants": "#5A5A4A",
+   "outfit": "vest",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Real *hobbits* once lived on an island in Indonesia.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "hobbit",
+     "x": 0.5,
+     "expr": "happy"
+    }
+   ],
+   "stat": {
+    "text": "1.1 M",
+    "sub": "tall"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 2003, scientists dug up a tiny adult skeleton on the island of Flores.",
+   "scene": "dig_site",
+   "shot": "wide",
+   "stat": null,
+   "actors": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ],
+   "props": [
+    {
+     "type": "skull",
+     "id": "sk",
+     "x": 0.75,
+     "y": -80,
+     "scale": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Grown up, but only about three and a half feet tall. With a brain the size of a chimp's.",
+   "scene": "cave",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "sk",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "scientist",
+     "x": 0.65,
+     "expr": "starstruck"
+    },
+    {
+     "id": "hobbit",
+     "x": 0.35,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "A different kind of human. Homo floresiensis. The press called it the hobbit.",
+   "shot": "close",
+   "focus": "hobbit",
+   "lower": "Homo floresiensis"
+  },
+  {
+   "text": "They made stone tools, and hunted pygmy elephants.",
+   "shot": "medium",
+   "focus": "hobbit",
+   "actors": [
+    {
+     "id": "scientist",
+     "remove": true
+    },
+    {
+     "id": "hobbit",
+     "act": "hold",
+     "hold": {
+      "type": "spear"
+     }
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "And they shared the island with Komodo dragons.",
+   "shot": "close",
+   "focus": "hobbit",
+   "actors": [
+    {
+     "id": "hobbit",
+     "expr": "scared",
+     "hold": null
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "Their tools last show up about fifty thousand years ago. Around when modern humans reached the region.",
+   "shot": "wide",
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 50000,
+    "sub": "years ago"
+   }
+  },
+  {
+   "text": "Nobody knows exactly why they disappeared.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "hobbit",
+     "expr": "sad"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "FLORES, INDONESIA",
+    "text": "THE REAL HOBBITS",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

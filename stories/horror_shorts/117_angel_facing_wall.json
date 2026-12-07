@@ -1,0 +1,234 @@
+{
+ "id": "117_angel_facing_wall",
+ "style": "horror_shorts",
+ "title": "If the Angel on Top of the Tree Is Facing the Wall... DON'T TURN IT AROUND #shorts",
+ "description": "Every morning our tree-top angel is turned to face the wall. Every morning Mom turns it back. Today I asked Grandma about it. She said: don't you dare.",
+ "tags": [
+  "christmas horror",
+  "christmas",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "cast": {
+  "grandma": {
+   "skin": "#FFFFFF",
+   "hair": "bun",
+   "hair_color": "#F0F0F0",
+   "shirt": "#E0E0E0",
+   "outfit": "dress",
+   "pants": "#D0D0D0",
+   "voice": "bf_isabella"
+  }
+ },
+ "lines": [
+  {
+   "text": "If the angel on top of the Christmas tree is facing the wall... don't turn it around.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.68,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "angel"
+    }
+   ],
+   "card": {
+    "top": "IF THE TREE ANGEL FACES THE WALL",
+    "text": "DON'T TURN IT AROUND",
+    "red": "TURN IT AROUND",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Every morning, the angel on top of our tree is turned around. Facing the wall.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.4
+  },
+  {
+   "text": "Every morning, Mom turns it back to face the room.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.6,
+     "expr": "neutral",
+     "act": "reach",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "When Grandma visited, she saw it facing the wall, and went pale.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "mom",
+     "remove": true
+    },
+    {
+     "id": "grandma",
+     "x": 0.6,
+     "expr": "shocked",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "Leave it. It's not hiding its face from you. It's hiding yours from it.",
+   "shot": "close",
+   "focus": "grandma",
+   "dark": 0.45,
+   "who": "grandma"
+  },
+  {
+   "text": "Rule: the angel is protecting you. As long as it can't see the room, the thing in the room can't see you.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Mom thought Grandma was being silly. That night, she turned it back around.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "grandma",
+     "remove": true
+    },
+    {
+     "id": "mom",
+     "x": 0.6,
+     "expr": "smug",
+     "act": "reach",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "The angel's face had changed. Its eyes were shut tight. Like it couldn't bear to look.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "mom",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "And now, everything in the room could see us.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Including the one standing behind the tree.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.78,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if the angel on the tree faces the wall...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.68,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "angel"
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE TREE ANGEL FACES THE WALL",
+    "text": "DON'T TURN IT AROUND",
+    "red": "TURN IT AROUND",
+    "pos": "top"
+   }
+  }
+ ]
+}

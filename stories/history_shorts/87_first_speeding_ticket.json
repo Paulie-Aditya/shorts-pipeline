@@ -1,0 +1,203 @@
+{
+ "id": "87_first_speeding_ticket",
+ "style": "history_shorts",
+ "title": "The First Speeding Ticket Was for Going 8 MPH #shorts",
+ "description": "On 28 January 1896, Walter Arnold of East Peckham, Kent, drove his Benz-built car through Paddock Wood at about 8 mph, four times the 2 mph limit for towns at the time (4 mph in the country). A policeman chased him on a bicycle. Arnold was fined in court for speeding and other offences, such as not having a person walk ahead of the car; sources disagree on the amounts (one shilling or 10 shillings for speeding, with a total around £4 7s). Later that year the Locomotives on Highways Act raised the limit to 14 mph and dropped the walker rule, celebrated by the first London-to-Brighton run.\n\nSources: Guinness World Records, \"First person charged with a speeding offence\"; Historic UK; Snopes; Kent Online.",
+ "tags": [
+  "first speeding ticket",
+  "walter arnold",
+  "1896",
+  "car history",
+  "british history",
+  "weird history",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What's the slowest you've ever been told to drive? 👇",
+ "cast": {
+  "arnold": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#4A3A2A",
+   "pants": "#2A2A2A",
+   "outfit": "coat",
+   "beard": "mustache",
+   "acc": [
+    "tophat"
+   ]
+  },
+  "bobby": {
+   "skin": "#F2D3B8",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#1E2A4A",
+   "pants": "#1E2A4A",
+   "outfit": "police",
+   "beard": "mustache",
+   "acc": [
+    "helmet"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "The first speeding ticket was for going eight miles an *hour*.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "props": [
+    {
+     "type": "car",
+     "id": "c",
+     "x": 0.5,
+     "scale": 0.7,
+     "color": "#3A3A3A",
+     "moving": true
+    }
+   ],
+   "stat": {
+    "text": "8 MPH",
+    "sub": "too fast"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1896, Walter Arnold drove his new car through a village in Kent.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "arnold",
+     "x": 0.35,
+     "expr": "happy",
+     "act": "wave"
+    }
+   ],
+   "lower": "Walter Arnold"
+  },
+  {
+   "text": "The speed limit in towns was two miles an hour. He was doing four times that.",
+   "shot": "close",
+   "focus": "arnold",
+   "stat": {
+    "text": "{n} MPH",
+    "count_from": 2,
+    "count_to": 8,
+    "sub": "limit: 2"
+   }
+  },
+  {
+   "text": "A policeman jumped on his bicycle, and gave chase.",
+   "shot": "wide",
+   "stat": null,
+   "actors": [
+    {
+     "id": "bobby",
+     "x": 0.75,
+     "expr": "angry",
+     "act": "run",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "He caught him.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "arnold",
+     "x": 0.4,
+     "expr": "nervous"
+    },
+    {
+     "id": "bobby",
+     "x": 0.62,
+     "expr": "smug",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "text": "Arnold was fined in court. Records disagree on exactly how much.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "cash",
+     "id": "m",
+     "x": 0.5,
+     "y": -200,
+     "scale": 0.6
+    }
+   ],
+   "sfx": [
+    "cash"
+   ]
+  },
+  {
+   "text": "Cars were also supposed to have a person walking in front of them.",
+   "scene": "village",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "m",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "bobby",
+     "x": 0.3,
+     "expr": "bored",
+     "act": "walk"
+    },
+    {
+     "id": "arnold",
+     "x": 0.6,
+     "expr": "bored",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "Later that year, the limit went up to fourteen miles an hour. Drivers threw a party.",
+   "shot": "wide",
+   "crowd": {
+    "n": 5,
+    "expr": "happy",
+    "act": "cheer"
+   },
+   "stat": {
+    "text": "14 MPH",
+    "sub": "new limit"
+   },
+   "pause": 0.3
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "KENT, ENGLAND, 1896",
+    "text": "8 MPH",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

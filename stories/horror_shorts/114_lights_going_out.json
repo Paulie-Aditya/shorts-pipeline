@@ -1,0 +1,242 @@
+{
+ "id": "114_lights_going_out",
+ "style": "horror_shorts",
+ "title": "If the Christmas Lights Go Out One by One Toward Your Window... DON'T PLUG THEM BACK IN #shorts",
+ "description": "Every night our Christmas lights go out one bulb at a time. Starting at the gate. Ending closer to my window. Tonight there were only three left.",
+ "tags": [
+  "christmas horror",
+  "christmas",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If the Christmas lights go out one by one toward your window... don't plug them back in.",
+   "scene": "outside",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "lt",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.45,
+     "text": "BULBS LIT: {n}",
+     "count_from": 50,
+     "count_to": 3,
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THE LIGHTS GO OUT ONE BY ONE",
+    "text": "DON'T PLUG THEM IN",
+    "red": "PLUG THEM IN",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "We have fifty bulbs on the house. Every night, they go out one by one.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.55
+  },
+  {
+   "text": "From the gate, up the path, up the wall. Toward my window.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "text": "Rule: it walks in the dark. It needs the dark. Every bulb that dies is one step closer.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Tonight there were three bulbs left. All around my window.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.65,
+   "props": [
+    {
+     "type": "screen",
+     "id": "lt",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.45,
+     "text": "BULBS LIT: 3",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Dad went out and replaced every single one. All fifty, bright again.",
+   "shot": "wide",
+   "dark": 0.3,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.55,
+     "expr": "happy",
+     "act": "cheer",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "lt",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.45,
+     "text": "BULBS LIT: 50",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "I didn't feel safer. Because that's when I realized why it had been in the dark.",
+   "scene": "bedroom",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.35,
+     "expr": "scared",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.35,
+     "scale": 0.8,
+     "silent": true
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "It wasn't sneaking up. It was hiding. From the light.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "With every light outside on, there was only one dark place left. Inside.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "Under my bed, where the light doesn't reach.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.5,
+     "act": "crawl",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "So if the Christmas lights go out one by one...",
+   "scene": "outside",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "screen",
+     "id": "lt",
+     "x": 0.68,
+     "y": -420,
+     "scale": 0.45,
+     "text": "BULBS LIT: {n}",
+     "count_from": 50,
+     "count_to": 3,
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THE LIGHTS GO OUT ONE BY ONE",
+    "text": "DON'T PLUG THEM IN",
+    "red": "PLUG THEM IN",
+    "pos": "top"
+   }
+  }
+ ]
+}

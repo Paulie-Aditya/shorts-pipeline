@@ -1,0 +1,154 @@
+{
+ "id": "91_oldest_wood_structure",
+ "style": "history_shorts",
+ "title": "The Oldest Wooden Structure Was Built Before Our Species Existed #shorts",
+ "description": "At Kalambo Falls on the border of Zambia and Tanzania, archaeologists found two logs joined crosswise by an intentionally cut notch, along with other worked wood such as a digging stick and wedge. Luminescence dating puts them at at least 476,000 years old, older than the earliest known Homo sapiens fossils (about 300,000 years), so they were likely made by an earlier human species such as Homo heidelbergensis. Waterlogged sediment preserved the wood. The team (Barham et al., Nature, 2023) thinks it may be the base of a platform or walkway.\n\nSources: Barham et al., \"Evidence for the earliest structural use of wood at least 476,000 years ago\", Nature 622 (2023); University of Liverpool; BBC News.",
+ "tags": [
+  "kalambo falls",
+  "oldest wooden structure",
+  "human evolution",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "zambia",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "What do you think they were building? 👇",
+ "cast": {
+  "builder": {
+   "skin": "#A07050",
+   "hair": "short",
+   "hair_color": "#1A1210",
+   "shirt": "#6A5A3A",
+   "pants": "#4A3A2A",
+   "outfit": "tunic"
+  }
+ },
+ "lines": [
+  {
+   "text": "Someone built with wood four hundred and seventy-six thousand years ago. Before our species *existed*.",
+   "scene": "river",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "builder",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "hold"
+    }
+   ],
+   "stat": {
+    "text": "476,000",
+    "sub": "years old"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "By Kalambo Falls, in Zambia, archaeologists found two logs joined together.",
+   "scene": "map",
+   "label": "@generic:Zambia",
+   "stat": null,
+   "props": [
+    {
+     "type": "pin",
+     "id": "p",
+     "x": 0.5,
+     "y": -420
+    }
+   ]
+  },
+  {
+   "text": "One had a notch cut into it, so the other could sit across it. On purpose.",
+   "scene": "dig_site",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "spear",
+     "id": "l1",
+     "x": 0.5,
+     "y": -150,
+     "scale": 0.9
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Wood almost never lasts that long. This was preserved underwater, in wet mud.",
+   "scene": "river",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "l1",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "The oldest Homo sapiens fossils are about three hundred thousand years old. This is far older.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "{n}",
+    "count_from": 300000,
+    "count_to": 476000,
+    "sub": "years"
+   }
+  },
+  {
+   "text": "So it was probably built by an earlier kind of human.",
+   "shot": "close",
+   "focus": "builder",
+   "stat": null,
+   "actors": [
+    {
+     "id": "builder",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Maybe a platform, or a walkway above the wet ground. Maybe the base of a shelter.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "builder",
+     "act": "reach"
+    }
+   ]
+  },
+  {
+   "text": "Our ancestors were builders before they were even us.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "builder",
+     "expr": "smug"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "KALAMBO FALLS, ZAMBIA",
+    "text": "476,000 YEARS OLD",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

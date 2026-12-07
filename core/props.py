@@ -564,10 +564,42 @@ def prop_pin(cv, pen, p, t, k):  # map pin with label
 
 
 def prop_tree(cv, pen, p, t, k):
+    if p.get("shape") == "pine":  # Christmas tree; "top": "star" | "angel", "lights": true
+        shape(cv, pen, rrect_path(-22, -70, 44, 70, 6), "#7A5233")
+        g = p.get("color", "#2E7D4F")
+        for (y0, w, h) in [(-70, 190, 170), (-180, 150, 150), (-280, 105, 130)]:
+            shape(cv, pen, poly_path([(-w, y0), (0, y0 - h), (w, y0)]), g, shade_side=1)
+        if p.get("lights", True):
+            for i, (x, y) in enumerate([(-110, -95), (40, -120), (120, -90), (-60, -200), (70, -215), (-20, -300), (35, -350)]):
+                cv.drawCircle(x, y, 11, pen.fill(["#FFD34D", "#E5484D", "#4DA3FF"][i % 3]))
+        top = p.get("top", "star")
+        if top == "star":
+            import math
+            pts = [(math.sin(a * math.pi / 5) * (44 if a % 2 == 0 else 18), -430 - math.cos(a * math.pi / 5) * (44 if a % 2 == 0 else 18)) for a in range(10)]
+            shape(cv, pen, poly_path(pts), "#FFD34D")
+        elif top == "angel":
+            for sx in (-1, 1):
+                shape(cv, pen, oval_path(sx * 30, -445, 30, 16), "#F2F2F2")
+            shape(cv, pen, poly_path([(-28, -405), (0, -465), (28, -405)]), "#F2F2F2")
+            shape(cv, pen, oval_path(0, -475, 17, 17), p.get("face", "#F2D3B8"))
+        return 500
     shape(cv, pen, rrect_path(-26, -240, 52, 240, 10), "#7A5233")
     for (x, y, r) in [(0, -330, 120), (-80, -280, 90), (80, -280, 90)]:
         shape(cv, pen, oval_path(x, y, r, r * 0.9), p.get("color", "#4CAF50"), 0.8)
     return 440
+
+
+def prop_snowman(cv, pen, p, t, k):  # three snowballs, stone eyes, carrot nose, stick arms
+    for sx in (-1, 1):
+        shape(cv, pen, poly_path([(sx * 60, -250), (sx * 170, -330), (sx * 175, -320), (sx * 66, -238)]), "#6B4A2E")
+    for (y, r) in [(-95, 100), (-260, 78), (-390, 58)]:
+        shape(cv, pen, oval_path(0, y, r, r * 0.95), p.get("color", "#F4F6F8"), shade_side=1)
+    for x in (-20, 20):
+        cv.drawCircle(x, -405, 8, paint(pen.ink))
+    shape(cv, pen, poly_path([(0, -392), (55 * p.get("dir", 1), -382), (0, -376)]), "#F08A24")
+    for y in (-290, -250, -210):
+        cv.drawCircle(0, y, 7, paint(pen.ink))
+    return 460
 
 
 def prop_house(cv, pen, p, t, k):

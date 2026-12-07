@@ -1,0 +1,192 @@
+{
+ "id": "90_hachiko",
+ "style": "history_shorts",
+ "title": "This Dog Waited at a Train Station for Almost 10 Years #shorts",
+ "description": "Hachikō, an Akita dog, belonged to Hidesaburō Ueno, an agriculture professor at the Imperial University in Tokyo. Every day Hachikō met him at Shibuya Station. In May 1925 Ueno died suddenly at work, but Hachikō kept returning to the station at the time of the evening train for about nine years and nine months, until his own death on 8 March 1935. A 1932 newspaper article made him famous, and a bronze statue of him was put up at Shibuya Station in 1934, with Hachikō present. In 2015 a statue of the two reunited was unveiled at the University of Tokyo.\n\nSources: Britannica, \"Hachikō\"; University of Tokyo; Asahi Shimbun; Smithsonian Magazine.",
+ "tags": [
+  "hachiko",
+  "akita",
+  "shibuya",
+  "japan",
+  "dog history",
+  "true story",
+  "history",
+  "history facts",
+  "animated history"
+ ],
+ "comment_prompt": "Tell us about the most loyal pet you've known 👇",
+ "cast": {
+  "ueno": {
+   "skin": "#E8C4A0",
+   "hair": "short",
+   "hair_color": "#3A3A3A",
+   "shirt": "#3A3A4A",
+   "pants": "#2A2A3A",
+   "outfit": "suit",
+   "beard": "mustache",
+   "acc": [
+    "tophat"
+   ]
+  },
+  "hachi": {
+   "type": "dog",
+   "skin": "#E8D0A8"
+  }
+ },
+ "lines": [
+  {
+   "text": "A dog waited at the same train station every day for almost *ten* years.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "hachi",
+     "x": 0.5,
+     "act": "sit"
+    }
+   ],
+   "stat": {
+    "text": "9 YEARS",
+    "sub": "9 months"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Hachiko belonged to a professor in Tokyo. Every evening, he met him at Shibuya Station.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "ueno",
+     "x": 0.35,
+     "expr": "happy",
+     "act": "wave"
+    },
+    {
+     "id": "hachi",
+     "x": 0.62,
+     "act": "wag"
+    }
+   ],
+   "lower": "Professor Hidesaburō Ueno"
+  },
+  {
+   "text": "In 1925, the professor died suddenly at work. He never came back.",
+   "shot": "close",
+   "focus": "ueno",
+   "actors": [
+    {
+     "id": "ueno",
+     "expr": "sad"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "The next evening, Hachiko was at the station. And the next. And the next.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "ueno",
+     "remove": true
+    },
+    {
+     "id": "hachi",
+     "x": 0.5,
+     "act": "sit"
+    }
+   ],
+   "sfx": [
+    "clock"
+   ]
+  },
+  {
+   "text": "For nine years and nine months.",
+   "shot": "wide",
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 3500,
+    "sub": "evenings, roughly"
+   }
+  },
+  {
+   "text": "A newspaper story made him famous. People came from all over Japan to see him.",
+   "shot": "wide",
+   "stat": null,
+   "crowd": {
+    "n": 5,
+    "expr": "sad",
+    "act": "idle"
+   }
+  },
+  {
+   "text": "They built him a statue at the station in 1934. Hachiko was at the unveiling.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "crowd": null,
+   "actors": [
+    {
+     "id": "hachi",
+     "x": 0.4,
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "trophy",
+     "id": "st",
+     "x": 0.7,
+     "y": -150,
+     "scale": 0.8
+    }
+   ],
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "In 2015, a new statue was unveiled in Tokyo. Hachiko, jumping up to greet the professor.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "hachi",
+     "x": 0.4,
+     "act": "wag"
+    },
+    {
+     "id": "ueno",
+     "x": 0.65,
+     "expr": "happy",
+     "act": "reach",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "id": "st",
+     "remove": true
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "SHIBUYA, TOKYO",
+    "text": "HACHIKŌ",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "id": "84_cadaver_synod",
+ "style": "history_shorts",
+ "title": "A Pope Put His Dead Predecessor on Trial #shorts",
+ "description": "In January 897, Pope Stephen VI had the body of Pope Formosus, who had died about nine months earlier, dug up, dressed in papal robes and propped on a throne in the Lateran basilica to stand trial (the \"Cadaver Synod\"). A deacon answered for the corpse. Formosus was found guilty of breaking church law, his acts as pope were annulled, the three fingers he blessed with were cut off, and the body was eventually thrown into the Tiber. Public outrage followed; later that year Stephen was deposed, imprisoned and strangled. Later popes reversed the verdict.\n\nSources: Britannica, \"Formosus\" and \"Stephen VI\"; Liutprand of Cremona, Antapodosis; Catholic Encyclopedia (1909); Smithsonian Magazine.",
+ "tags": [
+  "cadaver synod",
+  "pope formosus",
+  "medieval history",
+  "papacy",
+  "weird history",
+  "897",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "comment_prompt": "What's the strangest trial you've heard of? 👇",
+ "cast": {
+  "stephen": {
+   "skin": "#F2D3B8",
+   "hair": "bald",
+   "hair_color": "#3A2A1A",
+   "shirt": "#F2EEE6",
+   "pants": "#F2EEE6",
+   "outfit": "robe",
+   "trim": "#C9A227",
+   "acc": [
+    "crown"
+   ],
+   "beard": "beard"
+  },
+  "formosus": {
+   "skin": "#C8C0B0",
+   "hair": "bald",
+   "hair_color": "#8A8A8A",
+   "shirt": "#F2EEE6",
+   "pants": "#F2EEE6",
+   "outfit": "robe",
+   "trim": "#C9A227"
+  },
+  "deacon": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#3A3A3A",
+   "pants": "#3A3A3A",
+   "outfit": "robe"
+  }
+ },
+ "lines": [
+  {
+   "text": "In 897, a pope put another pope on trial. The other pope had been dead for nine *months*.",
+   "scene": "throne_room",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "formosus",
+     "x": 0.5,
+     "expr": "blank",
+     "act": "sit"
+    }
+   ],
+   "stat": {
+    "text": "897",
+    "sub": "Rome"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "Pope Stephen the Sixth hated his predecessor, Formosus.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "stephen",
+     "x": 0.3,
+     "expr": "angry",
+     "act": "point"
+    },
+    {
+     "id": "formosus",
+     "x": 0.7,
+     "expr": "blank",
+     "act": "sit"
+    }
+   ],
+   "lower": "Pope Stephen VI"
+  },
+  {
+   "text": "So he had the body dug up, dressed in robes, and sat on a throne.",
+   "shot": "close",
+   "focus": "formosus",
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "A young deacon had to stand next to the corpse, and answer for it.",
+   "shot": "medium",
+   "focus": 0.6,
+   "actors": [
+    {
+     "id": "deacon",
+     "x": 0.82,
+     "expr": "terrified",
+     "act": "talk",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "Surprise. The corpse was found guilty.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "stephen",
+     "expr": "evil"
+    }
+   ],
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "They cut off the three fingers he used for blessings, and threw his body in the river.",
+   "scene": "river",
+   "shot": "wide",
+   "actors": [],
+   "sfx": [
+    "splat"
+   ],
+   "stat": {
+    "text": "3",
+    "sub": "fingers"
+   }
+  },
+  {
+   "text": "Rome was disgusted. Within months, Stephen was thrown in prison, and strangled.",
+   "scene": "throne_room",
+   "shot": "close",
+   "focus": "stephen",
+   "stat": null,
+   "actors": [
+    {
+     "id": "stephen",
+     "x": 0.5,
+     "expr": "terrified"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Later popes declared the trial invalid. Formosus was reburied with honours.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "stephen",
+     "remove": true
+    },
+    {
+     "id": "formosus",
+     "x": 0.65,
+     "expr": "blank",
+     "act": "lie"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ROME, 897",
+    "text": "THE CADAVER SYNOD",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

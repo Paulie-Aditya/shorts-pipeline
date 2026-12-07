@@ -1,0 +1,132 @@
+{
+ "id": "92_great_wall_space",
+ "style": "history_shorts",
+ "title": "You Can't See the Great Wall of China From Space #shorts",
+ "description": "The Great Wall is very long, but mostly only a few metres wide and built from materials the same colour as the land around it, so it isn't visible to the naked eye from the Moon, and is barely, if at all, visible from low Earth orbit. China's first astronaut, Yang Liwei, said in 2003 that he couldn't see it. The claim is older than spaceflight: a 1932 Ripley's Believe It or Not! cartoon said it was the only human work visible from the Moon, and English antiquarian William Stukeley suggested something similar in 1754.\n\nSources: NASA, \"Great Wall\" (Earth Observatory); Scientific American; Britannica; China Daily (2003, Yang Liwei interview).",
+ "tags": [
+  "great wall of china",
+  "space",
+  "history myths",
+  "china",
+  "nasa",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "What 'you can see it from space' claim have you heard? 👇",
+ "cast": {
+  "astro": {
+   "skin": "#E8C4A0",
+   "hair": "short",
+   "hair_color": "#1A1210",
+   "shirt": "#F2F2F2",
+   "pants": "#E8E8E8",
+   "outfit": "uniform",
+   "trim": "#3A5A9A"
+  }
+ },
+ "lines": [
+  {
+   "text": "You *can't* see the Great Wall of China from space.",
+   "scene": "mountain",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "astro",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "It's thousands of miles long. But most of it is only a few metres wide.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "~6 M",
+    "sub": "wide"
+   }
+  },
+  {
+   "text": "And it's built from stone and earth, the same colour as the land around it.",
+   "shot": "close",
+   "focus": 0.5,
+   "stat": null
+  },
+  {
+   "text": "From the Moon, you can't see any human buildings at all.",
+   "scene": "mountain",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "astro",
+     "x": 0.5,
+     "expr": "bored",
+     "act": "float"
+    }
+   ],
+   "stat": {
+    "text": "384,400 KM",
+    "sub": "to the Moon"
+   }
+  },
+  {
+   "text": "China's first astronaut said he looked for it in 2003. He couldn't see it.",
+   "shot": "medium",
+   "focus": "astro",
+   "lower": "Yang Liwei, 2003",
+   "stat": null,
+   "actors": [
+    {
+     "id": "astro",
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "The myth is older than space travel. A 1932 cartoon claimed you could see it from the Moon.",
+   "scene": "newspaper",
+   "label": "SEEN FROM THE MOON!",
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Nobody had been to the Moon. That didn't stop anyone.",
+   "shot": "medium",
+   "focus": 0.5,
+   "pause": 0.2
+  },
+  {
+   "text": "Send this to the friend who brings this up every time China comes up.",
+   "scene": "mountain",
+   "shot": "medium",
+   "focus": "astro",
+   "actors": [
+    {
+     "id": "astro",
+     "x": 0.5,
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "CHINA",
+    "text": "NOT FROM SPACE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

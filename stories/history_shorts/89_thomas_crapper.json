@@ -1,0 +1,171 @@
+{
+ "id": "89_thomas_crapper",
+ "style": "history_shorts",
+ "title": "Thomas Crapper Didn't Invent the Toilet #shorts",
+ "description": "Thomas Crapper (1836-1910) was a real Victorian plumber in London who held several patents (including improvements to drains and the floating ballcock), ran showrooms that helped popularize the flush toilet, and supplied royal households. But he didn't invent it. Sir John Harington designed a flushing toilet for Queen Elizabeth I around 1596, and Alexander Cumming patented the S-bend trap in 1775. The word \"crap\" also predates him, from Middle English \"crappe\" (chaff, residue), though his name printed on cisterns may have helped popularize it in America.\n\nSources: Britannica, \"Thomas Crapper\"; Oxford English Dictionary, \"crap\"; Science Museum London; Snopes.",
+ "tags": [
+  "thomas crapper",
+  "toilet",
+  "victorian",
+  "inventions",
+  "history myths",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Which invention story did you believe? 👇",
+ "cast": {
+  "crapper": {
+   "skin": "#F2D3B8",
+   "hair": "balding",
+   "hair_color": "#5A3A22",
+   "shirt": "#3A3A4A",
+   "pants": "#2A2A3A",
+   "outfit": "suit",
+   "beard": "mustache"
+  },
+  "harington": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#8A6A3A",
+   "shirt": "#6A2A4A",
+   "pants": "#3A2A2A",
+   "outfit": "coat",
+   "beard": "beard"
+  }
+ },
+ "lines": [
+  {
+   "text": "Thomas Crapper did *not* invent the flushing toilet.",
+   "scene": "office_old",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "crapper",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "Yes, he was real. A Victorian plumber in London, with royal customers.",
+   "shot": "medium",
+   "focus": "crapper",
+   "lower": "Thomas Crapper, plumber"
+  },
+  {
+   "text": "He patented improvements, and his showrooms made flush toilets popular.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "trophy",
+     "id": "t",
+     "x": 0.72,
+     "y": -250,
+     "scale": 0.6
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "But in 1596, Sir John Harington built a flushing toilet for Queen Elizabeth the First.",
+   "scene": "palace",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "id": "t",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "harington",
+     "x": 0.5,
+     "expr": "happy",
+     "act": "show"
+    }
+   ],
+   "stat": {
+    "text": "1596",
+    "sub": "first flush"
+   }
+  },
+  {
+   "text": "Crapper was born two hundred and forty years later.",
+   "scene": "office_old",
+   "shot": "close",
+   "focus": "crapper",
+   "stat": {
+    "text": "1836",
+    "sub": "Crapper born"
+   }
+  },
+  {
+   "text": "And the word crap? It's older than him too. From an old English word for leftover scraps.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "props": [
+    {
+     "type": "book",
+     "id": "b",
+     "x": 0.5,
+     "y": -200,
+     "scale": 0.8,
+     "text": "CRAPPE"
+    }
+   ]
+  },
+  {
+   "text": "His name on all those toilet tanks probably helped it catch on in America.",
+   "shot": "close",
+   "focus": "crapper",
+   "props": [
+    {
+     "id": "b",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "crapper",
+     "expr": "nervous"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Send this to the friend who loves telling the Crapper story.",
+   "shot": "medium",
+   "focus": "crapper",
+   "actors": [
+    {
+     "id": "crapper",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "VICTORIAN LONDON",
+    "text": "NOT HIS INVENTION",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

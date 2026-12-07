@@ -1,0 +1,253 @@
+{
+ "id": "119_roof_footsteps",
+ "style": "horror_shorts",
+ "title": "If You Hear Footsteps on the Roof After Santa's Already Been... DON'T GO OUTSIDE #shorts",
+ "description": "Christmas Eve, 2 AM. The presents were already under the tree. Then the footsteps started on the roof. Heavy ones. Pacing.",
+ "tags": [
+  "christmas horror",
+  "christmas",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If you hear footsteps on the roof after Santa's already been... don't go outside to look.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.78,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star"
+    },
+    {
+     "type": "gift",
+     "id": "g",
+     "x": 0.58,
+     "y": -60,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF SOMETHING'S ON THE ROOF",
+    "text": "DON'T GO OUTSIDE",
+    "red": "GO OUTSIDE",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Christmas Eve, two A.M. I snuck down. The presents were already under the tree.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Then I heard it. Footsteps. On the roof.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Heavy. Slow. Pacing from one end of the house to the other.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Rule: Santa leaves. Whatever stays on the roof is waiting for someone to come out and look.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Then I heard the front door open. Dad, in his slippers, going to check.",
+   "scene": "front_door",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "props": [
+    {
+     "type": "door",
+     "id": "fd",
+     "x": 0.65,
+     "scale": 1.65,
+     "open": 1,
+     "color": "#DDDDDD",
+     "frame": "#BBBBBB"
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.65,
+     "expr": "confused",
+     "act": "walk",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "text": "The footsteps stopped.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified",
+     "silent_enter": true
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "For a long time, nothing. Then Dad came back in, smiling, and locked the door.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0.6,
+     "expr": "happy"
+    }
+   ],
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "Just the wind, kiddo. Merry Christmas.",
+   "shot": "close",
+   "focus": "dad",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "dad",
+     "expr": "grin",
+     "look": "camera"
+    }
+   ],
+   "glitch": true,
+   "who": "dad"
+  },
+  {
+   "text": "Then the footsteps on the roof started again. Two sets now.",
+   "move": "punch",
+   "red": 0.5,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.62,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "dad",
+     "x": 0.42,
+     "expr": "grin",
+     "look": "camera"
+    },
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if you hear footsteps on the roof after Santa's been...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.78,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star"
+    },
+    {
+     "type": "gift",
+     "id": "g",
+     "x": 0.58,
+     "y": -60,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF SOMETHING'S ON THE ROOF",
+    "text": "DON'T GO OUTSIDE",
+    "red": "GO OUTSIDE",
+    "pos": "top"
+   }
+  }
+ ]
+}

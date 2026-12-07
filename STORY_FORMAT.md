@@ -84,7 +84,8 @@ apple, ball, banner, bed, billboard, book, box, burger, button, cake (`candles`)
 (`firing`), car (`moving`, `color`), cash (`stacks`), chair, chest (`glow`), clock (`time`,
 `spin`), coin, counter (`pole`), door (`open` 0..1), flag, flute (bone flute), gift, hammer, house, lamp, laptop,
 letter, meat, mirror, moneybag, phone, pillar (Göbekli Tepe T-pillar, 590 tall), pin (map pin), pizza, plant, potion, ring, screen, scroll,
-shield, ship, sign, skull, spear, sword, table, torch, trash, tree, trophy, tv.
+shield, ship, sign, skull, snowman (`dir` -1/1 = nose side), spear, sword, table, torch, trash,
+tree (`"shape": "pine"` = Christmas tree with lights, `"top": "star"`/`"angel"`/`null`, `"lights": false`), trophy, tv.
 `"remove": true` takes a prop away; `"silent": true` places it without the pop.
 
 ### Sound effects

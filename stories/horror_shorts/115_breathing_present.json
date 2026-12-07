@@ -1,0 +1,241 @@
+{
+ "id": "115_breathing_present",
+ "style": "horror_shorts",
+ "title": "If a Present Under the Tree Is Breathing... DON'T UNWRAP IT EARLY #shorts",
+ "description": "There's a big box under our tree with my name on it. At night, the paper moves. In and out. Like breathing.",
+ "tags": [
+  "christmas horror",
+  "christmas",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If a present under the tree is breathing... don't unwrap it early.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.8,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star"
+    },
+    {
+     "type": "gift",
+     "id": "g",
+     "x": 0.6,
+     "y": -60,
+     "scale": 1.2,
+     "silent": true
+    }
+   ],
+   "card": {
+    "top": "IF A PRESENT IS BREATHING",
+    "text": "DON'T UNWRAP IT EARLY",
+    "red": "UNWRAP IT EARLY",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "There's a big box under our tree. It says: To Sam.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.5
+  },
+  {
+   "text": "At night, when the house is quiet, the paper moves. In. And out.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.55,
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "Like it's breathing.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: it's not a present until Christmas morning. Until then, it's still deciding what to be.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Mom said it was from Aunt May. Aunt May said she didn't send a box.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "mom",
+     "x": 0.45,
+     "expr": "confused",
+     "act": "hold",
+     "silent_enter": true,
+     "hold": {
+      "type": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "text": "On the twenty-third, I couldn't wait. I tore off one corner.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "mom",
+     "remove": true
+    },
+    {
+     "id": "you",
+     "x": 0.45,
+     "expr": "nervous",
+     "act": "reach"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "Inside was dark. And warm. And something inside it went very, very still.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.65,
+   "sfx": [
+    "heartbeat"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then a voice from inside the box whispered: you were supposed to wait.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.65,
+   "red": 0.2,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "It had finished deciding.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.55,
+   "props": [
+    {
+     "id": "g",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.6,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "So if a present under the tree is breathing...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.8,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star"
+    },
+    {
+     "type": "gift",
+     "id": "g",
+     "x": 0.6,
+     "y": -60,
+     "scale": 1.2,
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF A PRESENT IS BREATHING",
+    "text": "DON'T UNWRAP IT EARLY",
+    "red": "UNWRAP IT EARLY",
+    "pos": "top"
+   }
+  }
+ ]
+}

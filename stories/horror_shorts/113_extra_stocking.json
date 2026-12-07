@@ -1,0 +1,257 @@
+{
+ "id": "113_extra_stocking",
+ "style": "horror_shorts",
+ "title": "If There's One More Stocking on the Fireplace Than People... DON'T FILL IT #shorts",
+ "description": "Four of us. Five stockings on the fireplace. The fifth one has no name. Just a long grey stitch where a name should be.",
+ "tags": [
+  "christmas horror",
+  "christmas",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If there's one more stocking on the fireplace than people... don't fill it.",
+   "scene": "living_room",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.82,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star"
+    },
+    {
+     "type": "screen",
+     "id": "st",
+     "x": 0.6,
+     "y": -330,
+     "scale": 0.42,
+     "text": "STOCKINGS: {n}",
+     "count_from": 4,
+     "count_to": 5,
+     "screen": "#111111"
+    }
+   ],
+   "card": {
+    "top": "IF THERE'S AN EXTRA STOCKING",
+    "text": "DON'T FILL IT",
+    "red": "FILL IT",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Mom hung our Christmas stockings. One for each of us. Four.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.4,
+   "props": [
+    {
+     "type": "screen",
+     "id": "st",
+     "x": 0.6,
+     "y": -330,
+     "scale": 0.42,
+     "text": "STOCKINGS: 4",
+     "screen": "#111111"
+    }
+   ]
+  },
+  {
+   "text": "In the morning, there were five.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "screen",
+     "id": "st",
+     "x": 0.6,
+     "y": -330,
+     "scale": 0.42,
+     "text": "STOCKINGS: 5",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "The fifth one was long. Grey. And instead of a name, it said: next year.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "scared"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Rule: if you fill it, it's family. And next year, it gets a name. One of yours.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "Lily thought it was sad, being empty. So she put a candy cane in it.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "sis",
+     "x": 0.55,
+     "expr": "happy",
+     "act": "reach",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "On Christmas morning, the fifth stocking was full. Stuffed with something.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.5,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "And the name on it had changed. Now it said: Lily.",
+   "shot": "close",
+   "focus": 0.6,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "screen",
+     "id": "st",
+     "x": 0.6,
+     "y": -330,
+     "scale": 0.42,
+     "text": "STOCKING 5: LILY",
+     "screen": "#111111"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "I ran to check Lily's stocking.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.55,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "It had a new name too. Next year.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.5,
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.62,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "sis",
+     "x": 0.42,
+     "expr": "blank",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "text": "So if there's an extra stocking on the fireplace...",
+   "scene": "living_room",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "confused",
+     "look": "right",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.82,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star"
+    },
+    {
+     "type": "screen",
+     "id": "st",
+     "x": 0.6,
+     "y": -330,
+     "scale": 0.42,
+     "text": "STOCKINGS: {n}",
+     "count_from": 4,
+     "count_to": 5,
+     "screen": "#111111",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF THERE'S AN EXTRA STOCKING",
+    "text": "DON'T FILL IT",
+    "red": "FILL IT",
+    "pos": "top"
+   }
+  }
+ ]
+}

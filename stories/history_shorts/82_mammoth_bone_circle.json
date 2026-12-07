@@ -1,0 +1,223 @@
+{
+ "id": "82_mammoth_bone_circle",
+ "style": "history_shorts",
+ "title": "Ice Age Humans Built a Circle Out of 60 Mammoths #shorts",
+ "description": "At Kostenki 11, near Voronezh in Russia, archaeologists uncovered a circle about 12.5 m (40 ft) across built from mammoth bones, including 64 skulls and 51 lower jaws, made more than 20,000 years ago, in the coldest part of the last Ice Age (Pryor et al., Antiquity, 2020). Inside were burnt bone, charcoal and plant remains, but fewer signs of long-term living than expected, so its purpose (shelter, food storage, ritual) is debated. Similar mammoth-bone structures are known from Ukraine, such as Mezhyrich.\n\nSources: Pryor et al., \"The chronology and function of a new circular mammoth-bone structure at Kostenki 11\", Antiquity 94 (2020); University of Exeter press release (March 2020); ScienceDaily.",
+ "tags": [
+  "mammoth",
+  "kostenki",
+  "ice age",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "russia",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "What do you think it was for? 👇",
+ "cast": {
+  "builder": {
+   "skin": "#E8C4A0",
+   "hair": "long",
+   "hair_color": "#3A2A1A",
+   "shirt": "#7A5A3A",
+   "pants": "#5A4A3A",
+   "outfit": "coat",
+   "beard": "beard"
+  },
+  "builder2": {
+   "skin": "#F0CFB0",
+   "hair": "long",
+   "hair_color": "#5A3A22",
+   "shirt": "#8A6A4A",
+   "pants": "#5A4A3A",
+   "outfit": "coat"
+  }
+ },
+ "lines": [
+  {
+   "text": "Over twenty thousand years ago, people built a ring out of more than sixty *mammoths*.",
+   "scene": "mountain",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "builder",
+     "x": 0.4,
+     "expr": "determined",
+     "act": "hold"
+    },
+    {
+     "id": "builder2",
+     "x": 0.65,
+     "expr": "happy"
+    }
+   ],
+   "stat": {
+    "text": "64",
+    "sub": "mammoth skulls"
+   },
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "It's at Kostenki, in Russia. About twelve metres across.",
+   "scene": "dig_site",
+   "shot": "wide",
+   "stat": {
+    "text": "12.5 M",
+    "sub": "across"
+   }
+  },
+  {
+   "text": "Sixty-four mammoth skulls. Fifty-one jawbones. Stacked into walls.",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "skull",
+     "id": "s1",
+     "x": 0.3,
+     "y": -100,
+     "scale": 0.7
+    },
+    {
+     "type": "skull",
+     "id": "s2",
+     "x": 0.5,
+     "y": -100,
+     "scale": 0.7
+    },
+    {
+     "type": "skull",
+     "id": "s3",
+     "x": 0.7,
+     "y": -100,
+     "scale": 0.7
+    }
+   ],
+   "stat": {
+    "text": "{n}",
+    "count_from": 0,
+    "count_to": 64,
+    "sub": "skulls"
+   },
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "They built it in the coldest part of the last Ice Age.",
+   "scene": "mountain",
+   "shot": "wide",
+   "stat": null,
+   "actors": [
+    {
+     "id": "builder",
+     "x": 0.4,
+     "expr": "sad",
+     "act": "tremble"
+    },
+    {
+     "id": "builder2",
+     "x": 0.65,
+     "expr": "sad",
+     "act": "tremble"
+    }
+   ],
+   "props": [
+    {
+     "id": "s1",
+     "remove": true
+    },
+    {
+     "id": "s2",
+     "remove": true
+    },
+    {
+     "id": "s3",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "Inside, scientists found charcoal and burnt bone. People made fires there.",
+   "scene": "cave",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "builder",
+     "x": 0.35,
+     "expr": "happy",
+     "act": "sit"
+    },
+    {
+     "id": "builder2",
+     "x": 0.65,
+     "expr": "happy",
+     "act": "sit"
+    }
+   ]
+  },
+  {
+   "text": "But nobody seems to have lived there long. So what was it for?",
+   "shot": "close",
+   "focus": "builder",
+   "actors": [
+    {
+     "id": "builder",
+     "expr": "confused"
+    }
+   ]
+  },
+  {
+   "text": "A shelter? A freezer for meat? A monument? Scientists are still arguing.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "builder",
+     "expr": "confused",
+     "act": "shrug"
+    },
+    {
+     "id": "builder2",
+     "expr": "confused",
+     "act": "shrug"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Either way, it took a lot of mammoths.",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "builder",
+     "expr": "smug"
+    },
+    {
+     "id": "builder2",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "KOSTENKI, RUSSIA",
+    "text": "THE MAMMOTH CIRCLE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

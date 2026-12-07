@@ -1,0 +1,256 @@
+{
+ "id": "116_santa_writes_back",
+ "style": "horror_shorts",
+ "title": "If Santa Writes Back and Asks What Your Sister Wants... DON'T ANSWER #shorts",
+ "description": "I wrote to Santa. He wrote back. Then he asked what Lily wants. Then where Lily sleeps. Then how deeply.",
+ "tags": [
+  "christmas horror",
+  "christmas",
+  "horror",
+  "scary stories",
+  "rules horror",
+  "animated horror",
+  "horror shorts",
+  "creepy"
+ ],
+ "hook": "scene",
+ "lines": [
+  {
+   "text": "If Santa writes back and asks what your sister wants... don't answer.",
+   "scene": "bedroom",
+   "shot": "wide",
+   "move": "push",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "happy",
+     "act": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "letter",
+     "id": "l",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.7,
+     "text": "DEAR SAM, HO HO HO!"
+    }
+   ],
+   "card": {
+    "top": "IF SANTA ASKS ABOUT YOUR SISTER",
+    "text": "DON'T ANSWER",
+    "red": "ANSWER",
+    "pos": "top"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "I wrote a letter to Santa. A week later, he wrote back.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.4,
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "It was nice. Then, at the bottom: What does your sister want?",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.4,
+   "props": [
+    {
+     "type": "letter",
+     "id": "l",
+     "text": "WHAT DOES LILY WANT?"
+    }
+   ]
+  },
+  {
+   "text": "I never told him I had a sister.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.45,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "suspicious"
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "I wrote back: a puppy. The next letter came the same night. Under my pillow.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.5,
+   "props": [
+    {
+     "type": "letter",
+     "id": "l",
+     "text": "WHICH ROOM IS LILY'S?"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Rule: Santa never asks questions. Something else is making a list.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.5,
+   "red": 0.3,
+   "pause": 0.3
+  },
+  {
+   "text": "I didn't answer. The letters kept coming. Every night. More questions.",
+   "shot": "medium",
+   "focus": 0.5,
+   "dark": 0.55,
+   "props": [
+    {
+     "type": "letter",
+     "id": "l",
+     "text": "DOES SHE SLEEP DEEPLY?"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "On Christmas Eve, the last one said: never mind. She told me herself.",
+   "shot": "close",
+   "focus": 0.68,
+   "dark": 0.6,
+   "red": 0.2,
+   "props": [
+    {
+     "type": "letter",
+     "id": "l",
+     "text": "NEVER MIND. SHE TOLD ME."
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Lily had been writing letters too.",
+   "shot": "close",
+   "focus": "you",
+   "dark": 0.6,
+   "actors": [
+    {
+     "id": "you",
+     "expr": "terrified"
+    }
+   ]
+  },
+  {
+   "text": "On Christmas morning, her bed was empty. And the stockings had one more gift. For me.",
+   "move": "punch",
+   "red": 0.6,
+   "glitch": true,
+   "shake": true,
+   "sfx": [
+    "stinger",
+    "bass_drop"
+   ],
+   "pause": 0.4,
+   "focus": 0.5,
+   "shot": "wide",
+   "dark": 0.5,
+   "scene": "living_room",
+   "props": [
+    {
+     "type": "tree",
+     "id": "tree",
+     "x": 0.8,
+     "scale": 0.8,
+     "silent": true,
+     "shape": "pine",
+     "top": "star"
+    },
+    {
+     "type": "gift",
+     "id": "g",
+     "x": 0.6,
+     "y": -60,
+     "scale": 1.0
+    }
+   ],
+   "actors": [
+    {
+     "id": "it",
+     "x": 0.45,
+     "act": "lurk",
+     "look": "camera",
+     "silent_enter": true
+    },
+    {
+     "id": "you",
+     "x": 0.2,
+     "expr": "terrified",
+     "silent_enter": true
+    }
+   ]
+  },
+  {
+   "text": "So if Santa writes back asking about your sister...",
+   "scene": "bedroom",
+   "shot": "wide",
+   "dark": 0.4,
+   "actors": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "expr": "happy",
+     "act": "sit",
+     "silent_enter": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "id": "b",
+     "x": 0.3,
+     "scale": 0.8,
+     "silent": true
+    },
+    {
+     "type": "letter",
+     "id": "l",
+     "x": 0.68,
+     "y": -330,
+     "scale": 0.7,
+     "text": "DEAR SAM, HO HO HO!",
+     "silent": true
+    }
+   ],
+   "clear": true,
+   "card": {
+    "top": "IF SANTA ASKS ABOUT YOUR SISTER",
+    "text": "DON'T ANSWER",
+    "red": "ANSWER",
+    "pos": "top"
+   }
+  }
+ ]
+}

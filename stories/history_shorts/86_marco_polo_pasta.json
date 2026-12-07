@@ -1,0 +1,181 @@
+{
+ "id": "86_marco_polo_pasta",
+ "style": "history_shorts",
+ "title": "Marco Polo Didn't Bring Pasta to Italy #shorts",
+ "description": "Marco Polo returned to Venice from China in 1295, but Italians were already eating pasta. In 1154 the geographer al-Idrisi described dried pasta (itriyya) made in Sicily and shipped around the Mediterranean, and a 1279 inventory in Genoa, of a soldier named Ponzio Bastone, lists \"a basket of macaroni\". The story that Polo brought noodles back seems to have been popularized in the 20th century, notably by a 1929 article in the Macaroni Journal, a US pasta industry publication.\n\nSources: Silvano Serventi and Françoise Sabban, \"Pasta: The Story of a Universal Food\" (2002); al-Idrisi, Tabula Rogeriana (1154); Smithsonian Magazine; Oxford Companion to Food.",
+ "tags": [
+  "marco polo",
+  "pasta",
+  "food history",
+  "italy",
+  "history myths",
+  "medieval",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "What's the most Italian food that isn't actually Italian? 👇",
+ "cast": {
+  "polo": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#8A2A2A",
+   "pants": "#3A2A1A",
+   "outfit": "coat",
+   "beard": "beard",
+   "acc": [
+    "tophat"
+   ]
+  },
+  "cook": {
+   "skin": "#F2D3B8",
+   "hair": "bun",
+   "hair_color": "#2A1A12",
+   "shirt": "#F2EEE6",
+   "pants": "#4A3A2A",
+   "outfit": "apron"
+  }
+ },
+ "lines": [
+  {
+   "text": "Marco Polo did *not* bring pasta to Italy.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "polo",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "The story says he found noodles in China and brought them home in 1295.",
+   "shot": "medium",
+   "focus": "polo",
+   "lower": "Marco Polo, back in 1295"
+  },
+  {
+   "text": "But in 1154, an Arab geographer wrote about pasta being made in Sicily.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "book",
+     "id": "b",
+     "x": 0.5,
+     "y": -200,
+     "scale": 0.8,
+     "text": "1154"
+    }
+   ],
+   "stat": {
+    "text": "1154",
+    "sub": "pasta in Sicily"
+   }
+  },
+  {
+   "text": "Dried, and shipped all over the Mediterranean.",
+   "scene": "sea",
+   "shot": "wide",
+   "props": [
+    {
+     "type": "ship",
+     "id": "sh",
+     "x": 0.5,
+     "y": 40,
+     "scale": 0.8
+    }
+   ],
+   "stat": null
+  },
+  {
+   "text": "And in 1279, a soldier's will in Genoa lists a basket of macaroni. Before Polo got back.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "letter",
+     "id": "w",
+     "x": 0.5,
+     "y": -330,
+     "scale": 0.8,
+     "text": "1 BASKET OF MACARONI"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "So where did the myth come from? A 1929 magazine. For the American pasta industry.",
+   "shot": "close",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "letter",
+     "id": "w",
+     "text": "MACARONI JOURNAL, 1929"
+    }
+   ]
+  },
+  {
+   "text": "Italy and China both invented noodles. Separately. Long before either told the other.",
+   "scene": "village",
+   "shot": "wide",
+   "props": [
+    {
+     "id": "w",
+     "remove": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "polo",
+     "x": 0.35,
+     "expr": "happy",
+     "act": "eat"
+    },
+    {
+     "id": "cook",
+     "x": 0.68,
+     "expr": "smug",
+     "silent_enter": true
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Send this to the friend who told you the Marco Polo pasta story.",
+   "shot": "medium",
+   "focus": "polo",
+   "actors": [
+    {
+     "id": "polo",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ITALY, 1154",
+    "text": "PASTA CAME FIRST",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

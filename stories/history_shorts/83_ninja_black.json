@@ -1,0 +1,194 @@
+{
+ "id": "83_ninja_black",
+ "style": "history_shorts",
+ "title": "Real Ninjas Didn't Wear Black #shorts",
+ "description": "Historical shinobi in 15th-17th century Japan were mostly spies and scouts. The surviving ninja manuals, such as the Bansenshūkai (1676) and Shōninki (1681), stress disguise: blending in as monks, merchants, travelling performers or farmers, and some advise dark blue or brown rather than black, which can stand out at night. The black ninja outfit seems to come from Edo-period kabuki theatre, where stagehands (kuroko) dressed in black to be \"invisible\"; when a play needed a sudden ninja attack, an actor dressed like a stagehand surprised the audience. Historians such as Stephen Turnbull have written on the gap between real shinobi and the popular image.\n\nSources: Stephen Turnbull, \"Ninja: Unmasking the Myth\" (2017); Antony Cummins (translations of the Bansenshūkai and Shōninki); Iga-ryu Ninja Museum; Smithsonian Magazine.",
+ "tags": [
+  "ninja",
+  "shinobi",
+  "japan",
+  "samurai",
+  "history myths",
+  "kabuki",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Which movie history myth do you love anyway? 👇",
+ "cast": {
+  "ninja": {
+   "skin": "#E8C4A0",
+   "hair": "short",
+   "hair_color": "#1A1210",
+   "shirt": "#1E1E24",
+   "pants": "#1E1E24",
+   "outfit": "hoodie",
+   "acc": [
+    "bandana"
+   ]
+  },
+  "farmer": {
+   "skin": "#E8C4A0",
+   "hair": "short",
+   "hair_color": "#1A1210",
+   "shirt": "#6A5A3A",
+   "pants": "#4A3A2A",
+   "outfit": "tunic",
+   "acc": [
+    "bandana"
+   ]
+  },
+  "kuroko": {
+   "skin": "#E8C4A0",
+   "hair": "short",
+   "hair_color": "#1A1210",
+   "shirt": "#1E1E24",
+   "pants": "#1E1E24",
+   "outfit": "robe"
+  }
+ },
+ "lines": [
+  {
+   "text": "Real ninjas almost certainly *didn't* wear black.",
+   "scene": "temple",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "ninja",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "sneak"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "Historical ninjas, or shinobi, were mostly spies. Their job was to go unnoticed.",
+   "shot": "medium",
+   "focus": "ninja",
+   "lower": "Shinobi, about 1500-1650"
+  },
+  {
+   "text": "And nothing gets noticed in a crowd like a man dressed head to toe in black.",
+   "scene": "village",
+   "shot": "wide",
+   "crowd": {
+    "n": 5,
+    "expr": "suspicious",
+    "act": "point"
+   },
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "Ninja manuals from the sixteen hundreds say to disguise yourself. As a monk, a merchant, or a farmer.",
+   "shot": "medium",
+   "focus": 0.5,
+   "crowd": null,
+   "actors": [
+    {
+     "id": "ninja",
+     "remove": true
+    },
+    {
+     "id": "farmer",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "scroll",
+     "id": "s",
+     "x": 0.75,
+     "y": -300,
+     "scale": 0.7
+    }
+   ]
+  },
+  {
+   "text": "At night, some even say dark blue is better. Black stands out in moonlight.",
+   "shot": "close",
+   "focus": "farmer",
+   "props": [
+    {
+     "id": "s",
+     "remove": true
+    }
+   ]
+  },
+  {
+   "text": "So where did black come from? Probably the theatre.",
+   "scene": "palace",
+   "shot": "wide",
+   "actors": [
+    {
+     "id": "farmer",
+     "remove": true
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "In kabuki plays, stagehands wore all black. The audience was supposed to pretend they were invisible.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "kuroko",
+     "x": 0.5,
+     "expr": "neutral",
+     "act": "sneak"
+    }
+   ]
+  },
+  {
+   "text": "So when a stagehand suddenly attacked, it was a great twist.",
+   "shot": "close",
+   "focus": "kuroko",
+   "actors": [
+    {
+     "id": "kuroko",
+     "expr": "evil",
+     "act": "attack"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Send this to the friend who wears all black and calls it ninja mode.",
+   "shot": "medium",
+   "focus": "kuroko",
+   "actors": [
+    {
+     "id": "kuroko",
+     "expr": "laughing",
+     "act": "idle"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "FEUDAL JAPAN",
+    "text": "NINJAS IN DISGUISE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}
