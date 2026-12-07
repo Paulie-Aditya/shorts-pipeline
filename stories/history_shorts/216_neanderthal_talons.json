@@ -1,0 +1,217 @@
+{
+ "id": "216_neanderthal_talons",
+ "style": "history_shorts",
+ "title": "Neanderthals Wore Eagle Talon Jewellery 130,000 Years Ago #shorts",
+ "description": "At Krapina in Croatia, a rock shelter excavated between 1899 and 1905, archaeologists found eight talons from white-tailed eagles in a layer about 130,000 years old, among the remains of Neanderthals. Re-examining them in 2015 (PLOS ONE), Davorka Radovčić, David Frayer and colleagues found cut marks, polished facets and wear where the talons seem to have rubbed against each other or against a cord. They argue the talons were strung together as a necklace or bracelet, made about 80,000 years before modern humans arrived in Europe. A 2020 follow-up found a fibre and traces of red and yellow pigment on one talon. White-tailed eagles are big, powerful birds, so getting eight of their claws was not easy. It's one of the oldest known examples of jewellery in Europe, made by Neanderthals.\n\nSources: Radovčić, Oros Sršen, Radovčić & Frayer, \"Evidence for Neandertal Jewelry: Modified White-Tailed Eagle Claws at Krapina\", PLOS ONE 10 (2015); University of Kansas News (2015); Scientific American (2015); Nature News (2015).",
+ "tags": [
+  "neanderthals",
+  "jewellery",
+  "croatia",
+  "eagle",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Would you wear eagle claws? 👇",
+ "cast": {
+  "neander": {
+   "skin": "#C8A080",
+   "hair": "long",
+   "hair_color": "#8A5A2A",
+   "shirt": "#7A5A3A",
+   "pants": "#5A4028",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "friend": {
+   "skin": "#C8A080",
+   "hair": "long",
+   "hair_color": "#6A4A2A",
+   "shirt": "#7A5A3A",
+   "pants": "#5A4028",
+   "outfit": "tunic"
+  },
+  "frayer": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#6A4A2A",
+   "shirt": "#5A7AAA",
+   "pants": "#3A3A4A",
+   "outfit": "suit",
+   "acc": [
+    "glasses"
+   ],
+   "beard": "beard"
+  }
+ },
+ "lines": [
+  {
+   "text": "A hundred and thirty thousand years ago, Neanderthals wore *eagle claws* as jewellery.",
+   "scene": "cave",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "neander",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "At Krapina, in Croatia, old excavations turned up eight talons from white-tailed eagles.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "neander",
+     "remove": true
+    },
+    {
+     "id": "frayer",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "point"
+    }
+   ],
+   "lower": "Krapina, Croatia"
+  },
+  {
+   "text": "In 2015, researchers looked closer. Cut marks. Polished spots. Wear where they'd rubbed together.",
+   "shot": "close",
+   "focus": "frayer",
+   "actors": [
+    {
+     "id": "frayer",
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "They think the claws were strung on a cord. A necklace, or a bracelet.",
+   "scene": "cave",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "frayer",
+     "remove": true
+    },
+    {
+     "id": "neander",
+     "x": 0.35,
+     "expr": "happy",
+     "act": "show"
+    },
+    {
+     "id": "friend",
+     "x": 0.68,
+     "expr": "starstruck"
+    }
+   ],
+   "stat": {
+    "text": "8",
+    "sub": "eagle talons"
+   }
+  },
+  {
+   "text": "And white-tailed eagles are huge. Catching eight of them is not easy.",
+   "scene": "mountain",
+   "shot": "wide",
+   "stat": null,
+   "actors": [
+    {
+     "id": "friend",
+     "remove": true
+    },
+    {
+     "id": "neander",
+     "x": 0.5,
+     "expr": "nervous",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "That's about eighty thousand years before modern humans even reached Europe.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "neander",
+     "remove": true
+    },
+    {
+     "id": "frayer",
+     "x": 0.5,
+     "expr": "neutral"
+    }
+   ],
+   "stat": {
+    "text": "130,000",
+    "sub": "years ago"
+   },
+   "sfx": [
+    "bass_drop"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "For a long time, Neanderthals were seen as brutes. But brutes don't accessorise.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "frayer",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Some of the first bling in Europe was Neanderthal.",
+   "scene": "cave",
+   "shot": "close",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "frayer",
+     "remove": true
+    },
+    {
+     "id": "neander",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "CROATIA, 130,000 YEARS AGO",
+    "text": "TALON NECKLACE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

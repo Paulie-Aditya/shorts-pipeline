@@ -1,0 +1,184 @@
+{
+ "id": "215_viking_skull_myth",
+ "style": "history_shorts",
+ "title": "Vikings Didn't Drink From Their Enemies' Skulls #shorts",
+ "description": "The image of Vikings toasting with the skulls of their enemies comes from a mistranslation. In 1636, the Danish scholar Ole Worm published a book on runes and Old Norse poetry that included lines from the poem Krákumál, where a dying hero says he'll soon drink in Valhalla 'ór bjúgviðum hausa', roughly 'from the curved branches of skulls'. That's a kenning, a poetic riddle, for animal horns (which grow from skulls). Worm's Latin translation rendered it 'from the skulls of those they killed', and the idea spread from there. No Viking-age drinking cup made from a human skull has ever been found. The Scandinavian toast 'skål' comes from an Old Norse word for a bowl, not from 'skull'. (Some other ancient peoples, such as the Scythians, are said by ancient writers to have made skull cups.)\n\nSources: Oxford University Press Blog (2016), \"Ten myths about the Vikings\"; National Geographic, \"Facts vs fiction: how the real Vikings compared...\"; Ole Worm, \"Runir seu Danica literatura antiquissima\" (1636).",
+ "tags": [
+  "vikings",
+  "viking myths",
+  "norse",
+  "history myths",
+  "valhalla",
+  "skål",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Which Viking myth did you believe? 👇",
+ "cast": {
+  "viking": {
+   "skin": "#F0CFB0",
+   "hair": "long",
+   "hair_color": "#C8A060",
+   "shirt": "#5A3A2A",
+   "pants": "#3A2A1A",
+   "outfit": "tunic",
+   "beard": "long_beard"
+  },
+  "worm": {
+   "skin": "#F0CFB0",
+   "hair": "curly",
+   "hair_color": "#4A3A2A",
+   "shirt": "#2A2A2A",
+   "pants": "#2A2A2A",
+   "outfit": "collar",
+   "beard": "beard"
+  },
+  "curator": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Vikings didn't drink from the skulls of their enemies.",
+   "scene": "village",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "viking",
+     "x": 0.5,
+     "expr": "grin"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "The idea comes from a mistranslation. In 1636, by a Danish scholar named Ole Worm.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "viking",
+     "remove": true
+    },
+    {
+     "id": "worm",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "hold",
+     "hold": {
+      "type": "book"
+     }
+    }
+   ],
+   "stat": {
+    "text": "1636",
+    "sub": "the mistake"
+   }
+  },
+  {
+   "text": "He was translating an old Norse poem. A dying hero says he'll soon drink in Valhalla.",
+   "shot": "close",
+   "focus": "worm",
+   "stat": null,
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "From, literally, the curved branches of skulls.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "worm",
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "That's a poetic riddle. The branches growing from an animal's skull? Horns. Drinking horns.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "worm",
+     "remove": true
+    },
+    {
+     "id": "curator",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "Worm translated it as: the skulls of the enemies they killed. And the legend took off.",
+   "shot": "close",
+   "focus": "curator",
+   "sfx": [
+    "gasp"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "No Viking skull cup has ever been found. And skål, the toast, comes from a word for bowl.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "curator",
+     "expr": "laughing"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Send this to the friend who shouts skål at every party.",
+   "shot": "close",
+   "focus": "curator",
+   "actors": [
+    {
+     "id": "curator",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "THE VIKING AGE",
+    "text": "HORNS, NOT SKULLS",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

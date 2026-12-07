@@ -1,0 +1,199 @@
+{
+ "id": "218_et_tu_brute_myth",
+ "style": "history_shorts",
+ "title": "Caesar Probably Never Said 'Et Tu, Brute?' #shorts",
+ "description": "Julius Caesar was stabbed to death in Rome on the Ides of March (15 March), 44 BC, by a group of senators including Marcus Junius Brutus. 'Et tu, Brute?' ('You too, Brutus?') is famous from Shakespeare's play Julius Caesar (around 1599), and the Latin tag appeared in English plays a few years earlier, but no ancient source has Caesar saying it. The Roman biographer Suetonius, writing about 150 years later, says Caesar was stabbed 23 times and died without a word, just a groan at the first blow, though he adds that 'some have written' that when Brutus came at him he said, in Greek, 'Kai su, teknon?', 'You too, child?'. Plutarch says Caesar pulled his toga over his head when he saw Brutus. Scholars still debate what 'kai su, teknon' meant: a sad reproach, or a curse along the lines of 'you'll get yours too'.\n\nSources: Suetonius, Life of Julius Caesar 82; Plutarch, Life of Caesar 66; Wikipedia, \"Last words of Julius Caesar\"; J. Russell, \"Julius Caesar's Last Words: A Reinterpretation\" (1980); Christian Science Monitor (2011), \"Political misquotes\".",
+ "tags": [
+  "julius caesar",
+  "et tu brute",
+  "ancient rome",
+  "history myths",
+  "shakespeare",
+  "ides of march",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "What would your last words be? 👇",
+ "cast": {
+  "caesar": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A4A3A",
+   "shirt": "#7A2A6A",
+   "pants": "#E8E0D0",
+   "outfit": "toga",
+   "acc": [
+    "laurel"
+   ]
+  },
+  "brutus": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#2A1A10",
+   "shirt": "#E8E0D0",
+   "pants": "#C8B890",
+   "outfit": "toga"
+  },
+  "curator": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Julius Caesar probably never said: et tu, Brute?",
+   "scene": "palace",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "caesar",
+     "x": 0.5,
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "That line is from Shakespeare. Written more than sixteen hundred years later.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "caesar",
+     "remove": true
+    },
+    {
+     "id": "curator",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "hold",
+     "hold": {
+      "type": "book"
+     }
+    }
+   ],
+   "stat": {
+    "text": "1599",
+    "sub": "Shakespeare"
+   }
+  },
+  {
+   "text": "Caesar was stabbed by senators in 44 BC, including his friend Brutus.",
+   "scene": "palace",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "44 BC",
+    "sub": "Ides of March"
+   },
+   "actors": [
+    {
+     "id": "curator",
+     "remove": true
+    },
+    {
+     "id": "caesar",
+     "x": 0.35,
+     "expr": "terrified"
+    },
+    {
+     "id": "brutus",
+     "x": 0.7,
+     "expr": "angry",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "text": "The Roman writer Suetonius says he died without a word. Just a groan.",
+   "shot": "close",
+   "focus": "caesar",
+   "stat": null,
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "But he adds: some say that when he saw Brutus, he spoke. In Greek.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "whisper"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Kai su, teknon? You too, child?",
+   "shot": "close",
+   "focus": "caesar",
+   "actors": [
+    {
+     "id": "caesar",
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "text": "Historians still argue whether that was heartbreak, or a threat. Like: you'll get yours too.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "caesar",
+     "remove": true
+    },
+    {
+     "id": "brutus",
+     "remove": true
+    },
+    {
+     "id": "curator",
+     "x": 0.5,
+     "expr": "suspicious",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "text": "Send this to the friend who says et tu, Brute every time you eat their fries.",
+   "shot": "close",
+   "focus": "curator",
+   "actors": [
+    {
+     "id": "curator",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ROME, 44 BC",
+    "text": "NOT IN LATIN",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

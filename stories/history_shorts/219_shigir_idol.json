@@ -1,0 +1,221 @@
+{
+ "id": "219_shigir_idol",
+ "style": "history_shorts",
+ "title": "The Oldest Wooden Statue Is Twice as Old as the Pyramids #shorts",
+ "description": "In 1890, gold miners digging in the Shigir peat bog near Yekaterinburg in Russia's Ural Mountains found a tall wooden figure carved from a single larch trunk, covered in faces and zigzag patterns. The peat had preserved it. Early radiocarbon dates suggested about 9,500 years. In 2018, a team including Thomas Terberger (University of Göttingen) and Russian colleagues dated wood from the core with accelerator mass spectrometry: about 11,500-11,600 years old, and later work put the carving at roughly 12,000 years ago, made by hunter-gatherers soon after the last Ice Age. The tree was about 159 years old when it was cut, and the figure was carved while the wood was fresh. Originally about 5.3 m (17 ft) tall, about 2.8 m survives. It's the oldest known wooden sculpture, more than twice as old as Egypt's Great Pyramid.\n\nSources: Zhilin, Savchenko, Hansen, Heussner & Terberger, \"Early art in the Urals: new research on the wooden sculpture from Shigir\", Antiquity 92 (2018); Terberger et al., Quaternary International (2021); Smithsonian Magazine (2021); University of Göttingen (2018).",
+ "tags": [
+  "shigir idol",
+  "oldest sculpture",
+  "russia",
+  "urals",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "What would you carve on a 5-metre tree? 👇",
+ "cast": {
+  "carver": {
+   "skin": "#8A6040",
+   "hair": "long",
+   "hair_color": "#7A5A3A",
+   "shirt": "#6A4A30",
+   "pants": "#5A4028",
+   "outfit": "tunic"
+  },
+  "miner": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#3A2A1A",
+   "shirt": "#5A4A3A",
+   "pants": "#3A3A3A",
+   "outfit": "vest",
+   "acc": [
+    "cap"
+   ]
+  },
+  "terberger": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#6A4A2A",
+   "shirt": "#5A7AAA",
+   "pants": "#3A3A4A",
+   "outfit": "suit",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "The oldest wooden statue in the world is more than twice as old as the pyramids.",
+   "scene": "museum",
+   "shot": "wide",
+   "move": "push",
+   "props": [
+    {
+     "type": "pillar",
+     "id": "idol",
+     "x": 0.62,
+     "scale": 1.1,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "terberger",
+     "x": 0.3,
+     "expr": "starstruck"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1890, gold miners in Russia's Ural Mountains dug into a peat bog.",
+   "scene": "river",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [],
+   "actors": [
+    {
+     "id": "terberger",
+     "remove": true
+    },
+    {
+     "id": "miner",
+     "x": 0.5,
+     "expr": "neutral",
+     "act": "reach"
+    }
+   ],
+   "lower": "Shigir, Ural Mountains",
+   "stat": {
+    "text": "1890",
+    "sub": "the find"
+   },
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "They pulled out a tall wooden figure. Covered in carved faces.",
+   "shot": "close",
+   "focus": "miner",
+   "stat": null,
+   "actors": [
+    {
+     "id": "miner",
+     "expr": "shocked"
+    }
+   ],
+   "sfx": [
+    "gasp"
+   ]
+  },
+  {
+   "text": "The wet peat had kept it from rotting.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "splat"
+   ]
+  },
+  {
+   "text": "In 2018, scientists dated wood from its core. Around twelve thousand years old.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "props": [
+    {
+     "type": "pillar",
+     "id": "idol",
+     "x": 0.62,
+     "scale": 1.1,
+     "silent": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "miner",
+     "remove": true
+    },
+    {
+     "id": "terberger",
+     "x": 0.3,
+     "expr": "suspicious",
+     "act": "point"
+    }
+   ],
+   "stat": {
+    "text": "~12,000",
+    "sub": "years old"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Carved by hunter-gatherers, just after the Ice Age, from one larch tree.",
+   "scene": "mountain",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "props": [],
+   "actors": [
+    {
+     "id": "terberger",
+     "remove": true
+    },
+    {
+     "id": "carver",
+     "x": 0.5,
+     "expr": "determined",
+     "act": "reach"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "It once stood over five metres tall.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "5.3 m",
+    "sub": "originally"
+   }
+  },
+  {
+   "text": "Long before stone temples or pyramids, people were telling stories in wood.",
+   "shot": "close",
+   "focus": "carver",
+   "stat": null,
+   "actors": [
+    {
+     "id": "carver",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "URALS, ~12,000 YEARS AGO",
+    "text": "THE SHIGIR IDOL",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

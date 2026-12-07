@@ -1,0 +1,190 @@
+{
+ "id": "217_rosetta_stone",
+ "style": "history_shorts",
+ "title": "The Rosetta Stone Was Found by Soldiers Fixing a Fort #shorts",
+ "description": "In July 1799, during Napoleon's invasion of Egypt, French soldiers rebuilding an old fort near the town of Rashid (Rosetta) in the Nile Delta found a dark granodiorite slab built into a wall. Officer Pierre-François Bouchard realised it might be important: it carried the same decree, issued by priests in 196 BC for King Ptolemy V, written three times, in Egyptian hieroglyphs, in Demotic script and in ancient Greek. Scholars could read the Greek, which gave them a key to the other two. After the French surrendered, the British took the stone under the 1801 Capitulation of Alexandria, and it has been in the British Museum since 1802, where it's the most-visited object. Thomas Young made early progress; Jean-François Champollion announced the decipherment of hieroglyphs in 1822. Egypt has asked for the stone's return.\n\nSources: British Museum, \"Everything you ever wanted to know about the Rosetta Stone\"; Britannica, \"Rosetta Stone\"; National Geographic, \"How the Rosetta Stone unlocked the secrets of ancient civilizations\"; Live Science (2022).",
+ "tags": [
+  "rosetta stone",
+  "ancient egypt",
+  "hieroglyphs",
+  "napoleon",
+  "champollion",
+  "british museum",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "Should the Rosetta Stone go back to Egypt? 👇",
+ "cast": {
+  "bouchard": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#2A3A6A",
+   "pants": "#F2F2F2",
+   "outfit": "uniform",
+   "acc": [
+    "military_cap"
+   ]
+  },
+  "soldier": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#8A6A3A",
+   "shirt": "#2A3A6A",
+   "pants": "#F2F2F2",
+   "outfit": "uniform"
+  },
+  "champ": {
+   "skin": "#F0CFB0",
+   "hair": "curly",
+   "hair_color": "#2A1A10",
+   "shirt": "#3A3A3A",
+   "pants": "#2A2A2A",
+   "outfit": "coat"
+  }
+ },
+ "lines": [
+  {
+   "text": "The key to ancient Egypt was found by soldiers fixing a wall.",
+   "scene": "desert",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "soldier",
+     "x": 0.5,
+     "expr": "neutral",
+     "act": "reach"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "text": "In 1799, Napoleon's army was rebuilding a fort near Rosetta, in Egypt.",
+   "shot": "medium",
+   "focus": 0.5,
+   "lower": "Rosetta, Egypt",
+   "stat": {
+    "text": "1799",
+    "sub": "Rosetta"
+   }
+  },
+  {
+   "text": "Built into the wall was a dark stone slab, covered in writing.",
+   "shot": "close",
+   "focus": 0.5,
+   "stat": null,
+   "props": [
+    {
+     "type": "pillar",
+     "id": "rs",
+     "x": 0.65,
+     "scale": 0.7,
+     "silent": true
+    }
+   ],
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "An officer, Pierre-François Bouchard, noticed something. Three kinds of writing. One text.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "soldier",
+     "remove": true
+    },
+    {
+     "id": "bouchard",
+     "x": 0.3,
+     "expr": "starstruck",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Hieroglyphs. Another Egyptian script. And ancient Greek, which scholars could read.",
+   "shot": "close",
+   "focus": 0.65,
+   "stat": {
+    "text": "3",
+    "sub": "scripts, one decree"
+   }
+  },
+  {
+   "text": "The British took it when the French surrendered. It's in the British Museum.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "bouchard",
+     "remove": true
+    },
+    {
+     "id": "champ",
+     "x": 0.3,
+     "expr": "suspicious"
+    }
+   ],
+   "sfx": [
+    "thud"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "In 1822, Jean-François Champollion cracked the hieroglyphs, with the Greek as his key.",
+   "shot": "close",
+   "focus": "champ",
+   "actors": [
+    {
+     "id": "champ",
+     "expr": "starstruck",
+     "act": "point"
+    }
+   ],
+   "stat": {
+    "text": "1822",
+    "sub": "decoded"
+   },
+   "sfx": [
+    "bass_drop"
+   ]
+  },
+  {
+   "text": "Thousands of years of Egyptian writing, unlocked by a broken stone in a wall.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "champ",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ROSETTA, 1799",
+    "text": "THE KEY",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

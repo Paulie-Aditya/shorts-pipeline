@@ -1,0 +1,251 @@
+{
+ "id": "214_togo_not_balto",
+ "style": "history_shorts",
+ "title": "Balto Got the Statue, but Togo Did the Hardest Run #shorts",
+ "description": "In January 1925, a diphtheria outbreak hit Nome, Alaska, and the town's only doctor, Curtis Welch, had no fresh antitoxin. Planes couldn't fly in the cold and storms, so the serum was sent by train to Nenana and then carried about 674 miles (1,085 km) to Nome by a relay of about 20 mushers and around 150 sled dogs, in temperatures far below zero. It arrived on 2 February. Balto led Gunnar Kaasen's team on the final leg, about 53-55 miles, into Nome, and became famous: a statue of him was unveiled in New York's Central Park that December. But the longest and most dangerous leg was run by Leonhard Seppala with his lead dog Togo, who covered roughly 260 miles in total, including going out to meet the relay and a crossing of the breaking sea ice of Norton Sound. Seppala felt Togo never got the credit. Togo got his own statue in Seward Park, New York, in 2001, and a Disney film in 2019.\n\nSources: National Park Service, \"Togo\"; Smithsonian Magazine (2025), \"This Heroic Dog Raced Across the Frozen Alaskan Wilderness...\"; American Kennel Club, \"Togo: Siberian Husky Sled Dog Hero of 1925\"; History.com (Christopher Klein); Britannica, \"Balto\".",
+ "tags": [
+  "togo",
+  "balto",
+  "serum run",
+  "sled dogs",
+  "alaska",
+  "dog history",
+  "history facts",
+  "history",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "Team Togo or Team Balto? 👇",
+ "cast": {
+  "seppala": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#C8A060",
+   "shirt": "#8A2A2A",
+   "pants": "#3A3A3A",
+   "outfit": "coat",
+   "acc": [
+    "beanie"
+   ]
+  },
+  "kaasen": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#3A5A8A",
+   "pants": "#3A3A3A",
+   "outfit": "coat",
+   "acc": [
+    "beanie"
+   ]
+  },
+  "togo": {
+   "type": "dog",
+   "skin": "#5A4A3A",
+   "size": 0.8
+  },
+  "balto": {
+   "type": "dog",
+   "skin": "#2A2A2A",
+   "size": 0.9
+  },
+  "doc": {
+   "skin": "#F0CFB0",
+   "hair": "balding",
+   "hair_color": "#8A8A8A",
+   "shirt": "#2A2A2A",
+   "pants": "#2A2A2A",
+   "outfit": "suit",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Balto got the statue. But another dog did the hardest part of the run.",
+   "scene": "mountain",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "balto",
+     "x": 0.5,
+     "act": "stand"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "In 1925, diphtheria broke out in Nome, Alaska. The doctor had no fresh medicine.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "balto",
+     "remove": true
+    },
+    {
+     "id": "doc",
+     "x": 0.5,
+     "expr": "terrified"
+    }
+   ],
+   "stat": {
+    "text": "1925",
+    "sub": "Nome, Alaska"
+   },
+   "sfx": [
+    "stinger"
+   ]
+  },
+  {
+   "text": "Planes couldn't fly in that cold. So the medicine went by dog sled relay.",
+   "scene": "mountain",
+   "shot": "wide",
+   "stat": null,
+   "actors": [
+    {
+     "id": "doc",
+     "remove": true
+    },
+    {
+     "id": "seppala",
+     "x": 0.3,
+     "expr": "determined",
+     "act": "run"
+    },
+    {
+     "id": "togo",
+     "x": 0.65,
+     "act": "run"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The longest, most dangerous stretch belonged to Leonhard Seppala and his lead dog, Togo.",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "~260 mi",
+    "sub": "Togo's total"
+   },
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Togo led them across sea ice that was breaking up. In a blizzard.",
+   "scene": "sea",
+   "shot": "medium",
+   "focus": "togo",
+   "stat": null,
+   "actors": [
+    {
+     "id": "togo",
+     "x": 0.5,
+     "act": "run"
+    },
+    {
+     "id": "seppala",
+     "x": 0.25,
+     "expr": "terrified",
+     "act": "run"
+    }
+   ],
+   "sfx": [
+    "whoosh",
+    "thud"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Balto led the last fifty miles into Nome. The town was saved.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "togo",
+     "remove": true
+    },
+    {
+     "id": "seppala",
+     "remove": true
+    },
+    {
+     "id": "kaasen",
+     "x": 0.35,
+     "expr": "happy"
+    },
+    {
+     "id": "balto",
+     "x": 0.65,
+     "act": "stand"
+    }
+   ],
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "Balto was the one the newspapers saw. Seppala always felt Togo had been forgotten.",
+   "shot": "close",
+   "focus": "kaasen",
+   "actors": [
+    {
+     "id": "kaasen",
+     "expr": "neutral"
+    }
+   ]
+  },
+  {
+   "text": "Togo finally got his own statue in 2001. Good dog.",
+   "scene": "mountain",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "kaasen",
+     "remove": true
+    },
+    {
+     "id": "balto",
+     "remove": true
+    },
+    {
+     "id": "seppala",
+     "x": 0.35,
+     "expr": "happy"
+    },
+    {
+     "id": "togo",
+     "x": 0.65,
+     "act": "stand"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "ALASKA, 1925",
+    "text": "TOGO",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

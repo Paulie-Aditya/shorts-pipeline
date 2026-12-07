@@ -1,0 +1,194 @@
+{
+ "id": "221_gettysburg_envelope_myth",
+ "style": "history_shorts",
+ "title": "Lincoln Didn't Write the Gettysburg Address on an Envelope #shorts",
+ "description": "A popular story says Abraham Lincoln scribbled the Gettysburg Address on the back of an envelope on the train to Gettysburg in November 1863. It was popularised by Mary Raymond Shipman Andrews's 1906 story 'The Perfect Tribute'. The evidence says otherwise: Lincoln told the journalist Noah Brooks before the trip that the speech was 'written, but not finished'; his secretary John Nicolay said he did no writing on the jolting train; and the earliest surviving drafts (the Nicolay and Hay copies, both in the Library of Congress) are in his neat handwriting, partly in ink on Executive Mansion (White House) stationery and partly in pencil on lined paper. He finished it the night before the speech at David Wills's house in Gettysburg. He delivered it on 19 November 1863. It's about 270 words and took around two minutes.\n\nSources: National Constitution Center, \"Myths and mysteries about the Gettysburg Address\"; Library of Congress / Cornell University Library, \"The Gettysburg Address\"; American Battlefield Trust, \"Versions of the Gettysburg Address\"; Mental Floss, \"Facts about Abraham Lincoln's Gettysburg Address\".",
+ "tags": [
+  "gettysburg address",
+  "abraham lincoln",
+  "civil war",
+  "american history",
+  "history myths",
+  "presidents",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "myth",
+ "comment_prompt": "Can you quote the first line? 👇",
+ "cast": {
+  "lincoln": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#2A2A2A",
+   "pants": "#2A2A2A",
+   "outfit": "suit",
+   "beard": "beard",
+   "acc": [
+    "tophat"
+   ],
+   "height": 1.12
+  },
+  "nicolay": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#6A4A2A",
+   "shirt": "#3A3A3A",
+   "pants": "#2A2A2A",
+   "outfit": "suit",
+   "beard": "beard"
+  },
+  "curator": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Lincoln didn't write the Gettysburg Address on the back of an envelope.",
+   "scene": "office_old",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "lincoln",
+     "x": 0.5,
+     "expr": "smug",
+     "act": "hold",
+     "hold": {
+      "type": "letter"
+     }
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ]
+  },
+  {
+   "text": "The story goes he scribbled it on the train, on the way there. Genius on the fly.",
+   "shot": "medium",
+   "focus": 0.5,
+   "sfx": [
+    "rattle"
+   ]
+  },
+  {
+   "text": "But before the trip, Lincoln told a reporter the speech was written, but not finished.",
+   "scene": "palace",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "lincoln",
+     "x": 0.4,
+     "expr": "neutral",
+     "act": "talk",
+     "hold": null
+    }
+   ],
+   "stat": {
+    "text": "1863",
+    "sub": "November"
+   }
+  },
+  {
+   "text": "His secretary said he did no writing at all on the bumpy train.",
+   "shot": "close",
+   "focus": 0.7,
+   "stat": null,
+   "actors": [
+    {
+     "id": "nicolay",
+     "x": 0.72,
+     "expr": "neutral",
+     "silent_enter": true
+    }
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "The earliest drafts survive. Neat handwriting, partly on White House paper.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "lincoln",
+     "remove": true
+    },
+    {
+     "id": "nicolay",
+     "remove": true
+    },
+    {
+     "id": "curator",
+     "x": 0.5,
+     "expr": "neutral",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "He finished it at a friend's house in Gettysburg, the night before.",
+   "shot": "close",
+   "focus": "curator",
+   "pause": 0.2
+  },
+  {
+   "text": "The envelope story comes from a short story published in 1906. Fiction.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "curator",
+     "expr": "smug"
+    }
+   ],
+   "stat": {
+    "text": "1906",
+    "sub": "the myth"
+   },
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "text": "Send this to the friend who writes every essay the night before.",
+   "shot": "close",
+   "focus": "curator",
+   "stat": null,
+   "actors": [
+    {
+     "id": "curator",
+     "expr": "laughing"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "GETTYSBURG, 1863",
+    "text": "NOT ON AN ENVELOPE",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

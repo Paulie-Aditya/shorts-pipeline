@@ -1,0 +1,191 @@
+{
+ "id": "213_otzi_tattoos",
+ "style": "history_shorts",
+ "title": "The Iceman Had 61 Tattoos, and They Might Have Been Medicine #shorts",
+ "description": "Ötzi, the 'Iceman' found in 1991 in the Ötztal Alps on the Austrian-Italian border, died about 5,300 years ago. In 2015, researchers led by Marco Samadelli (Eurac Research) used multispectral imaging to map all of his tattoos: 61 of them, in 19 groups, mostly short parallel lines and a few crosses, made by cutting small incisions and rubbing in charcoal. Unlike most later tattoos, they're not decorative pictures. Most sit on his lower back, knees, ankles and wrists, places where his skeleton shows wear and where he probably had joint pain. Several match traditional acupuncture points. Some researchers think they were a form of treatment, perhaps 2,000 years before the earliest records of acupuncture in China. That's a theory, not a certainty, and other meanings (ritual, symbolic) are possible. They're among the oldest tattoos known on a human body.\n\nSources: Samadelli et al., \"Complete mapping of the tattoos of the 5300-year-old Tyrolean Iceman\", Journal of Cultural Heritage (2015); Smithsonian Magazine (2015, 2018); Live Science (2015); Zink et al., International Journal of Paleopathology (2018).",
+ "tags": [
+  "otzi",
+  "iceman",
+  "tattoos",
+  "acupuncture",
+  "prehistory",
+  "ancient humans",
+  "archaeology",
+  "history",
+  "history facts",
+  "animated history",
+  "true story"
+ ],
+ "format": "prehistory",
+ "comment_prompt": "Do you have a tattoo? What does it mean? 👇",
+ "cast": {
+  "otzi": {
+   "skin": "#E0B890",
+   "hair": "long",
+   "hair_color": "#5A3A22",
+   "shirt": "#6A5030",
+   "pants": "#4A3A28",
+   "outfit": "tunic",
+   "beard": "beard"
+  },
+  "healer": {
+   "skin": "#E0B890",
+   "hair": "long",
+   "hair_color": "#3A2A1A",
+   "shirt": "#8A6A40",
+   "pants": "#5A4028",
+   "outfit": "tunic"
+  },
+  "sci": {
+   "skin": "#F2D3B8",
+   "hair": "bob",
+   "hair_color": "#3A2218",
+   "shirt": "#F2F2F2",
+   "pants": "#3A3A4A",
+   "outfit": "labcoat",
+   "acc": [
+    "glasses"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "Ötzi the Iceman had sixty-one tattoos. And they might have been *medicine*.",
+   "scene": "mountain",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "otzi",
+     "x": 0.5,
+     "expr": "neutral"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "text": "He died in the Alps about five thousand three hundred years ago. The ice kept his skin.",
+   "shot": "medium",
+   "focus": 0.5,
+   "lower": "Ötztal Alps",
+   "stat": {
+    "text": "5,300",
+    "sub": "years ago"
+   }
+  },
+  {
+   "text": "In 2015, scientists mapped every tattoo. Simple lines and crosses. Charcoal rubbed into small cuts.",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "otzi",
+     "remove": true
+    },
+    {
+     "id": "sci",
+     "x": 0.5,
+     "expr": "suspicious",
+     "act": "point"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "text": "Not pictures. Not decoration. And look where they are.",
+   "shot": "close",
+   "focus": "sci",
+   "stat": {
+    "text": "61",
+    "sub": "tattoos"
+   }
+  },
+  {
+   "text": "Lower back. Knees. Ankles. Wrists. Exactly where his bones show he had joint pain.",
+   "scene": "village",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "sci",
+     "remove": true
+    },
+    {
+     "id": "otzi",
+     "x": 0.65,
+     "expr": "sad",
+     "act": "sit"
+    },
+    {
+     "id": "healer",
+     "x": 0.3,
+     "expr": "determined",
+     "act": "reach"
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "text": "Several match points used in acupuncture. Thousands of years before the first records of it in China.",
+   "shot": "close",
+   "focus": "healer",
+   "sfx": [
+    "gasp"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "It's still a theory. They could have meant something else. But painful joints, marked one by one?",
+   "scene": "museum",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "otzi",
+     "remove": true
+    },
+    {
+     "id": "healer",
+     "remove": true
+    },
+    {
+     "id": "sci",
+     "x": 0.5,
+     "expr": "neutral"
+    }
+   ]
+  },
+  {
+   "text": "The oldest tattoos we know of might have been a prescription.",
+   "shot": "close",
+   "focus": "sci",
+   "actors": [
+    {
+     "id": "sci",
+     "expr": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "THE ALPS, 5,300 YEARS AGO",
+    "text": "61 TATTOOS",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}

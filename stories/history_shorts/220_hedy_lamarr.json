@@ -1,0 +1,203 @@
+{
+ "id": "220_hedy_lamarr",
+ "style": "history_shorts",
+ "title": "A Hollywood Star Helped Invent the Tech Behind Wi-Fi #shorts",
+ "description": "Hedy Lamarr, an Austrian-born Hollywood actress, was also a self-taught inventor. During the Second World War she worked with the composer George Antheil on a way to stop radio-guided torpedoes from being jammed: instead of a single frequency, the signal would hop between 88 frequencies in a pattern known only to the transmitter and the torpedo, synchronised by two rolls like player-piano rolls (Antheil had synchronised player pianos in his music). They received U.S. Patent 2,292,387, 'Secret Communications System', on 11 August 1942, filed under her married name, Hedy Kiesler Markey. The U.S. Navy didn't use it during the war, and she was encouraged instead to sell war bonds. Frequency-hopping ideas were later used in military communications from the 1960s, and spread-spectrum techniques are part of the family of technologies behind modern Bluetooth, Wi-Fi and GPS. The idea of frequency hopping didn't start with them, but their patent became famous. She got recognition late: an Electronic Frontier Foundation Pioneer Award in 1997 and induction into the National Inventors Hall of Fame in 2014.\n\nSources: Lemelson Center (Smithsonian), \"Hedy Lamarr\"; APS News (2011), \"This Month in Physics History: June 1941\"; National Geographic, \"Who was Hedy Lamarr?\"; PBS American Masters, \"Bombshell: The Hedy Lamarr Story\"; U.S. Patent 2,292,387.",
+ "tags": [
+  "hedy lamarr",
+  "inventors",
+  "wifi",
+  "women in history",
+  "ww2",
+  "hollywood",
+  "history facts",
+  "history",
+  "animated history",
+  "true story"
+ ],
+ "format": "classic",
+ "comment_prompt": "Which famous person would you never guess was an inventor? 👇",
+ "cast": {
+  "hedy": {
+   "skin": "#F2D3B8",
+   "hair": "long",
+   "hair_color": "#2A1A10",
+   "shirt": "#6A2A4A",
+   "pants": "#3A1A2A",
+   "outfit": "dress"
+  },
+  "antheil": {
+   "skin": "#F0CFB0",
+   "hair": "short",
+   "hair_color": "#5A3A22",
+   "shirt": "#2A2A2A",
+   "pants": "#2A2A2A",
+   "outfit": "suit"
+  },
+  "admiral": {
+   "skin": "#F0CFB0",
+   "hair": "balding",
+   "hair_color": "#8A8A8A",
+   "shirt": "#2A3A6A",
+   "pants": "#F2F2F2",
+   "outfit": "uniform",
+   "acc": [
+    "military_cap"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "text": "An idea behind Wi-Fi and Bluetooth came partly from a Hollywood star.",
+   "scene": "palace",
+   "shot": "wide",
+   "move": "push",
+   "actors": [
+    {
+     "id": "hedy",
+     "x": 0.5,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "text": "Hedy Lamarr was a film star in the 1940s. In her spare time, she invented things.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "hedy",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "text": "In World War Two, she wanted to stop enemies jamming radio-guided torpedoes.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "hedy",
+     "x": 0.35,
+     "expr": "determined",
+     "act": "point"
+    },
+    {
+     "id": "antheil",
+     "x": 0.7,
+     "expr": "confused"
+    }
+   ],
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "text": "Don't use one radio channel. Hop between dozens, in a secret pattern.",
+   "shot": "close",
+   "focus": "hedy",
+   "sfx": [
+    "static"
+   ]
+  },
+  {
+   "text": "Composer George Antheil helped sync it, with player-piano rolls.",
+   "shot": "medium",
+   "focus": 0.5,
+   "actors": [
+    {
+     "id": "antheil",
+     "expr": "starstruck"
+    }
+   ],
+   "stat": {
+    "text": "88",
+    "sub": "frequencies"
+   },
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "text": "They got a patent in 1942. The Navy shelved it, and told her to sell war bonds.",
+   "scene": "army_camp",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": {
+    "text": "1942",
+    "sub": "patent"
+   },
+   "actors": [
+    {
+     "id": "antheil",
+     "remove": true
+    },
+    {
+     "id": "hedy",
+     "x": 0.3,
+     "expr": "angry"
+    },
+    {
+     "id": "admiral",
+     "x": 0.7,
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "buzzer"
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "Decades later, frequency hopping went into military radios, then wireless tech.",
+   "scene": "office_old",
+   "shot": "medium",
+   "focus": 0.5,
+   "stat": null,
+   "actors": [
+    {
+     "id": "admiral",
+     "remove": true
+    },
+    {
+     "id": "hedy",
+     "x": 0.5,
+     "expr": "starstruck"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "She was finally honoured as an inventor in the 1990s.",
+   "shot": "close",
+   "focus": "hedy",
+   "actors": [
+    {
+     "id": "hedy",
+     "expr": "smug"
+    }
+   ],
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "text": "Wait, that happened? It really did. Follow for more history that sounds fake.",
+   "card": {
+    "top": "HOLLYWOOD, 1942",
+    "text": "HEDY LAMARR",
+    "cta": "Follow for more"
+   },
+   "sfx": [
+    "stinger"
+   ],
+   "pause": 0.4
+  }
+ ]
+}
