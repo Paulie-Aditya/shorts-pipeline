@@ -89,7 +89,7 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   mean ~860 vs ~740, median ~980 vs ~830, likes/view 2.2% vs 2.0%. So 61-72 all open on the scene. 45 third name
   (3,350 views) is the channel's best; 61 is its sequel. 61-72 = family acting wrong at night plus counts off by one
   (calendar, dollhouse, chore chart, family chat, location app, doorbell camera). 53/54/57 dipped to ~200-300.
-  **7 Dec:** the queue ran dry on 2 Dec (and the token had expired), so 73-237 were written in one go to fill 3 a day
+  **7 Dec:** the queue ran dry on 2 Dec (and the token had expired), so 73-237 are now written and uploaded, enough for 3 a day
   until 31 Jan 2027 (all on the `horror-videos` release): Christmas, New Year, then winter in the family home. Write the
   next batch (238+) before ~30 Jan; check `ls stories/horror_shorts/` so a premise isn't repeated.
 - **horror long-form / Rules After Dark** (user, 14 Nov: shorts pull people in, long-form earns). **PAUSED 20 Nov** (user):
@@ -141,7 +141,7 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   footprints), myth (iron maiden, Salem burnings, Franklin's turkey) and classic (Timothy Dexter, Pig War,
   Tambora/Frankenstein). Cher Ami was dropped: the Lost Battalion link is disputed. Myths used now also include
   the iron maiden, Salem burnings and Franklin's turkey.
-  **7 Dec:** 57-221 were written in one go to fill 3 a day until 31 Jan 2027 (all on `history-videos`), still split
+  **7 Dec:** 57-221 are written and uploaded, enough for 3 a day until 31 Jan 2027 (`history-videos`), still split
   prehistory / myth / classic. Myths used now also include Viking hygiene and skull cups, gladiators (survival,
   thumbs down), Coca-Cola Santa, Xmas, candy canes, Boxing Day, lemmings, Cleopatra, ninjas, Marco Polo's pasta,
   Crapper, the Great Wall from space, Shackleton's ad, Salieri, Auld Lang Syne, Y2K, pyramid slaves, frozen Disney,
