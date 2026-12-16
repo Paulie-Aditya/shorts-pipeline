@@ -151,6 +151,11 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   Sphinx's nose, Franklin's kite, Spartan babies, et tu Brute and the Gettysburg envelope. Write 222+ before ~30 Jan.
   More gotchas: a `bird` renders as a big ostrich-like bird (no eagles), there is no rabbit (the `cat` breed reads
   as a cat), dark beards on dark skin read as masks, and `act="lie"` gets cropped (use `sit`).
+- **YouTube sign-ins**: the Google OAuth app (Cloud project "Youtube-Automation") was in Testing, so every sign-in
+  died after 7 days (`invalid_grant`; posting stopped 2-7 Dec and 14-16 Dec). It was moved to **In production** on
+  16 Dec 2026 (unverified, which is fine for the owner's own channels). Its homepage and privacy policy, which
+  production requires, are on GitHub Pages from the public repo `Paulie-Aditya/channels-oauth`; don't delete it. Renew:
+  `python publish.py --login youtube --channel horror|history`, then `gh secret set YOUTUBE_TOKEN_HORROR|_HISTORY`.
 - Profile pictures: `assets/branding/*_profile.png` (made by `assets/branding/pfp.py`); uploaded by hand in
   YouTube Studio (the API can't set them).
 - Vary every episode (premise, scenes, structure) because YouTube demonetises near-identical
