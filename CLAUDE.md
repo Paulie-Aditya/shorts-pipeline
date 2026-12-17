@@ -156,6 +156,9 @@ expression, act and sound effect the engine supports. Don't invent names that ar
   16 Dec 2026 (unverified, which is fine for the owner's own channels). Its homepage and privacy policy, which
   production requires, are on GitHub Pages from the public repo `Paulie-Aditya/channels-oauth`; don't delete it. Renew:
   `python publish.py --login youtube --channel horror|history`, then `gh secret set YOUTUBE_TOKEN_HORROR|_HISTORY`.
+- **The repo is PUBLIC since 17 Dec 2026** (user): the private repo ran out of Actions minutes (jobs refused with a
+  billing error), and public repos get standard runners free. Never commit credentials: they stay in `secrets/`
+  (git-ignored) and GitHub Actions secrets. The release videos (the queue) and run logs are public too.
 - Profile pictures: `assets/branding/*_profile.png` (made by `assets/branding/pfp.py`); uploaded by hand in
   YouTube Studio (the API can't set them).
 - Vary every episode (premise, scenes, structure) because YouTube demonetises near-identical
